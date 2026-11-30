@@ -1,24 +1,24 @@
 {
   "collector": "PrimeFeed 10-Min Auto Collector",
-  "checkedAt": "2026-11-30T11:17:31.488251+00:00",
+  "checkedAt": "2026-11-30T11:46:33.805699+00:00",
   "schedule": "Every 10 minutes",
-  "feedCount": 7,
+  "feedCount": 9,
   "feeds": [
     {
       "sourceId": "the_hindu",
       "sourceName": "The Hindu",
-      "url": "https://www.thehindu.com/feeder/default.rss",
-      "checkedAt": "2026-11-30T11:17:31.488269+00:00",
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "checkedAt": "2026-11-30T11:46:33.805716+00:00",
       "status": "ACTIVE_LIMITED",
       "entriesFound": 60,
-      "newArticles": 60,
+      "newArticles": 3,
       "error": ""
     },
     {
       "sourceId": "indian_express",
       "sourceName": "The Indian Express",
-      "url": "https://indianexpress.com/feed/",
-      "checkedAt": "2026-11-30T11:17:31.580862+00:00",
+      "url": "https://indianexpress.com/section/india/feed/",
+      "checkedAt": "2026-11-30T11:46:39.194228+00:00",
       "status": "HTTP_ERROR",
       "entriesFound": 0,
       "newArticles": 0,
@@ -28,56 +28,76 @@
       "sourceId": "bbc_world",
       "sourceName": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "checkedAt": "2026-11-30T11:17:31.631020+00:00",
+      "checkedAt": "2026-11-30T11:46:39.272465+00:00",
       "status": "ACTIVE_LIMITED",
       "entriesFound": 24,
-      "newArticles": 24,
+      "newArticles": 3,
       "error": ""
     },
     {
       "sourceId": "bbc_hindi",
       "sourceName": "BBC Hindi",
       "url": "https://feeds.bbci.co.uk/hindi/rss.xml",
-      "checkedAt": "2026-11-30T11:17:31.803631+00:00",
+      "checkedAt": "2026-11-30T11:46:43.485993+00:00",
       "status": "ACTIVE_LIMITED",
       "entriesFound": 35,
-      "newArticles": 35,
+      "newArticles": 3,
+      "error": ""
+    },
+    {
+      "sourceId": "the_hindu_business",
+      "sourceName": "The Hindu Business",
+      "url": "https://www.thehindu.com/business/feeder/default.rss",
+      "checkedAt": "2026-11-30T11:46:49.410699+00:00",
+      "status": "ACTIVE_LIMITED",
+      "entriesFound": 60,
+      "newArticles": 3,
+      "error": ""
+    },
+    {
+      "sourceId": "the_hindu_sport",
+      "sourceName": "The Hindu Sport",
+      "url": "https://www.thehindu.com/sport/feeder/default.rss",
+      "checkedAt": "2026-11-30T11:46:54.295408+00:00",
+      "status": "ACTIVE_LIMITED",
+      "entriesFound": 60,
+      "newArticles": 3,
       "error": ""
     },
     {
       "sourceId": "pib_india",
       "sourceName": "Press Information Bureau",
       "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-      "checkedAt": "2026-11-30T11:17:32.000222+00:00",
+      "checkedAt": "2026-11-30T11:46:59.120286+00:00",
       "status": "ACTIVE_LIMITED",
       "entriesFound": 20,
-      "newArticles": 20,
+      "newArticles": 3,
       "error": ""
     },
     {
       "sourceId": "google_news_india",
-      "sourceName": "Google News India Discovery",
+      "sourceName": "Google News India",
       "url": "https://news.google.com/rss/search?q=India+news&hl=en-IN&gl=IN&ceid=IN:en",
-      "checkedAt": "2026-11-30T11:17:34.125334+00:00",
+      "checkedAt": "2026-11-30T11:47:11.233706+00:00",
       "status": "ACTIVE_LIMITED",
-      "entriesFound": 102,
-      "newArticles": 102,
+      "entriesFound": 100,
+      "newArticles": 3,
       "error": ""
     },
     {
       "sourceId": "google_news_up",
-      "sourceName": "Google News Uttar Pradesh Discovery",
+      "sourceName": "Google News UP",
       "url": "https://news.google.com/rss/search?q=Uttar+Pradesh+news&hl=en-IN&gl=IN&ceid=IN:en",
-      "checkedAt": "2026-11-30T11:17:34.786301+00:00",
-      "status": "HTTP_ERROR",
-      "entriesFound": 0,
-      "newArticles": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "checkedAt": "2026-11-30T11:47:16.107887+00:00",
+      "status": "ACTIVE_LIMITED",
+      "entriesFound": 100,
+      "newArticles": 3,
+      "error": ""
     }
   ],
-  "totalNewArticles": 241,
-  "totalStoredArticles": 391,
+  "totalNewArticles": 24,
+  "totalStoredArticles": 174,
   "districtDatabaseLoaded": false,
-  "activeFeeds": 5,
-  "failedFeeds": 2
+  "activeFeeds": 8,
+  "failedFeeds": 1
 }
