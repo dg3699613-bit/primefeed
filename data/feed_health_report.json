@@ -1,0 +1,83 @@
+{
+  "collector": "PrimeFeed 10-Min Auto Collector",
+  "checkedAt": "2026-11-30T11:17:31.488251+00:00",
+  "schedule": "Every 10 minutes",
+  "feedCount": 7,
+  "feeds": [
+    {
+      "sourceId": "the_hindu",
+      "sourceName": "The Hindu",
+      "url": "https://www.thehindu.com/feeder/default.rss",
+      "checkedAt": "2026-11-30T11:17:31.488269+00:00",
+      "status": "ACTIVE_LIMITED",
+      "entriesFound": 60,
+      "newArticles": 60,
+      "error": ""
+    },
+    {
+      "sourceId": "indian_express",
+      "sourceName": "The Indian Express",
+      "url": "https://indianexpress.com/feed/",
+      "checkedAt": "2026-11-30T11:17:31.580862+00:00",
+      "status": "HTTP_ERROR",
+      "entriesFound": 0,
+      "newArticles": 0,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "sourceId": "bbc_world",
+      "sourceName": "BBC News",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "checkedAt": "2026-11-30T11:17:31.631020+00:00",
+      "status": "ACTIVE_LIMITED",
+      "entriesFound": 24,
+      "newArticles": 24,
+      "error": ""
+    },
+    {
+      "sourceId": "bbc_hindi",
+      "sourceName": "BBC Hindi",
+      "url": "https://feeds.bbci.co.uk/hindi/rss.xml",
+      "checkedAt": "2026-11-30T11:17:31.803631+00:00",
+      "status": "ACTIVE_LIMITED",
+      "entriesFound": 35,
+      "newArticles": 35,
+      "error": ""
+    },
+    {
+      "sourceId": "pib_india",
+      "sourceName": "Press Information Bureau",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "checkedAt": "2026-11-30T11:17:32.000222+00:00",
+      "status": "ACTIVE_LIMITED",
+      "entriesFound": 20,
+      "newArticles": 20,
+      "error": ""
+    },
+    {
+      "sourceId": "google_news_india",
+      "sourceName": "Google News India Discovery",
+      "url": "https://news.google.com/rss/search?q=India+news&hl=en-IN&gl=IN&ceid=IN:en",
+      "checkedAt": "2026-11-30T11:17:34.125334+00:00",
+      "status": "ACTIVE_LIMITED",
+      "entriesFound": 102,
+      "newArticles": 102,
+      "error": ""
+    },
+    {
+      "sourceId": "google_news_up",
+      "sourceName": "Google News Uttar Pradesh Discovery",
+      "url": "https://news.google.com/rss/search?q=Uttar+Pradesh+news&hl=en-IN&gl=IN&ceid=IN:en",
+      "checkedAt": "2026-11-30T11:17:34.786301+00:00",
+      "status": "HTTP_ERROR",
+      "entriesFound": 0,
+      "newArticles": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "totalNewArticles": 241,
+  "totalStoredArticles": 391,
+  "districtDatabaseLoaded": false,
+  "activeFeeds": 5,
+  "failedFeeds": 2
+}
