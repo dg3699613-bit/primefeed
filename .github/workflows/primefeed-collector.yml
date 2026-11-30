@@ -46,6 +46,7 @@ jobs:
           import os
           import re
           import json
+          import time
           import hashlib
           import calendar
           import html
@@ -59,7 +60,7 @@ jobs:
           from deep_translator import GoogleTranslator
 
           MAX_ARTICLES = 1500
-          MAX_NEW_PER_FEED = 3
+          MAX_NEW_PER_FEED = 2
           REQUEST_TIMEOUT = 18
           OUTPUT_FILE = "articles_lite.json"
           HEALTH_FILE = "data/feed_health_report.json"
@@ -77,8 +78,8 @@ jobs:
                   "country": "India",
                   "state": "",
                   "language": "en",
-                  "category": "National",
-                  "sub": "India",
+                  "category": "India",
+                  "sub": "National",
                   "type": "publisher"
               },
               {
@@ -88,7 +89,7 @@ jobs:
                   "country": "India",
                   "state": "",
                   "language": "en",
-                  "category": "National",
+                  "category": "Politics",
                   "sub": "India",
                   "type": "publisher"
               },
@@ -99,8 +100,8 @@ jobs:
                   "country": "United Kingdom",
                   "state": "",
                   "language": "en",
-                  "category": "International",
-                  "sub": "World",
+                  "category": "World",
+                  "sub": "International",
                   "type": "publisher"
               },
               {
@@ -110,8 +111,8 @@ jobs:
                   "country": "India",
                   "state": "",
                   "language": "hi",
-                  "category": "National",
-                  "sub": "India",
+                  "category": "India",
+                  "sub": "Hindi",
                   "type": "publisher"
               },
               {
@@ -154,7 +155,7 @@ jobs:
                   "country": "India",
                   "state": "",
                   "language": "en",
-                  "category": "National",
+                  "category": "India",
                   "sub": "Government",
                   "type": "official"
               },
@@ -214,10 +215,12 @@ jobs:
           }
 
           NOISE_PHRASES = (
-              "cookie", "subscribe", "sign in", "log in", "advertisement",
+              "cookie", "subscribe", "subscription", "premium stories",
+              "unlock these", "sign in", "log in", "sign up", "advertisement",
               "read more", "follow us", "copyright", "all rights reserved",
               "whatsapp", "telegram", "download our app", "newsletter",
-              "also read", "comments"
+              "also read", "comments", "the view from india", "already a user",
+              "support quality journalism", "terms of service", "privacy policy"
           )
 
           def now_utc():
@@ -236,29 +239,30 @@ jobs:
                   value.encode("utf-8", errors="ignore")
               ).hexdigest()[:24]
 
-          def safe_translate(text, target):
+          def translate_once(text, source_lang, target_lang):
               if not text:
                   return ""
-              parts = []
-              for chunk in text.split("\n\n"):
-                  chunk = chunk.strip()
-                  if not chunk:
-                      continue
-                  if len(chunk) <= 1400:
-                      try:
-                          parts.append(GoogleTranslator(source="auto", target=target).translate(chunk))
-                      except Exception:
-                          parts.append(chunk)
-                  else:
-                      sub_out = []
-                      for i in range(0, len(chunk), 1300):
-                          piece = chunk[i:i + 1300]
-                          try:
-                              sub_out.append(GoogleTranslator(source="auto", target=target).translate(piece))
-                          except Exception:
-                              sub_out.append(piece)
-                      parts.append(" ".join(sub_out))
-              return "\n\n".join(parts)
+              for attempt in range(2):
+                  try:
+                      out = GoogleTranslator(source=source_lang, target=target_lang).translate(text[:3800])
+                      if out and out.strip():
+                          return out.strip()
+                  except Exception as err:
+                      print("Translate retry:", err)
+                      time.sleep(1.0)
+              return text
+
+          def translate_bundle(title, summary, body, source_lang, target_lang):
+              sep = "\n[[SEP]]\n"
+              combined = f"{title}{sep}{summary}{sep}{body[:2800]}"
+              translated = translate_once(combined, source_lang, target_lang)
+              parts = [p.strip() for p in translated.split("[[SEP]]")]
+              if len(parts) == 3 and all(parts):
+                  return parts[0], parts[1], parts[2]
+              t_out = translate_once(title, source_lang, target_lang)
+              s_out = translate_once(summary, source_lang, target_lang)
+              b_out = translate_once(body[:2800], source_lang, target_lang)
+              return t_out, s_out, b_out
 
           def load_existing_articles():
               if not os.path.exists(OUTPUT_FILE):
@@ -384,13 +388,16 @@ jobs:
                           og_img = tag["content"].strip()
                           break
 
+                  for bad_tag in soup.find_all(["nav", "header", "footer", "aside", "form", "script", "style"]):
+                      bad_tag.decompose()
+
                   container = soup.find("article") or soup.find("main") or soup
                   paras = []
                   seen_p = set()
                   for p in container.find_all("p"):
                       txt = clean_text(p.get_text(" ", strip=True))
                       low = txt.lower()
-                      if len(txt) < 55:
+                      if len(txt) < 65:
                           continue
                       if any(noise in low for noise in NOISE_PHRASES):
                           continue
@@ -398,7 +405,7 @@ jobs:
                           continue
                       seen_p.add(txt)
                       paras.append(txt)
-                      if len(paras) >= 7:
+                      if len(paras) >= 6:
                           break
                   return og_img, paras
               except Exception:
@@ -425,24 +432,6 @@ jobs:
                   pass
               return ""
 
-          def format_clean_article(title, rss_summary, paras, pub_name, lang="en"):
-              blocks = []
-              if paras:
-                  blocks = [p for p in paras[:6] if p]
-              elif rss_summary:
-                  blocks = [rss_summary]
-              else:
-                  blocks = [title]
-
-              body = "\n\n".join(blocks)
-              if lang == "hi":
-                  if not re.match(r"^(नई दिल्ली|लखनऊ|मुंबई|कोलकाता|बेंगलुरु|चंडीगढ़|पटना|भोपाल|जयपुर|रिपोर्ट)[:：]", body):
-                      body = f"रिपोर्ट ({pub_name}): {body}"
-              else:
-                  if not re.match(r"^[A-Z][a-zA-Z ]{2,20}:", body):
-                      body = f"Report ({pub_name}): {body}"
-              return body
-
           def fetch_feed(feed):
               req = urllib.request.Request(
                   feed["url"],
@@ -468,7 +457,7 @@ jobs:
               for article in existing:
                   if not isinstance(article, dict) or not article.get("id"):
                       continue
-                  if article.get("schemaTag") != "v4_clean" and article.get("rightsStatus") == "LINK_AND_ATTRIBUTION_ONLY":
+                  if article.get("schemaTag") != "v6_desk" and article.get("rightsStatus") == "LINK_AND_ATTRIBUTION_ONLY":
                       continue
                   article_map[article["id"]] = article
 
@@ -529,23 +518,23 @@ jobs:
                               image_url = fetch_related_topic_image(raw_title, feed.get("category", "India"))
 
                           base_summary = rss_summary[:320] if rss_summary else (paras[0][:320] if paras else raw_title)
+                          if len(paras) >= 2:
+                              base_body = "\n\n".join(paras[:5])
+                          elif rss_summary:
+                              base_body = rss_summary
+                          else:
+                              base_body = raw_title
 
                           if feed["language"] == "hi":
-                              hi_title = raw_title
-                              hi_summary = base_summary
-                              hi_body = format_clean_article(raw_title, rss_summary, paras, pub_name, "hi")
-                              en_title = safe_translate(raw_title, "en")
-                              en_summary = safe_translate(base_summary, "en")
-                              en_paras = [safe_translate(p, "en") for p in paras[:6]] if paras else [en_summary]
-                              en_body = format_clean_article(en_title, en_summary, en_paras, pub_name, "en")
+                              hi_title, hi_summary, hi_body = raw_title, base_summary, base_body
+                              en_title, en_summary, en_body = translate_bundle(raw_title, base_summary, base_body, "hi", "en")
                           else:
-                              en_title = raw_title
-                              en_summary = base_summary
-                              en_body = format_clean_article(en_title, rss_summary, paras, pub_name, "en")
-                              hi_title = safe_translate(raw_title, "hi")
-                              hi_summary = safe_translate(base_summary, "hi")
-                              hi_paras = [safe_translate(p, "hi") for p in paras[:6]] if paras else [hi_summary]
-                              hi_body = format_clean_article(hi_title, hi_summary, hi_paras, pub_name, "hi")
+                              en_title, en_summary, en_body = raw_title, base_summary, base_body
+                              hi_title, hi_summary, hi_body = translate_bundle(raw_title, base_summary, base_body, "en", "hi")
+
+                          # Source placed cleanly at the end of each article
+                          hi_body = f"{hi_body}\n\nस्रोत: {pub_name}"
+                          en_body = f"{en_body}\n\nSource: {pub_name}"
 
                           combined = en_title + " " + en_summary
                           state = infer_state(combined, feed.get("state", ""))
@@ -553,7 +542,7 @@ jobs:
 
                           article = {
                               "id": article_id,
-                              "schemaTag": "v4_clean",
+                              "schemaTag": "v6_desk",
                               "title": en_title,
                               "summary": en_summary,
                               "en": {"title": en_title, "summary": en_summary},
@@ -561,15 +550,16 @@ jobs:
                               "url": link,
                               "originalUrl": link,
                               "sourceId": feed["id"],
-                              "sourceName": pub_name,
-                              "source": pub_name,
+                              "publisherName": pub_name,
+                              "sourceName": "PrimeFeed Desk",
+                              "source": "PrimeFeed Desk",
                               "sourceType": feed.get("type", "publisher"),
                               "country": feed.get("country", ""),
                               "state": state,
                               "district": district,
                               "sub": feed.get("sub", "India"),
                               "language": feed.get("language", "unknown"),
-                              "category": feed.get("category", "National"),
+                              "category": feed.get("category", "India"),
                               "publishedAt": parse_published_date(entry),
                               "collectedAt": now_utc(),
                               "verificationStatus": "PENDING_REVIEW",
@@ -614,7 +604,7 @@ jobs:
               articles = articles[:MAX_ARTICLES]
               output = {
                   "app": "PrimeFeed",
-                  "schemaVersion": 4,
+                  "schemaVersion": 6,
                   "updatedAt": now_utc(),
                   "articleCount": len(articles),
                   "articles": articles
@@ -645,6 +635,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No file changes to commit."
           else
-            git commit -m "PrimeFeed: clean journalistic bilingual articles with photos"
+            git commit -m "PrimeFeed: clean Hindi/English news with source at end"
             git push origin HEAD:main
           fi
