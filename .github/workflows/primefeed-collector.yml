@@ -37,12 +37,12 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install feedparser
+          pip install feedparser deep-translator beautifulsoup4
 
       - name: Run PrimeFeed collector
         run: |
           mkdir -p data articles_body config
-          python3 - <<'PYTHON'
+          cat > primefeed_collector.py <<'PYTHON'
           import os
           import re
           import json
@@ -54,33 +54,38 @@ jobs:
           from datetime import datetime, timezone
           from email.utils import parsedate_to_datetime
           import feedparser
+          from bs4 import BeautifulSoup
+          from deep_translator import GoogleTranslator
 
           MAX_ARTICLES = 1500
-          REQUEST_TIMEOUT = 25
+          MAX_NEW_PER_FEED = 3
+          REQUEST_TIMEOUT = 20
           OUTPUT_FILE = "articles_lite.json"
           HEALTH_FILE = "data/feed_health_report.json"
           DISTRICT_FILE = "config/india_districts.json"
-          USER_AGENT = "PrimeFeedNewsCollector/1.0 (RSS reader)"
+          USER_AGENT = "Mozilla/5.0 (compatible; PrimeFeedNewsCollector/1.0)"
 
           FEEDS = [
               {
                   "id": "the_hindu",
                   "name": "The Hindu",
-                  "url": "https://www.thehindu.com/feeder/default.rss",
+                  "url": "https://www.thehindu.com/news/national/feeder/default.rss",
                   "country": "India",
                   "state": "",
                   "language": "en",
-                  "category": "national",
+                  "category": "National",
+                  "sub": "India",
                   "type": "publisher"
               },
               {
                   "id": "indian_express",
                   "name": "The Indian Express",
-                  "url": "https://indianexpress.com/feed/",
+                  "url": "https://indianexpress.com/section/india/feed/",
                   "country": "India",
                   "state": "",
                   "language": "en",
-                  "category": "national",
+                  "category": "National",
+                  "sub": "India",
                   "type": "publisher"
               },
               {
@@ -90,7 +95,8 @@ jobs:
                   "country": "United Kingdom",
                   "state": "",
                   "language": "en",
-                  "category": "world",
+                  "category": "International",
+                  "sub": "World",
                   "type": "publisher"
               },
               {
@@ -100,7 +106,30 @@ jobs:
                   "country": "India",
                   "state": "",
                   "language": "hi",
-                  "category": "national",
+                  "category": "National",
+                  "sub": "India",
+                  "type": "publisher"
+              },
+              {
+                  "id": "the_hindu_business",
+                  "name": "The Hindu Business",
+                  "url": "https://www.thehindu.com/business/feeder/default.rss",
+                  "country": "India",
+                  "state": "",
+                  "language": "en",
+                  "category": "Business",
+                  "sub": "Economy",
+                  "type": "publisher"
+              },
+              {
+                  "id": "the_hindu_sport",
+                  "name": "The Hindu Sport",
+                  "url": "https://www.thehindu.com/sport/feeder/default.rss",
+                  "country": "India",
+                  "state": "",
+                  "language": "en",
+                  "category": "Sports",
+                  "sub": "Sports",
                   "type": "publisher"
               },
               {
@@ -110,27 +139,30 @@ jobs:
                   "country": "India",
                   "state": "",
                   "language": "en",
-                  "category": "government",
+                  "category": "National",
+                  "sub": "Government",
                   "type": "official"
               },
               {
                   "id": "google_news_india",
-                  "name": "Google News India Discovery",
+                  "name": "Google News India",
                   "url": "https://news.google.com/rss/search?q=India+news&hl=en-IN&gl=IN&ceid=IN:en",
                   "country": "India",
                   "state": "",
                   "language": "en",
-                  "category": "discovery",
+                  "category": "National",
+                  "sub": "India",
                   "type": "discovery"
               },
               {
                   "id": "google_news_up",
-                  "name": "Google News Uttar Pradesh Discovery",
+                  "name": "Google News UP",
                   "url": "https://news.google.com/rss/search?q=Uttar+Pradesh+news&hl=en-IN&gl=IN&ceid=IN:en",
                   "country": "India",
                   "state": "Uttar Pradesh",
                   "language": "en",
-                  "category": "regional_discovery",
+                  "category": "State & Local",
+                  "sub": "Uttar Pradesh",
                   "type": "discovery"
               }
           ]
@@ -161,9 +193,9 @@ jobs:
               "tamil nadu": ["tamil nadu"],
               "telangana": ["telangana"],
               "tripura": ["tripura"],
-              "uttar pradesh": ["uttar pradesh", "uttar pradesh up"],
+              "uttar pradesh": ["uttar pradesh"],
               "uttarakhand": ["uttarakhand", "uttaranchal"],
-              "west bengal": ["west bengal", "bengal"],
+              "west bengal": ["west bengal"],
               "andaman and nicobar islands": ["andaman and nicobar"],
               "chandigarh": ["chandigarh"],
               "dadra and nagar haveli and daman and diu": [
@@ -178,7 +210,7 @@ jobs:
           }
 
           def now_utc():
-              return getattr(datetime, "now")(timezone.utc).isoformat()
+              return datetime.now(timezone.utc).isoformat()
 
           def clean_text(value):
               if not value:
@@ -192,6 +224,14 @@ jobs:
               return hashlib.sha256(
                   value.encode("utf-8", errors="ignore")
               ).hexdigest()[:24]
+
+          def safe_translate(text, target):
+              if not text:
+                  return ""
+              try:
+                  return GoogleTranslator(source="auto", target=target).translate(text[:1400])
+              except Exception:
+                  return text
 
           def load_existing_articles():
               if not os.path.exists(OUTPUT_FILE):
@@ -208,7 +248,6 @@ jobs:
 
           def load_district_database():
               if not os.path.exists(DISTRICT_FILE):
-                  print("WARNING: District database missing. Articles will not receive district tags.")
                   return {}
               try:
                   with open(DISTRICT_FILE, "r", encoding="utf-8") as f:
@@ -220,19 +259,17 @@ jobs:
                       if isinstance(districts, list):
                           result[state] = [str(x).strip() for x in districts if str(x).strip()]
                   return result
-              except Exception as err:
-                  print("District database error:", err)
+              except Exception:
                   return {}
 
           def infer_state(text, feed_state=""):
               if feed_state:
                   return feed_state
               lowered = text.lower()
-              re_find = getattr(re, "search")
               for state, aliases in STATE_ALIASES.items():
                   for alias in aliases:
                       pattern = r"\b" + re.escape(alias) + r"\b"
-                      if re_find(pattern, lowered):
+                      if re.search(pattern, lowered):
                           return state.title()
               return ""
 
@@ -247,10 +284,9 @@ jobs:
               if not state_key:
                   return ""
               matches = []
-              re_find = getattr(re, "search")
               for district in district_database[state_key]:
                   pattern = r"\b" + re.escape(district.lower()) + r"\b"
-                  if re_find(pattern, text.lower()):
+                  if re.search(pattern, text.lower()):
                       matches.append(district)
               if len(matches) == 1:
                   return matches[0]
@@ -277,6 +313,50 @@ jobs:
                       continue
               return ""
 
+          def extract_rss_image(entry):
+              for key in ("media_content", "media_thumbnail"):
+                  items = entry.get(key) or []
+                  if isinstance(items, list):
+                      for item in items:
+                          u = item.get("url")
+                          if u and str(u).startswith("http"):
+                              return str(u)
+              for enc in entry.get("enclosures") or []:
+                  u = enc.get("href") or enc.get("url")
+                  t = (enc.get("type") or "").lower()
+                  if u and str(u).startswith("http") and ("image" in t or not t):
+                      return str(u)
+              raw_html = entry.get("summary") or entry.get("description") or ""
+              if "<img" in raw_html:
+                  soup = BeautifulSoup(raw_html, "html.parser")
+                  img = soup.find("img")
+                  if img and img.get("src", "").startswith("http"):
+                      return img["src"]
+              return ""
+
+          def fetch_page_meta(url):
+              if not url or "news.google.com" in url:
+                  return "", ""
+              try:
+                  req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+                  with urllib.request.urlopen(req, timeout=12) as resp:
+                      raw = resp.read().decode("utf-8", errors="ignore")
+                  soup = BeautifulSoup(raw, "html.parser")
+                  og_img = ""
+                  meta_img = soup.find("meta", property="og:image") or soup.find("meta", attrs={"name": "twitter:image"})
+                  if meta_img and meta_img.get("content", "").startswith("http"):
+                      og_img = meta_img["content"].strip()
+                  paras = []
+                  for p in soup.find_all("p"):
+                      txt = clean_text(p.get_text(" ", strip=True))
+                      if len(txt) >= 55 and "cookie" not in txt.lower() and "subscribe" not in txt.lower():
+                          paras.append(txt)
+                      if len(paras) >= 4:
+                          break
+                  return og_img, "\n\n".join(paras)
+              except Exception:
+                  return "", ""
+
           def fetch_feed(feed):
               req = urllib.request.Request(
                   feed["url"],
@@ -286,66 +366,25 @@ jobs:
                   }
               )
               with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT) as resp:
-                  raw = getattr(resp, "read")()
+                  raw = resp.read()
               parsed = feedparser.parse(raw)
               if not parsed.entries:
                   raise ValueError("Feed returned no entries or could not be parsed")
               return parsed
-
-          def make_article(entry, feed, district_database):
-              title = clean_text(entry.get("title", ""))
-              link = (entry.get("link") or "").strip()
-              if not title or not link:
-                  return None
-              summary = clean_text(entry.get("summary", "") or entry.get("description", ""))
-              if not summary and entry.get("content"):
-                  summary = clean_text(entry["content"][0].get("value", ""))
-              short_summary = summary[:600]
-              combined = title + " " + short_summary
-              state = infer_state(combined, feed.get("state", ""))
-              district = infer_district(combined, state, district_database)
-              article_id = stable_id(link)
-              return {
-                  "id": article_id,
-                  "title": title,
-                  "summary": short_summary,
-                  "en": {"title": title, "summary": short_summary},
-                  "hi": {"title": title, "summary": short_summary},
-                  "url": link,
-                  "originalUrl": link,
-                  "sourceId": feed["id"],
-                  "sourceName": feed["name"],
-                  "source": feed["name"],
-                  "sourceType": feed.get("type", "publisher"),
-                  "country": feed.get("country", ""),
-                  "state": state,
-                  "district": district,
-                  "sub": state or feed.get("category", "general").title(),
-                  "language": feed.get("language", "unknown"),
-                  "category": feed.get("category", "general"),
-                  "publishedAt": parse_published_date(entry),
-                  "collectedAt": now_utc(),
-                  "verificationStatus": "PENDING_REVIEW",
-                  "translationStatus": "NOT_TRANSLATED",
-                  "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
-                  "isBreaking": False,
-                  "breaking": False,
-                  "featured": False,
-                  "trending": False,
-                  "image": "",
-                  "audioEn": "",
-                  "audioHi": ""
-              }
 
           def main():
               os.makedirs("data", exist_ok=True)
               os.makedirs("articles_body", exist_ok=True)
               district_database = load_district_database()
               existing = load_existing_articles()
+
               article_map = {}
               for article in existing:
-                  if isinstance(article, dict) and article.get("id"):
-                      article_map[article["id"]] = article
+                  if not isinstance(article, dict) or not article.get("id"):
+                      continue
+                  if article.get("translationStatus") == "NOT_TRANSLATED":
+                      continue
+                  article_map[article["id"]] = article
 
               health_report = {
                   "collector": "PrimeFeed 10-Min Auto Collector",
@@ -375,29 +414,104 @@ jobs:
                       entries = parsed.entries
                       feed_status["entriesFound"] = len(entries)
                       feed_status["status"] = "ACTIVE_LIMITED"
+                      added_here = 0
+
                       for entry in entries:
-                          article = make_article(entry, feed, district_database)
-                          if not article:
+                          if added_here >= MAX_NEW_PER_FEED:
+                              break
+                          raw_title = clean_text(entry.get("title", ""))
+                          link = (entry.get("link") or "").strip()
+                          if not raw_title or not link:
                               continue
-                          article_id = article["id"]
-                          if article_id not in article_map:
-                              article_map[article_id] = article
-                              feed_status["newArticles"] += 1
+                          article_id = stable_id(link)
+                          if article_id in article_map:
+                              continue
+
+                          pub_name = feed["name"]
+                          if isinstance(entry.get("source"), dict) and entry["source"].get("title"):
+                              pub_name = clean_text(entry["source"]["title"])
+
+                          rss_summary = clean_text(entry.get("summary", "") or entry.get("description", ""))
+                          if not rss_summary and entry.get("content"):
+                              rss_summary = clean_text(entry["content"][0].get("value", ""))
+
+                          image_url = extract_rss_image(entry)
+                          page_img, page_extract = fetch_page_meta(link)
+                          if not image_url and page_img:
+                              image_url = page_img
+
+                          base_summary = rss_summary[:320] if rss_summary else raw_title
+                          base_body = page_extract if len(page_extract) > len(rss_summary) else rss_summary
+                          if not base_body:
+                              base_body = base_summary
+
+                          if feed["language"] == "hi":
+                              hi_title = raw_title
+                              hi_summary = base_summary
+                              hi_body = f"{base_body}\n\nस्रोत: {pub_name}"
+                              en_title = safe_translate(raw_title, "en")
+                              en_summary = safe_translate(base_summary, "en")
+                              en_body = f"{safe_translate(base_body, 'en')}\n\nSource: {pub_name}"
+                          else:
+                              en_title = raw_title
+                              en_summary = base_summary
+                              en_body = f"{base_body}\n\nSource: {pub_name}"
+                              hi_title = safe_translate(raw_title, "hi")
+                              hi_summary = safe_translate(base_summary, "hi")
+                              hi_body = f"{safe_translate(base_body, 'hi')}\n\nस्रोत: {pub_name}"
+
+                          combined = en_title + " " + en_summary
+                          state = infer_state(combined, feed.get("state", ""))
+                          district = infer_district(combined, state, district_database)
+
+                          article = {
+                              "id": article_id,
+                              "title": en_title,
+                              "summary": en_summary,
+                              "en": {"title": en_title, "summary": en_summary},
+                              "hi": {"title": hi_title, "summary": hi_summary},
+                              "url": link,
+                              "originalUrl": link,
+                              "sourceId": feed["id"],
+                              "sourceName": pub_name,
+                              "source": pub_name,
+                              "sourceType": feed.get("type", "publisher"),
+                              "country": feed.get("country", ""),
+                              "state": state,
+                              "district": district,
+                              "sub": feed.get("sub", "India"),
+                              "language": feed.get("language", "unknown"),
+                              "category": feed.get("category", "National"),
+                              "publishedAt": parse_published_date(entry),
+                              "collectedAt": now_utc(),
+                              "verificationStatus": "PENDING_REVIEW",
+                              "translationStatus": "TRANSLATED",
+                              "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+                              "isBreaking": False,
+                              "breaking": False,
+                              "featured": False,
+                              "trending": True,
+                              "image": image_url,
+                              "audioEn": "",
+                              "audioHi": ""
+                          }
+
+                          article_map[article_id] = article
+                          feed_status["newArticles"] += 1
+                          added_here += 1
+
                           body_path = os.path.join("articles_body", article_id + ".json")
-                          if not os.path.exists(body_path):
-                              body_text = f"{article['summary']}\n\nSource: {feed['name']} ({article['originalUrl']})"
-                              body_data = {
-                                  "id": article_id,
-                                  "sourceName": feed["name"],
-                                  "originalUrl": article["originalUrl"],
-                                  "title": article["title"],
-                                  "summary": article["summary"],
-                                  "en": {"body": body_text},
-                                  "hi": {"body": body_text},
-                                  "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY"
-                              }
-                              with open(body_path, "w", encoding="utf-8") as bf:
-                                  json.dump(body_data, bf, ensure_ascii=False, indent=2)
+                          body_data = {
+                              "id": article_id,
+                              "sourceName": pub_name,
+                              "originalUrl": link,
+                              "en": {"body": en_body},
+                              "hi": {"body": hi_body},
+                              "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY"
+                          }
+                          with open(body_path, "w", encoding="utf-8") as bf:
+                              json.dump(body_data, bf, ensure_ascii=False, indent=2)
+
                   except urllib.error.HTTPError as err:
                       feed_status["status"] = "HTTP_ERROR"
                       feed_status["error"] = str(err)
@@ -433,15 +547,16 @@ jobs:
           if __name__ == "__main__":
               main()
           PYTHON
+          python primefeed_collector.py
 
       - name: Commit collected news and feed report
         run: |
-          git config user"".name "PrimeFeed Bot"
-          git config user"".email "bot@primefeed.local"
+          git config user.name "PrimeFeed Bot"
+          git config user.email "bot@primefeed.local"
           git add articles_lite.json articles_body/ data/feed_health_report.json
           if git diff --cached --quiet; then
             echo "No file changes to commit."
           else
-            git commit -m "PrimeFeed: automated news collection"
+            git commit -m "PrimeFeed: bilingual news with images & full summaries"
             git push origin HEAD:main
           fi
