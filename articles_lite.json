@@ -1,93 +1,20 @@
 {
   "app": "PrimeFeed",
-  "schemaVersion": 2,
-  "updatedAt": "2026-11-30T11:47:20.457105+00:00",
-  "articleCount": 174,
+  "schemaVersion": 4,
+  "updatedAt": "2026-11-30T12:22:42.569942+00:00",
+  "articleCount": 171,
   "articles": [
     {
-      "id": "61fae0c262e574c6a7be5be4",
-      "title": "Delimitation | CM Revanth Reddy asks Telangana MPs to highlight concerns of southern States",
-      "summary": "Telangana CM urges MPs to explain how the proposed restructuring of constituencies could affect the political representation of States, giving an advantage to the BJP",
-      "en": {
-        "title": "Delimitation | CM Revanth Reddy asks Telangana MPs to highlight concerns of southern States",
-        "summary": "Telangana CM urges MPs to explain how the proposed restructuring of constituencies could affect the political representation of States, giving an advantage to the BJP"
-      },
-      "hi": {
-        "title": "Delimitation | CM Revanth Reddy asks Telangana MPs to highlight concerns of southern States",
-        "summary": "Telangana CM urges MPs to explain how the proposed restructuring of constituencies could affect the political representation of States, giving an advantage to the BJP"
-      },
-      "url": "https://www.thehindu.com/news/national/telangana/delimitation-cm-revanth-reddy-asks-telangana-mps-to-highlight-concerns-of-southern-states/article71760863.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/telangana/delimitation-cm-revanth-reddy-asks-telangana-mps-to-highlight-concerns-of-southern-states/article71760863.ece",
-      "sourceId": "the_hindu",
-      "sourceName": "The Hindu",
-      "source": "The Hindu",
-      "sourceType": "publisher",
-      "country": "India",
-      "state": "Telangana",
-      "district": "",
-      "sub": "India",
-      "language": "en",
-      "category": "National",
-      "publishedAt": "2026-11-30T11:42:14+00:00",
-      "collectedAt": "2026-11-30T11:46:36.098123+00:00",
-      "verificationStatus": "PENDING_REVIEW",
-      "translationStatus": "TRANSLATED",
-      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
-      "isBreaking": false,
-      "breaking": false,
-      "featured": false,
-      "trending": true,
-      "image": "https://th-i.thgim.com/public/news/national/telangana/lkzmuc/article71760862.ece/alternates/LANDSCAPE_1200/CM%20.jpeg",
-      "audioEn": "",
-      "audioHi": ""
-    },
-    {
-      "id": "d7383423e69830f15a1b98f9",
-      "title": "Official booked for ‘casteist slur’ against former Panchayat union councillor in Kallakurichi",
-      "summary": "The case was registered based on a complaint lodged by M. Subramaniyan, a former Panchayat Union Councillor",
-      "en": {
-        "title": "Official booked for ‘casteist slur’ against former Panchayat union councillor in Kallakurichi",
-        "summary": "The case was registered based on a complaint lodged by M. Subramaniyan, a former Panchayat Union Councillor"
-      },
-      "hi": {
-        "title": "Official booked for ‘casteist slur’ against former Panchayat union councillor in Kallakurichi",
-        "summary": "The case was registered based on a complaint lodged by M. Subramaniyan, a former Panchayat Union Councillor"
-      },
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/official-booked-for-casteist-slur-against-former-panchayat-union-councillor-in-kallakurichi/article71759990.ece",
-      "originalUrl": "https://www.thehindu.com/news/national/tamil-nadu/official-booked-for-casteist-slur-against-former-panchayat-union-councillor-in-kallakurichi/article71759990.ece",
-      "sourceId": "the_hindu",
-      "sourceName": "The Hindu",
-      "source": "The Hindu",
-      "sourceType": "publisher",
-      "country": "India",
-      "state": "",
-      "district": "",
-      "sub": "India",
-      "language": "en",
-      "category": "National",
-      "publishedAt": "2026-11-30T11:42:04+00:00",
-      "collectedAt": "2026-11-30T11:46:37.687447+00:00",
-      "verificationStatus": "PENDING_REVIEW",
-      "translationStatus": "TRANSLATED",
-      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
-      "isBreaking": false,
-      "breaking": false,
-      "featured": false,
-      "trending": true,
-      "image": "https://www.thehindu.com/theme/images/og-image.png",
-      "audioEn": "",
-      "audioHi": ""
-    },
-    {
       "id": "aa70812f8b7b11c358479c8f",
-      "title": "Special Parliamentary session on Delimitation LIVE: 'Instead of multiplying parliamentarians, why don’t you multiply their capacities', asks Tharoor",
+      "schemaTag": "v4_clean",
+      "title": "Special Parliamentary session on Delimitation LIVE: Indian woman is not a footnote in delimitation debate, but a stakeholder in Indian Republic, says Tharoor",
       "summary": "Constitution Amendment Bill, Union Territories Laws Amendment Bill and Delimitation Bill introduced in Lok Sabha; Union Minister Amit Shah says that there is nothing unconstitutional in the delimitation bill",
       "en": {
-        "title": "Special Parliamentary session on Delimitation LIVE: 'Instead of multiplying parliamentarians, why don’t you multiply their capacities', asks Tharoor",
+        "title": "Special Parliamentary session on Delimitation LIVE: Indian woman is not a footnote in delimitation debate, but a stakeholder in Indian Republic, says Tharoor",
         "summary": "Constitution Amendment Bill, Union Territories Laws Amendment Bill and Delimitation Bill introduced in Lok Sabha; Union Minister Amit Shah says that there is nothing unconstitutional in the delimitation bill"
       },
       "hi": {
-        "title": "Special Parliamentary session on Delimitation LIVE: 'Instead of multiplying parliamentarians, why don’t you multiply their capacities', asks Tharoor",
+        "title": "Special Parliamentary session on Delimitation LIVE: Indian woman is not a footnote in delimitation debate, but a stakeholder in Indian Republic, says Tharoor",
         "summary": "Constitution Amendment Bill, Union Territories Laws Amendment Bill and Delimitation Bill introduced in Lok Sabha; Union Minister Amit Shah says that there is nothing unconstitutional in the delimitation bill"
       },
       "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
@@ -102,8 +29,8 @@
       "sub": "India",
       "language": "en",
       "category": "National",
-      "publishedAt": "2026-11-30T11:34:37+00:00",
-      "collectedAt": "2026-11-30T11:46:39.085716+00:00",
+      "publishedAt": "2026-11-30T12:17:01+00:00",
+      "collectedAt": "2026-11-30T12:21:29.860549+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -111,12 +38,165 @@
       "breaking": false,
       "featured": false,
       "trending": true,
-      "image": "https://th-i.thgim.com/public/incoming/o6vt1n/article71760688.ece/alternates/LANDSCAPE_1200/20261130129L.jpg",
+      "image": "https://th-i.thgim.com/public/incoming/c2gv3r/article71761076.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-30%20at%205.37.01%20PM.jpeg",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "eedc21e3e6ec50b15f84e362",
+      "schemaTag": "v4_clean",
+      "title": "Keralam finalises protocol to remove ambiguities in Animal Birth Control Rules: Minister",
+      "summary": "Shaji says government is taking all legally permissible measures to curb stray dog menace, in full compliance with the various directions and guidelines issued by the Supreme Court and the Kerala High Court",
+      "en": {
+        "title": "Keralam finalises protocol to remove ambiguities in Animal Birth Control Rules: Minister",
+        "summary": "Shaji says government is taking all legally permissible measures to curb stray dog menace, in full compliance with the various directions and guidelines issued by the Supreme Court and the Kerala High Court"
+      },
+      "hi": {
+        "title": "Keralam finalises protocol to remove ambiguities in Animal Birth Control Rules: Minister",
+        "summary": "Shaji says government is taking all legally permissible measures to curb stray dog menace, in full compliance with the various directions and guidelines issued by the Supreme Court and the Kerala High Court"
+      },
+      "url": "https://www.thehindu.com/news/national/kerala/keralam-finalises-protocol-to-remove-ambiguities-in-animal-birth-control-rules-minister/article71761020.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/kerala/keralam-finalises-protocol-to-remove-ambiguities-in-animal-birth-control-rules-minister/article71761020.ece",
+      "sourceId": "the_hindu",
+      "sourceName": "The Hindu",
+      "source": "The Hindu",
+      "sourceType": "publisher",
+      "country": "India",
+      "state": "Kerala",
+      "district": "",
+      "sub": "India",
+      "language": "en",
+      "category": "National",
+      "publishedAt": "2026-11-30T12:15:46+00:00",
+      "collectedAt": "2026-11-30T12:21:33.173468+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://th-i.thgim.com/public/incoming/dvghby/article71761085.ece/alternates/LANDSCAPE_1200/shaji.jpg",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "5e528546cd0e2042dc3eef9e",
+      "schemaTag": "v4_clean",
+      "title": "परिसीमन बिल: राहुल गांधी बोले, 'सुप्रिया जी को लाओ, डीएमके को तोड़ो, ऐसी भी क्या जल्दी है, मोदी जी?'",
+      "summary": "सरकार ने लोकसभा और विधानसभा सीटों के परिसीमन (डीलिमिटेशन) के मक़सद से परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश कर दिया है. फिलहाल लोकसभा में इस पर बहस चल रही है.",
+      "en": {
+        "title": "परिसीमन बिल: राहुल गांधी बोले, 'सुप्रिया जी को लाओ, डीएमके को तोड़ो, ऐसी भी क्या जल्दी है, मोदी जी?'",
+        "summary": "सरकार ने लोकसभा और विधानसभा सीटों के परिसीमन (डीलिमिटेशन) के मक़सद से परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश कर दिया है. फिलहाल लोकसभा में इस पर बहस चल रही है."
+      },
+      "hi": {
+        "title": "परिसीमन बिल: राहुल गांधी बोले, 'सुप्रिया जी को लाओ, डीएमके को तोड़ो, ऐसी भी क्या जल्दी है, मोदी जी?'",
+        "summary": "सरकार ने लोकसभा और विधानसभा सीटों के परिसीमन (डीलिमिटेशन) के मक़सद से परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश कर दिया है. फिलहाल लोकसभा में इस पर बहस चल रही है."
+      },
+      "url": "https://www.bbc.com/hindi/articles/cjr4g3n554k1o?at_medium=RSS&at_campaign=rss",
+      "originalUrl": "https://www.bbc.com/hindi/articles/cjr4g3n554k1o?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc_hindi",
+      "sourceName": "BBC Hindi",
+      "source": "BBC Hindi",
+      "sourceType": "publisher",
+      "country": "India",
+      "state": "",
+      "district": "",
+      "sub": "India",
+      "language": "hi",
+      "category": "National",
+      "publishedAt": "2026-11-30T12:12:38+00:00",
+      "collectedAt": "2026-11-30T12:21:51.551422+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/25c0/live/3e9a83c0-ecb7-11f1-8c26-c73f200610dd.jpg",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "320b03823d81d73c71321b5c",
+      "schemaTag": "v4_clean",
+      "title": "Thirupparankundram ‘deepathoon’ and the controversy over lighting of Karthigai Deepam: a compilation",
+      "summary": "A collection of news reports, analysis, editorial by The Hindu on the row over lighting of the annual ‘Karthigai Deepam’ lamp at ‘deepathoon’ (stone pillar) atop Thirupparankundram hill in Tamil Nadu.",
+      "en": {
+        "title": "Thirupparankundram ‘deepathoon’ and the controversy over lighting of Karthigai Deepam: a compilation",
+        "summary": "A collection of news reports, analysis, editorial by The Hindu on the row over lighting of the annual ‘Karthigai Deepam’ lamp at ‘deepathoon’ (stone pillar) atop Thirupparankundram hill in Tamil Nadu."
+      },
+      "hi": {
+        "title": "Thirupparankundram ‘deepathoon’ and the controversy over lighting of Karthigai Deepam: a compilation",
+        "summary": "A collection of news reports, analysis, editorial by The Hindu on the row over lighting of the annual ‘Karthigai Deepam’ lamp at ‘deepathoon’ (stone pillar) atop Thirupparankundram hill in Tamil Nadu."
+      },
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-deepathoon-controversy-over-lighting-of-karthigai-deepam-madurai-temple/article71760288.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-deepathoon-controversy-over-lighting-of-karthigai-deepam-madurai-temple/article71760288.ece",
+      "sourceId": "the_hindu",
+      "sourceName": "The Hindu",
+      "source": "The Hindu",
+      "sourceType": "publisher",
+      "country": "India",
+      "state": "Tamil Nadu",
+      "district": "",
+      "sub": "India",
+      "language": "en",
+      "category": "National",
+      "publishedAt": "2026-11-30T12:09:23+00:00",
+      "collectedAt": "2026-11-30T12:21:37.150466+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://th-i.thgim.com/public/incoming/njifnw/article71760719.ece/alternates/LANDSCAPE_1200/Dheepathon%20Thirupparakundram%204.jpg",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "200d9f556f3d59810442af85",
+      "schemaTag": "v4_clean",
+      "title": "BIF bats for more satcom operators; says it ought to boost competition, connectivity",
+      "summary": "T. V. Ramachandran said that satellite communication can improve connectivity in remote regions, particularly where terrestrial networks are difficult to deploy; calls for stronger fixed broadband infrastructure",
+      "en": {
+        "title": "BIF bats for more satcom operators; says it ought to boost competition, connectivity",
+        "summary": "T. V. Ramachandran said that satellite communication can improve connectivity in remote regions, particularly where terrestrial networks are difficult to deploy; calls for stronger fixed broadband infrastructure"
+      },
+      "hi": {
+        "title": "BIF bats for more satcom operators; says it ought to boost competition, connectivity",
+        "summary": "T. V. Ramachandran said that satellite communication can improve connectivity in remote regions, particularly where terrestrial networks are difficult to deploy; calls for stronger fixed broadband infrastructure"
+      },
+      "url": "https://www.thehindu.com/business/Industry/bif-bats-for-more-satcom-operators-says-it-ought-to-boost-competition-connectivity/article71760950.ece",
+      "originalUrl": "https://www.thehindu.com/business/Industry/bif-bats-for-more-satcom-operators-says-it-ought-to-boost-competition-connectivity/article71760950.ece",
+      "sourceId": "the_hindu_business",
+      "sourceName": "The Hindu Business",
+      "source": "The Hindu Business",
+      "sourceType": "publisher",
+      "country": "India",
+      "state": "",
+      "district": "",
+      "sub": "Economy",
+      "language": "en",
+      "category": "Business",
+      "publishedAt": "2026-11-30T12:03:52+00:00",
+      "collectedAt": "2026-11-30T12:22:03.945742+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://th-i.thgim.com/public/incoming/x1gz5k/article71761019.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_U3963UEQT_R1562255756_0_3c3b3934-b374-4679-b385-241622e310f7.jpg",
       "audioEn": "",
       "audioHi": ""
     },
     {
       "id": "337620eef5d16c423e424da1",
+      "schemaTag": "v4_clean",
       "title": "India’s GDP grows 7.9% in July-September, beating forecasts",
       "summary": "Economists expect the strong GDP ‌growth ⁠will give the RBI room to ⁠raise rates for a second consecutive meeting later this week to counter rising inflation.",
       "en": {
@@ -140,7 +220,7 @@
       "language": "en",
       "category": "Business",
       "publishedAt": "2026-11-30T11:29:53+00:00",
-      "collectedAt": "2026-11-30T11:46:51.260067+00:00",
+      "collectedAt": "2026-11-30T12:22:07.014241+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -154,6 +234,7 @@
     },
     {
       "id": "16aa202a34d9f8fee6b1a252",
+      "schemaTag": "v4_clean",
       "title": "Lakshmi Venu accuses father Venu Srinivasan of TVS Motor of wrongfully depriving her of equal share in family properties",
       "summary": "Justice Hemant Chandangoudar of Madras High Court permits her to file the suit against her younger brother Sudarshan Venu, residing in Singapore, and directs Registry to number her suit",
       "en": {
@@ -177,7 +258,7 @@
       "language": "en",
       "category": "Business",
       "publishedAt": "2026-11-30T11:09:18+00:00",
-      "collectedAt": "2026-11-30T11:46:52.676166+00:00",
+      "collectedAt": "2026-11-30T12:22:10.609201+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -191,6 +272,7 @@
     },
     {
       "id": "2754ba1f7fcf492d39b0f35e",
+      "schemaTag": "v4_clean",
       "title": "No question about Siraj’s ability to make a comeback: India batting coach",
       "summary": "I have often heard people ask why he continues to be in the side, and the answer is that the team believes he can return to his best, you continue to back him, says Sitanshu Kotak",
       "en": {
@@ -214,7 +296,7 @@
       "language": "en",
       "category": "Sports",
       "publishedAt": "2026-11-30T11:06:56+00:00",
-      "collectedAt": "2026-11-30T11:46:55.634137+00:00",
+      "collectedAt": "2026-11-30T12:22:14.149694+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -227,44 +309,8 @@
       "audioHi": ""
     },
     {
-      "id": "5e528546cd0e2042dc3eef9e",
-      "title": "परिसीमन बिल : अखिलेश यादव ने कहा, 'कांग्रेस ठीक से मित्रता करे तो सत्ता पक्ष में हम बैठे होंगे, बीजेपी नहीं'",
-      "summary": "सरकार ने लोकसभा और विधानसभा सीटों के परिसीमन (डीलिमिटेशन) के मक़सद से परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश कर दिया है. फिलहाल लोकसभा में इस पर बहस चल रही है.",
-      "en": {
-        "title": "परिसीमन बिल : अखिलेश यादव ने कहा, 'कांग्रेस ठीक से मित्रता करे तो सत्ता पक्ष में हम बैठे होंगे, बीजेपी नहीं'",
-        "summary": "सरकार ने लोकसभा और विधानसभा सीटों के परिसीमन (डीलिमिटेशन) के मक़सद से परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश कर दिया है. फिलहाल लोकसभा में इस पर बहस चल रही है."
-      },
-      "hi": {
-        "title": "परिसीमन बिल : अखिलेश यादव ने कहा, 'कांग्रेस ठीक से मित्रता करे तो सत्ता पक्ष में हम बैठे होंगे, बीजेपी नहीं'",
-        "summary": "सरकार ने लोकसभा और विधानसभा सीटों के परिसीमन (डीलिमिटेशन) के मक़सद से परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश कर दिया है. फिलहाल लोकसभा में इस पर बहस चल रही है."
-      },
-      "url": "https://www.bbc.com/hindi/articles/cjr4g3n554k1o?at_medium=RSS&at_campaign=rss",
-      "originalUrl": "https://www.bbc.com/hindi/articles/cjr4g3n554k1o?at_medium=RSS&at_campaign=rss",
-      "sourceId": "bbc_hindi",
-      "sourceName": "BBC Hindi",
-      "source": "BBC Hindi",
-      "sourceType": "publisher",
-      "country": "India",
-      "state": "",
-      "district": "",
-      "sub": "India",
-      "language": "hi",
-      "category": "National",
-      "publishedAt": "2026-11-30T10:54:49+00:00",
-      "collectedAt": "2026-11-30T11:46:45.657294+00:00",
-      "verificationStatus": "PENDING_REVIEW",
-      "translationStatus": "TRANSLATED",
-      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
-      "isBreaking": false,
-      "breaking": false,
-      "featured": false,
-      "trending": true,
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e50/live/ab0fb760-ecac-11f1-aefe-a973a49fb758.jpg",
-      "audioEn": "",
-      "audioHi": ""
-    },
-    {
       "id": "69c241bee3e0e773b64f3aa0",
+      "schemaTag": "v4_clean",
       "title": "Missed the rook endgame: Gukesh after first defeat in World Championship",
       "summary": "“Nine games are still there, so it is not an emergency situation for me,” said defending champion Gukesh",
       "en": {
@@ -288,7 +334,7 @@
       "language": "en",
       "category": "Sports",
       "publishedAt": "2026-11-30T10:54:25+00:00",
-      "collectedAt": "2026-11-30T11:46:57.360093+00:00",
+      "collectedAt": "2026-11-30T12:22:17.952252+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -301,44 +347,8 @@
       "audioHi": ""
     },
     {
-      "id": "96da5c47ed7005100d6d0e99",
-      "title": "GST registration cancellation to go automatic from Dec. 1, refund process streamlined",
-      "summary": "From Tuesday (December 1, 2026), cancellation applications will be accepted automatically once pending returns are filed and dues paid, and the refund form is being revamped, say the revised rules.",
-      "en": {
-        "title": "GST registration cancellation to go automatic from Dec. 1, refund process streamlined",
-        "summary": "From Tuesday (December 1, 2026), cancellation applications will be accepted automatically once pending returns are filed and dues paid, and the refund form is being revamped, say the revised rules."
-      },
-      "hi": {
-        "title": "GST registration cancellation to go automatic from Dec. 1, refund process streamlined",
-        "summary": "From Tuesday (December 1, 2026), cancellation applications will be accepted automatically once pending returns are filed and dues paid, and the refund form is being revamped, say the revised rules."
-      },
-      "url": "https://www.thehindu.com/business/gst-registration-cancellation-to-go-automatic-from-dec-1-refund-process-streamlined/article71760647.ece",
-      "originalUrl": "https://www.thehindu.com/business/gst-registration-cancellation-to-go-automatic-from-dec-1-refund-process-streamlined/article71760647.ece",
-      "sourceId": "the_hindu_business",
-      "sourceName": "The Hindu Business",
-      "source": "The Hindu Business",
-      "sourceType": "publisher",
-      "country": "India",
-      "state": "",
-      "district": "",
-      "sub": "Economy",
-      "language": "en",
-      "category": "Business",
-      "publishedAt": "2026-11-30T10:37:47+00:00",
-      "collectedAt": "2026-11-30T11:46:54.295051+00:00",
-      "verificationStatus": "PENDING_REVIEW",
-      "translationStatus": "TRANSLATED",
-      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
-      "isBreaking": false,
-      "breaking": false,
-      "featured": false,
-      "trending": true,
-      "image": "https://th-i.thgim.com/public/incoming/8dga09/article71760733.ece/alternates/LANDSCAPE_1200/Kolkata-likely-GFIG5T9JJ.4.jpg.jpg",
-      "audioEn": "",
-      "audioHi": ""
-    },
-    {
       "id": "c0d731c610d1cc9e51116dad",
+      "schemaTag": "v4_clean",
       "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
       "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
       "en": {
@@ -362,7 +372,7 @@
       "language": "en",
       "category": "International",
       "publishedAt": "2026-11-30T10:37:42+00:00",
-      "collectedAt": "2026-11-30T11:46:43.468696+00:00",
+      "collectedAt": "2026-11-30T12:21:48.129668+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -376,6 +386,7 @@
     },
     {
       "id": "f01f5a94a766dc1b1caa4e4a",
+      "schemaTag": "v4_clean",
       "title": "Modi revives bill to dramatically redraw India's political map",
       "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
       "en": {
@@ -399,7 +410,7 @@
       "language": "en",
       "category": "International",
       "publishedAt": "2026-11-30T10:07:27+00:00",
-      "collectedAt": "2026-11-30T11:46:42.113892+00:00",
+      "collectedAt": "2026-11-30T12:21:44.531696+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -413,6 +424,7 @@
     },
     {
       "id": "f0a0f049e061a507fa2024f9",
+      "schemaTag": "v4_clean",
       "title": "परिसीमन बिल: तृणमूल कांग्रेस में टूट और बाग़ी सांसदों का मामला क्यों पैदा कर रहा है विवाद?",
       "summary": "तृणमूल कांग्रेस छोड़ने की घोषणा कर चुकीं सांसद काकोली घोष दस्तीदार ने टीएमसी सांसदों के लिए व्हिप जारी किया है. इससे नया विवाद खड़ा हो गया है. क्या कोई सांसद पार्टी छोड़ने की घोषणा के बाद भी उसके सांसदों के लिए व्हिप जारी कर सकती हैं? संविधान और संसद के विशेषज्ञ इस पर क्या कहते हैं?",
       "en": {
@@ -436,7 +448,7 @@
       "language": "hi",
       "category": "National",
       "publishedAt": "2026-11-30T10:00:51+00:00",
-      "collectedAt": "2026-11-30T11:46:47.637070+00:00",
+      "collectedAt": "2026-11-30T12:21:56.325254+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -450,6 +462,7 @@
     },
     {
       "id": "430606413d5f2a5dffc7a5da",
+      "schemaTag": "v4_clean",
       "title": "Kim Jong Un to visit China, says state media",
       "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
       "en": {
@@ -473,7 +486,7 @@
       "language": "en",
       "category": "International",
       "publishedAt": "2026-11-30T09:53:36+00:00",
-      "collectedAt": "2026-11-30T11:46:40.728994+00:00",
+      "collectedAt": "2026-11-30T12:21:40.962283+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -486,44 +499,8 @@
       "audioHi": ""
     },
     {
-      "id": "4ddef74c10f62b022e09ee1c",
-      "title": "Mukhyamantri Abhyudaya Yojana: Opening new avenues of opportunity for Uttar Pradesh’s youth - The Times of India",
-      "summary": "Mukhyamantri Abhyudaya Yojana: Opening new avenues of opportunity for Uttar Pradesh’s youth The Times of India",
-      "en": {
-        "title": "Mukhyamantri Abhyudaya Yojana: Opening new avenues of opportunity for Uttar Pradesh’s youth - The Times of India",
-        "summary": "Mukhyamantri Abhyudaya Yojana: Opening new avenues of opportunity for Uttar Pradesh’s youth The Times of India"
-      },
-      "hi": {
-        "title": "Mukhyamantri Abhyudaya Yojana: Opening new avenues of opportunity for Uttar Pradesh’s youth - The Times of India",
-        "summary": "Mukhyamantri Abhyudaya Yojana: Opening new avenues of opportunity for Uttar Pradesh’s youth The Times of India"
-      },
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSGVYM0N1NzhteDBpZ3FFelhpcFRUa2d3OU95eFZFUEJ5VHdla1VmQ0JTcnhBWkN0dXhicXFrYjEtZTBPczI1OF9vc1ktTW8yYmg1Q3ZScFBqWU9GWlA2WmVfOVNVRWNNRnVUc3ZkMFhRMFdxbmVOR3JnckhLWkxzZEVpWUxzbUI2aUFzeUt5andwRU8xWTU1VUV1RUFNSlJUYWZWNy1mSkFXVkdON3dlQXVkSy1zS0VDWm44MWJJVW9LNmU2UVpXNkgyMVh4R1Z3OEt5OGpsZ3ljOFpZSzBfYk5MSGxPZ0doNUE5a2phOVpYVFJuUE5J0gH8AUFVX3lxTE9SdXM3LWczbmM0TTFRQW1XZGFTdnhzQW5PRUN6ckhtUHhpVTVyemo4VEx6Qmo0RFNLSk1RdWR0QmJvR0VYRTNxVG9yT3ZjbXdQMWcwSGhtd0hXOUtxZW1pNEhvQjZ2U1NxeFk1QS1pU1c2X1c4LXNLTHN0UGE3bS1abnBwV1FrWlAxanVzQWVjVXpmT1c4MDBqS0lKRUFTV0tpb0xoQ21CcC1VTmxlZnpNME4tSFA4NXowT1V3NU9tNGZ2NUprM2Q1aDkxcFVsRHI0YnZHMmRpOHdnM0FzbUh4bXN0eV9Qd3piY0xFQjBoRFk1VlZxZGpFTGVmWQ?oc=5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSGVYM0N1NzhteDBpZ3FFelhpcFRUa2d3OU95eFZFUEJ5VHdla1VmQ0JTcnhBWkN0dXhicXFrYjEtZTBPczI1OF9vc1ktTW8yYmg1Q3ZScFBqWU9GWlA2WmVfOVNVRWNNRnVUc3ZkMFhRMFdxbmVOR3JnckhLWkxzZEVpWUxzbUI2aUFzeUt5andwRU8xWTU1VUV1RUFNSlJUYWZWNy1mSkFXVkdON3dlQXVkSy1zS0VDWm44MWJJVW9LNmU2UVpXNkgyMVh4R1Z3OEt5OGpsZ3ljOFpZSzBfYk5MSGxPZ0doNUE5a2phOVpYVFJuUE5J0gH8AUFVX3lxTE9SdXM3LWczbmM0TTFRQW1XZGFTdnhzQW5PRUN6ckhtUHhpVTVyemo4VEx6Qmo0RFNLSk1RdWR0QmJvR0VYRTNxVG9yT3ZjbXdQMWcwSGhtd0hXOUtxZW1pNEhvQjZ2U1NxeFk1QS1pU1c2X1c4LXNLTHN0UGE3bS1abnBwV1FrWlAxanVzQWVjVXpmT1c4MDBqS0lKRUFTV0tpb0xoQ21CcC1VTmxlZnpNME4tSFA4NXowT1V3NU9tNGZ2NUprM2Q1aDkxcFVsRHI0YnZHMmRpOHdnM0FzbUh4bXN0eV9Qd3piY0xFQjBoRFk1VlZxZGpFTGVmWQ?oc=5",
-      "sourceId": "google_news_up",
-      "sourceName": "The Times of India",
-      "source": "The Times of India",
-      "sourceType": "discovery",
-      "country": "India",
-      "state": "Uttar Pradesh",
-      "district": "",
-      "sub": "Uttar Pradesh",
-      "language": "en",
-      "category": "State & Local",
-      "publishedAt": "2026-11-30T09:18:00+00:00",
-      "collectedAt": "2026-11-30T11:47:20.456856+00:00",
-      "verificationStatus": "PENDING_REVIEW",
-      "translationStatus": "TRANSLATED",
-      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
-      "isBreaking": false,
-      "breaking": false,
-      "featured": false,
-      "trending": true,
-      "image": "",
-      "audioEn": "",
-      "audioHi": ""
-    },
-    {
       "id": "16295ec5923d30dfbdbbfeea",
+      "schemaTag": "v4_clean",
       "title": "With a missing wrist bone, Fuletra finds craft in his quirk",
       "summary": "Fuletra’s conviction to pursue left-arm wrist-spin had first come from his junior coach, Amit Shukla, who encouraged him to persist with the craft, believing he was better suited to it",
       "en": {
@@ -547,7 +524,7 @@
       "language": "en",
       "category": "Sports",
       "publishedAt": "2026-11-30T09:07:33+00:00",
-      "collectedAt": "2026-11-30T11:46:59.120103+00:00",
+      "collectedAt": "2026-11-30T12:22:21.451684+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -560,22 +537,23 @@
       "audioHi": ""
     },
     {
-      "id": "49b6be559f4b72193a285e08",
-      "title": "Dr. B. Rajathilagam Represents Amrita as Distinguished Speaker at Digii100x Uttar Pradesh - Amrita Vishwa Vidyapeetham",
-      "summary": "Dr. B. Rajathilagam Represents Amrita as Distinguished Speaker at Digii100x Uttar Pradesh Amrita Vishwa Vidyapeetham",
+      "id": "7c6fe0fc7c959c60de9a5a57",
+      "schemaTag": "v4_clean",
+      "title": "Digital revolution in Uttar Pradesh in last 9 years - The Times of India",
+      "summary": "Digital revolution in Uttar Pradesh in last 9 years The Times of India",
       "en": {
-        "title": "Dr. B. Rajathilagam Represents Amrita as Distinguished Speaker at Digii100x Uttar Pradesh - Amrita Vishwa Vidyapeetham",
-        "summary": "Dr. B. Rajathilagam Represents Amrita as Distinguished Speaker at Digii100x Uttar Pradesh Amrita Vishwa Vidyapeetham"
+        "title": "Digital revolution in Uttar Pradesh in last 9 years - The Times of India",
+        "summary": "Digital revolution in Uttar Pradesh in last 9 years The Times of India"
       },
       "hi": {
-        "title": "Dr. B. Rajathilagam Represents Amrita as Distinguished Speaker at Digii100x Uttar Pradesh - Amrita Vishwa Vidyapeetham",
-        "summary": "Dr. B. Rajathilagam Represents Amrita as Distinguished Speaker at Digii100x Uttar Pradesh Amrita Vishwa Vidyapeetham"
+        "title": "Digital revolution in Uttar Pradesh in last 9 years - The Times of India",
+        "summary": "Digital revolution in Uttar Pradesh in last 9 years The Times of India"
       },
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNG9ncVc1V09SYmVoR1FtQjBYazF2RjBpWi02LXdGb0xtTlFKVnB0eEdqamVPRVdxQjU5akhJd0lHckxhdnppdnk3U1NOMVNCeW12RXVuNUQ4V2ExZzQ2UTZRcnZNWUgxMlpjSEZjZTZPdUxLMDZZbHgzZkNjYTFXZDd4bEQ1MXlsUUg4UG9fM3lnaHYwVFBob25pdWRFRkNiUWJrSldEUEpKVWxQbzVLWA?oc=5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNG9ncVc1V09SYmVoR1FtQjBYazF2RjBpWi02LXdGb0xtTlFKVnB0eEdqamVPRVdxQjU5akhJd0lHckxhdnppdnk3U1NOMVNCeW12RXVuNUQ4V2ExZzQ2UTZRcnZNWUgxMlpjSEZjZTZPdUxLMDZZbHgzZkNjYTFXZDd4bEQ1MXlsUUg4UG9fM3lnaHYwVFBob25pdWRFRkNiUWJrSldEUEpKVWxQbzVLWA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNzdyeUgzNlN4YlB2Tm5aTWl2cFFqRm1FR0JKdjMyekVqTkFGTDNrY1U5dnc3WmptZXd1bzNxdzdGQ3BfNkI1Q3BGSXBZV24waFhNb0hNeEZWSFNfNzM4WnZiNFVkNUx2NlZ0Tm8xMkVZNFlHMGFrWnIyX1ZPenROUERqa3VmRDMwaG83WE5DaDJtOHkzeWVBUE9ndkpaamU2ZUlOQ3hoU2FYdU1UQ0FYbkh2SktXMzJYM1pRNy05QTdCSjl30gHKAUFVX3lxTE1rSkhXOERYb0poaUI3NVVSZzhHSGtDZ1NWT3hMbk95c2p4UWZlS1ZHdThTUnNNYU53aTlIb1Ytb210RFdwWXlsY3JIdmE3bGhJQWM0WUM3d2hsajUyZEMxenE2UGZBdlFlM1JjLVpwUkF5UUNJWjdrUU9yZThodG11Z3NWQjN1Wjdhb3N4cDNTTUlzYS1pV21IbVNZTWRELUJBVFA3WVdvNEF4NExRenhvZEVXUDlHYklmMDBkamtUc1lYN2NZTjJXT3c?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNzdyeUgzNlN4YlB2Tm5aTWl2cFFqRm1FR0JKdjMyekVqTkFGTDNrY1U5dnc3WmptZXd1bzNxdzdGQ3BfNkI1Q3BGSXBZV24waFhNb0hNeEZWSFNfNzM4WnZiNFVkNUx2NlZ0Tm8xMkVZNFlHMGFrWnIyX1ZPenROUERqa3VmRDMwaG83WE5DaDJtOHkzeWVBUE9ndkpaamU2ZUlOQ3hoU2FYdU1UQ0FYbkh2SktXMzJYM1pRNy05QTdCSjl30gHKAUFVX3lxTE1rSkhXOERYb0poaUI3NVVSZzhHSGtDZ1NWT3hMbk95c2p4UWZlS1ZHdThTUnNNYU53aTlIb1Ytb210RFdwWXlsY3JIdmE3bGhJQWM0WUM3d2hsajUyZEMxenE2UGZBdlFlM1JjLVpwUkF5UUNJWjdrUU9yZThodG11Z3NWQjN1Wjdhb3N4cDNTTUlzYS1pV21IbVNZTWRELUJBVFA3WVdvNEF4NExRenhvZEVXUDlHYklmMDBkamtUc1lYN2NZTjJXT3c?oc=5",
       "sourceId": "google_news_up",
-      "sourceName": "Amrita Vishwa Vidyapeetham",
-      "source": "Amrita Vishwa Vidyapeetham",
+      "sourceName": "The Times of India",
+      "source": "The Times of India",
       "sourceType": "discovery",
       "country": "India",
       "state": "Uttar Pradesh",
@@ -583,8 +561,8 @@
       "sub": "Uttar Pradesh",
       "language": "en",
       "category": "State & Local",
-      "publishedAt": "2026-11-30T04:40:05+00:00",
-      "collectedAt": "2026-11-30T11:47:18.970877+00:00",
+      "publishedAt": "2026-11-30T08:13:00+00:00",
+      "collectedAt": "2026-11-30T12:22:40.700236+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -598,6 +576,7 @@
     },
     {
       "id": "7cc1b6983808b8c9e0caa738",
+      "schemaTag": "v4_clean",
       "title": "Uttar Pradesh’s imploding household budgets are a crisis in the making - The Hindu",
       "summary": "Uttar Pradesh’s imploding household budgets are a crisis in the making The Hindu",
       "en": {
@@ -621,7 +600,7 @@
       "language": "en",
       "category": "State & Local",
       "publishedAt": "2026-11-30T00:45:00+00:00",
-      "collectedAt": "2026-11-30T11:47:17.886638+00:00",
+      "collectedAt": "2026-11-30T12:22:41.666981+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -634,105 +613,32 @@
       "audioHi": ""
     },
     {
-      "id": "e5b936ed938df73af5924466",
-      "title": "Where India’s AI servers will live: 34 of 80 new data centres are coming up in Mumbai - The Indian Express",
-      "summary": "Where India’s AI servers will live: 34 of 80 new data centres are coming up in Mumbai The Indian Express",
+      "id": "5f3b62983bdd429ac942df0c",
+      "schemaTag": "v4_clean",
+      "title": "PM Modi will visit to Uttarakhand and Uttar Pradesh tomorrow - News On AIR",
+      "summary": "PM Modi will visit to Uttarakhand and Uttar Pradesh tomorrow News On AIR",
       "en": {
-        "title": "Where India’s AI servers will live: 34 of 80 new data centres are coming up in Mumbai - The Indian Express",
-        "summary": "Where India’s AI servers will live: 34 of 80 new data centres are coming up in Mumbai The Indian Express"
+        "title": "PM Modi will visit to Uttarakhand and Uttar Pradesh tomorrow - News On AIR",
+        "summary": "PM Modi will visit to Uttarakhand and Uttar Pradesh tomorrow News On AIR"
       },
       "hi": {
-        "title": "Where India’s AI servers will live: 34 of 80 new data centres are coming up in Mumbai - The Indian Express",
-        "summary": "Where India’s AI servers will live: 34 of 80 new data centres are coming up in Mumbai The Indian Express"
+        "title": "PM Modi will visit to Uttarakhand and Uttar Pradesh tomorrow - News On AIR",
+        "summary": "PM Modi will visit to Uttarakhand and Uttar Pradesh tomorrow News On AIR"
       },
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbVV5cFF5a0U0VkNPRi0tYmRjbkxucURlNnNwdmVPX05RZFg2T2FyZVRlMDFnaVdOVm94QV9TT1ozcHZJVVI1Z0FIR3hwSmZrVDdrVDM1cmpZUTdCdzBTOHNYbjBHNW0takhtYWxPY2RUdGZFbjVHQ1NjS0pKbHhtcjV6eUhsdkstQkJsMV9VUENEOTlGbEpFUElJX3FCbG95SXBsUV9Oc1UyRGJGT0xZX1lJa2JoN3dMcno5Rm0wVdIBxgFBVV95cUxONjVBOFZuYTUzbDhmdFg5aXhpdV9Ca1Y5YmppeEp4SFlINl95YXVWMWpWR09ORTl6TG1uWnJfeWV3QW84UlNKU1I4TWtvY2JCLVlmek84eExIcmkwVHBhTDh1ZVZtcjdsUXQ5UkVOZFRkeFV1QzlWcExSOWZBTW01TzRmT0JWZmI2X19sa0J4WVpJWTJKcEN2ejFlM0o2VVlIUk9maXpKbmY2Mm1ibUUzbGYxSm9fRThJZjhWTjVuNDBod3Vnamc?oc=5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbVV5cFF5a0U0VkNPRi0tYmRjbkxucURlNnNwdmVPX05RZFg2T2FyZVRlMDFnaVdOVm94QV9TT1ozcHZJVVI1Z0FIR3hwSmZrVDdrVDM1cmpZUTdCdzBTOHNYbjBHNW0takhtYWxPY2RUdGZFbjVHQ1NjS0pKbHhtcjV6eUhsdkstQkJsMV9VUENEOTlGbEpFUElJX3FCbG95SXBsUV9Oc1UyRGJGT0xZX1lJa2JoN3dMcno5Rm0wVdIBxgFBVV95cUxONjVBOFZuYTUzbDhmdFg5aXhpdV9Ca1Y5YmppeEp4SFlINl95YXVWMWpWR09ORTl6TG1uWnJfeWV3QW84UlNKU1I4TWtvY2JCLVlmek84eExIcmkwVHBhTDh1ZVZtcjdsUXQ5UkVOZFRkeFV1QzlWcExSOWZBTW01TzRmT0JWZmI2X19sa0J4WVpJWTJKcEN2ejFlM0o2VVlIUk9maXpKbmY2Mm1ibUUzbGYxSm9fRThJZjhWTjVuNDBod3Vnamc?oc=5",
-      "sourceId": "google_news_india",
-      "sourceName": "The Indian Express",
-      "source": "The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZXFjdWQ5Vll1Z0xpZ3k2YkE5OXk1VHNUTmh4SmdYM0ZITG9odld4eER0MFRpeE9FZnlzMFhOS0syTEhSLWdHMUgzWF9HQnNYN2NJUWpZS0VObHdNZmQtSmZ3MTVjdEZwS0RIOWs5ajZ2MXNldTJQSWpFSVV3NGpBOFVfQ2s5NloyeWdYZXdqYw?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZXFjdWQ5Vll1Z0xpZ3k2YkE5OXk1VHNUTmh4SmdYM0ZITG9odld4eER0MFRpeE9FZnlzMFhOS0syTEhSLWdHMUgzWF9HQnNYN2NJUWpZS0VObHdNZmQtSmZ3MTVjdEZwS0RIOWs5ajZ2MXNldTJQSWpFSVV3NGpBOFVfQ2s5NloyeWdYZXdqYw?oc=5",
+      "sourceId": "google_news_up",
+      "sourceName": "News On AIR",
+      "source": "News On AIR",
       "sourceType": "discovery",
       "country": "India",
-      "state": "",
+      "state": "Uttar Pradesh",
       "district": "",
-      "sub": "India",
+      "sub": "Uttar Pradesh",
       "language": "en",
-      "category": "National",
-      "publishedAt": "2026-11-29T03:23:21+00:00",
-      "collectedAt": "2026-11-30T11:47:13.644258+00:00",
-      "verificationStatus": "PENDING_REVIEW",
-      "translationStatus": "TRANSLATED",
-      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
-      "isBreaking": false,
-      "breaking": false,
-      "featured": false,
-      "trending": true,
-      "image": "",
-      "audioEn": "",
-      "audioHi": ""
-    },
-    {
-      "id": "d3bc59d424f0d10969cf7a2b",
-      "title": "NZL vs IND: New Zealand vs India, 2nd Test, 27 Nov 2026 – News | India in New Zealand 2026/27 | Match Centre - BCCI",
-      "summary": "NZL vs IND: New Zealand vs India, 2nd Test, 27 Nov 2026 – News | India in New Zealand 2026/27 | Match Centre BCCI",
-      "en": {
-        "title": "NZL vs IND: New Zealand vs India, 2nd Test, 27 Nov 2026 – News | India in New Zealand 2026/27 | Match Centre - BCCI",
-        "summary": "NZL vs IND: New Zealand vs India, 2nd Test, 27 Nov 2026 – News | India in New Zealand 2026/27 | Match Centre BCCI"
-      },
-      "hi": {
-        "title": "NZL vs IND: New Zealand vs India, 2nd Test, 27 Nov 2026 – News | India in New Zealand 2026/27 | Match Centre - BCCI",
-        "summary": "NZL vs IND: New Zealand vs India, 2nd Test, 27 Nov 2026 – News | India in New Zealand 2026/27 | Match Centre BCCI"
-      },
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc3N2Q1dJbXFLMEttcmVyNXJ6ZlhKYTQ5MkpQZkgxUzhzT2FqRjQ0dTVNYVFYNVZnOEMxcWVJZzBWMi1QeE90UEo0OE53Z25rZDJrNmUyYzRtN0RlOXRIQXJCcHpUT1pNWGhGUXNOMEt2Tnh4enl5NkFuWThMRFg4SUhMOXpndzAzR3l5TTJySHBXS1A5?oc=5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc3N2Q1dJbXFLMEttcmVyNXJ6ZlhKYTQ5MkpQZkgxUzhzT2FqRjQ0dTVNYVFYNVZnOEMxcWVJZzBWMi1QeE90UEo0OE53Z25rZDJrNmUyYzRtN0RlOXRIQXJCcHpUT1pNWGhGUXNOMEt2Tnh4enl5NkFuWThMRFg4SUhMOXpndzAzR3l5TTJySHBXS1A5?oc=5",
-      "sourceId": "google_news_india",
-      "sourceName": "BCCI",
-      "source": "BCCI",
-      "sourceType": "discovery",
-      "country": "India",
-      "state": "",
-      "district": "",
-      "sub": "India",
-      "language": "en",
-      "category": "National",
-      "publishedAt": "2026-11-29T03:10:36+00:00",
-      "collectedAt": "2026-11-30T11:47:14.823221+00:00",
-      "verificationStatus": "PENDING_REVIEW",
-      "translationStatus": "TRANSLATED",
-      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
-      "isBreaking": false,
-      "breaking": false,
-      "featured": false,
-      "trending": true,
-      "image": "",
-      "audioEn": "",
-      "audioHi": ""
-    },
-    {
-      "id": "ed65632416f703cd0b365ad0",
-      "title": "\"What's The Solution?\" Chandrababu Naidu Questions Congress Over Delimitation Row - NDTV",
-      "summary": "\"What's The Solution?\" Chandrababu Naidu Questions Congress Over Delimitation Row NDTV",
-      "en": {
-        "title": "\"What's The Solution?\" Chandrababu Naidu Questions Congress Over Delimitation Row - NDTV",
-        "summary": "\"What's The Solution?\" Chandrababu Naidu Questions Congress Over Delimitation Row NDTV"
-      },
-      "hi": {
-        "title": "\"What's The Solution?\" Chandrababu Naidu Questions Congress Over Delimitation Row - NDTV",
-        "summary": "\"What's The Solution?\" Chandrababu Naidu Questions Congress Over Delimitation Row NDTV"
-      },
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWldYbU9XRnQ1ZGo4MkxQQXhFNGtCQ3ZWcGRUS0NLQWZ2anNNcVpxN3YtYlFIRFlrVUtRTDlCQkxMa0NSdFA1QzN3ZWd2alVlUW5tMXN2ZUVZbWlUc2JwX0R1R05ieFpoYXhkNXFDT0NqTkhQTkEwNVFJRFJVNFExTmpycjlwLXhWMWNTZkRKaUhDbzN5SjhlMWxpekJEUWdWT1hCdk1wS3Y0ckVmWEVYaW13QUJBVS1xRlJYZm9B0gHGAUFVX3lxTE5ycndMTTR3ZlM5MV92WFlqRUItLTQtdk1BeGVjcDIxU2tGd25feWFMVVo1bjBhVE80cWIyOGNNWG5SM3hyS3gyUXJHclZESmNJRXVkVHN5WUZvREluclJSMEVfb2hGaVhSQ0ZVYzNuNXN3MHphdTlKRWFIaWFoX3FEOHhYeW8wSFU0Q3JZN20xLVJwRlVQSWF5SFhnYWdUNl9ocFAwelh6UlNjaEhHeWxjcjlGNXhWSWsyOU1lUlh3TGJZRXhkUQ?oc=5",
-      "originalUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWldYbU9XRnQ1ZGo4MkxQQXhFNGtCQ3ZWcGRUS0NLQWZ2anNNcVpxN3YtYlFIRFlrVUtRTDlCQkxMa0NSdFA1QzN3ZWd2alVlUW5tMXN2ZUVZbWlUc2JwX0R1R05ieFpoYXhkNXFDT0NqTkhQTkEwNVFJRFJVNFExTmpycjlwLXhWMWNTZkRKaUhDbzN5SjhlMWxpekJEUWdWT1hCdk1wS3Y0ckVmWEVYaW13QUJBVS1xRlJYZm9B0gHGAUFVX3lxTE5ycndMTTR3ZlM5MV92WFlqRUItLTQtdk1BeGVjcDIxU2tGd25feWFMVVo1bjBhVE80cWIyOGNNWG5SM3hyS3gyUXJHclZESmNJRXVkVHN5WUZvREluclJSMEVfb2hGaVhSQ0ZVYzNuNXN3MHphdTlKRWFIaWFoX3FEOHhYeW8wSFU0Q3JZN20xLVJwRlVQSWF5SFhnYWdUNl9ocFAwelh6UlNjaEhHeWxjcjlGNXhWSWsyOU1lUlh3TGJZRXhkUQ?oc=5",
-      "sourceId": "google_news_india",
-      "sourceName": "NDTV",
-      "source": "NDTV",
-      "sourceType": "discovery",
-      "country": "India",
-      "state": "",
-      "district": "",
-      "sub": "India",
-      "language": "en",
-      "category": "National",
-      "publishedAt": "2026-11-28T06:37:10+00:00",
-      "collectedAt": "2026-11-30T11:47:16.107663+00:00",
+      "category": "State & Local",
+      "publishedAt": "2026-11-29T01:25:51+00:00",
+      "collectedAt": "2026-11-30T12:22:42.569678+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -4059,19 +3965,20 @@
       "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ankita-bhandari-zero-fir-vinod-arya-chats-dehradun-november-25-en.mp3"
     },
     {
-      "id": "847411e4bc6a7b3402e92739",
-      "title": "भारत का ऊर्जा परिवर्तन स्वच्छ ऊर्जा, परमाणु ऊर्जा और 'वेस्ट-टू-वेल्थ' पर आधारित होगा; डॉ. जितेंद्र सिंह ने एआई और डेटा सेंटर क्रांति के लिए भरोसेमंद बिजली की आवश्यकता पर जोर दिया",
-      "summary": "भारत का ऊर्जा परिवर्तन स्वच्छ ऊर्जा, परमाणु ऊर्जा और 'वेस्ट-टू-वेल्थ' पर आधारित होगा; डॉ. जितेंद्र सिंह ने एआई और डेटा सेंटर क्रांति के लिए भरोसेमंद बिजली की आवश्यकता पर जोर दिया",
+      "id": "9adf5c50aeb0a044eb47f256",
+      "schemaTag": "v4_clean",
+      "title": "शैक्षणिक सशक्तीकरण का एक सफर",
+      "summary": "उत्तर प्रदेश में मेरठ के 34 वर्षीय शोधार्थी श्री अमन कुमार ( बदला हुआ नाम) का सफर इस बात को दर्शाता है कि वित्तीय सहायता और संस्थागत सहयोग किस प्रकार विद्यार्थियों को आर्थिक बाधाओं से उबरने तथा उच्च शिक्षा एवं शोध के क्षेत्र में आगे बढ़ने में सक्षम बनाते हैं।",
       "en": {
-        "title": "भारत का ऊर्जा परिवर्तन स्वच्छ ऊर्जा, परमाणु ऊर्जा और 'वेस्ट-टू-वेल्थ' पर आधारित होगा; डॉ. जितेंद्र सिंह ने एआई और डेटा सेंटर क्रांति के लिए भरोसेमंद बिजली की आवश्यकता पर जोर दिया",
-        "summary": "भारत का ऊर्जा परिवर्तन स्वच्छ ऊर्जा, परमाणु ऊर्जा और 'वेस्ट-टू-वेल्थ' पर आधारित होगा; डॉ. जितेंद्र सिंह ने एआई और डेटा सेंटर क्रांति के लिए भरोसेमंद बिजली की आवश्यकता पर जोर दिया"
+        "title": "शैक्षणिक सशक्तीकरण का एक सफर",
+        "summary": "उत्तर प्रदेश में मेरठ के 34 वर्षीय शोधार्थी श्री अमन कुमार ( बदला हुआ नाम) का सफर इस बात को दर्शाता है कि वित्तीय सहायता और संस्थागत सहयोग किस प्रकार विद्यार्थियों को आर्थिक बाधाओं से उबरने तथा उच्च शिक्षा एवं शोध के क्षेत्र में आगे बढ़ने में सक्षम बनाते हैं।"
       },
       "hi": {
-        "title": "भारत का ऊर्जा परिवर्तन स्वच्छ ऊर्जा, परमाणु ऊर्जा और 'वेस्ट-टू-वेल्थ' पर आधारित होगा; डॉ. जितेंद्र सिंह ने एआई और डेटा सेंटर क्रांति के लिए भरोसेमंद बिजली की आवश्यकता पर जोर दिया",
-        "summary": "भारत का ऊर्जा परिवर्तन स्वच्छ ऊर्जा, परमाणु ऊर्जा और 'वेस्ट-टू-वेल्थ' पर आधारित होगा; डॉ. जितेंद्र सिंह ने एआई और डेटा सेंटर क्रांति के लिए भरोसेमंद बिजली की आवश्यकता पर जोर दिया"
+        "title": "शैक्षणिक सशक्तीकरण का एक सफर",
+        "summary": "उत्तर प्रदेश में मेरठ के 34 वर्षीय शोधार्थी श्री अमन कुमार ( बदला हुआ नाम) का सफर इस बात को दर्शाता है कि वित्तीय सहायता और संस्थागत सहयोग किस प्रकार विद्यार्थियों को आर्थिक बाधाओं से उबरने तथा उच्च शिक्षा एवं शोध के क्षेत्र में आगे बढ़ने में सक्षम बनाते हैं।"
       },
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343818",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343818",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343878",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343878",
       "sourceId": "pib_india",
       "sourceName": "Press Information Bureau",
       "source": "Press Information Bureau",
@@ -4083,7 +3990,7 @@
       "language": "en",
       "category": "National",
       "publishedAt": "",
-      "collectedAt": "2026-11-30T11:47:11.233455+00:00",
+      "collectedAt": "2026-11-30T12:22:39.188084+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -4096,19 +4003,20 @@
       "audioHi": ""
     },
     {
-      "id": "9fcf62a271368e8e41676192",
-      "title": "स्वास्थ्य एवं परिवार कल्याण राज्य मंत्री श्रीमती अनुप्रिया पटेल विश्व एड्स दिवस 2026 के राष्ट्रीय आयोजन का नेतृत्व करेंगी; भारत वैश्विक 95-95-95 लक्ष्यों की प्राप्ति की दिशा में अग्रसर",
-      "summary": "स्वास्थ्य एवं परिवार कल्याण राज्य मंत्री श्रीमती अनुप्रिया पटेल विश्व एड्स दिवस 2026 के राष्ट्रीय आयोजन का नेतृत्व करेंगी; भारत वैश्विक 95-95-95 लक्ष्यों की प्राप्ति की दिशा में अग्रसर",
+      "id": "c404fbfb12fa33357531e73a",
+      "schemaTag": "v4_clean",
+      "title": "राष्ट्रीय राजमार्ग परियोजनाओं की गुणवत्ता मजबूत करने के लिए एनएचएआई ने असामान्य रूप से कम बोली लगाने वालों की जांच के नियम सख्त किए",
+      "summary": "राष्ट्रीय राजमार्ग परियोजनाओं के कार्यान्वयन में गुणवत्ता और पारदर्शिता मजबूत करने की दिशा में एक महत्वपूर्ण कदम उठाते हुए भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (एनएचएआई) ने असामान्य रूप से कम बोली की जांच के लिए अधिक सख्त व्यवस्था शुरू की है। नए प्रावधानों के अंतर्गत परियोजना की अनुमानित लागत से 30 प्रतिशत से अधिक कम बो",
       "en": {
-        "title": "स्वास्थ्य एवं परिवार कल्याण राज्य मंत्री श्रीमती अनुप्रिया पटेल विश्व एड्स दिवस 2026 के राष्ट्रीय आयोजन का नेतृत्व करेंगी; भारत वैश्विक 95-95-95 लक्ष्यों की प्राप्ति की दिशा में अग्रसर",
-        "summary": "स्वास्थ्य एवं परिवार कल्याण राज्य मंत्री श्रीमती अनुप्रिया पटेल विश्व एड्स दिवस 2026 के राष्ट्रीय आयोजन का नेतृत्व करेंगी; भारत वैश्विक 95-95-95 लक्ष्यों की प्राप्ति की दिशा में अग्रसर"
+        "title": "राष्ट्रीय राजमार्ग परियोजनाओं की गुणवत्ता मजबूत करने के लिए एनएचएआई ने असामान्य रूप से कम बोली लगाने वालों की जांच के नियम सख्त किए",
+        "summary": "राष्ट्रीय राजमार्ग परियोजनाओं के कार्यान्वयन में गुणवत्ता और पारदर्शिता मजबूत करने की दिशा में एक महत्वपूर्ण कदम उठाते हुए भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (एनएचएआई) ने असामान्य रूप से कम बोली की जांच के लिए अधिक सख्त व्यवस्था शुरू की है। नए प्रावधानों के अंतर्गत परियोजना की अनुमानित लागत से 30 प्रतिशत से अधिक कम बो"
       },
       "hi": {
-        "title": "स्वास्थ्य एवं परिवार कल्याण राज्य मंत्री श्रीमती अनुप्रिया पटेल विश्व एड्स दिवस 2026 के राष्ट्रीय आयोजन का नेतृत्व करेंगी; भारत वैश्विक 95-95-95 लक्ष्यों की प्राप्ति की दिशा में अग्रसर",
-        "summary": "स्वास्थ्य एवं परिवार कल्याण राज्य मंत्री श्रीमती अनुप्रिया पटेल विश्व एड्स दिवस 2026 के राष्ट्रीय आयोजन का नेतृत्व करेंगी; भारत वैश्विक 95-95-95 लक्ष्यों की प्राप्ति की दिशा में अग्रसर"
+        "title": "राष्ट्रीय राजमार्ग परियोजनाओं की गुणवत्ता मजबूत करने के लिए एनएचएआई ने असामान्य रूप से कम बोली लगाने वालों की जांच के नियम सख्त किए",
+        "summary": "राष्ट्रीय राजमार्ग परियोजनाओं के कार्यान्वयन में गुणवत्ता और पारदर्शिता मजबूत करने की दिशा में एक महत्वपूर्ण कदम उठाते हुए भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (एनएचएआई) ने असामान्य रूप से कम बोली की जांच के लिए अधिक सख्त व्यवस्था शुरू की है। नए प्रावधानों के अंतर्गत परियोजना की अनुमानित लागत से 30 प्रतिशत से अधिक कम बो"
       },
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343821",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343821",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343879",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343879",
       "sourceId": "pib_india",
       "sourceName": "Press Information Bureau",
       "source": "Press Information Bureau",
@@ -4120,7 +4028,7 @@
       "language": "en",
       "category": "National",
       "publishedAt": "",
-      "collectedAt": "2026-11-30T11:47:08.628492+00:00",
+      "collectedAt": "2026-11-30T12:22:32.989670+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -4133,19 +4041,20 @@
       "audioHi": ""
     },
     {
-      "id": "6752a7843f68c10786da786d",
-      "title": "प्रधानमंत्री ने मध्य प्रदेश की सतना दुर्घटना में लोगों की मौत पर शोक व्यक्त किया",
-      "summary": "प्रधानमंत्री ने मध्य प्रदेश की सतना दुर्घटना में लोगों की मौत पर शोक व्यक्त किया",
+      "id": "b82ef60d5dfe427c3054ae42",
+      "schemaTag": "v4_clean",
+      "title": "भारत सरकार के खातों की अक्टूबर 2026 तक मासिक समीक्षा (वित्तीय वर्ष 2026-27)",
+      "summary": "भारत सरकार को अक्टूबर 2026 तक ₹19,51,045 करोड़ (वर्ष 2026-27 के संबंधित वर्ष की कुल प्राप्तियों का 53.4%) प्राप्त हुए, जिसमें ₹13,57,055 करोड़ कर राजस्व (केंद्र को प्राप्त शुद्ध राशि), ₹5,10,793 करोड़ गैर-कर राजस्व और ₹83,197 करोड़ गैर-ऋण पूंजीगत प्राप्तियां शामिल हैं। इस अवधि के दौरान भारत सरकार की ओर से राज्य सरकारों",
       "en": {
-        "title": "प्रधानमंत्री ने मध्य प्रदेश की सतना दुर्घटना में लोगों की मौत पर शोक व्यक्त किया",
-        "summary": "प्रधानमंत्री ने मध्य प्रदेश की सतना दुर्घटना में लोगों की मौत पर शोक व्यक्त किया"
+        "title": "भारत सरकार के खातों की अक्टूबर 2026 तक मासिक समीक्षा (वित्तीय वर्ष 2026-27)",
+        "summary": "भारत सरकार को अक्टूबर 2026 तक ₹19,51,045 करोड़ (वर्ष 2026-27 के संबंधित वर्ष की कुल प्राप्तियों का 53.4%) प्राप्त हुए, जिसमें ₹13,57,055 करोड़ कर राजस्व (केंद्र को प्राप्त शुद्ध राशि), ₹5,10,793 करोड़ गैर-कर राजस्व और ₹83,197 करोड़ गैर-ऋण पूंजीगत प्राप्तियां शामिल हैं। इस अवधि के दौरान भारत सरकार की ओर से राज्य सरकारों"
       },
       "hi": {
-        "title": "प्रधानमंत्री ने मध्य प्रदेश की सतना दुर्घटना में लोगों की मौत पर शोक व्यक्त किया",
-        "summary": "प्रधानमंत्री ने मध्य प्रदेश की सतना दुर्घटना में लोगों की मौत पर शोक व्यक्त किया"
+        "title": "भारत सरकार के खातों की अक्टूबर 2026 तक मासिक समीक्षा (वित्तीय वर्ष 2026-27)",
+        "summary": "भारत सरकार को अक्टूबर 2026 तक ₹19,51,045 करोड़ (वर्ष 2026-27 के संबंधित वर्ष की कुल प्राप्तियों का 53.4%) प्राप्त हुए, जिसमें ₹13,57,055 करोड़ कर राजस्व (केंद्र को प्राप्त शुद्ध राशि), ₹5,10,793 करोड़ गैर-कर राजस्व और ₹83,197 करोड़ गैर-ऋण पूंजीगत प्राप्तियां शामिल हैं। इस अवधि के दौरान भारत सरकार की ओर से राज्य सरकारों"
       },
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343812",
-      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343812",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343885",
+      "originalUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343885",
       "sourceId": "pib_india",
       "sourceName": "Press Information Bureau",
       "source": "Press Information Bureau",
@@ -4157,7 +4066,7 @@
       "language": "en",
       "category": "National",
       "publishedAt": "",
-      "collectedAt": "2026-11-30T11:47:05.725061+00:00",
+      "collectedAt": "2026-11-30T12:22:27.122932+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -4171,15 +4080,16 @@
     },
     {
       "id": "e5196bf29d7681d7627d776b",
-      "title": "परिसीमन का समर्थन कर रही डीएमके ने क्यों कहा, 'हमने नहीं, कांग्रेस ने अपना रुख़ बदला'",
-      "summary": "परिसीमन बिल का समर्थन कर रही डीएमके ने कहा है कि हमने अपना रुख़ नहीं बदला, बल्कि कांग्रेस ने अपना स्टैंड और अपना गठबंधन बदला है.",
+      "schemaTag": "v4_clean",
+      "title": "अखिलेश यादव की पीएम मोदी से अपील- परिसीमन बिल के ख़िलाफ़ वोट करें",
+      "summary": "समाजवादी पार्टी के राष्ट्रीय अध्यक्ष अखिलेश यादव ने प्रधानमंत्री नरेंद्र मोदी से अपील की है कि वो लोकसभा में पेश हुए परिसीमन विधेयक के ख़िलाफ़ वोट करें.",
       "en": {
-        "title": "परिसीमन का समर्थन कर रही डीएमके ने क्यों कहा, 'हमने नहीं, कांग्रेस ने अपना रुख़ बदला'",
-        "summary": "परिसीमन बिल का समर्थन कर रही डीएमके ने कहा है कि हमने अपना रुख़ नहीं बदला, बल्कि कांग्रेस ने अपना स्टैंड और अपना गठबंधन बदला है."
+        "title": "अखिलेश यादव की पीएम मोदी से अपील- परिसीमन बिल के ख़िलाफ़ वोट करें",
+        "summary": "समाजवादी पार्टी के राष्ट्रीय अध्यक्ष अखिलेश यादव ने प्रधानमंत्री नरेंद्र मोदी से अपील की है कि वो लोकसभा में पेश हुए परिसीमन विधेयक के ख़िलाफ़ वोट करें."
       },
       "hi": {
-        "title": "परिसीमन का समर्थन कर रही डीएमके ने क्यों कहा, 'हमने नहीं, कांग्रेस ने अपना रुख़ बदला'",
-        "summary": "परिसीमन बिल का समर्थन कर रही डीएमके ने कहा है कि हमने अपना रुख़ नहीं बदला, बल्कि कांग्रेस ने अपना स्टैंड और अपना गठबंधन बदला है."
+        "title": "अखिलेश यादव की पीएम मोदी से अपील- परिसीमन बिल के ख़िलाफ़ वोट करें",
+        "summary": "समाजवादी पार्टी के राष्ट्रीय अध्यक्ष अखिलेश यादव ने प्रधानमंत्री नरेंद्र मोदी से अपील की है कि वो लोकसभा में पेश हुए परिसीमन विधेयक के ख़िलाफ़ वोट करें."
       },
       "url": "https://www.bbc.co.uk/hindi/live/c6y4jpm0lpr7t?at_medium=RSS&at_campaign=rss",
       "originalUrl": "https://www.bbc.co.uk/hindi/live/c6y4jpm0lpr7t?at_medium=RSS&at_campaign=rss",
@@ -4194,7 +4104,7 @@
       "language": "hi",
       "category": "National",
       "publishedAt": "",
-      "collectedAt": "2026-11-30T11:46:49.410272+00:00",
+      "collectedAt": "2026-11-30T12:21:59.622897+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
@@ -4202,7 +4112,7 @@
       "breaking": false,
       "featured": false,
       "trending": true,
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c35/live/3dd51510-ecb0-11f1-8c26-c73f200610dd.png",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff86/live/367b8890-ecb4-11f1-8c26-c73f200610dd.jpg",
       "audioEn": "",
       "audioHi": ""
     }
