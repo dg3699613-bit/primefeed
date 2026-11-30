@@ -50,6 +50,7 @@ jobs:
           import calendar
           import html
           import urllib.request
+          import urllib.parse
           import urllib.error
           from datetime import datetime, timezone
           from email.utils import parsedate_to_datetime
@@ -59,11 +60,14 @@ jobs:
 
           MAX_ARTICLES = 1500
           MAX_NEW_PER_FEED = 3
-          REQUEST_TIMEOUT = 20
+          REQUEST_TIMEOUT = 18
           OUTPUT_FILE = "articles_lite.json"
           HEALTH_FILE = "data/feed_health_report.json"
           DISTRICT_FILE = "config/india_districts.json"
-          USER_AGENT = "Mozilla/5.0 (compatible; PrimeFeedNewsCollector/1.0)"
+          USER_AGENT = (
+              "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+          )
 
           FEEDS = [
               {
@@ -133,6 +137,17 @@ jobs:
                   "type": "publisher"
               },
               {
+                  "id": "indian_express_tech",
+                  "name": "Indian Express Tech",
+                  "url": "https://indianexpress.com/section/technology/feed/",
+                  "country": "India",
+                  "state": "",
+                  "language": "en",
+                  "category": "Technology",
+                  "sub": "Tech",
+                  "type": "publisher"
+              },
+              {
                   "id": "pib_india",
                   "name": "Press Information Bureau",
                   "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
@@ -144,19 +159,8 @@ jobs:
                   "type": "official"
               },
               {
-                  "id": "google_news_india",
-                  "name": "Google News India",
-                  "url": "https://news.google.com/rss/search?q=India+news&hl=en-IN&gl=IN&ceid=IN:en",
-                  "country": "India",
-                  "state": "",
-                  "language": "en",
-                  "category": "National",
-                  "sub": "India",
-                  "type": "discovery"
-              },
-              {
                   "id": "google_news_up",
-                  "name": "Google News UP",
+                  "name": "Uttar Pradesh News",
                   "url": "https://news.google.com/rss/search?q=Uttar+Pradesh+news&hl=en-IN&gl=IN&ceid=IN:en",
                   "country": "India",
                   "state": "Uttar Pradesh",
@@ -209,6 +213,13 @@ jobs:
               "puducherry": ["puducherry", "pondicherry"]
           }
 
+          NOISE_PHRASES = (
+              "cookie", "subscribe", "sign in", "log in", "advertisement",
+              "read more", "follow us", "copyright", "all rights reserved",
+              "whatsapp", "telegram", "download our app", "newsletter",
+              "also read", "comments"
+          )
+
           def now_utc():
               return datetime.now(timezone.utc).isoformat()
 
@@ -228,10 +239,26 @@ jobs:
           def safe_translate(text, target):
               if not text:
                   return ""
-              try:
-                  return GoogleTranslator(source="auto", target=target).translate(text[:1400])
-              except Exception:
-                  return text
+              parts = []
+              for chunk in text.split("\n\n"):
+                  chunk = chunk.strip()
+                  if not chunk:
+                      continue
+                  if len(chunk) <= 1400:
+                      try:
+                          parts.append(GoogleTranslator(source="auto", target=target).translate(chunk))
+                      except Exception:
+                          parts.append(chunk)
+                  else:
+                      sub_out = []
+                      for i in range(0, len(chunk), 1300):
+                          piece = chunk[i:i + 1300]
+                          try:
+                              sub_out.append(GoogleTranslator(source="auto", target=target).translate(piece))
+                          except Exception:
+                              sub_out.append(piece)
+                      parts.append(" ".join(sub_out))
+              return "\n\n".join(parts)
 
           def load_existing_articles():
               if not os.path.exists(OUTPUT_FILE):
@@ -313,49 +340,108 @@ jobs:
                       continue
               return ""
 
+          def is_valid_news_image(url):
+              if not url or not str(url).startswith("http"):
+                  return False
+              low = str(url).lower()
+              if any(bad in low for bad in ("logo", "icon", "favicon", "avatar", "1x1", "pixel", "placeholder")):
+                  return False
+              return True
+
           def extract_rss_image(entry):
               for key in ("media_content", "media_thumbnail"):
                   items = entry.get(key) or []
                   if isinstance(items, list):
                       for item in items:
                           u = item.get("url")
-                          if u and str(u).startswith("http"):
+                          if is_valid_news_image(u):
                               return str(u)
               for enc in entry.get("enclosures") or []:
                   u = enc.get("href") or enc.get("url")
                   t = (enc.get("type") or "").lower()
-                  if u and str(u).startswith("http") and ("image" in t or not t):
+                  if is_valid_news_image(u) and ("image" in t or not t):
                       return str(u)
               raw_html = entry.get("summary") or entry.get("description") or ""
               if "<img" in raw_html:
                   soup = BeautifulSoup(raw_html, "html.parser")
                   img = soup.find("img")
-                  if img and img.get("src", "").startswith("http"):
+                  if img and is_valid_news_image(img.get("src", "")):
                       return img["src"]
               return ""
 
           def fetch_page_meta(url):
               if not url or "news.google.com" in url:
-                  return "", ""
+                  return "", []
               try:
                   req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-                  with urllib.request.urlopen(req, timeout=12) as resp:
+                  with urllib.request.urlopen(req, timeout=14) as resp:
                       raw = resp.read().decode("utf-8", errors="ignore")
                   soup = BeautifulSoup(raw, "html.parser")
                   og_img = ""
-                  meta_img = soup.find("meta", property="og:image") or soup.find("meta", attrs={"name": "twitter:image"})
-                  if meta_img and meta_img.get("content", "").startswith("http"):
-                      og_img = meta_img["content"].strip()
-                  paras = []
-                  for p in soup.find_all("p"):
-                      txt = clean_text(p.get_text(" ", strip=True))
-                      if len(txt) >= 55 and "cookie" not in txt.lower() and "subscribe" not in txt.lower():
-                          paras.append(txt)
-                      if len(paras) >= 4:
+                  for attr_name, attr_val in [("property", "og:image"), ("name", "twitter:image"), ("property", "og:image:url")]:
+                      tag = soup.find("meta", attrs={attr_name: attr_val})
+                      if tag and is_valid_news_image(tag.get("content", "")):
+                          og_img = tag["content"].strip()
                           break
-                  return og_img, "\n\n".join(paras)
+
+                  container = soup.find("article") or soup.find("main") or soup
+                  paras = []
+                  seen_p = set()
+                  for p in container.find_all("p"):
+                      txt = clean_text(p.get_text(" ", strip=True))
+                      low = txt.lower()
+                      if len(txt) < 55:
+                          continue
+                      if any(noise in low for noise in NOISE_PHRASES):
+                          continue
+                      if txt in seen_p:
+                          continue
+                      seen_p.add(txt)
+                      paras.append(txt)
+                      if len(paras) >= 7:
+                          break
+                  return og_img, paras
               except Exception:
-                  return "", ""
+                  return "", []
+
+          def fetch_related_topic_image(title, category):
+              try:
+                  words = [w for w in re.findall(r"[A-Za-z]{4,}", title) if w.lower() not in ("with", "from", "that", "this", "have", "will", "after", "over", "into", "news", "india")]
+                  query_terms = " ".join(words[:3]) if words else category
+                  q = urllib.parse.quote_plus(query_terms)
+                  api_url = (
+                      f"https://en.wikipedia.org/w/api.php?action=query&generator=search"
+                      f"&gsrsearch={q}&gsrlimit=3&prop=pageimages&piprop=thumbnail&pithumbsize=900&format=json"
+                  )
+                  req = urllib.request.Request(api_url, headers={"User-Agent": USER_AGENT})
+                  with urllib.request.urlopen(req, timeout=8) as resp:
+                      data = json.loads(resp.read().decode("utf-8", errors="ignore"))
+                  pages = (data.get("query") or {}).get("pages") or {}
+                  for p in pages.values():
+                      src = (p.get("thumbnail") or {}).get("source", "")
+                      if is_valid_news_image(src) and not src.lower().endswith(".svg"):
+                          return src
+              except Exception:
+                  pass
+              return ""
+
+          def format_clean_article(title, rss_summary, paras, pub_name, lang="en"):
+              blocks = []
+              if paras:
+                  blocks = [p for p in paras[:6] if p]
+              elif rss_summary:
+                  blocks = [rss_summary]
+              else:
+                  blocks = [title]
+
+              body = "\n\n".join(blocks)
+              if lang == "hi":
+                  if not re.match(r"^(नई दिल्ली|लखनऊ|मुंबई|कोलकाता|बेंगलुरु|चंडीगढ़|पटना|भोपाल|जयपुर|रिपोर्ट)[:：]", body):
+                      body = f"रिपोर्ट ({pub_name}): {body}"
+              else:
+                  if not re.match(r"^[A-Z][a-zA-Z ]{2,20}:", body):
+                      body = f"Report ({pub_name}): {body}"
+              return body
 
           def fetch_feed(feed):
               req = urllib.request.Request(
@@ -382,7 +468,7 @@ jobs:
               for article in existing:
                   if not isinstance(article, dict) or not article.get("id"):
                       continue
-                  if article.get("translationStatus") == "NOT_TRANSLATED":
+                  if article.get("schemaTag") != "v4_clean" and article.get("rightsStatus") == "LINK_AND_ATTRIBUTION_ONLY":
                       continue
                   article_map[article["id"]] = article
 
@@ -436,29 +522,30 @@ jobs:
                               rss_summary = clean_text(entry["content"][0].get("value", ""))
 
                           image_url = extract_rss_image(entry)
-                          page_img, page_extract = fetch_page_meta(link)
+                          page_img, paras = fetch_page_meta(link)
                           if not image_url and page_img:
                               image_url = page_img
+                          if not image_url:
+                              image_url = fetch_related_topic_image(raw_title, feed.get("category", "India"))
 
-                          base_summary = rss_summary[:320] if rss_summary else raw_title
-                          base_body = page_extract if len(page_extract) > len(rss_summary) else rss_summary
-                          if not base_body:
-                              base_body = base_summary
+                          base_summary = rss_summary[:320] if rss_summary else (paras[0][:320] if paras else raw_title)
 
                           if feed["language"] == "hi":
                               hi_title = raw_title
                               hi_summary = base_summary
-                              hi_body = f"{base_body}\n\nस्रोत: {pub_name}"
+                              hi_body = format_clean_article(raw_title, rss_summary, paras, pub_name, "hi")
                               en_title = safe_translate(raw_title, "en")
                               en_summary = safe_translate(base_summary, "en")
-                              en_body = f"{safe_translate(base_body, 'en')}\n\nSource: {pub_name}"
+                              en_paras = [safe_translate(p, "en") for p in paras[:6]] if paras else [en_summary]
+                              en_body = format_clean_article(en_title, en_summary, en_paras, pub_name, "en")
                           else:
                               en_title = raw_title
                               en_summary = base_summary
-                              en_body = f"{base_body}\n\nSource: {pub_name}"
+                              en_body = format_clean_article(en_title, rss_summary, paras, pub_name, "en")
                               hi_title = safe_translate(raw_title, "hi")
                               hi_summary = safe_translate(base_summary, "hi")
-                              hi_body = f"{safe_translate(base_body, 'hi')}\n\nस्रोत: {pub_name}"
+                              hi_paras = [safe_translate(p, "hi") for p in paras[:6]] if paras else [hi_summary]
+                              hi_body = format_clean_article(hi_title, hi_summary, hi_paras, pub_name, "hi")
 
                           combined = en_title + " " + en_summary
                           state = infer_state(combined, feed.get("state", ""))
@@ -466,6 +553,7 @@ jobs:
 
                           article = {
                               "id": article_id,
+                              "schemaTag": "v4_clean",
                               "title": en_title,
                               "summary": en_summary,
                               "en": {"title": en_title, "summary": en_summary},
@@ -526,7 +614,7 @@ jobs:
               articles = articles[:MAX_ARTICLES]
               output = {
                   "app": "PrimeFeed",
-                  "schemaVersion": 2,
+                  "schemaVersion": 4,
                   "updatedAt": now_utc(),
                   "articleCount": len(articles),
                   "articles": articles
@@ -557,6 +645,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No file changes to commit."
           else
-            git commit -m "PrimeFeed: bilingual news with images & full summaries"
+            git commit -m "PrimeFeed: clean journalistic bilingual articles with photos"
             git push origin HEAD:main
           fi
