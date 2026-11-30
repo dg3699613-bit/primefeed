@@ -1,0 +1,447 @@
+name: PrimeFeed 10-Min Auto Collector
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/primefeed-collector.yml"
+      - "config/india_districts.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: primefeed-auto-collector
+  cancel-in-progress: false
+
+jobs:
+  collect-news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install feedparser
+
+      - name: Run PrimeFeed collector
+        run: |
+          mkdir -p data articles_body config
+          python3 - <<'PYTHON'
+          import os
+          import re
+          import json
+          import hashlib
+          import calendar
+          import html
+          import urllib.request
+          import urllib.error
+          from datetime import datetime, timezone
+          from email.utils import parsedate_to_datetime
+          import feedparser
+
+          MAX_ARTICLES = 1500
+          REQUEST_TIMEOUT = 25
+          OUTPUT_FILE = "articles_lite.json"
+          HEALTH_FILE = "data/feed_health_report.json"
+          DISTRICT_FILE = "config/india_districts.json"
+          USER_AGENT = "PrimeFeedNewsCollector/1.0 (RSS reader)"
+
+          FEEDS = [
+              {
+                  "id": "the_hindu",
+                  "name": "The Hindu",
+                  "url": "https://www.thehindu.com/feeder/default.rss",
+                  "country": "India",
+                  "state": "",
+                  "language": "en",
+                  "category": "national",
+                  "type": "publisher"
+              },
+              {
+                  "id": "indian_express",
+                  "name": "The Indian Express",
+                  "url": "https://indianexpress.com/feed/",
+                  "country": "India",
+                  "state": "",
+                  "language": "en",
+                  "category": "national",
+                  "type": "publisher"
+              },
+              {
+                  "id": "bbc_world",
+                  "name": "BBC News",
+                  "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+                  "country": "United Kingdom",
+                  "state": "",
+                  "language": "en",
+                  "category": "world",
+                  "type": "publisher"
+              },
+              {
+                  "id": "bbc_hindi",
+                  "name": "BBC Hindi",
+                  "url": "https://feeds.bbci.co.uk/hindi/rss.xml",
+                  "country": "India",
+                  "state": "",
+                  "language": "hi",
+                  "category": "national",
+                  "type": "publisher"
+              },
+              {
+                  "id": "pib_india",
+                  "name": "Press Information Bureau",
+                  "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+                  "country": "India",
+                  "state": "",
+                  "language": "en",
+                  "category": "government",
+                  "type": "official"
+              },
+              {
+                  "id": "google_news_india",
+                  "name": "Google News India Discovery",
+                  "url": "https://news.google.com/rss/search?q=India+news&hl=en-IN&gl=IN&ceid=IN:en",
+                  "country": "India",
+                  "state": "",
+                  "language": "en",
+                  "category": "discovery",
+                  "type": "discovery"
+              },
+              {
+                  "id": "google_news_up",
+                  "name": "Google News Uttar Pradesh Discovery",
+                  "url": "https://news.google.com/rss/search?q=Uttar+Pradesh+news&hl=en-IN&gl=IN&ceid=IN:en",
+                  "country": "India",
+                  "state": "Uttar Pradesh",
+                  "language": "en",
+                  "category": "regional_discovery",
+                  "type": "discovery"
+              }
+          ]
+
+          STATE_ALIASES = {
+              "andhra pradesh": ["andhra pradesh", "andhra"],
+              "arunachal pradesh": ["arunachal pradesh"],
+              "assam": ["assam"],
+              "bihar": ["bihar"],
+              "chhattisgarh": ["chhattisgarh"],
+              "goa": ["goa"],
+              "gujarat": ["gujarat"],
+              "haryana": ["haryana"],
+              "himachal pradesh": ["himachal pradesh"],
+              "jharkhand": ["jharkhand"],
+              "karnataka": ["karnataka"],
+              "kerala": ["kerala"],
+              "madhya pradesh": ["madhya pradesh"],
+              "maharashtra": ["maharashtra"],
+              "manipur": ["manipur"],
+              "meghalaya": ["meghalaya"],
+              "mizoram": ["mizoram"],
+              "nagaland": ["nagaland"],
+              "odisha": ["odisha", "orissa"],
+              "punjab": ["punjab"],
+              "rajasthan": ["rajasthan"],
+              "sikkim": ["sikkim"],
+              "tamil nadu": ["tamil nadu"],
+              "telangana": ["telangana"],
+              "tripura": ["tripura"],
+              "uttar pradesh": ["uttar pradesh", "uttar pradesh up"],
+              "uttarakhand": ["uttarakhand", "uttaranchal"],
+              "west bengal": ["west bengal", "bengal"],
+              "andaman and nicobar islands": ["andaman and nicobar"],
+              "chandigarh": ["chandigarh"],
+              "dadra and nagar haveli and daman and diu": [
+                  "dadra and nagar haveli",
+                  "daman and diu"
+              ],
+              "delhi": ["delhi", "new delhi"],
+              "jammu and kashmir": ["jammu and kashmir"],
+              "ladakh": ["ladakh"],
+              "lakshadweep": ["lakshadweep"],
+              "puducherry": ["puducherry", "pondicherry"]
+          }
+
+          def now_utc():
+              return getattr(datetime, "now")(timezone.utc).isoformat()
+
+          def clean_text(value):
+              if not value:
+                  return ""
+              value = html.unescape(str(value))
+              value = re.sub(r"<[^>]+>", " ", value)
+              value = re.sub(r"\s+", " ", value)
+              return value.strip()
+
+          def stable_id(value):
+              return hashlib.sha256(
+                  value.encode("utf-8", errors="ignore")
+              ).hexdigest()[:24]
+
+          def load_existing_articles():
+              if not os.path.exists(OUTPUT_FILE):
+                  return []
+              try:
+                  with open(OUTPUT_FILE, "r", encoding="utf-8") as f:
+                      data = json.load(f)
+                  if isinstance(data, dict):
+                      articles = data.get("articles", [])
+                      return articles if isinstance(articles, list) else []
+              except Exception as err:
+                  print("Existing article file could not be read:", err)
+              return []
+
+          def load_district_database():
+              if not os.path.exists(DISTRICT_FILE):
+                  print("WARNING: District database missing. Articles will not receive district tags.")
+                  return {}
+              try:
+                  with open(DISTRICT_FILE, "r", encoding="utf-8") as f:
+                      data = json.load(f)
+                  if not isinstance(data, dict):
+                      return {}
+                  result = {}
+                  for state, districts in data.items():
+                      if isinstance(districts, list):
+                          result[state] = [str(x).strip() for x in districts if str(x).strip()]
+                  return result
+              except Exception as err:
+                  print("District database error:", err)
+                  return {}
+
+          def infer_state(text, feed_state=""):
+              if feed_state:
+                  return feed_state
+              lowered = text.lower()
+              re_find = getattr(re, "search")
+              for state, aliases in STATE_ALIASES.items():
+                  for alias in aliases:
+                      pattern = r"\b" + re.escape(alias) + r"\b"
+                      if re_find(pattern, lowered):
+                          return state.title()
+              return ""
+
+          def infer_district(text, state, district_database):
+              if not state:
+                  return ""
+              state_key = None
+              for key in district_database:
+                  if key.lower() == state.lower():
+                      state_key = key
+                      break
+              if not state_key:
+                  return ""
+              matches = []
+              re_find = getattr(re, "search")
+              for district in district_database[state_key]:
+                  pattern = r"\b" + re.escape(district.lower()) + r"\b"
+                  if re_find(pattern, text.lower()):
+                      matches.append(district)
+              if len(matches) == 1:
+                  return matches[0]
+              return ""
+
+          def parse_published_date(entry):
+              parsed = entry.get("published_parsed") or entry.get("updated_parsed")
+              if parsed:
+                  try:
+                      ts = calendar.timegm(parsed)
+                      return datetime.fromtimestamp(ts, timezone.utc).isoformat()
+                  except Exception:
+                      pass
+              for field in ("published", "updated", "created"):
+                  value = entry.get(field)
+                  if not value:
+                      continue
+                  try:
+                      dt = parsedate_to_datetime(value)
+                      if dt.tzinfo is None:
+                          dt = dt.replace(tzinfo=timezone.utc)
+                      return dt.astimezone(timezone.utc).isoformat()
+                  except Exception:
+                      continue
+              return ""
+
+          def fetch_feed(feed):
+              req = urllib.request.Request(
+                  feed["url"],
+                  headers={
+                      "User-Agent": USER_AGENT,
+                      "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"
+                  }
+              )
+              with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT) as resp:
+                  raw = getattr(resp, "read")()
+              parsed = feedparser.parse(raw)
+              if not parsed.entries:
+                  raise ValueError("Feed returned no entries or could not be parsed")
+              return parsed
+
+          def make_article(entry, feed, district_database):
+              title = clean_text(entry.get("title", ""))
+              link = (entry.get("link") or "").strip()
+              if not title or not link:
+                  return None
+              summary = clean_text(entry.get("summary", "") or entry.get("description", ""))
+              if not summary and entry.get("content"):
+                  summary = clean_text(entry["content"][0].get("value", ""))
+              short_summary = summary[:600]
+              combined = title + " " + short_summary
+              state = infer_state(combined, feed.get("state", ""))
+              district = infer_district(combined, state, district_database)
+              article_id = stable_id(link)
+              return {
+                  "id": article_id,
+                  "title": title,
+                  "summary": short_summary,
+                  "en": {"title": title, "summary": short_summary},
+                  "hi": {"title": title, "summary": short_summary},
+                  "url": link,
+                  "originalUrl": link,
+                  "sourceId": feed["id"],
+                  "sourceName": feed["name"],
+                  "source": feed["name"],
+                  "sourceType": feed.get("type", "publisher"),
+                  "country": feed.get("country", ""),
+                  "state": state,
+                  "district": district,
+                  "sub": state or feed.get("category", "general").title(),
+                  "language": feed.get("language", "unknown"),
+                  "category": feed.get("category", "general"),
+                  "publishedAt": parse_published_date(entry),
+                  "collectedAt": now_utc(),
+                  "verificationStatus": "PENDING_REVIEW",
+                  "translationStatus": "NOT_TRANSLATED",
+                  "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+                  "isBreaking": False,
+                  "breaking": False,
+                  "featured": False,
+                  "trending": False,
+                  "image": "",
+                  "audioEn": "",
+                  "audioHi": ""
+              }
+
+          def main():
+              os.makedirs("data", exist_ok=True)
+              os.makedirs("articles_body", exist_ok=True)
+              district_database = load_district_database()
+              existing = load_existing_articles()
+              article_map = {}
+              for article in existing:
+                  if isinstance(article, dict) and article.get("id"):
+                      article_map[article["id"]] = article
+
+              health_report = {
+                  "collector": "PrimeFeed 10-Min Auto Collector",
+                  "checkedAt": now_utc(),
+                  "schedule": "Every 10 minutes",
+                  "feedCount": len(FEEDS),
+                  "feeds": [],
+                  "totalNewArticles": 0,
+                  "totalStoredArticles": 0,
+                  "districtDatabaseLoaded": bool(district_database)
+              }
+
+              for feed in FEEDS:
+                  checked_at = now_utc()
+                  feed_status = {
+                      "sourceId": feed["id"],
+                      "sourceName": feed["name"],
+                      "url": feed["url"],
+                      "checkedAt": checked_at,
+                      "status": "UNKNOWN",
+                      "entriesFound": 0,
+                      "newArticles": 0,
+                      "error": ""
+                  }
+                  try:
+                      parsed = fetch_feed(feed)
+                      entries = parsed.entries
+                      feed_status["entriesFound"] = len(entries)
+                      feed_status["status"] = "ACTIVE_LIMITED"
+                      for entry in entries:
+                          article = make_article(entry, feed, district_database)
+                          if not article:
+                              continue
+                          article_id = article["id"]
+                          if article_id not in article_map:
+                              article_map[article_id] = article
+                              feed_status["newArticles"] += 1
+                          body_path = os.path.join("articles_body", article_id + ".json")
+                          if not os.path.exists(body_path):
+                              body_text = f"{article['summary']}\n\nSource: {feed['name']} ({article['originalUrl']})"
+                              body_data = {
+                                  "id": article_id,
+                                  "sourceName": feed["name"],
+                                  "originalUrl": article["originalUrl"],
+                                  "title": article["title"],
+                                  "summary": article["summary"],
+                                  "en": {"body": body_text},
+                                  "hi": {"body": body_text},
+                                  "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY"
+                              }
+                              with open(body_path, "w", encoding="utf-8") as bf:
+                                  json.dump(body_data, bf, ensure_ascii=False, indent=2)
+                  except urllib.error.HTTPError as err:
+                      feed_status["status"] = "HTTP_ERROR"
+                      feed_status["error"] = str(err)
+                  except Exception as err:
+                      feed_status["status"] = "PARSE_OR_FETCH_ERROR"
+                      feed_status["error"] = str(err)[:500]
+                  health_report["feeds"].append(feed_status)
+                  print(feed["name"], feed_status["status"], "entries:", feed_status["entriesFound"], "new:", feed_status["newArticles"])
+
+              articles = list(article_map.values())
+              articles.sort(key=lambda item: (item.get("publishedAt", ""), item.get("collectedAt", "")), reverse=True)
+              articles = articles[:MAX_ARTICLES]
+              output = {
+                  "app": "PrimeFeed",
+                  "schemaVersion": 2,
+                  "updatedAt": now_utc(),
+                  "articleCount": len(articles),
+                  "articles": articles
+              }
+              with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+                  json.dump(output, f, ensure_ascii=False, indent=2)
+
+              health_report["totalNewArticles"] = sum(item["newArticles"] for item in health_report["feeds"])
+              health_report["totalStoredArticles"] = len(articles)
+              active_count = sum(1 for item in health_report["feeds"] if item["status"] == "ACTIVE_LIMITED")
+              health_report["activeFeeds"] = active_count
+              health_report["failedFeeds"] = len(FEEDS) - active_count
+              with open(HEALTH_FILE, "w", encoding="utf-8") as f:
+                  json.dump(health_report, f, ensure_ascii=False, indent=2)
+
+              print("PrimeFeed collection completed. New:", health_report["totalNewArticles"], "Stored:", len(articles), "Active:", active_count)
+
+          if __name__ == "__main__":
+              main()
+          PYTHON
+
+      - name: Commit collected news and feed report
+        run: |
+          git config user"".name "PrimeFeed Bot"
+          git config user"".email "bot@primefeed.local"
+          git add articles_lite.json articles_body/ data/feed_health_report.json
+          if git diff --cached --quiet; then
+            echo "No file changes to commit."
+          else
+            git commit -m "PrimeFeed: automated news collection"
+            git push origin HEAD:main
+          fi
