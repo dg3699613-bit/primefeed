@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 6,
-  "updatedAt": "2026-12-06T23:14:13.896441+00:00",
-  "articleCount": 671,
+  "updatedAt": "2026-12-06T23:24:09.786654+00:00",
+  "articleCount": 673,
   "articles": [
     {
       "id": "b38ec0e2b1d5ef2132698023",
@@ -21025,6 +21025,45 @@
       "audioHi": ""
     },
     {
+      "id": "39c7288d1f1aee6dc5f8d501",
+      "schemaTag": "v6_desk",
+      "title": "Uttar Pradesh CM’s mother passes away, leaders across parties offer condolences - The Hindu",
+      "summary": "Uttar Pradesh CM’s mother passes away, leaders across parties offer condolences The Hindu",
+      "en": {
+        "title": "Uttar Pradesh CM’s mother passes away, leaders across parties offer condolences - The Hindu",
+        "summary": "Uttar Pradesh CM’s mother passes away, leaders across parties offer condolences The Hindu"
+      },
+      "hi": {
+        "title": "Uttar Pradesh CM’s mother passes away, leaders across parties offer condolences - The Hindu",
+        "summary": "Uttar Pradesh CM’s mother passes away, leaders across parties offer condolences The Hindu"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZVN4cDVWTVNwNmF3Ujc3aHh5SFRkRXN0ZHNYamVkeUNpU0lKbllrbUxPUE9meVdSNi1tZUM1WHFPaE1xTl9xejRHdnk4aDdicFpscW43QVlXc2FZTzhLMkp1cTE2ZUNqZ1JRbUI2djBaUzl4ZEhsRzVSQllFTVNGbk02cDZOaEtzNVVJT3VzRXdXaE92anpxbGRYQk5NRTZadm9DbEJuakFKMTduQWpOUmowMUp1QTFzTndLN2d0a0gxUmhHWHFEM0FhWm9qR3BFOElVd1hxdzQ0MExWY05PdmRPM23SAesBQVVfeXFMTjFnTlNlNTlnM0FzUGhCRktRX0VMX2VncTMyemNDaXhyS0V0ZmJzV3FwR2VkVUtsMFNrUGRmV2hfRE9WNHFLX242QXlDSkRUX2JON3BZUkRFOG41Yy14SFliQ3k3UUZjZnJ0enpXcEQ0aC04NTZwREQtdDRudDQ3X2VudWFKQjNmS1FNNmtubzhBdC1zdThfZ0E1ay1kOVhjcTBRYi1TTGd3VzJuLUg5b3VCQ3hmUGtQN1pWenc4UmpwTGtrM3lqYXdhNWZuTkdKTHllc0dBOEFqOVhfUXpockphUnNNRGwxeVRIQQ?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZVN4cDVWTVNwNmF3Ujc3aHh5SFRkRXN0ZHNYamVkeUNpU0lKbllrbUxPUE9meVdSNi1tZUM1WHFPaE1xTl9xejRHdnk4aDdicFpscW43QVlXc2FZTzhLMkp1cTE2ZUNqZ1JRbUI2djBaUzl4ZEhsRzVSQllFTVNGbk02cDZOaEtzNVVJT3VzRXdXaE92anpxbGRYQk5NRTZadm9DbEJuakFKMTduQWpOUmowMUp1QTFzTndLN2d0a0gxUmhHWHFEM0FhWm9qR3BFOElVd1hxdzQ0MExWY05PdmRPM23SAesBQVVfeXFMTjFnTlNlNTlnM0FzUGhCRktRX0VMX2VncTMyemNDaXhyS0V0ZmJzV3FwR2VkVUtsMFNrUGRmV2hfRE9WNHFLX242QXlDSkRUX2JON3BZUkRFOG41Yy14SFliQ3k3UUZjZnJ0enpXcEQ0aC04NTZwREQtdDRudDQ3X2VudWFKQjNmS1FNNmtubzhBdC1zdThfZ0E1ay1kOVhjcTBRYi1TTGd3VzJuLUg5b3VCQ3hmUGtQN1pWenc4UmpwTGtrM3lqYXdhNWZuTkdKTHllc0dBOEFqOVhfUXpockphUnNNRGwxeVRIQQ?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "The Hindu",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-11-20T08:00:00+00:00",
+      "collectedAt": "2026-12-06T23:24:09.786133+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
       "id": "68ccb6a2cc1a7b5870f8e963",
       "schemaTag": "v6_desk",
       "title": "Uttar Pradesh publishes draft electoral roll for 2027 Assembly polls with 13.58 crore voters - News On AIR",
@@ -21091,6 +21130,45 @@
       "category": "State & Local",
       "publishedAt": "2026-11-15T14:26:31+00:00",
       "collectedAt": "2026-12-06T22:04:34.331941+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "f54308c29425bbd3672bc635",
+      "schemaTag": "v6_desk",
+      "title": "The Hindu Top news of the day, November 12, 2026 - The Hindu",
+      "summary": "The Hindu Top news of the day, November 12, 2026 The Hindu",
+      "en": {
+        "title": "The Hindu Top news of the day, November 12, 2026 - The Hindu",
+        "summary": "The Hindu Top news of the day, November 12, 2026 The Hindu"
+      },
+      "hi": {
+        "title": "The Hindu Top news of the day, November 12, 2026 - The Hindu",
+        "summary": "The Hindu Top news of the day, November 12, 2026 The Hindu"
+      },
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaVJkTFFSM1pNYjI4bEpBa1ozLTloUi1iYzZ6RUhXLVJLd2dLRzllWXlmaUR2STF4TVBzUkNlb1loaEIxdjNiVmJMYW9EQlhBS0NvSDl0dGY1MmV6amlYODVldlVaR0tTR0IxOHhzNFkwVjVySG9lelUwbkl2aFdqNG1FMFVjdDZ1Um56Y1k3SkprZ3JoOS14SWNUZ3bSAaMBQVVfeXFMTWNEamp1b3dadS13US1mNHdLTk1XV05lRWdjWWFROTktNWdEQUtRQ1c1UE9MMmcyVHJrNktEYnhUaUdlUVNvYkpvRFRFVmtsU3A1NVF5eDUtVlJFWHBPRGE3Qm5JTUN3NHdTUFBCdFVRWGUxQnFNLUp2VWdCYUp0OEJLN29JNDMzd3hYYXA1S2JOSFpidlh5SEF1dDhoYllWRUUyYw?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaVJkTFFSM1pNYjI4bEpBa1ozLTloUi1iYzZ6RUhXLVJLd2dLRzllWXlmaUR2STF4TVBzUkNlb1loaEIxdjNiVmJMYW9EQlhBS0NvSDl0dGY1MmV6amlYODVldlVaR0tTR0IxOHhzNFkwVjVySG9lelUwbkl2aFdqNG1FMFVjdDZ1Um56Y1k3SkprZ3JoOS14SWNUZ3bSAaMBQVVfeXFMTWNEamp1b3dadS13US1mNHdLTk1XV05lRWdjWWFROTktNWdEQUtRQ1c1UE9MMmcyVHJrNktEYnhUaUdlUVNvYkpvRFRFVmtsU3A1NVF5eDUtVlJFWHBPRGE3Qm5JTUN3NHdTUFBCdFVRWGUxQnFNLUp2VWdCYUp0OEJLN29JNDMzd3hYYXA1S2JOSFpidlh5SEF1dDhoYllWRUUyYw?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "The Hindu",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-11-12T08:00:00+00:00",
+      "collectedAt": "2026-12-06T23:24:06.949068+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
