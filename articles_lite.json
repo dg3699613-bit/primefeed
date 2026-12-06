@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 6,
-  "updatedAt": "2026-12-06T22:34:52.696557+00:00",
-  "articleCount": 662,
+  "updatedAt": "2026-12-06T22:44:44.152026+00:00",
+  "articleCount": 664,
   "articles": [
     {
       "id": "72923a82c7d8f116c2b85106",
@@ -20674,6 +20674,45 @@
       "audioHi": ""
     },
     {
+      "id": "0bb5471c54dff449d99dba81",
+      "schemaTag": "v6_desk",
+      "title": "Uttar Pradesh State Bio-Energy Policy, 2022: Incentives, eligibility and implementation - Business Standard",
+      "summary": "Uttar Pradesh State Bio-Energy Policy, 2022: Incentives, eligibility and implementation Business Standard",
+      "en": {
+        "title": "Uttar Pradesh State Bio-Energy Policy, 2022: Incentives, eligibility and implementation - Business Standard",
+        "summary": "Uttar Pradesh State Bio-Energy Policy, 2022: Incentives, eligibility and implementation Business Standard"
+      },
+      "hi": {
+        "title": "Uttar Pradesh State Bio-Energy Policy, 2022: Incentives, eligibility and implementation - Business Standard",
+        "summary": "Uttar Pradesh State Bio-Energy Policy, 2022: Incentives, eligibility and implementation Business Standard"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSlcyQmR6TW15T1hVTkJzdnk5WkR5T1BCX2I4b1JudFFxS01QY0djM1dadzV3Q2c3NDVnMEozX293cHJJUW8wVDJ3ZVdjbVJhaVlGUld0MUpIZm1tRkd5UDlYanJBUUU1WFVvdW9oLVdDNEZYS2xTa0R2UEhrNWc3YTNFMkREVm5SeHhPb2h1SVhBTzBJSGxhLU1XRGtRMnRwTFZLemVWRmVoVFJ3eDVfRnkxODJHZm9rT2kzR1FjMzRlRzVTOXNuWjRSNWppSVZ4T1pYWlhUdnBCSXdIdy12bjRtcmR3aVB3R2pRUEo0Z0dKUdIB9wFBVV95cUxQSEJlbUtKQ2JQUlI2bzJ0ekNEdVZ5Ql9rdjZkeVpuQU9XaDNDZnhKeGR2QUZ2NXYtdWVhWlZ6Z0xOOGJiZnFxR2VWVlFFbklGaXk5c0pVTmQ4dlpWaU5LYkZQcVpmdVhQNC1aUmc1M0FTN25JLXVyamJDekE3blJTQm0tQUVtTlBnYUEwaGxNZXFLekJsMjlzSUlyWHdCaGFnWE5VWXZtVUJ5R2NsSXBWYjFTMTNWeFlzOXlyUTZ3dnY2UHN0RmpGQk5xT2M5ajhOY3RYOEUtbzh2R3VFeUZhV3pJNXhNRU9xM2JDME16bkptTEVLTWkw?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSlcyQmR6TW15T1hVTkJzdnk5WkR5T1BCX2I4b1JudFFxS01QY0djM1dadzV3Q2c3NDVnMEozX293cHJJUW8wVDJ3ZVdjbVJhaVlGUld0MUpIZm1tRkd5UDlYanJBUUU1WFVvdW9oLVdDNEZYS2xTa0R2UEhrNWc3YTNFMkREVm5SeHhPb2h1SVhBTzBJSGxhLU1XRGtRMnRwTFZLemVWRmVoVFJ3eDVfRnkxODJHZm9rT2kzR1FjMzRlRzVTOXNuWjRSNWppSVZ4T1pYWlhUdnBCSXdIdy12bjRtcmR3aVB3R2pRUEo0Z0dKUdIB9wFBVV95cUxQSEJlbUtKQ2JQUlI2bzJ0ekNEdVZ5Ql9rdjZkeVpuQU9XaDNDZnhKeGR2QUZ2NXYtdWVhWlZ6Z0xOOGJiZnFxR2VWVlFFbklGaXk5c0pVTmQ4dlpWaU5LYkZQcVpmdVhQNC1aUmc1M0FTN25JLXVyamJDekE3blJTQm0tQUVtTlBnYUEwaGxNZXFLekJsMjlzSUlyWHdCaGFnWE5VWXZtVUJ5R2NsSXBWYjFTMTNWeFlzOXlyUTZ3dnY2UHN0RmpGQk5xT2M5ajhOY3RYOEUtbzh2R3VFeUZhV3pJNXhNRU9xM2JDME16bkptTEVLTWkw?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "Business Standard",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-11-24T01:30:00+00:00",
+      "collectedAt": "2026-12-06T22:44:44.151602+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
       "id": "9d4cd0784d20bf1238108c32",
       "schemaTag": "v6_desk",
       "title": "2 girls abducted, raped in Uttar Pradesh's Bhadohi rescued | India News - Hindustan Times",
@@ -20904,6 +20943,45 @@
       "featured": false,
       "trending": true,
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07cf/live/cf0b6610-e8c8-11f1-99a1-253766e7ad8b.png",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "272ec191e2be86efc7f7a23a",
+      "schemaTag": "v6_desk",
+      "title": "DA hike news: Uttar Pradesh govt increases dearness allowance by 3% for employees — Check who is eligible - Livemint",
+      "summary": "DA hike news: Uttar Pradesh govt increases dearness allowance by 3% for employees — Check who is eligible Livemint",
+      "en": {
+        "title": "DA hike news: Uttar Pradesh govt increases dearness allowance by 3% for employees — Check who is eligible - Livemint",
+        "summary": "DA hike news: Uttar Pradesh govt increases dearness allowance by 3% for employees — Check who is eligible Livemint"
+      },
+      "hi": {
+        "title": "DA hike news: Uttar Pradesh govt increases dearness allowance by 3% for employees — Check who is eligible - Livemint",
+        "summary": "DA hike news: Uttar Pradesh govt increases dearness allowance by 3% for employees — Check who is eligible Livemint"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcWRWMHFsUVVwbjdnLWRTUVgycHktSVFLekFaUWlPamgzTVJTWFpKaUNCbnhvZ0psd0JIRjdQWXpyeGQ1RGNGZ1RvUmU3SzRlMS14czVMS0c5MW9ZclkzbTliWnF2RlVrTS0zSUJjbWVGZEJKRzJwdFdZVXZCUU90LUUwel9iQ0hzVXZkcUFkUF9ZSG9TWVlmaU9hYk5DSk1MRktQb1ktUEdXVWVZemZaVm41T2ZLeDBrbHg0Tk5VTGFIMUR6eDR3RVVFaXdRUkxGcWJySDFXM3pBSk1mSGhJeUlvejE5TTQ5WVVVZ2s3dTBDUm1KUllqNndaay1GRkHSAYQCQVVfeXFMTjBmRUhaMF9KZ3Y3dVZLaVlYYTJuUmVSVnd5NWJqaXFlQjdPbDZ6dXdQZ0s0enN4Z29sZjVIcmsxeVQ1U3preU5wOGIwWGxzY1E2UkFZU1NkZ2VibWNQaUZ4QmxnWHlvZ2F2YjBZRHprTGJXRmZpOU96d0tzRjRyYWYzbzBPMmV2VzE2MHFBSUxvdk9CVXI2R09FdkhIMWJPSWcyZm03eGZfblFKVzJqanRyek1vY2pNNFlrT1pVMUVyaW5ZaXJUN2g4aWlFX2o1S2xCSDA3RmtDZWU5WXRiMkFSRWx0c1NxN0t4UGY3WGdrU250Sl8xc3ZmRVR3em83QlJWa0g?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcWRWMHFsUVVwbjdnLWRTUVgycHktSVFLekFaUWlPamgzTVJTWFpKaUNCbnhvZ0psd0JIRjdQWXpyeGQ1RGNGZ1RvUmU3SzRlMS14czVMS0c5MW9ZclkzbTliWnF2RlVrTS0zSUJjbWVGZEJKRzJwdFdZVXZCUU90LUUwel9iQ0hzVXZkcUFkUF9ZSG9TWVlmaU9hYk5DSk1MRktQb1ktUEdXVWVZemZaVm41T2ZLeDBrbHg0Tk5VTGFIMUR6eDR3RVVFaXdRUkxGcWJySDFXM3pBSk1mSGhJeUlvejE5TTQ5WVVVZ2s3dTBDUm1KUllqNndaay1GRkHSAYQCQVVfeXFMTjBmRUhaMF9KZ3Y3dVZLaVlYYTJuUmVSVnd5NWJqaXFlQjdPbDZ6dXdQZ0s0enN4Z29sZjVIcmsxeVQ1U3preU5wOGIwWGxzY1E2UkFZU1NkZ2VibWNQaUZ4QmxnWHlvZ2F2YjBZRHprTGJXRmZpOU96d0tzRjRyYWYzbzBPMmV2VzE2MHFBSUxvdk9CVXI2R09FdkhIMWJPSWcyZm03eGZfblFKVzJqanRyek1vY2pNNFlrT1pVMUVyaW5ZaXJUN2g4aWlFX2o1S2xCSDA3RmtDZWU5WXRiMkFSRWx0c1NxN0t4UGY3WGdrU250Sl8xc3ZmRVR3em83QlJWa0g?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "Livemint",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-11-09T08:00:00+00:00",
+      "collectedAt": "2026-12-06T22:44:41.331410+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
       "audioEn": "",
       "audioHi": ""
     },
