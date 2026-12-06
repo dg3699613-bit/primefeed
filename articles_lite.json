@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 6,
-  "updatedAt": "2026-12-06T23:44:11.522464+00:00",
-  "articleCount": 677,
+  "updatedAt": "2026-12-06T23:54:22.320078+00:00",
+  "articleCount": 679,
   "articles": [
     {
       "id": "b38ec0e2b1d5ef2132698023",
@@ -21298,6 +21298,45 @@
       "audioHi": ""
     },
     {
+      "id": "6a71f2cf88ce19ccf372561c",
+      "schemaTag": "v6_desk",
+      "title": "Hindus should learn unity from Islam: Uttar Pradesh MLA Raja Bhaiya - The Hindu",
+      "summary": "Hindus should learn unity from Islam: Uttar Pradesh MLA Raja Bhaiya The Hindu",
+      "en": {
+        "title": "Hindus should learn unity from Islam: Uttar Pradesh MLA Raja Bhaiya - The Hindu",
+        "summary": "Hindus should learn unity from Islam: Uttar Pradesh MLA Raja Bhaiya The Hindu"
+      },
+      "hi": {
+        "title": "Hindus should learn unity from Islam: Uttar Pradesh MLA Raja Bhaiya - The Hindu",
+        "summary": "Hindus should learn unity from Islam: Uttar Pradesh MLA Raja Bhaiya The Hindu"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPclZ1NEhQTHNyVS1EN2ZoOHh1a1lEWTBSNjRyVi0tLVZZQXZmUkJNR1hQUVJmUTN5NHdzQzRPaXFraXd5N2ZLTFFKNlU4NWlpaXhWbkFic1hWZURkUkxZNmRCUFdZNlV0NGNHOWZ5dUdpeGhzZTZpREQxbVdFMWZ6ZjJUS1h0aW13aloxWGwtM1JXZHZMNUEwemduMkQyZjBPdEY4S1JaaEJJMXlBdmM2NF9xSGxobE9LNXB6UGVPN1BPcTlGMGF2RGRNckQ5Qk1ybXNHdGN30gHcAUFVX3lxTE5yV0VHR1UwQTYzU3pGWWg2QjJHc3dibUw4TFRfMDFEQ25xT3dNb19RME5rdlk2WWRhWWY4Rm1ZVGRGQ05aV0ZCN2RUQVZVV19jVlRPa3lhczlsQWctZVdoYkNSaXh4czZ3ckhFZV9JRXpuU1pNTlMxcDZsNzBlVnpYZmFRQzJhelBXZk1GcFBfaVAzQ1FodnYwQ0N4d2c1SjFnd2ZhT2VIc1FxQnhFUHEySm0wMXJRY0dLWUlUc05YVGxoTHRHcUtrQWtYc1NQSms2V2U1Q2IxT0FSQWE?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPclZ1NEhQTHNyVS1EN2ZoOHh1a1lEWTBSNjRyVi0tLVZZQXZmUkJNR1hQUVJmUTN5NHdzQzRPaXFraXd5N2ZLTFFKNlU4NWlpaXhWbkFic1hWZURkUkxZNmRCUFdZNlV0NGNHOWZ5dUdpeGhzZTZpREQxbVdFMWZ6ZjJUS1h0aW13aloxWGwtM1JXZHZMNUEwemduMkQyZjBPdEY4S1JaaEJJMXlBdmM2NF9xSGxobE9LNXB6UGVPN1BPcTlGMGF2RGRNckQ5Qk1ybXNHdGN30gHcAUFVX3lxTE5yV0VHR1UwQTYzU3pGWWg2QjJHc3dibUw4TFRfMDFEQ25xT3dNb19RME5rdlk2WWRhWWY4Rm1ZVGRGQ05aV0ZCN2RUQVZVV19jVlRPa3lhczlsQWctZVdoYkNSaXh4czZ3ckhFZV9JRXpuU1pNTlMxcDZsNzBlVnpYZmFRQzJhelBXZk1GcFBfaVAzQ1FodnYwQ0N4d2c1SjFnd2ZhT2VIc1FxQnhFUHEySm0wMXJRY0dLWUlUc05YVGxoTHRHcUtrQWtYc1NQSms2V2U1Q2IxT0FSQWE?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "The Hindu",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-11-14T08:00:00+00:00",
+      "collectedAt": "2026-12-06T23:54:22.319520+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
       "id": "f54308c29425bbd3672bc635",
       "schemaTag": "v6_desk",
       "title": "The Hindu Top news of the day, November 12, 2026 - The Hindu",
@@ -21403,6 +21442,45 @@
       "category": "State & Local",
       "publishedAt": "2026-11-09T08:00:00+00:00",
       "collectedAt": "2026-12-06T22:44:41.331410+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "44bd52b9ed4aa4c28a0529c9",
+      "schemaTag": "v6_desk",
+      "title": "Uttar Pradesh government hikes DA by 3% for employees - The Hindu",
+      "summary": "Uttar Pradesh government hikes DA by 3% for employees The Hindu",
+      "en": {
+        "title": "Uttar Pradesh government hikes DA by 3% for employees - The Hindu",
+        "summary": "Uttar Pradesh government hikes DA by 3% for employees The Hindu"
+      },
+      "hi": {
+        "title": "Uttar Pradesh government hikes DA by 3% for employees - The Hindu",
+        "summary": "Uttar Pradesh government hikes DA by 3% for employees The Hindu"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObm04YWlZbGNsRWpCbTk0NEM4eTVaR3FoYjlMZWlkY1IyUlZ4TmZWRXgyZ2REZmhVemNpaENZb003RTVNeFMwanlkZEdxS2QzaFdkM3RiX2pONG14c0JsMXFFZzNxR2l0ekJhUXhRakd5UE5YS3BScW5QdlJ1U3d5bWZqMUl0YjgwMGtNa2psSmNjYzNHaW94a0wyQks2Z283VmRnUGNDR09UaEFtNmxTVG9VSkJmQlNqWVJsUEJRaWhDR1HSAcoBQVVfeXFMUGJTNk9uMWp3aEs2ckZ0X0JERTkxalNWSE9SQkxDRnN5cEFQcmZobWtPRVBkdXV3Yy1nTmVIbUdOcFZMcnV1VmdMQnJSY0hXR2ZqdHlsd2xDUGh6bGRzTTJGNTFReTBudGtPVElSS0xhNFVTVzZiaEgtcXdpN2R6Si1uc0V4NEQwS09yam1hTFo4V1V3VE5jVzNLcTNOMzVLTW5ad1NJLWlPMXQyWjN6SlkxZlkwMTlseG1rTlhZVjZsZ1BDclgxcVlWQQ?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObm04YWlZbGNsRWpCbTk0NEM4eTVaR3FoYjlMZWlkY1IyUlZ4TmZWRXgyZ2REZmhVemNpaENZb003RTVNeFMwanlkZEdxS2QzaFdkM3RiX2pONG14c0JsMXFFZzNxR2l0ekJhUXhRakd5UE5YS3BScW5QdlJ1U3d5bWZqMUl0YjgwMGtNa2psSmNjYzNHaW94a0wyQks2Z283VmRnUGNDR09UaEFtNmxTVG9VSkJmQlNqWVJsUEJRaWhDR1HSAcoBQVVfeXFMUGJTNk9uMWp3aEs2ckZ0X0JERTkxalNWSE9SQkxDRnN5cEFQcmZobWtPRVBkdXV3Yy1nTmVIbUdOcFZMcnV1VmdMQnJSY0hXR2ZqdHlsd2xDUGh6bGRzTTJGNTFReTBudGtPVElSS0xhNFVTVzZiaEgtcXdpN2R6Si1uc0V4NEQwS09yam1hTFo4V1V3VE5jVzNLcTNOMzVLTW5ad1NJLWlPMXQyWjN6SlkxZlkwMTlseG1rTlhZVjZsZ1BDclgxcVlWQQ?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "The Hindu",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-11-07T08:00:00+00:00",
+      "collectedAt": "2026-12-06T23:54:19.542552+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
