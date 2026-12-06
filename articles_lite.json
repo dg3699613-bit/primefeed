@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 6,
-  "updatedAt": "2026-12-06T22:27:17.963317+00:00",
-  "articleCount": 660,
+  "updatedAt": "2026-12-06T22:34:52.696557+00:00",
+  "articleCount": 662,
   "articles": [
     {
       "id": "72923a82c7d8f116c2b85106",
@@ -6518,6 +6518,45 @@
       "audioHi": ""
     },
     {
+      "id": "27402b83e1587cc3c80883be",
+      "schemaTag": "v6_desk",
+      "title": "Uttar Pradesh PCS Prelims 2026: Exam Begins Across 75 Districts, Over 8.79 Lakh Candidates To Appear - NDTV",
+      "summary": "Uttar Pradesh PCS Prelims 2026: Exam Begins Across 75 Districts, Over 8.79 Lakh Candidates To Appear NDTV",
+      "en": {
+        "title": "Uttar Pradesh PCS Prelims 2026: Exam Begins Across 75 Districts, Over 8.79 Lakh Candidates To Appear - NDTV",
+        "summary": "Uttar Pradesh PCS Prelims 2026: Exam Begins Across 75 Districts, Over 8.79 Lakh Candidates To Appear NDTV"
+      },
+      "hi": {
+        "title": "Uttar Pradesh PCS Prelims 2026: Exam Begins Across 75 Districts, Over 8.79 Lakh Candidates To Appear - NDTV",
+        "summary": "Uttar Pradesh PCS Prelims 2026: Exam Begins Across 75 Districts, Over 8.79 Lakh Candidates To Appear NDTV"
+      },
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPclJrT1FkNDhVdzZ3d1BIV2hDVDFJNWRRTGxkM1NNVVN2dlQzVV9uLXVtLThLWk9wdFlWclNkVnNJSkxvWlJvRkRBMnpZek5MS0dDaWc4RHdQNFFRT3MzaGk5YTVBdGl2QnNtNnI1RmZmdkl2dS1TSFhaOEt0anN6M1VCRW5wS3NWaTF6amhaZ09qS1R0SFhoNmtVLVJCYzdGajM3NEcycmVadE4yR0VmYWpCRVhPdTJuVTVFdWx4OUx0SjRudlHSAc4BQVVfeXFMT1FaZ3RuMUZhNmM4QnRRcldMUXBKdmwzWU9UWnhGTGNVLURYZVFPRVI4b0k3TUU2QlhhRkRPQTFocG5NeDNmN1NDUGI1d3VlN0FJdDJ2VDR3WnNMTlFyOWJYNG41cXJfRVpleFE5NHpoVUZmVC0wdFJSaTNjRFBtV2xnaEdKWENYVzZWazVadjV6c2owR2xfem5YV0NDb0dsSHk2SE5OUGljUGVoY3BQaXNWeWNnckF5b3dCM0NuWnlUZXhvdnJYNHY3SVFBRkE?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPclJrT1FkNDhVdzZ3d1BIV2hDVDFJNWRRTGxkM1NNVVN2dlQzVV9uLXVtLThLWk9wdFlWclNkVnNJSkxvWlJvRkRBMnpZek5MS0dDaWc4RHdQNFFRT3MzaGk5YTVBdGl2QnNtNnI1RmZmdkl2dS1TSFhaOEt0anN6M1VCRW5wS3NWaTF6amhaZ09qS1R0SFhoNmtVLVJCYzdGajM3NEcycmVadE4yR0VmYWpCRVhPdTJuVTVFdWx4OUx0SjRudlHSAc4BQVVfeXFMT1FaZ3RuMUZhNmM4QnRRcldMUXBKdmwzWU9UWnhGTGNVLURYZVFPRVI4b0k3TUU2QlhhRkRPQTFocG5NeDNmN1NDUGI1d3VlN0FJdDJ2VDR3WnNMTlFyOWJYNG41cXJfRVpleFE5NHpoVUZmVC0wdFJSaTNjRFBtV2xnaEdKWENYVzZWazVadjV6c2owR2xfem5YV0NDb0dsSHk2SE5OUGljUGVoY3BQaXNWeWNnckF5b3dCM0NuWnlUZXhvdnJYNHY3SVFBRkE?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "NDTV",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-12-06T04:51:37+00:00",
+      "collectedAt": "2026-12-06T22:34:52.696080+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
       "id": "45e01955bb8f64678c700d79",
       "schemaTag": "v6_desk",
       "title": "PCS-2026 Prelims underway across 75 UP districts amid tight security - The Avenue Mail",
@@ -9127,6 +9166,45 @@
       "featured": false,
       "trending": true,
       "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/29ee/live/3b317070-efde-11f1-99a1-253766e7ad8b.jpg",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "aeaaa8e87c42bf122776a969",
+      "schemaTag": "v6_desk",
+      "title": "120 Lok Sabha seats for UP, but still a loss? Akhilesh Yadav takes on BJP over delimitation - Moneycontrol.com",
+      "summary": "120 Lok Sabha seats for UP, but still a loss? Akhilesh Yadav takes on BJP over delimitation Moneycontrol.com",
+      "en": {
+        "title": "120 Lok Sabha seats for UP, but still a loss? Akhilesh Yadav takes on BJP over delimitation - Moneycontrol.com",
+        "summary": "120 Lok Sabha seats for UP, but still a loss? Akhilesh Yadav takes on BJP over delimitation Moneycontrol.com"
+      },
+      "hi": {
+        "title": "120 Lok Sabha seats for UP, but still a loss? Akhilesh Yadav takes on BJP over delimitation - Moneycontrol.com",
+        "summary": "120 Lok Sabha seats for UP, but still a loss? Akhilesh Yadav takes on BJP over delimitation Moneycontrol.com"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTEdWbVRvSDhZSTlEUV9rcmw5Rk5CWVp5S1pMZTVQRk8wV1MtNEZqcVNhejJHMUVQRXltNmRnV21RazdPWDVqVW5hYUlUS2JJTFY3cVhodDl5ek1hUnZUUmIwb1cydUJQVWhmXzlIaW9zcDBQTkpVdlJkYi1hZHFfQVFuS3VwcjVFeVlUZHNwbzFYd0JtM3V2amRJSlZ4b0oxV3NDR1E5anF0cjBNdEpOS29CbVY1M0lSZ3lacm42VHJ3QTVRMUV5cVNja0Q4b25QZTVtM3Nlc29yc3fSAeABQVVfeXFMTTBObkltMkZscjFXU3ZhM3NDdlhVeVJlcDNtUUFFRHRucHRhaEVjcGFFaUxTUGl0azB0NzliaWpWSXhiQXBfdUlwNjRBUnVJTGt1cnh2dzlwaXF3M3duWWk3U25zS0VCRmRzTnRJY2txV3VOT0Zha0JBdjJ1M2M2RnZMYzR5UDlOU1Q5QnJZeWdDOHFBb0J2aWxjOEZWelctbWw4ejdZcmp1UHNSUUdVTDIzZ2dSOHgybUNCQm1FNmJnZ2VDZWxWR3NHYjFJbjc5TzE2aV95NGhWaHNpVzZoYWE?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTEdWbVRvSDhZSTlEUV9rcmw5Rk5CWVp5S1pMZTVQRk8wV1MtNEZqcVNhejJHMUVQRXltNmRnV21RazdPWDVqVW5hYUlUS2JJTFY3cVhodDl5ek1hUnZUUmIwb1cydUJQVWhmXzlIaW9zcDBQTkpVdlJkYi1hZHFfQVFuS3VwcjVFeVlUZHNwbzFYd0JtM3V2amRJSlZ4b0oxV3NDR1E5anF0cjBNdEpOS29CbVY1M0lSZ3lacm42VHJ3QTVRMUV5cVNja0Q4b25QZTVtM3Nlc29yc3fSAeABQVVfeXFMTTBObkltMkZscjFXU3ZhM3NDdlhVeVJlcDNtUUFFRHRucHRhaEVjcGFFaUxTUGl0azB0NzliaWpWSXhiQXBfdUlwNjRBUnVJTGt1cnh2dzlwaXF3M3duWWk3U25zS0VCRmRzTnRJY2txV3VOT0Zha0JBdjJ1M2M2RnZMYzR5UDlOU1Q5QnJZeWdDOHFBb0J2aWxjOEZWelctbWw4ejdZcmp1UHNSUUdVTDIzZ2dSOHgybUNCQm1FNmJnZ2VDZWxWR3NHYjFJbjc5TzE2aV95NGhWaHNpVzZoYWE?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "Moneycontrol.com",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-12-05T11:24:28+00:00",
+      "collectedAt": "2026-12-06T22:34:49.728547+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Shri_Akhilesh_Yadav.png/960px-Shri_Akhilesh_Yadav.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "audioEn": "",
       "audioHi": ""
     },
