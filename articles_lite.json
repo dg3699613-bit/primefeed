@@ -1,9 +1,48 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 6,
-  "updatedAt": "2026-12-07T03:14:18.164589+00:00",
-  "articleCount": 745,
+  "updatedAt": "2026-12-07T03:24:15.537091+00:00",
+  "articleCount": 746,
   "articles": [
+    {
+      "id": "f4a39e960d5d1595032501ba",
+      "schemaTag": "v6_desk",
+      "title": "लद्दाख में बीजेपी को झटका क्यों लगा? स्थानीय शासन से नाराज़गी या केंद्र के ख़िलाफ़ गुस्सा?",
+      "summary": "इन चुनावों में बीजेपी के पूर्व सांसद की भी हार हो गई, जिनकी कभी प्रधानमंत्री नरेंद्र मोदी ने काफ़ी प्रशंसा की थी. वहीं लद्दाख के अधिकारों की मांग के लिए आंदोलन करने वाले सोनम वांगचुक ने इसे स्थानीय लोगों के गुस्से का चुनाव बताया है.",
+      "en": {
+        "title": "लद्दाख में बीजेपी को झटका क्यों लगा? स्थानीय शासन से नाराज़गी या केंद्र के ख़िलाफ़ गुस्सा?",
+        "summary": "इन चुनावों में बीजेपी के पूर्व सांसद की भी हार हो गई, जिनकी कभी प्रधानमंत्री नरेंद्र मोदी ने काफ़ी प्रशंसा की थी. वहीं लद्दाख के अधिकारों की मांग के लिए आंदोलन करने वाले सोनम वांगचुक ने इसे स्थानीय लोगों के गुस्से का चुनाव बताया है."
+      },
+      "hi": {
+        "title": "लद्दाख में बीजेपी को झटका क्यों लगा? स्थानीय शासन से नाराज़गी या केंद्र के ख़िलाफ़ गुस्सा?",
+        "summary": "इन चुनावों में बीजेपी के पूर्व सांसद की भी हार हो गई, जिनकी कभी प्रधानमंत्री नरेंद्र मोदी ने काफ़ी प्रशंसा की थी. वहीं लद्दाख के अधिकारों की मांग के लिए आंदोलन करने वाले सोनम वांगचुक ने इसे स्थानीय लोगों के गुस्से का चुनाव बताया है."
+      },
+      "url": "https://www.bbc.com/hindi/articles/cm879wp414nzo?at_medium=RSS&at_campaign=rss",
+      "originalUrl": "https://www.bbc.com/hindi/articles/cm879wp414nzo?at_medium=RSS&at_campaign=rss",
+      "sourceId": "bbc_hindi",
+      "publisherName": "BBC Hindi",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "publisher",
+      "country": "India",
+      "state": "",
+      "district": "",
+      "sub": "Hindi",
+      "language": "hi",
+      "category": "India",
+      "publishedAt": "2026-12-07T03:21:30+00:00",
+      "collectedAt": "2026-12-07T03:24:06.270094+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a28/live/4c67a8f0-f1e6-11f1-8d49-a733407dd722.jpg",
+      "audioEn": "",
+      "audioHi": ""
+    },
     {
       "id": "f6749fbc256f50e2bfbe6ecb",
       "schemaTag": "v6_desk",
