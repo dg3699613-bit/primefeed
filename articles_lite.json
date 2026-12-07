@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 6,
-  "updatedAt": "2026-12-07T00:56:39.172971+00:00",
-  "articleCount": 702,
+  "updatedAt": "2026-12-07T01:04:29.172374+00:00",
+  "articleCount": 704,
   "articles": [
     {
       "id": "938430b8b3c05172ea3a46c2",
@@ -22507,6 +22507,45 @@
       "audioHi": ""
     },
     {
+      "id": "358cc7f3792a97fbbc2d2fc2",
+      "schemaTag": "v6_desk",
+      "title": "Three killed as man drives tractor into crowd in Uttar Pradesh's Bijnor - The Hindu",
+      "summary": "Three killed as man drives tractor into crowd in Uttar Pradesh's Bijnor The Hindu",
+      "en": {
+        "title": "Three killed as man drives tractor into crowd in Uttar Pradesh's Bijnor - The Hindu",
+        "summary": "Three killed as man drives tractor into crowd in Uttar Pradesh's Bijnor The Hindu"
+      },
+      "hi": {
+        "title": "Three killed as man drives tractor into crowd in Uttar Pradesh's Bijnor - The Hindu",
+        "summary": "Three killed as man drives tractor into crowd in Uttar Pradesh's Bijnor The Hindu"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZXhvaWtRUnZIZVlscTdTMDY5NFBpNF9hVjF4ekFRMXBjUlE2djdXTVNQTlFac2U0aWRjUmRfdnpmWmtsck1HWm96OFB0U3VWaFRrVWc1aDJQZnNPaXdBenZhRm1LOUFpc283ZDFQSG5KREw2RUlTaU5uVV81QmxVM2xwRy1mRWhNNjBVRXRmRk53MlVuMEptQVIzbnpKT2Mwa1lxOFlNUnFWV29tRmlmTXJLNkg2VnlnV2psUEd4WGIwa3VfVk5oUmctU1N4ZjBqanZGLUtsbkFtZTDSAeIBQVVfeXFMUGY3WUUzRXVNMlNQaWdhek1hSTdnTUFjWVpPMU5ySk9oUTFUUTVCYWxvTFZPWDJBZXZvUEdJUmM1M1NpV3dmQktBUVlhVkJEeV9nek02allGZmpzc09RSVJtQkx6QkJPVjVkek1idVBRVk1jNkhDc1RBNmFlaFhqcUg1TnRVQ2wyWTR3ZGs5WXZIUjNMU1lRb3dsTGVUV0tZZDRDYTlKajhxZkJVeE12bV9ub1RvSzU2MVo5bUpiejZuU1UweHFJUGJ6Ry15TVdYRFBLbW5Nb2Z2akV2TG9jb1N5dw?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZXhvaWtRUnZIZVlscTdTMDY5NFBpNF9hVjF4ekFRMXBjUlE2djdXTVNQTlFac2U0aWRjUmRfdnpmWmtsck1HWm96OFB0U3VWaFRrVWc1aDJQZnNPaXdBenZhRm1LOUFpc283ZDFQSG5KREw2RUlTaU5uVV81QmxVM2xwRy1mRWhNNjBVRXRmRk53MlVuMEptQVIzbnpKT2Mwa1lxOFlNUnFWV29tRmlmTXJLNkg2VnlnV2psUEd4WGIwa3VfVk5oUmctU1N4ZjBqanZGLUtsbkFtZTDSAeIBQVVfeXFMUGY3WUUzRXVNMlNQaWdhek1hSTdnTUFjWVpPMU5ySk9oUTFUUTVCYWxvTFZPWDJBZXZvUEdJUmM1M1NpV3dmQktBUVlhVkJEeV9nek02allGZmpzc09RSVJtQkx6QkJPVjVkek1idVBRVk1jNkhDc1RBNmFlaFhqcUg1TnRVQ2wyWTR3ZGs5WXZIUjNMU1lRb3dsTGVUV0tZZDRDYTlKajhxZkJVeE12bV9ub1RvSzU2MVo5bUpiejZuU1UweHFJUGJ6Ry15TVdYRFBLbW5Nb2Z2akV2TG9jb1N5dw?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "The Hindu",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-10-08T07:00:00+00:00",
+      "collectedAt": "2026-12-07T01:04:26.335828+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
       "id": "ebd451d9fb1a86d92bba54e4",
       "schemaTag": "v6_desk",
       "title": "Uttar Pradesh plans International Trade City in Noida to boost exports - Business Standard",
@@ -22573,6 +22612,45 @@
       "category": "State & Local",
       "publishedAt": "2026-10-05T07:00:00+00:00",
       "collectedAt": "2026-12-07T00:05:05.406386+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "1df5da7dc7b5977f9b6e8a52",
+      "schemaTag": "v6_desk",
+      "title": "Uttar Pradesh steps up IT, electronics push to drive $1 trillion economy goal - ET Government",
+      "summary": "Uttar Pradesh steps up IT, electronics push to drive $1 trillion economy goal ET Government",
+      "en": {
+        "title": "Uttar Pradesh steps up IT, electronics push to drive $1 trillion economy goal - ET Government",
+        "summary": "Uttar Pradesh steps up IT, electronics push to drive $1 trillion economy goal ET Government"
+      },
+      "hi": {
+        "title": "Uttar Pradesh steps up IT, electronics push to drive $1 trillion economy goal - ET Government",
+        "summary": "Uttar Pradesh steps up IT, electronics push to drive $1 trillion economy goal ET Government"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWFZ6ZjVtbEJnU2xIUC1nVldfNXRNbnFLZjB2ZTBEeUJjZzFMa3ZwTmdBMTVKWWF1cEdGdWd0NHpqOC1LVEpRMHB0M0J4Q0ZpXzdqeHNtTEZ3bGljdTg0NVBPSGRfSlVpUDlCSHd4bVlfUHRZTGdsa3hBRmcweWVmYzRnUC10ZFdGOThVLW1kT3hwYWNDNzFQVlRRaU5HV1dBSE9IVUV5bXdNbE9GdThNOXNfZXVlb2tkVURJTzIwYlR4UTZOYldrMi1FcE9XSF9KUXBpdnBscmFvdm5QVDRF0gHkAUFVX3lxTFBDLXVJMVdVLUlGRE9sYW55Z2xjN1gwQWg3RjBpN01JQmJBQ1RwSUtoVWNEcXhHaE5EWXYtdGxHVGFWSm5ad3dTRjM1Yy1lV0xEdDNhZ0NkZUlaNWpBc1ZhZ1A1VEV2WmtBQ2tzLWVaWWNITmtEcXF3YUFqZTBVeHRtLUhET2pUZGxTYUpOM1o1b1ctTmIzU3F3cXRmejZTcWduaEVzVXpqd1ZfTkxnQTRVU0ctZU5od1JRUUw0ejBQWjhQNUw2emVmZzhIVlplQk1sYk1PQXR0SDdSeXdqaktSQ0pqcg?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWFZ6ZjVtbEJnU2xIUC1nVldfNXRNbnFLZjB2ZTBEeUJjZzFMa3ZwTmdBMTVKWWF1cEdGdWd0NHpqOC1LVEpRMHB0M0J4Q0ZpXzdqeHNtTEZ3bGljdTg0NVBPSGRfSlVpUDlCSHd4bVlfUHRZTGdsa3hBRmcweWVmYzRnUC10ZFdGOThVLW1kT3hwYWNDNzFQVlRRaU5HV1dBSE9IVUV5bXdNbE9GdThNOXNfZXVlb2tkVURJTzIwYlR4UTZOYldrMi1FcE9XSF9KUXBpdnBscmFvdm5QVDRF0gHkAUFVX3lxTFBDLXVJMVdVLUlGRE9sYW55Z2xjN1gwQWg3RjBpN01JQmJBQ1RwSUtoVWNEcXhHaE5EWXYtdGxHVGFWSm5ad3dTRjM1Yy1lV0xEdDNhZ0NkZUlaNWpBc1ZhZ1A1VEV2WmtBQ2tzLWVaWWNITmtEcXF3YUFqZTBVeHRtLUhET2pUZGxTYUpOM1o1b1ctTmIzU3F3cXRmejZTcWduaEVzVXpqd1ZfTkxnQTRVU0ctZU5od1JRUUw0ejBQWjhQNUw2emVmZzhIVlplQk1sYk1PQXR0SDdSeXdqaktSQ0pqcg?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "ET Government",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-10-01T07:00:00+00:00",
+      "collectedAt": "2026-12-07T01:04:29.171836+00:00",
       "verificationStatus": "PENDING_REVIEW",
       "translationStatus": "TRANSLATED",
       "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
