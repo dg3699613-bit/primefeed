@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T22:34:06.719622+00:00",
-  "articleCount": 1090,
+  "updatedAt": "2026-12-07T22:45:08.958440+00:00",
+  "articleCount": 1091,
   "articles": [
     {
       "id": "81e2c9afbb6a55c671833d6f",
@@ -64575,6 +64575,70 @@
       "canonicalUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcE9BOGJtTTFYQUN2WWdLX1V4OUJGYWp4WmNkYzFzX1hOTXBONVhlLXctOG9FWTYzWEZ6SWxpaThrRUlodGNsRjYyV29MazdXX2l5dDZEbVdNOVhCY1RrNm5oVVdkVjlFNFo3Mmk5OGpzWFVXeW85T1ZHbUZqQjdNQkFTODRKcVZCeWR4RWJWNWlOOEVhWFVLcFlB?oc=5",
       "imageCredit": "",
       "bodyReference": "articles_body/f12e7d86a1199e1c1474b173.json"
+    },
+    {
+      "id": "993c5584891543559ce9beed",
+      "schemaTag": "v6_desk",
+      "title": "International Tiger Day: Uttar Pradesh strengthens tiger conservation through Bagh Mitra initiative - News On AIR",
+      "summary": "International Tiger Day: Uttar Pradesh strengthens tiger conservation through Bagh Mitra initiative News On AIR",
+      "en": {
+        "title": "International Tiger Day: Uttar Pradesh strengthens tiger conservation through Bagh Mitra initiative - News On AIR",
+        "summary": "International Tiger Day: Uttar Pradesh strengthens tiger conservation through Bagh Mitra initiative News On AIR",
+        "body": "International Tiger Day: Uttar Pradesh strengthens tiger conservation through Bagh Mitra initiative News On AIR\n\nSource: News On AIR"
+      },
+      "hi": {
+        "title": "International Tiger Day: Uttar Pradesh strengthens tiger conservation through Bagh Mitra initiative - News On AIR",
+        "summary": "International Tiger Day: Uttar Pradesh strengthens tiger conservation through Bagh Mitra initiative News On AIR",
+        "body": "International Tiger Day: Uttar Pradesh strengthens tiger conservation through Bagh Mitra initiative News On AIR\n\nस्रोत: News On AIR"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcmxueE52eFpHM3R5NExzLXUzSzVmN3BaSWJ6aF9JVFJJcGJpUENmdUJNMlRiazZrV25uLTBxbEw0S2sxUjlYVVlJTGdBXzByUlRKX3hyREVmLTJtcmxTbnVjUmVHVGpvcm5HZFFWMVcxdnlFa3lGWjRlWjVZbkQteFd1eTFDcnl0WnAwRmg1ZC1aMk95R01KYW41eVFKSERQX1Uwbzc0UzdZMzZuWU9OeVVQMHhzcGVENWRneHN3MXpSZw?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcmxueE52eFpHM3R5NExzLXUzSzVmN3BaSWJ6aF9JVFJJcGJpUENmdUJNMlRiazZrV25uLTBxbEw0S2sxUjlYVVlJTGdBXzByUlRKX3hyREVmLTJtcmxTbnVjUmVHVGpvcm5HZFFWMVcxdnlFa3lGWjRlWjVZbkQteFd1eTFDcnl0WnAwRmg1ZC1aMk95R01KYW41eVFKSERQX1Uwbzc0UzdZMzZuWU9OeVVQMHhzcGVENWRneHN3MXpSZw?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "News On AIR",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-07-29T07:00:00+00:00",
+      "collectedAt": "2026-12-07T22:45:08.869112+00:00",
+      "verificationStatus": "NEEDS_REVIEW",
+      "translationStatus": "TRANSLATION_FAILED",
+      "translationMethod": "deep_translator_google_failed",
+      "translationModel": "",
+      "holdReason": "translation_failed",
+      "holdReasons": [
+        "translation_failed",
+        "awaiting_verification",
+        "meaning_check_not_tested"
+      ],
+      "gateResults": {
+        "verification": "NOT_TESTED",
+        "dedupExactLink": "PASS",
+        "dedupStory": "NOT_TESTED",
+        "category": "NOT_TESTED",
+        "district": "NOT_TESTED",
+        "translation": "FAIL",
+        "meaningCheck": "NOT_TESTED",
+        "hold": "NOT_TESTED",
+        "attribution": "PASS",
+        "imageCredit": "NOT_TESTED"
+      },
+      "dedupKey": "993c5584891543559ce9beed",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcmxueE52eFpHM3R5NExzLXUzSzVmN3BaSWJ6aF9JVFJJcGJpUENmdUJNMlRiazZrV25uLTBxbEw0S2sxUjlYVVlJTGdBXzByUlRKX3hyREVmLTJtcmxTbnVjUmVHVGpvcm5HZFFWMVcxdnlFa3lGWjRlWjVZbkQteFd1eTFDcnl0WnAwRmg1ZC1aMk95R01KYW41eVFKSERQX1Uwbzc0UzdZMzZuWU9OeVVQMHhzcGVENWRneHN3MXpSZw?oc=5",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Tiger_walking_on_the_road_at_Pilibhit_tiger_reserves.jpg/960px-Tiger_walking_on_the_road_at_Pilibhit_tiger_reserves.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "",
+      "audioEn": "",
+      "audioHi": ""
     },
     {
       "id": "3c9649ad5c6c294e5b9da0ff",
