@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T22:05:59.961650+00:00",
-  "articleCount": 1088,
+  "updatedAt": "2026-12-07T22:14:27.078052+00:00",
+  "articleCount": 1089,
   "articles": [
     {
       "id": "81e2c9afbb6a55c671833d6f",
@@ -3776,6 +3776,70 @@
       "featured": false,
       "trending": true,
       "image": "https://www.thehindu.com/theme/images/og-image.png",
+      "imageCredit": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "9c40c2d4b738337de8b47d63",
+      "schemaTag": "v6_desk",
+      "title": "India rejects Pakistan’s remarks on Babri Masjid, flags its ‘abysmal’ treatment of minorities",
+      "summary": "New Delhi asks Islamabad to introspect on its own record after a Pakistan spokesperson says continued targeting of places of worship and the growing influence of extremist Hindutva ideology have compounded the sense of insecurity among Indian Muslims and other minorities",
+      "en": {
+        "title": "India rejects Pakistan’s remarks on Babri Masjid, flags its ‘abysmal’ treatment of minorities",
+        "summary": "New Delhi asks Islamabad to introspect on its own record after a Pakistan spokesperson says continued targeting of places of worship and the growing influence of extremist Hindutva ideology have compounded the sense of insecurity among Indian Muslims and other minorities",
+        "body": "Ministry of External Affairs (MEA) Official Spokesperson Randhir Jaiswal. File | Photo Credit: Special Arrangements\n\nIndia on Monday (December 7, 2026) rejected a comment by Pakistan’s Ministry of Foreign Affairs on the 1992 Babri Masjid demolition and called out discrimination faced by religious minority communities in Pakistan. The Ministry of External Affairs, in a press release, said Pakistan’s treatment of its religious minorities was “abysmal”.\n\nPakistan’s MoFA, on December 6, had highlighted the “growing influence of extremist Hindutva ideology”, saying the demolition of the historic mosque in Ayodhya was a “stark reminder of the threats posed by religious extremism”.\n\nIn the press note, the MEA said, “Pakistan’s own abysmal record in the treatment of religious minorities, including the systemic persecution of Hindus, Sikhs, Christians and Ahmadias, is well documented and needs no elaboration.” The comment highlighted “continued misuse of blasphemy laws, incidents of forced conversions and forced marriages of minority girls, desecration of places of worship and targeted violence against minority communities” in Pakistan.\n\nThe MEA asked Pakistan to “introspect” on its own human rights record and said, “India is a pluralistic democracy governed by the Constitution, which guarantees equal rights and religious freedom to all its citizens. Matters concerning places of worship are duly addressed through its constitutional guarantees and independent judiciary.”\n\nSource: The Hindu"
+      },
+      "hi": {
+        "title": "India rejects Pakistan’s remarks on Babri Masjid, flags its ‘abysmal’ treatment of minorities",
+        "summary": "New Delhi asks Islamabad to introspect on its own record after a Pakistan spokesperson says continued targeting of places of worship and the growing influence of extremist Hindutva ideology have compounded the sense of insecurity among Indian Muslims and other minorities",
+        "body": "Ministry of External Affairs (MEA) Official Spokesperson Randhir Jaiswal. File | Photo Credit: Special Arrangements\n\nIndia on Monday (December 7, 2026) rejected a comment by Pakistan’s Ministry of Foreign Affairs on the 1992 Babri Masjid demolition and called out discrimination faced by religious minority communities in Pakistan. The Ministry of External Affairs, in a press release, said Pakistan’s treatment of its religious minorities was “abysmal”.\n\nPakistan’s MoFA, on December 6, had highlighted the “growing influence of extremist Hindutva ideology”, saying the demolition of the historic mosque in Ayodhya was a “stark reminder of the threats posed by religious extremism”.\n\nIn the press note, the MEA said, “Pakistan’s own abysmal record in the treatment of religious minorities, including the systemic persecution of Hindus, Sikhs, Christians and Ahmadias, is well documented and needs no elaboration.” The comment highlighted “continued misuse of blasphemy laws, incidents of forced conversions and forced marriages of minority girls, desecration of places of worship and targeted violence against minority communities” in Pakistan.\n\nThe MEA asked Pakistan to “introspect” on its own human rights record and said, “India is a pluralistic democracy governed by the Constitution, which guarantees equal rights and religious freedom to all its citizens. Matters concerning places of worship are duly addressed through its constitutional guarantees and independent judiciary.”\n\nस्रोत: The Hindu"
+      },
+      "url": "https://www.thehindu.com/news/national/india-rejects-pakistans-remarks-on-minorities-cites-persecution-of-hindus-sikhs-and-christians/article71787185.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/india-rejects-pakistans-remarks-on-minorities-cites-persecution-of-hindus-sikhs-and-christians/article71787185.ece",
+      "sourceId": "the_hindu",
+      "publisherName": "The Hindu",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "publisher",
+      "country": "India",
+      "state": "Delhi",
+      "district": "",
+      "sub": "National",
+      "language": "en",
+      "category": "India",
+      "publishedAt": "2026-12-07T17:31:37+00:00",
+      "collectedAt": "2026-12-07T22:14:22.210993+00:00",
+      "verificationStatus": "NEEDS_REVIEW",
+      "translationStatus": "TRANSLATION_FAILED",
+      "translationMethod": "deep_translator_google_failed",
+      "translationModel": "",
+      "holdReason": "translation_failed",
+      "holdReasons": [
+        "translation_failed",
+        "awaiting_verification",
+        "meaning_check_not_tested"
+      ],
+      "gateResults": {
+        "verification": "NOT_TESTED",
+        "dedupExactLink": "PASS",
+        "dedupStory": "NOT_TESTED",
+        "category": "NOT_TESTED",
+        "district": "NOT_TESTED",
+        "translation": "FAIL",
+        "meaningCheck": "NOT_TESTED",
+        "hold": "NOT_TESTED",
+        "attribution": "PASS",
+        "imageCredit": "NOT_TESTED"
+      },
+      "dedupKey": "9c40c2d4b738337de8b47d63",
+      "canonicalUrl": "https://www.thehindu.com/news/national/india-rejects-pakistans-remarks-on-minorities-cites-persecution-of-hindus-sikhs-and-christians/article71787185.ece",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://th-i.thgim.com/public/incoming/4kehmr/article71787267.ece/alternates/LANDSCAPE_1200/PTI11_20_2026_000205B.jpg",
       "imageCredit": "",
       "audioEn": "",
       "audioHi": ""
