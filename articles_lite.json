@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 6,
-  "updatedAt": "2026-12-07T00:14:17.436661+00:00",
-  "articleCount": 689,
+  "updatedAt": "2026-12-07T00:24:10.422032+00:00",
+  "articleCount": 691,
   "articles": [
     {
       "id": "703b3fa4469936226a71d87c",
@@ -21961,6 +21961,45 @@
       "audioHi": ""
     },
     {
+      "id": "ba773b77a8b9bcfa349540fb",
+      "schemaTag": "v6_desk",
+      "title": "Uttar Pradesh CEO orders reverification of all forms submitted through computer operators - The Hindu",
+      "summary": "Uttar Pradesh CEO orders reverification of all forms submitted through computer operators The Hindu",
+      "en": {
+        "title": "Uttar Pradesh CEO orders reverification of all forms submitted through computer operators - The Hindu",
+        "summary": "Uttar Pradesh CEO orders reverification of all forms submitted through computer operators The Hindu"
+      },
+      "hi": {
+        "title": "Uttar Pradesh CEO orders reverification of all forms submitted through computer operators - The Hindu",
+        "summary": "Uttar Pradesh CEO orders reverification of all forms submitted through computer operators The Hindu"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeU13WDN1Q2hkZGZWU2NGS1JHYzg5WlMyYXZzQTljbjdvSkRLeFFIZTdwc0YyOW0wUGp1TnZDa1NQUllVeGJmVHBvUlN3b3ZVZjk0dEdDQjRHRGVZWHgxeWt5aFhhSllLQng1RUtiMWF2WG1fcWFESlhJSFVsWGtZOVlwMldXbEI4eDFNeVFxRU4wam1BNDEyYk5mUWtxRExtWk5ELTd4MmRYZllpUWczemVEdHRPNEsyYkw5MFVpNGRzT3lYN1ZCM1ZKb3I0alVfXzFkZC0tYmRVai1GRHFPSmRRaG1RUUEydUZlMUtCSUN5c0xG0gH7AUFVX3lxTE5JT0RlbHlvd01LeWdOckFmSWVfVTc5WllJWGVib2RIRDdpeFVyQjc4MjRoVkUwOUNydWpMRm4wNjRhWnQzWVpseHdGbFJvalFuMTZKVkl5R1NnQlJBUkNfM0tGQVpLRnRnSnNpS29RLUJHSHVlejAtdjFFMDJ1NDU3bzF6VlFMamZVN196c3IzZ3BjRVQycG4wamd0TG0yUVA1dVJQM004TUJrdEVJTURUZDBmUGdOTTlhV2E4U2tWMnlOemFTdzhCcm1jQ3l1cDlvS29sLWtvcjNfU0JWN1hJcFM5TTdWa1lxWjkxeUxlLVZJSmowbEpyWjhJ?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeU13WDN1Q2hkZGZWU2NGS1JHYzg5WlMyYXZzQTljbjdvSkRLeFFIZTdwc0YyOW0wUGp1TnZDa1NQUllVeGJmVHBvUlN3b3ZVZjk0dEdDQjRHRGVZWHgxeWt5aFhhSllLQng1RUtiMWF2WG1fcWFESlhJSFVsWGtZOVlwMldXbEI4eDFNeVFxRU4wam1BNDEyYk5mUWtxRExtWk5ELTd4MmRYZllpUWczemVEdHRPNEsyYkw5MFVpNGRzT3lYN1ZCM1ZKb3I0alVfXzFkZC0tYmRVai1GRHFPSmRRaG1RUUEydUZlMUtCSUN5c0xG0gH7AUFVX3lxTE5JT0RlbHlvd01LeWdOckFmSWVfVTc5WllJWGVib2RIRDdpeFVyQjc4MjRoVkUwOUNydWpMRm4wNjRhWnQzWVpseHdGbFJvalFuMTZKVkl5R1NnQlJBUkNfM0tGQVpLRnRnSnNpS29RLUJHSHVlejAtdjFFMDJ1NDU3bzF6VlFMamZVN196c3IzZ3BjRVQycG4wamd0TG0yUVA1dVJQM004TUJrdEVJTURUZDBmUGdOTTlhV2E4U2tWMnlOemFTdzhCcm1jQ3l1cDlvS29sLWtvcjNfU0JWN1hJcFM5TTdWa1lxWjkxeUxlLVZJSmowbEpyWjhJ?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "The Hindu",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-10-26T07:00:00+00:00",
+      "collectedAt": "2026-12-07T00:24:10.421549+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
       "id": "4f0fee8c6ca12fc8bf439569",
       "schemaTag": "v6_desk",
       "title": "यूपी में एसआईआर की जिन गड़बड़ियों को लेकर चुनाव आयोग है निशाने पर",
@@ -22113,6 +22152,45 @@
       "featured": false,
       "trending": true,
       "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc5c/live/0c8eeee0-c8ac-11f1-9c75-6ff1271de385.jpg",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "cb2a13bc194468fcdb761e43",
+      "schemaTag": "v6_desk",
+      "title": "Uttar Pradesh government offers sugar at Rs 52 per kg through sales centre in Lucknow - ChiniMandi",
+      "summary": "Uttar Pradesh government offers sugar at Rs 52 per kg through sales centre in Lucknow ChiniMandi",
+      "en": {
+        "title": "Uttar Pradesh government offers sugar at Rs 52 per kg through sales centre in Lucknow - ChiniMandi",
+        "summary": "Uttar Pradesh government offers sugar at Rs 52 per kg through sales centre in Lucknow ChiniMandi"
+      },
+      "hi": {
+        "title": "Uttar Pradesh government offers sugar at Rs 52 per kg through sales centre in Lucknow - ChiniMandi",
+        "summary": "Uttar Pradesh government offers sugar at Rs 52 per kg through sales centre in Lucknow ChiniMandi"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObXVsbXB2Y25rMVJBUWFELUpNZW1PQmVoVnJUcHVpaV80RXNPNTNSbDI3bUZ4TDVkVU95V2V0bFBKLUNoWWU3ckYtZm94Z3p2SUFxd2laRkNwOW9paDFkdGI0aGxEVjNSYlhfZExJUVFFSGZNeEJGTXNEdWpmN3B4NFo0azhwbWJGMnFWNFFpMjZLMm5IUDJhUHA1cGJ0S3RPencycEM4cFVyZndkRW0zMUVDaw?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObXVsbXB2Y25rMVJBUWFELUpNZW1PQmVoVnJUcHVpaV80RXNPNTNSbDI3bUZ4TDVkVU95V2V0bFBKLUNoWWU3ckYtZm94Z3p2SUFxd2laRkNwOW9paDFkdGI0aGxEVjNSYlhfZExJUVFFSGZNeEJGTXNEdWpmN3B4NFo0azhwbWJGMnFWNFFpMjZLMm5IUDJhUHA1cGJ0S3RPencycEM4cFVyZndkRW0zMUVDaw?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "ChiniMandi",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-10-15T07:00:00+00:00",
+      "collectedAt": "2026-12-07T00:24:07.614403+00:00",
+      "verificationStatus": "PENDING_REVIEW",
+      "translationStatus": "TRANSLATED",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Seal_of_Uttar_Pradesh.svg/960px-Seal_of_Uttar_Pradesh.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "audioEn": "",
       "audioHi": ""
     },
