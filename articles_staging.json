@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T23:08:37.181148+00:00",
-  "articleCount": 1092,
+  "updatedAt": "2026-12-07T23:13:49.456482+00:00",
+  "articleCount": 1093,
   "articles": [
     {
       "id": "81e2c9afbb6a55c671833d6f",
@@ -256,6 +256,70 @@
       "featured": false,
       "trending": true,
       "image": "https://th-i.thgim.com/public/incoming/ecwrtb/article71788893.ece/alternates/LANDSCAPE_1200/iStock-523699180%201.jpg",
+      "imageCredit": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "b0731bfcb32d9f4899e781bb",
+      "schemaTag": "v6_desk",
+      "title": "Himachal officer appointed GOC of Western UP Sub Area - The Tribune",
+      "summary": "Himachal officer appointed GOC of Western UP Sub Area The Tribune",
+      "en": {
+        "title": "Himachal officer appointed GOC of Western UP Sub Area - The Tribune",
+        "summary": "Himachal officer appointed GOC of Western UP Sub Area The Tribune",
+        "body": "Himachal officer appointed GOC of Western UP Sub Area The Tribune\n\nSource: The Tribune"
+      },
+      "hi": {
+        "title": "Himachal officer appointed GOC of Western UP Sub Area - The Tribune",
+        "summary": "Himachal officer appointed GOC of Western UP Sub Area The Tribune",
+        "body": "Himachal officer appointed GOC of Western UP Sub Area The Tribune\n\nस्रोत: The Tribune"
+      },
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1BiYVRkRkprS1o5bUFNUm91QkYyS3l1WVFpT3F6ektSTkZGci1zY2xpU1p4RlpXYVhlQXcwLWlfbVQ1X0tjNUpyUmdvc2FLMmV5MVRHM0pwMHZBN2hSNUFBbzY3d1F5N1I5Y1o2bzVBU25LQlRrMmxBd01RV01BbGdiNmNoZjlqcDNSN1BOQWw0NTBha3dKYUE3NU94QQ?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1BiYVRkRkprS1o5bUFNUm91QkYyS3l1WVFpT3F6ektSTkZGci1zY2xpU1p4RlpXYVhlQXcwLWlfbVQ1X0tjNUpyUmdvc2FLMmV5MVRHM0pwMHZBN2hSNUFBbzY3d1F5N1I5Y1o2bzVBU25LQlRrMmxBd01RV01BbGdiNmNoZjlqcDNSN1BOQWw0NTBha3dKYUE3NU94QQ?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "The Tribune",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-12-07T20:24:20+00:00",
+      "collectedAt": "2026-12-07T23:13:49.435937+00:00",
+      "verificationStatus": "NEEDS_REVIEW",
+      "translationStatus": "TRANSLATION_FAILED",
+      "translationMethod": "deep_translator_google_failed",
+      "translationModel": "",
+      "holdReason": "translation_failed",
+      "holdReasons": [
+        "translation_failed",
+        "awaiting_verification",
+        "meaning_check_not_tested"
+      ],
+      "gateResults": {
+        "verification": "NOT_TESTED",
+        "dedupExactLink": "PASS",
+        "dedupStory": "NOT_TESTED",
+        "category": "NOT_TESTED",
+        "district": "NOT_TESTED",
+        "translation": "FAIL",
+        "meaningCheck": "NOT_TESTED",
+        "hold": "NOT_TESTED",
+        "attribution": "PASS",
+        "imageCredit": "NOT_TESTED"
+      },
+      "dedupKey": "b0731bfcb32d9f4899e781bb",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1BiYVRkRkprS1o5bUFNUm91QkYyS3l1WVFpT3F6ektSTkZGci1zY2xpU1p4RlpXYVhlQXcwLWlfbVQ1X0tjNUpyUmdvc2FLMmV5MVRHM0pwMHZBN2hSNUFBbzY3d1F5N1I5Y1o2bzVBU25LQlRrMmxBd01RV01BbGdiNmNoZjlqcDNSN1BOQWw0NTBha3dKYUE3NU94QQ?oc=5",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
       "imageCredit": "",
       "audioEn": "",
       "audioHi": ""
