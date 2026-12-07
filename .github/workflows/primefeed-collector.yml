@@ -63,6 +63,7 @@ jobs:
           MAX_NEW_PER_FEED = 2
           REQUEST_TIMEOUT = 18
           OUTPUT_FILE = "articles_lite.json"
+          STAGING_FILE = "articles_staging.json"
           HEALTH_FILE = "data/feed_health_report.json"
           DISTRICT_FILE = "config/india_districts.json"
           USER_AGENT = (
@@ -239,6 +240,54 @@ jobs:
                   value.encode("utf-8", errors="ignore")
               ).hexdigest()[:24]
 
+          def normalized_text(value):
+              return re.sub(r"\s+", " ", clean_text(value)).casefold()
+
+          def script_fraction(value, predicate):
+              letters = [char for char in value if char.isalpha()]
+              if not letters:
+                  return 0.0
+              return sum(1 for char in letters if predicate(char)) / len(letters)
+
+          def devanagari_fraction(value):
+              return script_fraction(value, lambda char: "\u0900" <= char <= "\u097f")
+
+          def latin_fraction(value):
+              return script_fraction(value, lambda char: "a" <= char.casefold() <= "z")
+
+          def translated_fields_are_valid(
+              source_title,
+              source_summary,
+              source_body,
+              target_title,
+              target_summary,
+              target_body,
+              target_lang,
+          ):
+              pairs = (
+                  (source_title, target_title),
+                  (source_summary, target_summary),
+                  (source_body, target_body),
+              )
+              for source_text, target_text in pairs:
+                  if not target_text.strip():
+                      return False
+                  if normalized_text(source_text) == normalized_text(target_text):
+                      return False
+              if target_lang == "hi":
+                  return (
+                      devanagari_fraction(target_title) >= 0.7
+                      and devanagari_fraction(target_summary) >= 0.7
+                      and devanagari_fraction(target_body) >= 0.8
+                  )
+              if target_lang == "en":
+                  return (
+                      latin_fraction(target_title) >= 0.7
+                      and latin_fraction(target_summary) >= 0.7
+                      and latin_fraction(target_body) >= 0.8
+                  )
+              return False
+
           def translate_once(text, source_lang, target_lang):
               if not text:
                   return ""
@@ -276,6 +325,17 @@ jobs:
               except Exception as err:
                   print("Existing article file could not be read:", err)
               return []
+
+          def load_staging_articles():
+              if not os.path.exists(STAGING_FILE):
+                  return []
+              with open(STAGING_FILE, "r", encoding="utf-8") as f:
+                  data = json.load(f)
+              if isinstance(data, dict):
+                  articles = data.get("articles", [])
+                  if isinstance(articles, list):
+                      return articles
+              raise ValueError("Staging file has an unexpected shape")
 
           def load_district_database():
               if not os.path.exists(DISTRICT_FILE):
@@ -452,6 +512,7 @@ jobs:
               os.makedirs("articles_body", exist_ok=True)
               district_database = load_district_database()
               existing = load_existing_articles()
+              staging_existing = load_staging_articles()
 
               article_map = {}
               for article in existing:
@@ -461,6 +522,11 @@ jobs:
                       continue
                   article_map[article["id"]] = article
 
+              staging_map = {}
+              for article in staging_existing:
+                  if isinstance(article, dict) and article.get("id"):
+                      staging_map[article["id"]] = article
+
               health_report = {
                   "collector": "PrimeFeed 10-Min Auto Collector",
                   "checkedAt": now_utc(),
@@ -468,7 +534,10 @@ jobs:
                   "feedCount": len(FEEDS),
                   "feeds": [],
                   "totalNewArticles": 0,
+                  "stagedArticles": 0,
+                  "translationFailedArticles": 0,
                   "totalStoredArticles": 0,
+                  "totalStagedArticles": 0,
                   "districtDatabaseLoaded": bool(district_database)
               }
 
@@ -499,7 +568,7 @@ jobs:
                           if not raw_title or not link:
                               continue
                           article_id = stable_id(link)
-                          if article_id in article_map:
+                          if article_id in article_map or article_id in staging_map:
                               continue
 
                           pub_name = feed["name"]
@@ -528,9 +597,39 @@ jobs:
                           if feed["language"] == "hi":
                               hi_title, hi_summary, hi_body = raw_title, base_summary, base_body
                               en_title, en_summary, en_body = translate_bundle(raw_title, base_summary, base_body, "hi", "en")
+                              translation_ok = translated_fields_are_valid(
+                                  hi_title,
+                                  hi_summary,
+                                  hi_body,
+                                  en_title,
+                                  en_summary,
+                                  en_body,
+                                  "en",
+                              )
                           else:
                               en_title, en_summary, en_body = raw_title, base_summary, base_body
                               hi_title, hi_summary, hi_body = translate_bundle(raw_title, base_summary, base_body, "en", "hi")
+                              translation_ok = translated_fields_are_valid(
+                                  en_title,
+                                  en_summary,
+                                  en_body,
+                                  hi_title,
+                                  hi_summary,
+                                  hi_body,
+                                  "hi",
+                              )
+
+                          if translation_ok:
+                              translation_status = "TRANSLATED"
+                              verification_status = "PENDING_REVIEW"
+                              hold_reason = "awaiting_verification"
+                              hold_reasons = ["awaiting_verification", "meaning_check_not_tested"]
+                          else:
+                              translation_status = "TRANSLATION_FAILED"
+                              verification_status = "NEEDS_REVIEW"
+                              hold_reason = "translation_failed"
+                              hold_reasons = ["translation_failed", "awaiting_verification", "meaning_check_not_tested"]
+                              health_report["translationFailedArticles"] += 1
 
                           # Source placed cleanly at the end of each article
                           hi_body = f"{hi_body}\n\nस्रोत: {pub_name}"
@@ -545,8 +644,8 @@ jobs:
                               "schemaTag": "v6_desk",
                               "title": en_title,
                               "summary": en_summary,
-                              "en": {"title": en_title, "summary": en_summary},
-                              "hi": {"title": hi_title, "summary": hi_summary},
+                              "en": {"title": en_title, "summary": en_summary, "body": en_body},
+                              "hi": {"title": hi_title, "summary": hi_summary, "body": hi_body},
                               "url": link,
                               "originalUrl": link,
                               "sourceId": feed["id"],
@@ -562,33 +661,41 @@ jobs:
                               "category": feed.get("category", "India"),
                               "publishedAt": parse_published_date(entry),
                               "collectedAt": now_utc(),
-                              "verificationStatus": "PENDING_REVIEW",
-                              "translationStatus": "TRANSLATED",
+                              "verificationStatus": verification_status,
+                              "translationStatus": translation_status,
+                              "translationMethod": "deep_translator_google" if translation_ok else "deep_translator_google_failed",
+                              "translationModel": "",
+                              "holdReason": hold_reason,
+                              "holdReasons": hold_reasons,
+                              "gateResults": {
+                                  "verification": "NOT_TESTED",
+                                  "dedupExactLink": "PASS",
+                                  "dedupStory": "NOT_TESTED",
+                                  "category": "NOT_TESTED",
+                                  "district": "NOT_TESTED",
+                                  "translation": "PASS" if translation_ok else "FAIL",
+                                  "meaningCheck": "NOT_TESTED",
+                                  "hold": "NOT_TESTED",
+                                  "attribution": "PASS" if pub_name and link else "FAIL",
+                                  "imageCredit": "NOT_TESTED"
+                              },
+                              "dedupKey": article_id,
+                              "canonicalUrl": link,
                               "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
                               "isBreaking": False,
                               "breaking": False,
                               "featured": False,
                               "trending": True,
                               "image": image_url,
+                              "imageCredit": "",
                               "audioEn": "",
                               "audioHi": ""
                           }
 
-                          article_map[article_id] = article
+                          staging_map[article_id] = article
+                          health_report["stagedArticles"] += 1
                           feed_status["newArticles"] += 1
                           added_here += 1
-
-                          body_path = os.path.join("articles_body", article_id + ".json")
-                          body_data = {
-                              "id": article_id,
-                              "sourceName": pub_name,
-                              "originalUrl": link,
-                              "en": {"body": en_body},
-                              "hi": {"body": hi_body},
-                              "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY"
-                          }
-                          with open(body_path, "w", encoding="utf-8") as bf:
-                              json.dump(body_data, bf, ensure_ascii=False, indent=2)
 
                   except urllib.error.HTTPError as err:
                       feed_status["status"] = "HTTP_ERROR"
@@ -612,8 +719,21 @@ jobs:
               with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
                   json.dump(output, f, ensure_ascii=False, indent=2)
 
+              staging_articles = list(staging_map.values())
+              staging_articles.sort(key=lambda item: (item.get("publishedAt", ""), item.get("collectedAt", "")), reverse=True)
+              staging_output = {
+                  "app": "PrimeFeed",
+                  "schemaVersion": 1,
+                  "updatedAt": now_utc(),
+                  "articleCount": len(staging_articles),
+                  "articles": staging_articles
+              }
+              with open(STAGING_FILE, "w", encoding="utf-8") as f:
+                  json.dump(staging_output, f, ensure_ascii=False, indent=2)
+
               health_report["totalNewArticles"] = sum(item["newArticles"] for item in health_report["feeds"])
               health_report["totalStoredArticles"] = len(articles)
+              health_report["totalStagedArticles"] = len(staging_articles)
               active_count = sum(1 for item in health_report["feeds"] if item["status"] == "ACTIVE_LIMITED")
               health_report["activeFeeds"] = active_count
               health_report["failedFeeds"] = len(FEEDS) - active_count
@@ -631,7 +751,7 @@ jobs:
         run: |
           git config user.name "PrimeFeed Bot"
           git config user.email "bot@primefeed.local"
-          git add articles_lite.json articles_body/ data/feed_health_report.json
+          git add articles_lite.json articles_staging.json articles_body/ data/feed_health_report.json
           if git diff --cached --quiet; then
             echo "No file changes to commit."
           else
