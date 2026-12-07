@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T22:53:26.307314+00:00",
-  "articleCount": 1091,
+  "updatedAt": "2026-12-07T23:08:37.181148+00:00",
+  "articleCount": 1092,
   "articles": [
     {
       "id": "81e2c9afbb6a55c671833d6f",
@@ -62814,6 +62814,70 @@
       "featured": false,
       "trending": true,
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Shri_Akhilesh_Yadav.png/960px-Shri_Akhilesh_Yadav.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "e7b52a2692db91a33605f28e",
+      "schemaTag": "v6_desk",
+      "title": "Uttar Pradesh Under-23s vs Uttarakhand Under-23s, Col C K Nayudu Trophy Elite, 2-5 Feb 2027 - BCCI",
+      "summary": "Uttar Pradesh Under-23s vs Uttarakhand Under-23s, Col C K Nayudu Trophy Elite, 2-5 Feb 2027 BCCI",
+      "en": {
+        "title": "Uttar Pradesh Under-23s vs Uttarakhand Under-23s, Col C K Nayudu Trophy Elite, 2-5 Feb 2027 - BCCI",
+        "summary": "Uttar Pradesh Under-23s vs Uttarakhand Under-23s, Col C K Nayudu Trophy Elite, 2-5 Feb 2027 BCCI",
+        "body": "Uttar Pradesh Under-23s vs Uttarakhand Under-23s, Col C K Nayudu Trophy Elite, 2-5 Feb 2027 BCCI\n\nSource: BCCI"
+      },
+      "hi": {
+        "title": "Uttar Pradesh Under-23s vs Uttarakhand Under-23s, Col C K Nayudu Trophy Elite, 2-5 Feb 2027 - BCCI",
+        "summary": "Uttar Pradesh Under-23s vs Uttarakhand Under-23s, Col C K Nayudu Trophy Elite, 2-5 Feb 2027 BCCI",
+        "body": "Uttar Pradesh Under-23s vs Uttarakhand Under-23s, Col C K Nayudu Trophy Elite, 2-5 Feb 2027 BCCI\n\nस्रोत: BCCI"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLUJLcUpnNmpuUksyYnZDeDdvMzgyZVNJd1VsY0tSZFJWNXZMSnpZLXBtengzeG5BdGowcXBNSXlael84NXhRRG13bU1Sc2dfaGY2QUR2OGxLYm83c1VJOENDMFdoSGtxcFJQT3lDWUVwLXJXRXVQbWZ1VWpUUDZvMWVyT2Q5VmVPZnZTUGlLbmdhQ05rdWNOUkljY1Q4Mk1mQ2tlRzNGVlZEQ0pDQ2IzM3JhdU1veU5HdUlxa0toNG1DZEdqREV6eE55eDBEWTJfQjcxNTFEY1BRMDBmVmpOZzM5NHYzcXVSZmdEWEpYLVRrZWhubmtaUThB?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLUJLcUpnNmpuUksyYnZDeDdvMzgyZVNJd1VsY0tSZFJWNXZMSnpZLXBtengzeG5BdGowcXBNSXlael84NXhRRG13bU1Sc2dfaGY2QUR2OGxLYm83c1VJOENDMFdoSGtxcFJQT3lDWUVwLXJXRXVQbWZ1VWpUUDZvMWVyT2Q5VmVPZnZTUGlLbmdhQ05rdWNOUkljY1Q4Mk1mQ2tlRzNGVlZEQ0pDQ2IzM3JhdU1veU5HdUlxa0toNG1DZEdqREV6eE55eDBEWTJfQjcxNTFEY1BRMDBmVmpOZzM5NHYzcXVSZmdEWEpYLVRrZWhubmtaUThB?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "BCCI",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-10-06T06:53:56+00:00",
+      "collectedAt": "2026-12-07T23:08:37.170558+00:00",
+      "verificationStatus": "NEEDS_REVIEW",
+      "translationStatus": "TRANSLATION_FAILED",
+      "translationMethod": "deep_translator_google_failed",
+      "translationModel": "",
+      "holdReason": "translation_failed",
+      "holdReasons": [
+        "translation_failed",
+        "awaiting_verification",
+        "meaning_check_not_tested"
+      ],
+      "gateResults": {
+        "verification": "NOT_TESTED",
+        "dedupExactLink": "PASS",
+        "dedupStory": "NOT_TESTED",
+        "category": "NOT_TESTED",
+        "district": "NOT_TESTED",
+        "translation": "FAIL",
+        "meaningCheck": "NOT_TESTED",
+        "hold": "NOT_TESTED",
+        "attribution": "PASS",
+        "imageCredit": "NOT_TESTED"
+      },
+      "dedupKey": "e7b52a2692db91a33605f28e",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLUJLcUpnNmpuUksyYnZDeDdvMzgyZVNJd1VsY0tSZFJWNXZMSnpZLXBtengzeG5BdGowcXBNSXlael84NXhRRG13bU1Sc2dfaGY2QUR2OGxLYm83c1VJOENDMFdoSGtxcFJQT3lDWUVwLXJXRXVQbWZ1VWpUUDZvMWVyT2Q5VmVPZnZTUGlLbmdhQ05rdWNOUkljY1Q4Mk1mQ2tlRzNGVlZEQ0pDQ2IzM3JhdU1veU5HdUlxa0toNG1DZEdqREV6eE55eDBEWTJfQjcxNTFEY1BRMDBmVmpOZzM5NHYzcXVSZmdEWEpYLVRrZWhubmtaUThB?oc=5",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
       "imageCredit": "",
       "audioEn": "",
       "audioHi": ""
