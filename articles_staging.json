@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T22:23:40.056243+00:00",
-  "articleCount": 1089,
+  "updatedAt": "2026-12-07T22:34:06.719622+00:00",
+  "articleCount": 1090,
   "articles": [
     {
       "id": "81e2c9afbb6a55c671833d6f",
@@ -59605,6 +59605,70 @@
       "canonicalUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUm1HcVNTU0tYeGMtNDlBQnlPLVh6ZFI2UFo2M1U1ZFJRZnZBX1JTQ2FxMkhsYXgxeUlyUEcwbGNPdk9BeS1BbnktRktwQzVyaXpWTlhQcWNSRHFSbTVyNmNIS1JLbVQwUkxDSE1nM2taYlVBYUt4ODNyaUtFQUVGUVliYVNRSi1oejVGeHNRY0pWSUllTDY3d3JoUFg3UQ?oc=5",
       "imageCredit": "",
       "bodyReference": "articles_body/68d90186441f2c8f7facddea.json"
+    },
+    {
+      "id": "fad67159a2ff3c28b8770105",
+      "schemaTag": "v6_desk",
+      "title": "Samajwadi Party reveals 5 candidates for Uttar Pradesh Assembly elections - The Hindu",
+      "summary": "Samajwadi Party reveals 5 candidates for Uttar Pradesh Assembly elections The Hindu",
+      "en": {
+        "title": "Samajwadi Party reveals 5 candidates for Uttar Pradesh Assembly elections - The Hindu",
+        "summary": "Samajwadi Party reveals 5 candidates for Uttar Pradesh Assembly elections The Hindu",
+        "body": "Samajwadi Party reveals 5 candidates for Uttar Pradesh Assembly elections The Hindu\n\nSource: The Hindu"
+      },
+      "hi": {
+        "title": "Samajwadi Party reveals 5 candidates for Uttar Pradesh Assembly elections - The Hindu",
+        "summary": "Samajwadi Party reveals 5 candidates for Uttar Pradesh Assembly elections The Hindu",
+        "body": "Samajwadi Party reveals 5 candidates for Uttar Pradesh Assembly elections The Hindu\n\nस्रोत: The Hindu"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUTZDang2WUc4eFprVU5HbVZBOXZZNjNiUnFHOTA3aFN1R3hTM09GN2xqM3NoOU9YRU1jVHZ2X0dIQ1oxc3EwdWctUGRMdEZFZHU3YVZreWJkbjdsWXlqb3dfWndtVWhPUGF3a21FMkFla0xMcXRyejRZa012ZjFoZUxEZW94OWRsS0JVeFU4OVI1QjNoVnU4bGM0MHpSYzl1bXRlWUtuS01HWEI0TDhfT1lwbzBfeVJDUTVJSGJ3TDcyTDN4WDQ1V0RfT3dtTlNxWW5FR0NmdUt1bDJvOWdv0gHmAUFVX3lxTE9neUxSdV9GU2RsQU5ILTlvT2MwMklYOGl4QTJsWVEzZWRlTUF0cm1qZk1feTZlaldoTVBlN05lQlhJY0diRy1lbG1GMkpiajNpUGJaaU5aZ3FqeTRrRTk5QXpmZnJWMnByWnA5QkpkVy1QU0RoODd5cEUwZ3BDMzBTVE55c2xEaXhBLUQ4cU1KeVhIX0hoZlM1OVdPU3FHam9YNDZqV0dsZ2g0N1pabFJqRHZTWVhnNXEwdnlCdERnRXZIakcwSnozU0RIdVEwS3ZKNXQ3U2JTR0RTcGRqZ0NybjdnTmZ3?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUTZDang2WUc4eFprVU5HbVZBOXZZNjNiUnFHOTA3aFN1R3hTM09GN2xqM3NoOU9YRU1jVHZ2X0dIQ1oxc3EwdWctUGRMdEZFZHU3YVZreWJkbjdsWXlqb3dfWndtVWhPUGF3a21FMkFla0xMcXRyejRZa012ZjFoZUxEZW94OWRsS0JVeFU4OVI1QjNoVnU4bGM0MHpSYzl1bXRlWUtuS01HWEI0TDhfT1lwbzBfeVJDUTVJSGJ3TDcyTDN4WDQ1V0RfT3dtTlNxWW5FR0NmdUt1bDJvOWdv0gHmAUFVX3lxTE9neUxSdV9GU2RsQU5ILTlvT2MwMklYOGl4QTJsWVEzZWRlTUF0cm1qZk1feTZlaldoTVBlN05lQlhJY0diRy1lbG1GMkpiajNpUGJaaU5aZ3FqeTRrRTk5QXpmZnJWMnByWnA5QkpkVy1QU0RoODd5cEUwZ3BDMzBTVE55c2xEaXhBLUQ4cU1KeVhIX0hoZlM1OVdPU3FHam9YNDZqV0dsZ2g0N1pabFJqRHZTWVhnNXEwdnlCdERnRXZIakcwSnozU0RIdVEwS3ZKNXQ3U2JTR0RTcGRqZ0NybjdnTmZ3?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "The Hindu",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-11-24T08:00:00+00:00",
+      "collectedAt": "2026-12-07T22:34:06.691983+00:00",
+      "verificationStatus": "NEEDS_REVIEW",
+      "translationStatus": "TRANSLATION_FAILED",
+      "translationMethod": "deep_translator_google_failed",
+      "translationModel": "",
+      "holdReason": "translation_failed",
+      "holdReasons": [
+        "translation_failed",
+        "awaiting_verification",
+        "meaning_check_not_tested"
+      ],
+      "gateResults": {
+        "verification": "NOT_TESTED",
+        "dedupExactLink": "PASS",
+        "dedupStory": "NOT_TESTED",
+        "category": "NOT_TESTED",
+        "district": "NOT_TESTED",
+        "translation": "FAIL",
+        "meaningCheck": "NOT_TESTED",
+        "hold": "NOT_TESTED",
+        "attribution": "PASS",
+        "imageCredit": "NOT_TESTED"
+      },
+      "dedupKey": "fad67159a2ff3c28b8770105",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUTZDang2WUc4eFprVU5HbVZBOXZZNjNiUnFHOTA3aFN1R3hTM09GN2xqM3NoOU9YRU1jVHZ2X0dIQ1oxc3EwdWctUGRMdEZFZHU3YVZreWJkbjdsWXlqb3dfWndtVWhPUGF3a21FMkFla0xMcXRyejRZa012ZjFoZUxEZW94OWRsS0JVeFU4OVI1QjNoVnU4bGM0MHpSYzl1bXRlWUtuS01HWEI0TDhfT1lwbzBfeVJDUTVJSGJ3TDcyTDN4WDQ1V0RfT3dtTlNxWW5FR0NmdUt1bDJvOWdv0gHmAUFVX3lxTE9neUxSdV9GU2RsQU5ILTlvT2MwMklYOGl4QTJsWVEzZWRlTUF0cm1qZk1feTZlaldoTVBlN05lQlhJY0diRy1lbG1GMkpiajNpUGJaaU5aZ3FqeTRrRTk5QXpmZnJWMnByWnA5QkpkVy1QU0RoODd5cEUwZ3BDMzBTVE55c2xEaXhBLUQ4cU1KeVhIX0hoZlM1OVdPU3FHam9YNDZqV0dsZ2g0N1pabFJqRHZTWVhnNXEwdnlCdERnRXZIakcwSnozU0RIdVEwS3ZKNXQ3U2JTR0RTcGRqZ0NybjdnTmZ3?oc=5",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
+      "imageCredit": "",
+      "audioEn": "",
+      "audioHi": ""
     },
     {
       "id": "c85c9cc369c5399e14d9481a",
