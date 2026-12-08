@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T00:13:58.523580+00:00",
-  "articleCount": 1103,
+  "updatedAt": "2026-12-08T00:24:12.609650+00:00",
+  "articleCount": 1104,
   "articles": [
     {
       "id": "b44703164131ecee237d3b23",
@@ -128,6 +128,70 @@
       "featured": false,
       "trending": true,
       "image": "https://images.indianexpress.com/2026/12/CM-Samrat-Choudhary-at-Bihar-Assembly-in-Patna-Monday.-Express.jpg",
+      "imageCredit": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "6e7b7df8296b93f5df6eb828",
+      "schemaTag": "v6_desk",
+      "title": "UP has shed Bimaru tag, but must do more to attract entrepreneurs: Silicon Valley investor - The Times of India",
+      "summary": "UP has shed Bimaru tag, but must do more to attract entrepreneurs: Silicon Valley investor The Times of India",
+      "en": {
+        "title": "UP has shed Bimaru tag, but must do more to attract entrepreneurs: Silicon Valley investor - The Times of India",
+        "summary": "UP has shed Bimaru tag, but must do more to attract entrepreneurs: Silicon Valley investor The Times of India",
+        "body": "UP has shed Bimaru tag, but must do more to attract entrepreneurs: Silicon Valley investor The Times of India\n\nSource: The Times of India"
+      },
+      "hi": {
+        "title": "UP has shed Bimaru tag, but must do more to attract entrepreneurs: Silicon Valley investor - The Times of India",
+        "summary": "UP has shed Bimaru tag, but must do more to attract entrepreneurs: Silicon Valley investor The Times of India",
+        "body": "UP has shed Bimaru tag, but must do more to attract entrepreneurs: Silicon Valley investor The Times of India\n\nस्रोत: The Times of India"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaThFQVBSZEpWU3FoZ3ZrX2c5RkNYd0R2bi1kZjV0Tm1jYUZEMGtsYnYwRDEwVERINXdQb0pUdXNCMW5lc0hYYThWa3cxbkE3Y014X1RLM1lWUGtYbEpXYjVRUTZCMGJfeFFWRTFEbGlVbkJQeUx3Z2RUdFcyNUZ6a0N6Vlkwb0RlWXBoREtWWXR5bllCRzViWFdfYktlS2l1cWFhTURHVFhiN1diQlRVTF9Jdnp6YndmU3E5VU9iQUVheWk5STV4dllJY3NOczJOUlBzTUFFcEhXLU9DY1JQeFhmTF94d0N4UUh1ZnJlWWRUTmhl0gH6AUFVX3lxTE83MmozNXdFNXA4SEwwVVpVOTJyOG9uVEdNSjFuMVpWb2VSYVlOZHhoOW0wd21hQlhXblduVm5NSmdzNGhsNllDdFVwWVJBVWkzRWVaNE1GdFJWU3JOenowcHphd3BVeG9Cc3F1ejYzVWtZWWNZX2JvdHhyaVRxQzBpdVZONHRZajVJaFNNajF4S3Q3NlhkWlBjeWFMTW5xQWxoMWw5VzhlUEV4TWlmLW15bGZZOW5rUDB6LUg4RHU2ZHpXZUhPTHdsa2JpNHZnZkJTZ2hiaDM2UENOQ0Fvb0F3SzU0RWxsMXpsbGhGTWZpSzZFZWh0d2gxTkE?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaThFQVBSZEpWU3FoZ3ZrX2c5RkNYd0R2bi1kZjV0Tm1jYUZEMGtsYnYwRDEwVERINXdQb0pUdXNCMW5lc0hYYThWa3cxbkE3Y014X1RLM1lWUGtYbEpXYjVRUTZCMGJfeFFWRTFEbGlVbkJQeUx3Z2RUdFcyNUZ6a0N6Vlkwb0RlWXBoREtWWXR5bllCRzViWFdfYktlS2l1cWFhTURHVFhiN1diQlRVTF9Jdnp6YndmU3E5VU9iQUVheWk5STV4dllJY3NOczJOUlBzTUFFcEhXLU9DY1JQeFhmTF94d0N4UUh1ZnJlWWRUTmhl0gH6AUFVX3lxTE83MmozNXdFNXA4SEwwVVpVOTJyOG9uVEdNSjFuMVpWb2VSYVlOZHhoOW0wd21hQlhXblduVm5NSmdzNGhsNllDdFVwWVJBVWkzRWVaNE1GdFJWU3JOenowcHphd3BVeG9Cc3F1ejYzVWtZWWNZX2JvdHhyaVRxQzBpdVZONHRZajVJaFNNajF4S3Q3NlhkWlBjeWFMTW5xQWxoMWw5VzhlUEV4TWlmLW15bGZZOW5rUDB6LUg4RHU2ZHpXZUhPTHdsa2JpNHZnZkJTZ2hiaDM2UENOQ0Fvb0F3SzU0RWxsMXpsbGhGTWZpSzZFZWh0d2gxTkE?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "The Times of India",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-12-07T22:14:00+00:00",
+      "collectedAt": "2026-12-08T00:24:12.598807+00:00",
+      "verificationStatus": "NEEDS_REVIEW",
+      "translationStatus": "TRANSLATION_FAILED",
+      "translationMethod": "deep_translator_google_failed",
+      "translationModel": "",
+      "holdReason": "translation_failed",
+      "holdReasons": [
+        "translation_failed",
+        "awaiting_verification",
+        "meaning_check_not_tested"
+      ],
+      "gateResults": {
+        "verification": "NOT_TESTED",
+        "dedupExactLink": "PASS",
+        "dedupStory": "NOT_TESTED",
+        "category": "NOT_TESTED",
+        "district": "NOT_TESTED",
+        "translation": "FAIL",
+        "meaningCheck": "NOT_TESTED",
+        "hold": "NOT_TESTED",
+        "attribution": "PASS",
+        "imageCredit": "NOT_TESTED"
+      },
+      "dedupKey": "6e7b7df8296b93f5df6eb828",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaThFQVBSZEpWU3FoZ3ZrX2c5RkNYd0R2bi1kZjV0Tm1jYUZEMGtsYnYwRDEwVERINXdQb0pUdXNCMW5lc0hYYThWa3cxbkE3Y014X1RLM1lWUGtYbEpXYjVRUTZCMGJfeFFWRTFEbGlVbkJQeUx3Z2RUdFcyNUZ6a0N6Vlkwb0RlWXBoREtWWXR5bllCRzViWFdfYktlS2l1cWFhTURHVFhiN1diQlRVTF9Jdnp6YndmU3E5VU9iQUVheWk5STV4dllJY3NOczJOUlBzTUFFcEhXLU9DY1JQeFhmTF94d0N4UUh1ZnJlWWRUTmhl0gH6AUFVX3lxTE83MmozNXdFNXA4SEwwVVpVOTJyOG9uVEdNSjFuMVpWb2VSYVlOZHhoOW0wd21hQlhXblduVm5NSmdzNGhsNllDdFVwWVJBVWkzRWVaNE1GdFJWU3JOenowcHphd3BVeG9Cc3F1ejYzVWtZWWNZX2JvdHhyaVRxQzBpdVZONHRZajVJaFNNajF4S3Q3NlhkWlBjeWFMTW5xQWxoMWw5VzhlUEV4TWlmLW15bGZZOW5rUDB6LUg4RHU2ZHpXZUhPTHdsa2JpNHZnZkJTZ2hiaDM2UENOQ0Fvb0F3SzU0RWxsMXpsbGhGTWZpSzZFZWh0d2gxTkE?oc=5",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
       "imageCredit": "",
       "audioEn": "",
       "audioHi": ""
