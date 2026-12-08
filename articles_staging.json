@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T01:24:57.993081+00:00",
-  "articleCount": 1121,
+  "updatedAt": "2026-12-08T01:33:42.135777+00:00",
+  "articleCount": 1122,
   "articles": [
     {
       "id": "8eb3473be1e9b095365c373a",
@@ -59852,6 +59852,70 @@
       "featured": false,
       "trending": true,
       "image": "https://images.indianexpress.com/2026/11/X-parental-controls.jpg",
+      "imageCredit": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "eff1c3b9eb94e60a112a8e89",
+      "schemaTag": "v6_desk",
+      "title": "Uttar Pradesh's tourism renaissance: A decade of transformation - The Times of India",
+      "summary": "Uttar Pradesh's tourism renaissance: A decade of transformation The Times of India",
+      "en": {
+        "title": "Uttar Pradesh's tourism renaissance: A decade of transformation - The Times of India",
+        "summary": "Uttar Pradesh's tourism renaissance: A decade of transformation The Times of India",
+        "body": "Uttar Pradesh's tourism renaissance: A decade of transformation The Times of India\n\nSource: The Times of India"
+      },
+      "hi": {
+        "title": "Uttar Pradesh's tourism renaissance: A decade of transformation - The Times of India",
+        "summary": "Uttar Pradesh's tourism renaissance: A decade of transformation The Times of India",
+        "body": "Uttar Pradesh's tourism renaissance: A decade of transformation The Times of India\n\nस्रोत: The Times of India"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYlEtSFlEVHFlUnNuQnlrWS1UY1NJcnJiUndTMFNzSHhyZ0Y0S1M3c1Q4MTd0c09PbnZfT3BxczRGWU52NjRTTGxSN3dCN2IwT3pQUlpCZnpUTkpWVS1qeTNIMTJvVHdLdXB5SDNSbzh3bklidHM4QWRPVjdVU2ZBbmp5T1hqSkUwbGptRFhXRkpEaEkzcEczMkQtNzdmUEcwMHNJd1ZFV0ZsNVpBTkV3ajBxYV9sRy1uNnVZX04zMHJvVHgzLU1HMl9QWUg3MnJuLXfSAdcBQVVfeXFMTjktUzFFVkhybE80T2tGaExQM1U4LTZORzUwS3R3b0pmTGFWemNtRG9zRmlYMVVqRkZQVmZXQ3FDWkpFWDVEbVNMdFl2V3BxOHZlTHo2Q1lQUnozV1I3dnl0TXJlTUc4dXdEWnRnbVZhek43U3lkMC1GSS1VUktlVlQySElhU0gyVjlhNTk0bDdhOTh0cU12R2VUWVBUU0VRcVZ0bTNOZV9xTkdndmxkUVVycUliNDkzYWVTY1NIYlVycjdzVjFyZmRxTm9Rdk0wOGV4VnFudnc?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYlEtSFlEVHFlUnNuQnlrWS1UY1NJcnJiUndTMFNzSHhyZ0Y0S1M3c1Q4MTd0c09PbnZfT3BxczRGWU52NjRTTGxSN3dCN2IwT3pQUlpCZnpUTkpWVS1qeTNIMTJvVHdLdXB5SDNSbzh3bklidHM4QWRPVjdVU2ZBbmp5T1hqSkUwbGptRFhXRkpEaEkzcEczMkQtNzdmUEcwMHNJd1ZFV0ZsNVpBTkV3ajBxYV9sRy1uNnVZX04zMHJvVHgzLU1HMl9QWUg3MnJuLXfSAdcBQVVfeXFMTjktUzFFVkhybE80T2tGaExQM1U4LTZORzUwS3R3b0pmTGFWemNtRG9zRmlYMVVqRkZQVmZXQ3FDWkpFWDVEbVNMdFl2V3BxOHZlTHo2Q1lQUnozV1I3dnl0TXJlTUc4dXdEWnRnbVZhek43U3lkMC1GSS1VUktlVlQySElhU0gyVjlhNTk0bDdhOTh0cU12R2VUWVBUU0VRcVZ0bTNOZV9xTkdndmxkUVVycUliNDkzYWVTY1NIYlVycjdzVjFyZmRxTm9Rdk0wOGV4VnFudnc?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "The Times of India",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-11-27T08:00:00+00:00",
+      "collectedAt": "2026-12-08T01:33:42.129243+00:00",
+      "verificationStatus": "NEEDS_REVIEW",
+      "translationStatus": "TRANSLATION_FAILED",
+      "translationMethod": "deep_translator_google_failed",
+      "translationModel": "",
+      "holdReason": "translation_failed",
+      "holdReasons": [
+        "translation_failed",
+        "awaiting_verification",
+        "meaning_check_not_tested"
+      ],
+      "gateResults": {
+        "verification": "NOT_TESTED",
+        "dedupExactLink": "PASS",
+        "dedupStory": "NOT_TESTED",
+        "category": "NOT_TESTED",
+        "district": "NOT_TESTED",
+        "translation": "FAIL",
+        "meaningCheck": "NOT_TESTED",
+        "hold": "NOT_TESTED",
+        "attribution": "PASS",
+        "imageCredit": "NOT_TESTED"
+      },
+      "dedupKey": "eff1c3b9eb94e60a112a8e89",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYlEtSFlEVHFlUnNuQnlrWS1UY1NJcnJiUndTMFNzSHhyZ0Y0S1M3c1Q4MTd0c09PbnZfT3BxczRGWU52NjRTTGxSN3dCN2IwT3pQUlpCZnpUTkpWVS1qeTNIMTJvVHdLdXB5SDNSbzh3bklidHM4QWRPVjdVU2ZBbmp5T1hqSkUwbGptRFhXRkpEaEkzcEczMkQtNzdmUEcwMHNJd1ZFV0ZsNVpBTkV3ajBxYV9sRy1uNnVZX04zMHJvVHgzLU1HMl9QWUg3MnJuLXfSAdcBQVVfeXFMTjktUzFFVkhybE80T2tGaExQM1U4LTZORzUwS3R3b0pmTGFWemNtRG9zRmlYMVVqRkZQVmZXQ3FDWkpFWDVEbVNMdFl2V3BxOHZlTHo2Q1lQUnozV1I3dnl0TXJlTUc4dXdEWnRnbVZhek43U3lkMC1GSS1VUktlVlQySElhU0gyVjlhNTk0bDdhOTh0cU12R2VUWVBUU0VRcVZ0bTNOZV9xTkdndmxkUVVycUliNDkzYWVTY1NIYlVycjdzVjFyZmRxTm9Rdk0wOGV4VnFudnc?oc=5",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
       "imageCredit": "",
       "audioEn": "",
       "audioHi": ""
