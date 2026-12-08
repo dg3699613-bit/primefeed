@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T00:34:00.853261+00:00",
-  "articleCount": 1104,
+  "updatedAt": "2026-12-08T00:43:50.096687+00:00",
+  "articleCount": 1105,
   "articles": [
     {
       "id": "b44703164131ecee237d3b23",
@@ -8192,6 +8192,70 @@
       "featured": false,
       "trending": true,
       "image": "https://www.thehindu.com/theme/images/og-image.png",
+      "imageCredit": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "96a00d80be625f9fa510997a",
+      "schemaTag": "v6_desk",
+      "title": "Centre allocates extra 1 lakh tonne of sugar to Uttar Pradesh mills to curb price rise - The Week",
+      "summary": "Centre allocates extra 1 lakh tonne of sugar to Uttar Pradesh mills to curb price rise The Week",
+      "en": {
+        "title": "Centre allocates extra 1 lakh tonne of sugar to Uttar Pradesh mills to curb price rise - The Week",
+        "summary": "Centre allocates extra 1 lakh tonne of sugar to Uttar Pradesh mills to curb price rise The Week",
+        "body": "Centre allocates extra 1 lakh tonne of sugar to Uttar Pradesh mills to curb price rise The Week\n\nSource: The Week"
+      },
+      "hi": {
+        "title": "Centre allocates extra 1 lakh tonne of sugar to Uttar Pradesh mills to curb price rise - The Week",
+        "summary": "Centre allocates extra 1 lakh tonne of sugar to Uttar Pradesh mills to curb price rise The Week",
+        "body": "Centre allocates extra 1 lakh tonne of sugar to Uttar Pradesh mills to curb price rise The Week\n\nस्रोत: The Week"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa2hVcHlONTBzU2p0MTRlXzZkZGJsU1FaTkEzQ2NOYzJQNXhKRmhBU3RUbkNQZGF2Y29XWDhXQjd0bDVKMzJmcld0eTYxNnRvMlFnM1Yycm9hOEhDUWJQTnNESlF2aGNOcG1RVWJjenBKaHQwYWdNLU0xVFJNUWpZMmstQm81cVlBWWFQcTB5ck5vbFoxM3dELTZSd3dKRDQxS3p5RFdJcWdhRzBQYnVySjJkMEJ4VG1mUDZGTExvM29tejNxQjhXLVI2R0tHUDhoWFBqb3d4Sy1qY3cxTC00ONIB5gFBVV95cUxOOVQyblR5OEFIYmZITVgwMHhKdVU3dHVmeWdYMUU1ZWRSWU85b2szMmY3Nk5MNVhMV04yUFJvMnRhdWdUOXhUSk92U09yX2RfZE1EZTM1QTVkUFY5aXluMEE2LXhNdWg1VlBZQWZ4S1hDSklyWW1PV3drMU1RNzhCSmgyN3NXaVA2SGp5ZmEwMEZEU25tdE5uRVJFWjdfRWczdEUtRnZNTDdTajBzem55al9MLTFXWG5adWNpSDBpRDhRR0RXaTduNlVHdWR5dE5xN1g0ZFlIWmdROTJ1VUtTalhHN3hsUQ?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa2hVcHlONTBzU2p0MTRlXzZkZGJsU1FaTkEzQ2NOYzJQNXhKRmhBU3RUbkNQZGF2Y29XWDhXQjd0bDVKMzJmcld0eTYxNnRvMlFnM1Yycm9hOEhDUWJQTnNESlF2aGNOcG1RVWJjenBKaHQwYWdNLU0xVFJNUWpZMmstQm81cVlBWWFQcTB5ck5vbFoxM3dELTZSd3dKRDQxS3p5RFdJcWdhRzBQYnVySjJkMEJ4VG1mUDZGTExvM29tejNxQjhXLVI2R0tHUDhoWFBqb3d4Sy1qY3cxTC00ONIB5gFBVV95cUxOOVQyblR5OEFIYmZITVgwMHhKdVU3dHVmeWdYMUU1ZWRSWU85b2szMmY3Nk5MNVhMV04yUFJvMnRhdWdUOXhUSk92U09yX2RfZE1EZTM1QTVkUFY5aXluMEE2LXhNdWg1VlBZQWZ4S1hDSklyWW1PV3drMU1RNzhCSmgyN3NXaVA2SGp5ZmEwMEZEU25tdE5uRVJFWjdfRWczdEUtRnZNTDdTajBzem55al9MLTFXWG5adWNpSDBpRDhRR0RXaTduNlVHdWR5dE5xN1g0ZFlIWmdROTJ1VUtTalhHN3hsUQ?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "The Week",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-12-07T14:58:00+00:00",
+      "collectedAt": "2026-12-08T00:43:50.089053+00:00",
+      "verificationStatus": "NEEDS_REVIEW",
+      "translationStatus": "TRANSLATION_FAILED",
+      "translationMethod": "deep_translator_google_failed",
+      "translationModel": "",
+      "holdReason": "translation_failed",
+      "holdReasons": [
+        "translation_failed",
+        "awaiting_verification",
+        "meaning_check_not_tested"
+      ],
+      "gateResults": {
+        "verification": "NOT_TESTED",
+        "dedupExactLink": "PASS",
+        "dedupStory": "NOT_TESTED",
+        "category": "NOT_TESTED",
+        "district": "NOT_TESTED",
+        "translation": "FAIL",
+        "meaningCheck": "NOT_TESTED",
+        "hold": "NOT_TESTED",
+        "attribution": "PASS",
+        "imageCredit": "NOT_TESTED"
+      },
+      "dedupKey": "96a00d80be625f9fa510997a",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa2hVcHlONTBzU2p0MTRlXzZkZGJsU1FaTkEzQ2NOYzJQNXhKRmhBU3RUbkNQZGF2Y29XWDhXQjd0bDVKMzJmcld0eTYxNnRvMlFnM1Yycm9hOEhDUWJQTnNESlF2aGNOcG1RVWJjenBKaHQwYWdNLU0xVFJNUWpZMmstQm81cVlBWWFQcTB5ck5vbFoxM3dELTZSd3dKRDQxS3p5RFdJcWdhRzBQYnVySjJkMEJ4VG1mUDZGTExvM29tejNxQjhXLVI2R0tHUDhoWFBqb3d4Sy1qY3cxTC00ONIB5gFBVV95cUxOOVQyblR5OEFIYmZITVgwMHhKdVU3dHVmeWdYMUU1ZWRSWU85b2szMmY3Nk5MNVhMV04yUFJvMnRhdWdUOXhUSk92U09yX2RfZE1EZTM1QTVkUFY5aXluMEE2LXhNdWg1VlBZQWZ4S1hDSklyWW1PV3drMU1RNzhCSmgyN3NXaVA2SGp5ZmEwMEZEU25tdE5uRVJFWjdfRWczdEUtRnZNTDdTajBzem55al9MLTFXWG5adWNpSDBpRDhRR0RXaTduNlVHdWR5dE5xN1g0ZFlIWmdROTJ1VUtTalhHN3hsUQ?oc=5",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "",
       "imageCredit": "",
       "audioEn": "",
       "audioHi": ""
