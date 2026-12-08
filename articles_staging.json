@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T04:04:52.306624+00:00",
-  "articleCount": 1163,
+  "updatedAt": "2026-12-08T04:13:48.629946+00:00",
+  "articleCount": 1164,
   "articles": [
     {
       "id": "3edf842eff0f9bb772e69975",
@@ -128,6 +128,70 @@
       "featured": false,
       "trending": true,
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Amitav_Ghosh_by_Gage_Skidmore.jpg/960px-Amitav_Ghosh_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCredit": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "b4fdccb0e2b1a1066f0a220a",
+      "schemaTag": "v6_desk",
+      "title": "\"Your sins may not be worthy of pardon\": Rajbhar targets Akhilesh Yadav over 1990 'kar sevak' firing ahead of Ayodhya visit - ANI News",
+      "summary": "\"Your sins may not be worthy of pardon\": Rajbhar targets Akhilesh Yadav over 1990 'kar sevak' firing ahead of Ayodhya visit ANI News",
+      "en": {
+        "title": "\"Your sins may not be worthy of pardon\": Rajbhar targets Akhilesh Yadav over 1990 'kar sevak' firing ahead of Ayodhya visit - ANI News",
+        "summary": "\"Your sins may not be worthy of pardon\": Rajbhar targets Akhilesh Yadav over 1990 'kar sevak' firing ahead of Ayodhya visit ANI News",
+        "body": "\"Your sins may not be worthy of pardon\": Rajbhar targets Akhilesh Yadav over 1990 'kar sevak' firing ahead of Ayodhya visit ANI News\n\nSource: ANI News"
+      },
+      "hi": {
+        "title": "\"Your sins may not be worthy of pardon\": Rajbhar targets Akhilesh Yadav over 1990 'kar sevak' firing ahead of Ayodhya visit - ANI News",
+        "summary": "\"Your sins may not be worthy of pardon\": Rajbhar targets Akhilesh Yadav over 1990 'kar sevak' firing ahead of Ayodhya visit ANI News",
+        "body": "\"Your sins may not be worthy of pardon\": Rajbhar targets Akhilesh Yadav over 1990 'kar sevak' firing ahead of Ayodhya visit ANI News\n\nस्रोत: ANI News"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZ1ZXN3dLeFpLY2tsa1Rlc0FWWFdqd1FMbG92aG5KYkpNLVJWSVA2bW9UYXFtTWRGSGw3ZGRfdzNBS0d5ck9la1AzQ05KYTRJVDljRFc5QTFNcWpFel8wOHM4eGN1TGtQckxpeVZ4TlotWDRabUdUWkxnY1RfcEZvTXlxWHBYQTFHU3FfT0I1bzhzX0dFUUJyRW1JbEJ3a0JPX3ZETXNGUW5tdWJTOFZJcjZPNy1TOWVEdm8tb2ZyOHlwU0traVZ0M1I1M1hjakdkWlc0SUdwSHQ4d3gyR3pCQnhTc2Fnb3ZQTWIzN3FOcjItZ1JPRFpHSmtZbHEybDBGdjY4bGxNT25sdw?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZ1ZXN3dLeFpLY2tsa1Rlc0FWWFdqd1FMbG92aG5KYkpNLVJWSVA2bW9UYXFtTWRGSGw3ZGRfdzNBS0d5ck9la1AzQ05KYTRJVDljRFc5QTFNcWpFel8wOHM4eGN1TGtQckxpeVZ4TlotWDRabUdUWkxnY1RfcEZvTXlxWHBYQTFHU3FfT0I1bzhzX0dFUUJyRW1JbEJ3a0JPX3ZETXNGUW5tdWJTOFZJcjZPNy1TOWVEdm8tb2ZyOHlwU0traVZ0M1I1M1hjakdkWlc0SUdwSHQ4d3gyR3pCQnhTc2Fnb3ZQTWIzN3FOcjItZ1JPRFpHSmtZbHEybDBGdjY4bGxNT25sdw?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "ANI News",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-12-08T03:44:00+00:00",
+      "collectedAt": "2026-12-08T04:13:48.622202+00:00",
+      "verificationStatus": "NEEDS_REVIEW",
+      "translationStatus": "TRANSLATION_FAILED",
+      "translationMethod": "deep_translator_google_failed",
+      "translationModel": "",
+      "holdReason": "translation_failed",
+      "holdReasons": [
+        "translation_failed",
+        "awaiting_verification",
+        "meaning_check_not_tested"
+      ],
+      "gateResults": {
+        "verification": "NOT_TESTED",
+        "dedupExactLink": "PASS",
+        "dedupStory": "NOT_TESTED",
+        "category": "NOT_TESTED",
+        "district": "NOT_TESTED",
+        "translation": "FAIL",
+        "meaningCheck": "NOT_TESTED",
+        "hold": "NOT_TESTED",
+        "attribution": "PASS",
+        "imageCredit": "NOT_TESTED"
+      },
+      "dedupKey": "b4fdccb0e2b1a1066f0a220a",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZ1ZXN3dLeFpLY2tsa1Rlc0FWWFdqd1FMbG92aG5KYkpNLVJWSVA2bW9UYXFtTWRGSGw3ZGRfdzNBS0d5ck9la1AzQ05KYTRJVDljRFc5QTFNcWpFel8wOHM4eGN1TGtQckxpeVZ4TlotWDRabUdUWkxnY1RfcEZvTXlxWHBYQTFHU3FfT0I1bzhzX0dFUUJyRW1JbEJ3a0JPX3ZETXNGUW5tdWJTOFZJcjZPNy1TOWVEdm8tb2ZyOHlwU0traVZ0M1I1M1hjakdkWlc0SUdwSHQ4d3gyR3pCQnhTc2Fnb3ZQTWIzN3FOcjItZ1JPRFpHSmtZbHEybDBGdjY4bGxNT25sdw?oc=5",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Glenbeigh_St._James%27_Church_Nave_Triple_Window_Agnus_Dei_2012_09_09.jpg/960px-Glenbeigh_St._James%27_Church_Nave_Triple_Window_Agnus_Dei_2012_09_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "imageCredit": "",
       "audioEn": "",
       "audioHi": ""
