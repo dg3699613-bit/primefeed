@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T02:04:13.674607+00:00",
-  "articleCount": 1131,
+  "updatedAt": "2026-12-08T02:15:11.185205+00:00",
+  "articleCount": 1132,
   "articles": [
     {
       "id": "32faa789b901008e7a82b44d",
@@ -3712,6 +3712,70 @@
       "featured": false,
       "trending": true,
       "image": "https://www.thehindu.com/theme/images/og-image.png",
+      "imageCredit": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "ae644a87a752ae212d9e3e14",
+      "schemaTag": "v6_desk",
+      "title": "The selection roulette — Indian cricket’s new normal",
+      "summary": "Bhuvneshwar, Rahul, Shreyas and Siraj have been part of constant changes in the recent past with the primary stakeholders of Indian cricket, the committed fans, are in the dark while hoping players are in the loop",
+      "en": {
+        "title": "The selection roulette — Indian cricket’s new normal",
+        "summary": "Bhuvneshwar, Rahul, Shreyas and Siraj have been part of constant changes in the recent past with the primary stakeholders of Indian cricket, the committed fans, are in the dark while hoping players are in the loop",
+        "body": "K.L. Rahul has been named Shubman Gill’s deputy in the ODI format, | Photo Credit: AP\n\nNothing is permanent in Indian cricket, but it’s perhaps safe to say that the experiment to reintegrate Bhuvneshwar Kumar with the international level is over for the foreseeable future.\n\nBhuvneshwar is 36, a proven performer at all levels and continues to be a giant in the IPL, where he has played a huge role alongside Australian Josh Hazlewood in Royal Challengers Bengaluru win back-to-back titles. With India’s bowlers copping severe punishment in the home series against West Indies, the national selectors brought him back into the mix after nearly four years, for the five-match series in New Zealand in October-November.\n\nTo say that there was little joy for the Meerut man on his comeback will be no exaggeration. Bhuvneshwar played in four games against the Kiwis, picking up just one wicket in his 16 overs. He finished with unflattering returns of one for 180, economy 11.25, and has promptly been axed for the three-match home face-off against Sri Lanka later this month.\n\nThat is not even the most dramatic development to have come out of the selection of the sides for the One-Day International and 20-over clashes against the Islanders. There was a time when the chief selector addressed the media, taking questions and trying to offer the panel’s viewpoints on inclusions and omissions and other decisions taken. That is no longer the case, and while there might be some logic to Bhuvneshwar’s exclusion (perhaps as much as there was to his inclusion, out of the blue, a couple of months back), some form of explanation would have been welcome.\n\nSource: The Hindu Sport"
+      },
+      "hi": {
+        "title": "The selection roulette — Indian cricket’s new normal",
+        "summary": "Bhuvneshwar, Rahul, Shreyas and Siraj have been part of constant changes in the recent past with the primary stakeholders of Indian cricket, the committed fans, are in the dark while hoping players are in the loop",
+        "body": "K.L. Rahul has been named Shubman Gill’s deputy in the ODI format, | Photo Credit: AP\n\nNothing is permanent in Indian cricket, but it’s perhaps safe to say that the experiment to reintegrate Bhuvneshwar Kumar with the international level is over for the foreseeable future.\n\nBhuvneshwar is 36, a proven performer at all levels and continues to be a giant in the IPL, where he has played a huge role alongside Australian Josh Hazlewood in Royal Challengers Bengaluru win back-to-back titles. With India’s bowlers copping severe punishment in the home series against West Indies, the national selectors brought him back into the mix after nearly four years, for the five-match series in New Zealand in October-November.\n\nTo say that there was little joy for the Meerut man on his comeback will be no exaggeration. Bhuvneshwar played in four games against the Kiwis, picking up just one wicket in his 16 overs. He finished with unflattering returns of one for 180, economy 11.25, and has promptly been axed for the three-match home face-off against Sri Lanka later this month.\n\nThat is not even the most dramatic development to have come out of the selection of the sides for the One-Day International and 20-over clashes against the Islanders. There was a time when the chief selector addressed the media, taking questions and trying to offer the panel’s viewpoints on inclusions and omissions and other decisions taken. That is no longer the case, and while there might be some logic to Bhuvneshwar’s exclusion (perhaps as much as there was to his inclusion, out of the blue, a couple of months back), some form of explanation would have been welcome.\n\nस्रोत: The Hindu Sport"
+      },
+      "url": "https://www.thehindu.com/sport/cricket/the-selection-roulette-indian-crickets-new-normal/article71788599.ece",
+      "originalUrl": "https://www.thehindu.com/sport/cricket/the-selection-roulette-indian-crickets-new-normal/article71788599.ece",
+      "sourceId": "the_hindu_sport",
+      "publisherName": "The Hindu Sport",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "publisher",
+      "country": "India",
+      "state": "",
+      "district": "",
+      "sub": "Sports",
+      "language": "en",
+      "category": "Sports",
+      "publishedAt": "2026-12-07T18:00:40+00:00",
+      "collectedAt": "2026-12-08T02:15:08.971724+00:00",
+      "verificationStatus": "NEEDS_REVIEW",
+      "translationStatus": "TRANSLATION_FAILED",
+      "translationMethod": "deep_translator_google_failed",
+      "translationModel": "",
+      "holdReason": "translation_failed",
+      "holdReasons": [
+        "translation_failed",
+        "awaiting_verification",
+        "meaning_check_not_tested"
+      ],
+      "gateResults": {
+        "verification": "NOT_TESTED",
+        "dedupExactLink": "PASS",
+        "dedupStory": "NOT_TESTED",
+        "category": "NOT_TESTED",
+        "district": "NOT_TESTED",
+        "translation": "FAIL",
+        "meaningCheck": "NOT_TESTED",
+        "hold": "NOT_TESTED",
+        "attribution": "PASS",
+        "imageCredit": "NOT_TESTED"
+      },
+      "dedupKey": "ae644a87a752ae212d9e3e14",
+      "canonicalUrl": "https://www.thehindu.com/sport/cricket/the-selection-roulette-indian-crickets-new-normal/article71788599.ece",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://th-i.thgim.com/public/incoming/hynukg/article71788635.ece/alternates/LANDSCAPE_1200/New_Zealand_India_Cricket_93916.jpg",
       "imageCredit": "",
       "audioEn": "",
       "audioHi": ""
