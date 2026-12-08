@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T23:53:54.251426+00:00",
-  "articleCount": 1102,
+  "updatedAt": "2026-12-08T00:08:06.761024+00:00",
+  "articleCount": 1103,
   "articles": [
     {
       "id": "b44703164131ecee237d3b23",
@@ -384,6 +384,70 @@
       "featured": false,
       "trending": true,
       "image": "https://th-i.thgim.com/public/incoming/ecwrtb/article71788893.ece/alternates/LANDSCAPE_1200/iStock-523699180%201.jpg",
+      "imageCredit": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "f87927330af9176299e42715",
+      "schemaTag": "v6_desk",
+      "title": "Himachal officer appointed GOC of Western UP Sub Area - The Tribune",
+      "summary": "Himachal officer appointed GOC of Western UP Sub Area The Tribune",
+      "en": {
+        "title": "Himachal officer appointed GOC of Western UP Sub Area - The Tribune",
+        "summary": "Himachal officer appointed GOC of Western UP Sub Area The Tribune",
+        "body": "Himachal officer appointed GOC of Western UP Sub Area The Tribune\n\nSource: The Tribune"
+      },
+      "hi": {
+        "title": "Himachal officer appointed GOC of Western UP Sub Area - The Tribune",
+        "summary": "Himachal officer appointed GOC of Western UP Sub Area The Tribune",
+        "body": "Himachal officer appointed GOC of Western UP Sub Area The Tribune\n\nस्रोत: The Tribune"
+      },
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1BiYVRkRkprS1o5bUFNUm91QkYyS3l1WVFpT3F6ektSTkZGci1zY2xpU1p4RlpXYVhlQXcwLWlfbVQ1X0tjNUpyUmdvc2FLMmV5MVRHM0pwMHZBN2hSNUFBbzY3d1F5N1I5Y1o2bzVBU25LQlRrMmxBd01RV01BbGdiNmNoZjlqcDNSN1BOQWw0NTBha3dKYUE3NU94QdIBogFBVV95cUxQQ1lveDl3MVpmV1QzQnpnWDE5ZnpyQWJnbTlSX2dsVUJxeGt3TzNPblRadnNSTGw5eFh0M3BXVVlYTmxDVElvcjRucVVVUWlFQVdYLXdlZHA2SWl1U01jdy1XRTEzdmNnTTl5Mk0xNUNXVHNoT0E4LVg1NGgyTFpyTi1SVGQtdFNNYzlwcjEtMllGRjc3MFdRc0FRbGZBemxnZGc?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1BiYVRkRkprS1o5bUFNUm91QkYyS3l1WVFpT3F6ektSTkZGci1zY2xpU1p4RlpXYVhlQXcwLWlfbVQ1X0tjNUpyUmdvc2FLMmV5MVRHM0pwMHZBN2hSNUFBbzY3d1F5N1I5Y1o2bzVBU25LQlRrMmxBd01RV01BbGdiNmNoZjlqcDNSN1BOQWw0NTBha3dKYUE3NU94QdIBogFBVV95cUxQQ1lveDl3MVpmV1QzQnpnWDE5ZnpyQWJnbTlSX2dsVUJxeGt3TzNPblRadnNSTGw5eFh0M3BXVVlYTmxDVElvcjRucVVVUWlFQVdYLXdlZHA2SWl1U01jdy1XRTEzdmNnTTl5Mk0xNUNXVHNoT0E4LVg1NGgyTFpyTi1SVGQtdFNNYzlwcjEtMllGRjc3MFdRc0FRbGZBemxnZGc?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "The Tribune",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-12-07T20:24:20+00:00",
+      "collectedAt": "2026-12-08T00:08:06.754762+00:00",
+      "verificationStatus": "NEEDS_REVIEW",
+      "translationStatus": "TRANSLATION_FAILED",
+      "translationMethod": "deep_translator_google_failed",
+      "translationModel": "",
+      "holdReason": "translation_failed",
+      "holdReasons": [
+        "translation_failed",
+        "awaiting_verification",
+        "meaning_check_not_tested"
+      ],
+      "gateResults": {
+        "verification": "NOT_TESTED",
+        "dedupExactLink": "PASS",
+        "dedupStory": "NOT_TESTED",
+        "category": "NOT_TESTED",
+        "district": "NOT_TESTED",
+        "translation": "FAIL",
+        "meaningCheck": "NOT_TESTED",
+        "hold": "NOT_TESTED",
+        "attribution": "PASS",
+        "imageCredit": "NOT_TESTED"
+      },
+      "dedupKey": "f87927330af9176299e42715",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1BiYVRkRkprS1o5bUFNUm91QkYyS3l1WVFpT3F6ektSTkZGci1zY2xpU1p4RlpXYVhlQXcwLWlfbVQ1X0tjNUpyUmdvc2FLMmV5MVRHM0pwMHZBN2hSNUFBbzY3d1F5N1I5Y1o2bzVBU25LQlRrMmxBd01RV01BbGdiNmNoZjlqcDNSN1BOQWw0NTBha3dKYUE3NU94QdIBogFBVV95cUxQQ1lveDl3MVpmV1QzQnpnWDE5ZnpyQWJnbTlSX2dsVUJxeGt3TzNPblRadnNSTGw5eFh0M3BXVVlYTmxDVElvcjRucVVVUWlFQVdYLXdlZHA2SWl1U01jdy1XRTEzdmNnTTl5Mk0xNUNXVHNoT0E4LVg1NGgyTFpyTi1SVGQtdFNNYzlwcjEtMllGRjc3MFdRc0FRbGZBemxnZGc?oc=5",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kullu_Valley_near_Manali%2C_Himachal_Pradesh%2C_India.jpg/960px-Kullu_Valley_near_Manali%2C_Himachal_Pradesh%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "imageCredit": "",
       "audioEn": "",
       "audioHi": ""
