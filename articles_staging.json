@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T23:24:17.161951+00:00",
-  "articleCount": 1636,
+  "updatedAt": "2026-12-08T23:34:32.189539+00:00",
+  "articleCount": 1637,
   "articles": [
     {
       "id": "bfa5e5eb4b6ee7f4376642fc",
@@ -91288,6 +91288,70 @@
       "featured": false,
       "trending": true,
       "image": "https://images.indianexpress.com/2026/11/Tech-featured-image50.jpg",
+      "imageCredit": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "34cacb47dbcc587b67ac3a23",
+      "schemaTag": "v6_desk",
+      "title": "Uttar Pradesh polls: SP, Congress kick off seat-sharing talks - The Hindu",
+      "summary": "Uttar Pradesh polls: SP, Congress kick off seat-sharing talks The Hindu",
+      "en": {
+        "title": "Uttar Pradesh polls: SP, Congress kick off seat-sharing talks - The Hindu",
+        "summary": "Uttar Pradesh polls: SP, Congress kick off seat-sharing talks The Hindu",
+        "body": "Uttar Pradesh polls: SP, Congress kick off seat-sharing talks The Hindu\n\nSource: The Hindu"
+      },
+      "hi": {
+        "title": "Uttar Pradesh polls: SP, Congress kick off seat-sharing talks - The Hindu",
+        "summary": "Uttar Pradesh polls: SP, Congress kick off seat-sharing talks The Hindu",
+        "body": "Uttar Pradesh polls: SP, Congress kick off seat-sharing talks The Hindu\n\nस्रोत: The Hindu"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEZqVzJmeldmUUtFamlFQ2hpbUxFVGVoREo1WkN1OUIyUDltS0RoZkEzWUFpTmhBN1hkUWtjc1Mtc3cxOG11U1pJeGZ1X0luUS1VZmc1VlZFTGV2OS11SndJMFBwMkZuOWFiMkltVUZ6dmQwd1lsTDBQN0dfZ1FNejV5NHI4YV9xTjJrZ0sxQVQ3TXJqNG5LSnBDemFicW05UDdKU2JGNFh3QWtrRnJRTmRjbmpEZkxFTkRMTDUxUkhMSlpoNkwxb3h6TW8yZFB2R1HSAdgBQVVfeXFMUHFrTDF3MUpUY1VTUWZFeU5wWl9yYW03SEVIbnJaRE5tWjdRazNWaXhpREVsZ2l3Vm5QVzNPWEhGbWVSbEVDNUV3N05XR043Nno5X3RKZF9oQzJxR2hWMHQ1b3lQcWhBUEFPMlFOMFE5Yldxbnk3N0w1NWNxaE9xZ1FMWVQzYmdTNXVNekd3eUFMVkNtWjZRS2NocWlmb0NtaVR0c0lXeThMdjJGdkw5akF4dkhlZ0N5Wl9uT0lCZHFJS0RweldIbnYyZWhKa3Q3RFVvdzh2REV6?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEZqVzJmeldmUUtFamlFQ2hpbUxFVGVoREo1WkN1OUIyUDltS0RoZkEzWUFpTmhBN1hkUWtjc1Mtc3cxOG11U1pJeGZ1X0luUS1VZmc1VlZFTGV2OS11SndJMFBwMkZuOWFiMkltVUZ6dmQwd1lsTDBQN0dfZ1FNejV5NHI4YV9xTjJrZ0sxQVQ3TXJqNG5LSnBDemFicW05UDdKU2JGNFh3QWtrRnJRTmRjbmpEZkxFTkRMTDUxUkhMSlpoNkwxb3h6TW8yZFB2R1HSAdgBQVVfeXFMUHFrTDF3MUpUY1VTUWZFeU5wWl9yYW03SEVIbnJaRE5tWjdRazNWaXhpREVsZ2l3Vm5QVzNPWEhGbWVSbEVDNUV3N05XR043Nno5X3RKZF9oQzJxR2hWMHQ1b3lQcWhBUEFPMlFOMFE5Yldxbnk3N0w1NWNxaE9xZ1FMWVQzYmdTNXVNekd3eUFMVkNtWjZRS2NocWlmb0NtaVR0c0lXeThMdjJGdkw5akF4dkhlZ0N5Wl9uT0lCZHFJS0RweldIbnYyZWhKa3Q3RFVvdzh2REV6?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "The Hindu",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-11-23T08:00:00+00:00",
+      "collectedAt": "2026-12-08T23:34:32.180097+00:00",
+      "verificationStatus": "NEEDS_REVIEW",
+      "translationStatus": "TRANSLATION_FAILED",
+      "translationMethod": "deep_translator_google_failed",
+      "translationModel": "",
+      "holdReason": "translation_failed",
+      "holdReasons": [
+        "translation_failed",
+        "awaiting_verification",
+        "meaning_check_not_tested"
+      ],
+      "gateResults": {
+        "verification": "NOT_TESTED",
+        "dedupExactLink": "PASS",
+        "dedupStory": "NOT_TESTED",
+        "category": "NOT_TESTED",
+        "district": "NOT_TESTED",
+        "translation": "FAIL",
+        "meaningCheck": "NOT_TESTED",
+        "hold": "NOT_TESTED",
+        "attribution": "PASS",
+        "imageCredit": "NOT_TESTED"
+      },
+      "dedupKey": "34cacb47dbcc587b67ac3a23",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEZqVzJmeldmUUtFamlFQ2hpbUxFVGVoREo1WkN1OUIyUDltS0RoZkEzWUFpTmhBN1hkUWtjc1Mtc3cxOG11U1pJeGZ1X0luUS1VZmc1VlZFTGV2OS11SndJMFBwMkZuOWFiMkltVUZ6dmQwd1lsTDBQN0dfZ1FNejV5NHI4YV9xTjJrZ0sxQVQ3TXJqNG5LSnBDemFicW05UDdKU2JGNFh3QWtrRnJRTmRjbmpEZkxFTkRMTDUxUkhMSlpoNkwxb3h6TW8yZFB2R1HSAdgBQVVfeXFMUHFrTDF3MUpUY1VTUWZFeU5wWl9yYW03SEVIbnJaRE5tWjdRazNWaXhpREVsZ2l3Vm5QVzNPWEhGbWVSbEVDNUV3N05XR043Nno5X3RKZF9oQzJxR2hWMHQ1b3lQcWhBUEFPMlFOMFE5Yldxbnk3N0w1NWNxaE9xZ1FMWVQzYmdTNXVNekd3eUFMVkNtWjZRS2NocWlmb0NtaVR0c0lXeThMdjJGdkw5akF4dkhlZ0N5Wl9uT0lCZHFJS0RweldIbnYyZWhKa3Q3RFVvdzh2REV6?oc=5",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2012_Uttar_Pradesh_Legislative_Assembly_Election_Result_Map.svg/960px-2012_Uttar_Pradesh_Legislative_Assembly_Election_Result_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "imageCredit": "",
       "audioEn": "",
       "audioHi": ""
