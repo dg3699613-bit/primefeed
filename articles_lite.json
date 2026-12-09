@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T11:39:57+05:30",
+ "updatedAt": "2026-12-09T11:50:46+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhadrak-revenue-inspector-caught-50000-bribe-vigilance-trap-december-08-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhadrak-revenue-inspector-caught-50000-bribe-vigilance-trap-december-08-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Bhadrak",
+   "en": {
+    "title": "Bhadrak revenue inspector caught taking ₹50,000 bribe for land mutation report",
+    "summary": "Odisha Vigilance caught Dhamnagar revenue inspector Bikram Kumar Das red-handed on Tuesday while he was allegedly accepting a ₹50,000 bribe to file a favourable enquiry report in a land mutation case and issue separate Records of Rights."
+   },
+   "featured": false,
+   "hi": {
+    "title": "भद्रक में राजस्व निरीक्षक 50,000 रुपये की रिश्वत लेते रंगे हाथ पकड़ा गया",
+    "summary": "ओडिशा विजिलेंस ने भद्रक जिले के धामनगर के राजस्व निरीक्षक बिक्रम कुमार दास को मंगलवार को 50,000 रुपये की रिश्वत लेते हुए रंगे हाथ पकड़ लिया। रिश्वत ज़मीन के म्यूटेशन मामले में अनुकूल जाँच रिपोर्ट और अलग-अलग अधिकार अभिलेख जारी कराने के बदले माँगी गई थी।"
+   },
+   "id": "bhadrak-revenue-inspector-caught-50000-bribe-vigilance-trap-december-08",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhadrak-revenue-inspector-caught-50000-bribe-vigilance-trap-december-08.jpg",
+   "publishedAt": "2026-12-09T11:48:37+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Odisha",
+   "sub": "Police & Crime",
+   "trending": false
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-attaches-72-crore-parimatch-betting-probe-december-08-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-attaches-72-crore-parimatch-betting-probe-december-08-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "en": {
+    "title": "ED attaches ₹72 crore assets in Parimatch betting probe; total frozen now ₹221 crore",
+    "summary": "The Enforcement Directorate has attached movable and immovable properties worth about ₹72 crore in its money-laundering probe into offshore online betting platform Parimatch, taking the total value of assets frozen or attached in the case to about ₹221 crore."
+   },
+   "featured": false,
+   "hi": {
+    "title": "पैरीमैच सट्टेबाजी मामले में ईडी ने 72 करोड़ रुपये की संपत्ति जब्त की, कुल 221 करोड़ रुपये फ्रीज",
+    "summary": "प्रवर्तन निदेशालय ने ऑफ़शोर ऑनलाइन सट्टेबाजी प्लेटफ़ॉर्म पैरीमैच के ख़िलाफ़ चल रही मनी लॉन्डरिंग जाँच में करीब 72 करोड़ रुपये की चल-अचल संपत्ति जब्त की है। इस मामले में अब तक कुल 221 करोड़ रुपये की संपत्ति फ्रीज या जब्त की जा चुकी है।"
+   },
+   "id": "ed-attaches-72-crore-parimatch-betting-probe-december-08",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ed-attaches-72-crore-parimatch-betting-probe-december-08.jpg",
+   "publishedAt": "2026-12-09T11:48:37+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Scams & Fraud",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-deaths-rise-four-confirmed-karimnagar-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-deaths-rise-four-confirmed-karimnagar-december-09-hi.mp3",
@@ -3281,50 +3325,6 @@
    "publishedAt": "2026-11-26T18:05:04+05:30",
    "source": "PrimeFeed Desk",
    "sub": "Sarkari Naukri",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thiruvananthapuram-rain-floods-thampanoor-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thiruvananthapuram-rain-floods-thampanoor-hi.mp3",
-   "breaking": false,
-   "category": "Weather",
-   "district": "Thiruvananthapuram",
-   "en": {
-    "title": "91 mm rain in an hour floods Thiruvananthapuram; Thampanoor under knee-deep water",
-    "summary": "A one-hour downpour flooded large parts of Thiruvananthapuram on Thursday, with East Fort recording 91 mm of rain in 60 minutes. Thampanoor was worst hit as knee-deep water stranded commuters, and the IMD has put 9 Kerala districts on yellow alert."
-   },
-   "featured": false,
-   "hi": {
-    "title": "तिरुवनंतपुरम में 1 घंटे में 91 मिमी बारिश, थम्पानूर में घुटनों तक पानी",
-    "summary": "गुरुवार को 1 घंटे की तेज बारिश ने तिरुवनंतपुरम के बड़े हिस्से को जलमग्न कर दिया — ईस्ट फोर्ट में 60 मिनट में 91 मिमी बारिश दर्ज हुई। थम्पानूर सबसे ज्यादा प्रभावित रहा, जहाँ घुटनों तक पानी में यात्री फँस गए, और IMD ने केरल के 9 जिलों में येलो अलर्ट जारी किया है।"
-   },
-   "id": "thiruvananthapuram-rain-floods-thampanoor",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/thiruvananthapuram-rain-floods-thampanoor.jpg",
-   "publishedAt": "2026-11-26T17:49:40+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Kerala",
-   "sub": "Rainfall",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/samajwadi-party-releases-up-poll-manifesto-akhilesh-yadav-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/samajwadi-party-releases-up-poll-manifesto-akhilesh-yadav-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "en": {
-    "title": "SP releases UP poll manifesto: 25 lakh govt jobs, Rs 5,000 monthly aid for unemployed graduates",
-    "summary": "Samajwadi Party chief Akhilesh Yadav released the party's manifesto for the 2027 Uttar Pradesh Assembly elections in Lucknow on Constitution Day, promising 25 lakh government jobs in 5 years, a Rs 5,000 monthly allowance for unemployed graduates, Rs 5 canteen meals and a caste census."
-   },
-   "featured": false,
-   "hi": {
-    "title": "सपा ने जारी किया यूपी चुनाव का घोषणापत्र: 25 लाख सरकारी नौकरियाँ, बेरोजगार स्नातकों को 5,000 रुपये महीना",
-    "summary": "समाजवादी पार्टी के अध्यक्ष अखिलेश यादव ने गुरुवार को संविधान दिवस पर लखनऊ में 2027 के उत्तर प्रदेश विधानसभा चुनाव के लिए पार्टी का घोषणापत्र जारी किया — 5 साल में 25 लाख सरकारी नौकरियाँ, बेरोजगार स्नातकों को 5,000 रुपये महीना भत्ता, 5 रुपये में खाना और जातिगत जनगणना का वादा।"
-   },
-   "id": "samajwadi-party-releases-up-poll-manifesto-akhilesh-yadav",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/samajwadi-party-releases-up-poll-manifesto-akhilesh-yadav.jpg",
-   "publishedAt": "2026-11-26T17:49:40+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Elections",
    "trending": true
   }
  ]
