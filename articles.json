@@ -1,6 +1,29 @@
 {
  "articles": [
   {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/apple-app-store-music-tv-outage-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/apple-app-store-music-tv-outage-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Technology",
+   "en": {
+    "body": "New Delhi: Apple's App Store, Apple Music, Apple TV, the iTunes Store and Podcasts stopped working for many users on Wednesday morning, in the company's second major services outage in about 3 weeks.\n\nThe trouble began at 7:37 p.m. Eastern Time on Tuesday, 6:07 a.m. IST on Wednesday. Apple's System Status page flagged all 5 services, saying users may face intermittent issues. People reported apps failing to download or update, songs and playlists refusing to load, and TV streams stalling with connection errors. Apple said only some users were affected, not everyone.\n\nComplaints piled up fast on Downdetector, the outage-tracking site. Reports crossed 2,000 at the peak, with more than 1,500 users flagging problems at one point. Users also reported trouble with Apple Pay, Apple Support and Apple TV+, though Apple did not list those among the affected services on its status page. Downdetector had logged 259 complaints about Apple Support alone by 8:24 p.m. ET on Tuesday.\n\nBy around 9:00 p.m. ET, 7:30 a.m. IST, Apple marked the consumer-facing services as resolved, though the status page flipped back to showing outages in a later update. Its developer-facing systems stayed disrupted longer: in-app purchases, receipt verification, server APIs, App Store Connect and TestFlight were still listed as facing problems after the consumer services came back.\n\nApple has not said what caused the outage, and it gave no timeline for a full fix. The disruption coincided with reports of problems at Cloudflare, the internet infrastructure company, which led some users to link the 2 incidents. Cloudflare said it was not aware of any widespread, severe incident on its network, and nothing has confirmed a connection between the 2 outages.\n\nThe last time Apple's services went down this badly was in mid-November, when an internal update knocked out services including iCloud and Apple Pay for nearly 6 hours. Apple has not linked the 2 incidents, or said whether they share a cause.\n\nFor users, the practical advice is simple: check Apple's System Status page first. If Apple itself is down, restarting the phone or reinstalling an app will not help — the only fix is on Apple's side.\n\nPhoto: The Economic Times",
+    "summary": "Apple's App Store, Apple Music, Apple TV, iTunes Store and Podcasts went down on Wednesday morning, with users reporting failed downloads, broken streams and connection errors. Apple confirmed the outage on its System Status page, and most consumer services were back within about 90 minutes — but developer systems stayed disrupted longer.",
+    "title": "Apple's App Store, Music and TV go down for hours — second major outage in three weeks"
+   },
+   "featured": false,
+   "hi": {
+    "body": "नई दिल्ली: ऐपल की ऐप स्टोर, ऐपल म्यूज़िक, ऐपल टीवी, आईट्यून्स स्टोर और पॉडकास्ट सेवाएँ बुधवार सुबह कई यूज़र्स के लिए बंद हो गईं — करीब 3 हफ़्तों में कंपनी की सेवाओं की यह दूसरी बड़ी गड़बड़ी है।\n\nगड़बड़ी मंगलवार शाम 7:37 बजे ईस्टर्न टाइम पर शुरू हुई, यानी बुधवार सुबह 6:07 बजे भारतीय समय पर। ऐपल के सिस्टम स्टेटस पेज पर 5 सेवाओं के नाम के आगे चेतावनी दिखने लगी, और कहा गया कि यूज़र्स को बीच-बीच में दिक्कत आ सकती है। लोगों ने बताया कि ऐप डाउनलोड या अपडेट नहीं हो रहे थे, गाने और प्लेलिस्ट खुल नहीं रही थीं और टीवी स्ट्रीम अटककर कनेक्शन एरर दिखा रही थीं। ऐपल ने कहा कि सभी यूज़र्स नहीं, कुछ यूज़र्स इससे प्रभावित थे।\n\nशिकायतों पर नज़र रखने वाली साइट डाउनडिटेक्टर पर रिपोर्ट्स तेज़ी से बढ़ीं। सबसे ज़्यादा शिकायतें 2,000 से ऊपर पहुँच गईं, और एक समय पर 1,500 से ज़्यादा यूज़र्स ने दिक्कत दर्ज कराई थी। यूज़र्स ने ऐपल पे, ऐपल सपोर्ट और ऐपल टीवी प्लस में भी दिक्कत बताई, हालाँकि ऐपल ने अपने स्टेटस पेज पर इन सेवाओं को प्रभावित नहीं बताया था। मंगलवार रात 8:24 बजे ईस्टर्न टाइम तक अकेले ऐपल सपोर्ट को लेकर 259 शिकायतें दर्ज हो चुकी थीं।\n\nरात 9:00 बजे ईस्टर्न टाइम, यानी सुबह 7:30 बजे भारतीय समय के आसपास, ऐपल ने आम यूज़र्स की सेवाओं को बहाल दिखाया, लेकिन बाद के एक अपडेट में स्टेटस पेज पर फिर गड़बड़ी दिखने लगी। डेवलपर से जुड़ी सेवाएँ देर तक बाधित रहीं — ऐप के अंदर खरीदारी, रसीद सत्यापन, सर्वर एपीआई, ऐप स्टोर कनेक्ट और टेस्टफ़्लाइट में आम सेवाओं के लौटने के बाद भी दिक्कत दर्ज थी।\n\nऐपल ने यह नहीं बताया कि गड़बड़ी की वजह क्या थी, और पूरी बहाली का कोई समय भी नहीं दिया। यह गड़बड़ी उसी समय हुई जब इंटरनेट बुनियादी ढाँचा देने वाली कंपनी क्लाउडफ्लेयर में भी दिक्कत की खबरें आईं, जिससे कुछ यूज़र्स ने 2 घटनाओं को जोड़कर देखा। क्लाउडफ्लेयर ने कहा कि उसके नेटवर्क पर कोई बड़ी व्यापक घटना उसे मालूम नहीं है, और 2 घटनाओं के बीच किसी संबंध की पुष्टि नहीं हुई है।\n\nइससे पहले नवंबर के मध्य में ऐपल की सेवाएँ इतनी बुरी तरह ठप हुई थीं, जब एक इंटरनल अपडेट के कारण आईक्लाउड और ऐपल पे समेत कई सेवाएँ करीब 6 घंटे तक बंद रही थीं। ऐपल ने 2 घटनाओं को आपस में जोड़ा नहीं है, और यह भी नहीं कहा कि इनकी वजह एक जैसी है या नहीं।\n\nयूज़र्स के लिए सबसे सीधा उपाय यह है कि पहले ऐपल का सिस्टम स्टेटस पेज देखें। अगर गड़बड़ी ऐपल की तरफ है, तो फोन रीस्टार्ट करने या ऐप दोबारा इंस्टॉल करने से कुछ नहीं होगा — हल ऐपल को ही निकालना है।\n\nफ़ोटो साभार: द इकोनॉमिक टाइम्स",
+    "summary": "बुधवार सुबह ऐपल की ऐप स्टोर, ऐपल म्यूज़िक, ऐपल टीवी, आईट्यून्स स्टोर और पॉडकास्ट सेवाएँ ठप हो गईं — ऐप डाउनलोड नहीं हो रहे थे, गाने और वीडियो अटक रहे थे। ऐपल ने अपने सिस्टम स्टेटस पेज पर गड़बड़ी मानी, और करीब 90 मिनट में ज़्यादातर सेवाएँ लौट आईं, लेकिन डेवलपर सेवाएँ देर तक बाधित रहीं।",
+    "title": "ऐपल की बड़ी सेवाएँ घंटों ठप रहीं — ऐप स्टोर, म्यूज़िक और टीवी डाउन, 3 हफ़्ते में दूसरी बड़ी गड़बड़ी"
+   },
+   "id": "apple-app-store-music-tv-outage-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/apple-app-store-music-tv-outage-december-09.jpg",
+   "publishedAt": "2026-12-09T10:39:21+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Apps",
+   "trending": true
+  },
+  {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-panchayat-recruitment-psc-revival-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-panchayat-recruitment-psc-revival-december-09-hi.mp3",
    "breaking": false,
@@ -89952,5 +89975,5 @@
    "trending": false
   }
  ],
- "updatedAt": "2026-12-09T10:35:58+05:30"
+ "updatedAt": "2026-12-09T10:40:12+05:30"
 }
