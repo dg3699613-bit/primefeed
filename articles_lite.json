@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-09T11:50:46+05:30",
+ "updatedAt": "2026-12-09T11:56:38+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mayawati-attacks-akhilesh-ayodhya-visit-staged-drama-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mayawati-attacks-akhilesh-ayodhya-visit-staged-drama-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "en": {
+    "title": "Mayawati calls Akhilesh's Ayodhya visit a staged drama to divert attention from BSP rally",
+    "summary": "BSP chief Mayawati on Wednesday accused Samajwadi Party chief Akhilesh Yadav of staging his Ram Temple visit in Ayodhya to divert attention from the BSP's massive December 6 rally in Lucknow, saying his visit had originally been scheduled for December 12."
+   },
+   "featured": false,
+   "hi": {
+    "title": "मायावती का अखिलेश पर हमला: अयोध्या यात्रा 'नाटक', बीएसपी रैली से ध्यान भटकाने के लिए की गई",
+    "summary": "बीएसपी प्रमुख मायावती ने बुधवार को कहा कि समाजवादी पार्टी प्रमुख अखिलेश यादव ने अयोध्या की राम मंदिर यात्रा बीएसपी की 6 दिसंबर की लखनऊ रैली से ध्यान भटकाने के लिए की है। उन्होंने कहा कि अखिलेश की यात्रा पहले से 12 दिसंबर के लिए तय थी।"
+   },
+   "id": "mayawati-attacks-akhilesh-ayodhya-visit-staged-drama-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mayawati-attacks-akhilesh-ayodhya-visit-staged-drama-december-09.jpg",
+   "publishedAt": "2026-12-09T11:55:56+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Elections",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhadrak-revenue-inspector-caught-50000-bribe-vigilance-trap-december-08-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhadrak-revenue-inspector-caught-50000-bribe-vigilance-trap-december-08-hi.mp3",
@@ -3304,27 +3325,6 @@
    "source": "PrimeFeed Desk",
    "state": "Assam",
    "sub": "Others",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rrb-ntpc-graduate-application-status-out-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rrb-ntpc-graduate-application-status-out-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Rozgar",
-   "en": {
-    "title": "RRB NTPC Graduate application status out for 3,548 posts - check yours at rrbapply.gov.in",
-    "summary": "The Railway Recruitment Boards have released the application status for the RRB NTPC Graduate recruitment 2026 (CEN 06/2026), covering 3,548 posts. Candidates can log in at rrbapply.gov.in to check whether their application has been provisionally accepted, accepted with conditions, or rejected."
-   },
-   "featured": false,
-   "hi": {
-    "title": "आरआरबी एनटीपीसी ग्रेजुएट: 3,548 पदों के लिए आवेदन की स्थिति जारी, ऐसे चेक करें अपना स्टेटस",
-    "summary": "रेलवे भर्ती बोर्ड ने एनटीपीसी ग्रेजुएट भर्ती 2026 (सीईएन 06/2026) के लिए आवेदन की स्थिति जारी कर दी है। इस भर्ती से 3,548 पद भरे जाने हैं, जिनके लिए 8 अक्टूबर से 8 नवंबर तक आवेदन हुए थे। उम्मीदवार आरआरबी के आवेदन पोर्टल पर लॉगिन करके देख सकते हैं कि उनका फॉर्म स्वीकार हुआ है या खारिज।"
-   },
-   "id": "rrb-ntpc-graduate-application-status-out-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rrb-ntpc-graduate-application-status-out-november-26.jpg",
-   "publishedAt": "2026-11-26T18:05:04+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Sarkari Naukri",
    "trending": true
   }
  ]
