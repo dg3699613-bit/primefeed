@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T08:16:18+05:30",
+ "updatedAt": "2026-12-09T08:27:02+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guwahati-adabari-fire-five-shops-gutted-losses-60-lakh-december-08-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guwahati-adabari-fire-five-shops-gutted-losses-60-lakh-december-08-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "en": {
+    "title": "Fire at 3 am guts 5 shops in Guwahati's Adabari, losses cross 60 lakh rupees",
+    "summary": "A fire that broke out at around 3 am on Tuesday in Guwahati's Adabari area gutted 5 shops, including 4 units of grocery wholesaler Sinaki Store, Guwahati Tea House, a plywood shop and a printing press. Losses have crossed 60 lakh rupees, and 7 fire tenders brought the blaze under control in about an hour."
+   },
+   "featured": false,
+   "hi": {
+    "title": "गुवाहाटी के अडाबारी में सुबह 3 बजे लगी आग में 5 दुकानें खाक, 60 लाख रुपये से ज़्यादा का नुकसान",
+    "summary": "गुवाहाटी के अडाबारी इलाके में मंगलवार तड़के करीब 3 बजे लगी आग में 5 दुकानें जलकर खाक हो गईं, जिनमें किराना थोक विक्रेता सिनाकी स्टोर की 4 इकाइयाँ, गुवाहाटी टी हाउस, प्लाईवुड की 1 दुकान और 1 छापाखाना शामिल हैं। 60 लाख रुपये से ज़्यादा का नुकसान हुआ है और 7 दमकल गाड़ियों ने करीब 1 घंटे में आग पर काबू पाया।"
+   },
+   "id": "guwahati-adabari-fire-five-shops-gutted-losses-60-lakh-december-08",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/guwahati-adabari-fire-five-shops-gutted-losses-60-lakh-december-08.jpg",
+   "publishedAt": "2026-12-09T08:25:53+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Kamrup Metro",
+   "state": "Assam"
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/zubeen-garg-case-supreme-court-rejects-bail-shyamkanu-siddharth-december-08-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/zubeen-garg-case-supreme-court-rejects-bail-shyamkanu-siddharth-december-08-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "en": {
+    "title": "Zubeen Garg case: Supreme Court rejects bail pleas of Shyamkanu Mahanta and Siddharth Sharma, trial likely in 3 months",
+    "summary": "The Supreme Court on Tuesday rejected the bail pleas of Shyamkanu Mahanta and Siddharth Sharma in the Zubeen Garg death case, and dismissed the Assam government's appeal against the bail granted to 2 other accused. The state told the court it hopes to complete the trial within 2.5 to 3 months."
+   },
+   "featured": false,
+   "hi": {
+    "title": "ज़ुबीन गर्ग केस: सुप्रीम कोर्ट ने श्यामकानू महंता और सिद्धार्थ शर्मा की जमानत खारिज की, ट्रायल 3 महीने में पूरा होने की उम्मीद",
+    "summary": "सुप्रीम कोर्ट ने मंगलवार को ज़ुबीन गर्ग की मौत के मामले में श्यामकानू महंता और सिद्धार्थ शर्मा की जमानत याचिकाएँ खारिज कर दीं। अदालत ने असम सरकार की अपील भी खारिज की, जिसमें 2 अन्य आरोपियों को मिली जमानत को चुनौती दी गई थी। राज्य को उम्मीद है कि ट्रायल 2.5 से 3 महीने में पूरा हो जाएगा।"
+   },
+   "id": "zubeen-garg-case-supreme-court-rejects-bail-shyamkanu-siddharth-december-08",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/zubeen-garg-case-supreme-court-rejects-bail-shyamkanu-siddharth-december-08.jpg",
+   "publishedAt": "2026-12-09T08:25:53+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/greater-noida-hospital-dead-patient-ventilator-bill-row-december-08-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/greater-noida-hospital-dead-patient-ventilator-bill-row-december-08-hi.mp3",
@@ -3291,50 +3335,6 @@
    "publishedAt": "2026-11-26T13:08:54+05:30",
    "source": "PrimeFeed Desk",
    "sub": "AI",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmedabad-narol-vishala-godown-fire-no-casualties-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmedabad-narol-vishala-godown-fire-no-casualties-november-26-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "en": {
-    "title": "Massive fire guts scrap godown on Ahmedabad's Narol-Vishala Highway; black smoke chokes traffic, no casualties",
-    "summary": "A massive fire broke out in a scrap godown near the Pirana dumping yard on Ahmedabad's Narol-Vishala Highway on Thursday. Thick black smoke spread over the highway and left commuters struggling to breathe; firefighters brought the blaze under control after a long effort, and no major casualties were reported."
-   },
-   "featured": false,
-   "hi": {
-    "title": "अहमदाबाद: नारोल-विशाला हाइवे पर भंगार के गोदाम में भीषण आग, काला धुआँ छाने से साँस लेना हुआ मुश्किल",
-    "summary": "गुरुवार को अहमदाबाद में नारोल-विशाला हाइवे पर पीराणा डंपिंग यार्ड के पास भंगार के गोदाम में भीषण आग लग गई। काले धुएँ के कारण हाइवे पर साँस लेना मुश्किल हो गया। लंबी मशक्कत के बाद दमकल ने आग पर काबू पा लिया और कोई बड़ी जनहानि नहीं हुई।"
-   },
-   "id": "ahmedabad-narol-vishala-godown-fire-no-casualties-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ahmedabad-narol-vishala-godown-fire-no-casualties-november-26.jpg",
-   "publishedAt": "2026-11-26T12:56:34+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Ahmedabad",
-   "state": "Gujarat"
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/saurav-das-loc-delhi-high-court-centre-mumbai-police-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/saurav-das-loc-delhi-high-court-centre-mumbai-police-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "en": {
-    "title": "Centre tells Delhi High Court: Mumbai Police issued lookout circular against CJP's Saurav Das over passport discrepancies",
-    "summary": "The Centre told the Delhi High Court on Thursday that the Mumbai Police issued a Look Out Circular against CJP co-convener Saurav Das on November 23 over alleged discrepancies in his passport details. The court sought the Centre's response and listed the matter for December 9."
-   },
-   "featured": false,
-   "hi": {
-    "title": "सौरव दास के खिलाफ लुकआउट सर्कुलर जारी, केंद्र ने दिल्ली हाई कोर्ट को बताया — 9 दिसंबर को अगली सुनवाई",
-    "summary": "केंद्र ने गुरुवार को दिल्ली हाई कोर्ट को बताया कि मुंबई पुलिस ने सीजेपी सह-संयोजक सौरव दास के खिलाफ 23 नवंबर को लुकआउट सर्कुलर जारी किया था। पासपोर्ट विवरण में कथित गड़बड़ी इसका कारण बताई गई है। कोर्ट ने केंद्र से जवाब माँगा है और अगली सुनवाई 9 दिसंबर को होगी।"
-   },
-   "id": "saurav-das-loc-delhi-high-court-centre-mumbai-police-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/saurav-das-loc-delhi-high-court-centre-mumbai-police-november-26.jpg",
-   "publishedAt": "2026-11-26T12:56:34+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
    "trending": true
   }
  ]
