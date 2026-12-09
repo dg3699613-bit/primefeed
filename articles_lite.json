@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-09T20:19:30+05:30",
+ "updatedAt": "2026-12-09T20:29:59+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/wayanad-brahmagiri-society-fraud-ex-mla-six-booked-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/wayanad-brahmagiri-society-fraud-ex-mla-six-booked-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Wayanad",
+   "featured": false,
+   "id": "wayanad-brahmagiri-society-fraud-ex-mla-six-booked-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/wayanad-brahmagiri-society-fraud-ex-mla-six-booked-december-09.jpg",
+   "publishedAt": "2026-12-09T20:27:45+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Kerala",
+   "sub": "Scams & Fraud",
+   "trending": false,
+   "hi": {
+    "title": "वायनाड: ब्रह्मगिरि सोसाइटी में 22.72 करोड़ रुपये की कथित धोखाधड़ी, पूर्व विधायक समेत 6 पर केस",
+    "summary": "वायनाड की मीनंगाडी पुलिस ने ब्रह्मगिरि डेवलपमेंट सोसाइटी में कथित अनियमितताओं को लेकर पूर्व विधायक पी. कृष्णप्रसाद समेत 6 लोगों के खिलाफ धोखाधड़ी का केस दर्ज किया है। एफआईआर में कहा गया है कि जमाकर्ताओं से लिया गया 22.72 करोड़ रुपये वापस नहीं किया गया।"
+   },
+   "en": {
+    "title": "Wayanad: Ex-MLA among six booked in alleged Rs 22.72 crore Brahmagiri society fraud",
+    "summary": "Meenangadi police in Wayanad have registered a cheating case against six people, including former Sulthan Bathery MLA P. Krishnaprasad, over alleged irregularities at the Brahmagiri Development Society. The FIR says Rs 22.72 crore collected from depositors was not repaid."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/paraguay-deadly-storm-eight-killed-asuncion-blackout-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/paraguay-deadly-storm-eight-killed-asuncion-blackout-december-09-hi.mp3",
@@ -3284,29 +3307,6 @@
    "en": {
     "title": "RJD issues show-cause notices to three MPs who backed delimitation Bills",
     "summary": "The RJD has issued show-cause notices to three of its Lok Sabha MPs — Misa Bharti, Abhay Kumar Sinha and Surendra Prasad Yadav — for voting in favour of the delimitation Bills despite the party whip to oppose them. Buxar MP Sudhakar Singh was the only RJD lawmaker to vote against."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uttar-pradesh-hikes-sugarcane-price-early-variety-450-per-quintal-december-04-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uttar-pradesh-hikes-sugarcane-price-early-variety-450-per-quintal-december-04-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "district": "",
-   "featured": false,
-   "id": "uttar-pradesh-hikes-sugarcane-price-early-variety-450-per-quintal-december-04",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/uttar-pradesh-hikes-sugarcane-price-early-variety-450-per-quintal-december-04.jpg",
-   "publishedAt": "2026-12-04T09:38:38+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Uttar Pradesh",
-   "sub": "Uttar Pradesh",
-   "trending": true,
-   "hi": {
-    "title": "उत्तर प्रदेश ने गन्ने का दाम बढ़ाया; अगेती किस्म ₹450 प्रति क्विंटल मिलेगी",
-    "summary": "उत्तर प्रदेश सरकार ने गुरुवार को गन्ने का राज्य परामर्श मूल्य बढ़ा दिया। अगेती किस्म का दाम ₹450 प्रति क्विंटल हो गया है। मुख्यमंत्री योगी आदित्यनाथ ने कहा कि ₹4,500 करोड़ सीधे किसानों के बैंक खातों में भेजे जाएँगे।"
-   },
-   "en": {
-    "title": "Uttar Pradesh hikes sugarcane price; early variety to fetch ₹450 per quintal",
-    "summary": "The Uttar Pradesh government on Thursday raised the state-advised price of sugarcane, taking the rate for early-maturing varieties to ₹450 per quintal. Chief Minister Yogi Adityanath said ₹4,500 crore would be transferred directly to farmers' bank accounts."
    }
   }
  ]
