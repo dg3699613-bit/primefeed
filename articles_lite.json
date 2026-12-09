@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T18:08:26+05:30",
+ "updatedAt": "2026-12-09T18:21:29+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhangar-gang-rape-six-arrested-two-women-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhangar-gang-rape-six-arrested-two-women-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "South 24 Parganas",
+   "featured": false,
+   "id": "bhangar-gang-rape-six-arrested-two-women-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhangar-gang-rape-six-arrested-two-women-december-09.jpg",
+   "publishedAt": "2026-12-09T18:19:36+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "West Bengal",
+   "sub": "Police & Crime",
+   "trending": true,
+   "hi": {
+    "title": "कोलकाता के पास भांगर में 2 महिलाओं से सामूहिक दुष्कर्म, 6 आरोपी गिरफ्तार; छापे के दौरान दूसरी पीड़िता को बचाया",
+    "summary": "पश्चिम बंगाल के भांगर इलाके में 2 महिलाओं से सामूहिक दुष्कर्म के आरोप में 6 लोगों को गिरफ्तार किया गया है। पहली पीड़िता की शिकायत पर छापा मारने गई पुलिस को उसी खेत में दूसरी युवती से दुष्कर्म करते हुए आरोपी मिले — उसे बचा लिया गया।"
+   },
+   "en": {
+    "title": "Six arrested for allegedly gang-raping two women near Kolkata; second survivor rescued during raid",
+    "summary": "Six men have been arrested in West Bengal's Bhangar area for allegedly gang-raping two women in separate incidents. Police raiding the field on the first survivor's complaint found the group allegedly assaulting a second woman there and rescued her."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-cm-revanth-reddy-emergency-review-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-cm-revanth-reddy-emergency-review-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Health",
+   "featured": false,
+   "id": "nipah-cm-revanth-reddy-emergency-review-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nipah-cm-revanth-reddy-emergency-review-december-09.jpg",
+   "publishedAt": "2026-12-09T18:19:36+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Diseases",
+   "trending": true,
+   "hi": {
+    "title": "निपाह पर सीएम रेवंत रेड्डी की आपात समीक्षा, केंद्र से लगातार संपर्क; दिशानिर्देश जारी होंगे",
+    "summary": "तेलंगाना के मुख्यमंत्री ए. रेवंत रेड्डी ने बुधवार को निपाह वायरस की स्थिति पर आपात समीक्षा बैठक की। उन्होंने कहा कि सरकार केंद्रीय स्वास्थ्य मंत्री जेपी नड्डा के संपर्क में है और जल्द दिशानिर्देश जारी करेगी।"
+   },
+   "en": {
+    "title": "Revanth Reddy holds emergency review on Nipah, says in touch with Centre; guidelines soon",
+    "summary": "Telangana Chief Minister A. Revanth Reddy on Wednesday held an emergency review meeting on the Nipah virus situation, saying the state is in constant touch with Union Health Minister JP Nadda and will issue guidelines soon."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/biswanath-mg-hector-e-rickshaw-crash-three-killed-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/biswanath-mg-hector-e-rickshaw-crash-three-killed-december-09-hi.mp3",
@@ -3273,50 +3317,6 @@
    "en": {
     "title": "Repeat offender held for assault on 10-year-old in northwest Delhi park, months after release from jail",
     "summary": "A 10-year-old girl was allegedly sexually assaulted by a man inside a park in northwest Delhi on November 24, police said on Thursday. Locals heard the girl's cries, caught the accused and handed him over to the police. The accused, Rajesh Kumar Sharma, was convicted in a 2018 case involving the sexual assault of a minor and released from jail a few months ago. An FIR has been registered under the POCSO Act."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-closes-sunjay-kapur-mediation-trust-dispute-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-closes-sunjay-kapur-mediation-trust-dispute-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "supreme-court-closes-sunjay-kapur-mediation-trust-dispute-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/supreme-court-closes-sunjay-kapur-mediation-trust-dispute-november-26.jpg",
-   "publishedAt": "2026-11-27T03:57:57+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "hi": {
-    "title": "सुप्रीम कोर्ट ने संजय कपूर के 30,000 करोड़ रुपये के ट्रस्ट विवाद में मध्यस्थता खत्म की; 'अब लड़ाई शुरू'",
-    "summary": "सुप्रीम कोर्ट ने गुरुवार को दिवंगत उद्योगपति संजय कपूर के पारिवारिक ट्रस्ट को लेकर चल रहे विवाद में मध्यस्थता खत्म कर दी। कोर्ट के नियुक्त मध्यस्थ, भारत के पूर्व मुख्य न्यायाधीश डी. वाई. चंद्रचूड़ ने बताया कि 15 बैठकें होने के बावजूद कोई समझौता नहीं हो सका। 81 साल की रानी कपूर ट्रस्ट से 6,000 करोड़ रुपये मांग रही हैं, जबकि ट्रस्ट की कुल संपत्ति करीब 30,000 करोड़ रुपये बताई गई है। कोर्ट ने कहा कि अब वह आदेश पारित करेगा और दावों की जांच अदालत में होगी।"
-   },
-   "en": {
-    "title": "Supreme Court closes mediation in Sunjay Kapur's Rs 30,000-crore trust dispute; 'the battle begins now'",
-    "summary": "The Supreme Court on Thursday closed the mediation in the dispute over late industrialist Sunjay Kapur's family trust after the court-appointed mediator, former Chief Justice of India DY Chandrachud, reported that the talks had reached an impasse despite 15 sittings. Rani Kapur, 81, is seeking Rs 6,000 crore from the trust, whose corpus has been put at around Rs 30,000 crore. The court said it would now pass an order, and the rival claims will be tested in court."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/allahabad-hc-suo-motu-pil-private-land-state-authorities-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/allahabad-hc-suo-motu-pil-private-land-state-authorities-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Lucknow",
-   "featured": false,
-   "id": "allahabad-hc-suo-motu-pil-private-land-state-authorities-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/allahabad-hc-suo-motu-pil-private-land-state-authorities-november-26.jpg",
-   "publishedAt": "2026-11-27T03:41:24+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Uttar Pradesh",
-   "sub": "Courts",
-   "trending": true,
-   "hi": {
-    "title": "इलाहाबाद हाई कोर्ट ने निजी ज़मीन के इस्तेमाल पर खुद संज्ञान लिया, राज्य को 'गंभीर दंडात्मक परिणामों' की चेतावनी",
-    "summary": "इलाहाबाद हाई कोर्ट ने राज्य के अधिकारियों द्वारा बिना अधिग्रहण या खरीद के निजी ज़मीन का इस्तेमाल किए जाने के मामले में खुद संज्ञान लेते हुए जनहित याचिका दर्ज करने का आदेश दिया है। कोर्ट ने कहा कि ज़मीन मालिकों के अधिकारों का उल्लंघन हुआ तो 'गंभीर दंडात्मक परिणाम' भुगतने होंगे। लखनऊ पीठ ने राज्य सरकार और भारतीय राष्ट्रीय राजमार्ग प्राधिकरण को नोटिस जारी करने का निर्देश दिया है। कोर्ट ने कहा कि यह मामला संविधान के अनुच्छेद 300-ए के तहत संपत्ति के अधिकार से जुड़ा है।"
-   },
-   "en": {
-    "title": "Allahabad HC takes suo motu PIL on state use of private land, warns of 'serious penal consequences'",
-    "summary": "The Allahabad High Court has taken up on its own a public interest litigation over state authorities allegedly using private land without acquiring it or buying it, warning that violations of landowners' rights would invite 'serious penal consequences'. A Lucknow bench of Justices Rajan Roy and Manjive Shukla directed the registry to register the PIL and issue notices to the state government and the National Highways Authority of India. The court said the issue touches the right to property under Article 300-A of the Constitution."
    }
   }
  ]
