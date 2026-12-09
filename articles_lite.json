@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T09:05:06+05:30",
+ "updatedAt": "2026-12-09T09:12:13+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/odisha-bandh-bjd-simulia-hooch-protest-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/odisha-bandh-bjd-simulia-hooch-protest-december-09-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "en": {
+    "title": "Odisha bandh: BJD's 8-hour statewide shutdown over Simulia hooch deaths, Rail Roko at Sambalpur",
+    "summary": "The BJD is observing an 8-hour statewide bandh in Odisha on Wednesday over the Simulia spurious liquor deaths in Balasore, with road blockades and a Rail Roko protest at Sambalpur. The party wants the Excise Minister's resignation, Rs 25 lakh compensation for each victim's family and an impartial probe."
+   },
+   "featured": false,
+   "hi": {
+    "title": "ओडिशा बंद: सिमुलिया शराब त्रासदी को लेकर बीजद का 8 घंटे का राज्यव्यापी बंद, रेल रोको और सड़क जाम",
+    "summary": "बालासोर के सिमुलिया में जहरीली शराब से हुई मौतों को लेकर बीजद बुधवार को ओडिशा में सुबह 6 बजे से दोपहर 2 बजे तक 8 घंटे का राज्यव्यापी बंद मना रहा है। संभलपुर में रेल रोको हुआ और कई जगह सड़कें जाम की गईं। पार्टी आबकारी मंत्री के इस्तीफ़े, मृतक परिजनों को 25 लाख रुपये मुआवज़े और निष्पक्ष जाँच की माँग कर रही है।"
+   },
+   "id": "odisha-bandh-bjd-simulia-hooch-protest-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/odisha-bandh-bjd-simulia-hooch-protest-december-09.jpg",
+   "publishedAt": "2026-12-09T09:10:49+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puri-srimandir-drone-no-fly-zone-december-07-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puri-srimandir-drone-no-fly-zone-december-07-hi.mp3",
+   "breaking": false,
+   "category": "Dharm-Astrology",
+   "district": "Puri",
+   "en": {
+    "title": "Drone over Puri Srimandir again: flew in no-fly zone for 30 minutes, police could not catch it",
+    "summary": "A drone flew over the Shree Jagannath Temple in Puri for nearly 30 minutes on Monday afternoon despite the shrine being a declared no-fly zone. Police tried to chase it but could not intercept it, and the operator remains unidentified — the latest in a series of such breaches."
+   },
+   "featured": false,
+   "hi": {
+    "title": "पुरी श्रीमंदिर के ऊपर फिर उड़ा ड्रोन: नो-फ्लाई ज़ोन में 30 मिनट तक मंडराता रहा, पुलिस पकड़ नहीं पाई",
+    "summary": "पुरी के श्री जगन्नाथ मंदिर के ऊपर सोमवार दोपहर एक बार फिर ड्रोन उड़ता देखा गया। नो-फ्लाई ज़ोन होने के बावजूद ड्रोन करीब 30 मिनट तक मंदिर के ऊपर मंडराता रहा। पुलिस ने पीछा किया, लेकिन उसे पकड़ नहीं पाई; ड्रोन उड़ाने वाला अब तक अज्ञात है।"
+   },
+   "id": "puri-srimandir-drone-no-fly-zone-december-07",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/puri-srimandir-drone-no-fly-zone-december-07.jpg",
+   "publishedAt": "2026-12-09T09:10:49+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Odisha",
+   "sub": "Mandir & Teerth",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lucknow-chinhat-paint-factory-fire-december-08-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lucknow-chinhat-paint-factory-fire-december-08-hi.mp3",
@@ -3289,50 +3333,6 @@
    "source": "PrimeFeed Desk",
    "state": "Uttar Pradesh",
    "sub": "Uttar Pradesh",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sharad-pawar-admitted-breach-candy-hospital-dehydration-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sharad-pawar-admitted-breach-candy-hospital-dehydration-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "en": {
-    "title": "Sharad Pawar hospitalised again: admitted to Mumbai's Breach Candy Hospital over suspected dehydration",
-    "summary": "NCP (SP) chief Sharad Pawar, 85, was admitted to Mumbai's Breach Candy Hospital on Thursday with his condition appearing to be due to dehydration, his daughter and MP Supriya Sule said. Sule left a party meeting midway to be with her father."
-   },
-   "featured": false,
-   "hi": {
-    "title": "शरद पवार फिर ब्रीच कैंडी अस्पताल में भर्ती, डिहाइड्रेशन की आशंका; बेटी सुप्रिया सुले ने कहा — काम कम करें, सफर भी",
-    "summary": "राष्ट्रवादी कांग्रेस पार्टी (शरदचंद्र पवार) के प्रमुख शरद पवार (85) को गुरुवार को मुंबई के ब्रीच कैंडी अस्पताल में भर्ती कराया गया। उनकी बेटी और सांसद सुप्रिया सुले ने कहा कि डिहाइड्रेशन की आशंका है। सुले पार्टी की बैठक बीच में छोड़कर पिता के पास पहुँचीं।"
-   },
-   "id": "sharad-pawar-admitted-breach-candy-hospital-dehydration-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sharad-pawar-admitted-breach-candy-hospital-dehydration-november-26.jpg",
-   "publishedAt": "2026-11-26T14:15:14+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Regional Parties",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anuppur-kotma-nh43-truck-accident-two-killed-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anuppur-kotma-nh43-truck-accident-two-killed-november-26-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "district": "Anuppur",
-   "en": {
-    "title": "Two killed as wood-laden truck rams stationary truck on NH-43 near Anuppur's Kotma",
-    "summary": "A wood-laden truck rammed a stationary truck on National Highway 43 near Kotma in Anuppur district in the early hours of Thursday, killing the driver and his helper on the spot. Both bodies were trapped in the crushed cabin and had to be cut out."
-   },
-   "featured": false,
-   "hi": {
-    "title": "अनूपपुर के कोतमा में खड़े ट्रक से टकराया लकड़ी से लदा ट्रक, चालक और हेल्पर की मौत",
-    "summary": "अनूपपुर जिले के कोतमा के पास राष्ट्रीय राजमार्ग 43 पर गुरुवार तड़के लकड़ी से लदे ट्रक ने सड़क किनारे खड़े ट्रक को टक्कर मार दी। हादसे में चालक और उसके हेल्पर की मौके पर ही मौत हो गई। कुचले हुए केबिन में फंसे दोनों शवों को काटकर निकालना पड़ा।"
-   },
-   "id": "anuppur-kotma-nh43-truck-accident-two-killed-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/anuppur-kotma-nh43-truck-accident-two-killed-november-26.jpg",
-   "publishedAt": "2026-11-26T14:01:29+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Madhya Pradesh",
-   "sub": "Others",
    "trending": true
   }
  ]
