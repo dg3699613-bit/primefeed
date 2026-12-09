@@ -1,6 +1,56 @@
 {
  "articles": [
   {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gmch-icu-fire-guwahati-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gmch-icu-fire-guwahati-december-09-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "district": "Kamrup Metro",
+   "en": {
+    "body": "Guwahati: A fire broke out in the Intensive Care Unit (ICU) of the newly constructed building of Gauhati Medical College and Hospital (GMCH) in Guwahati on Tuesday night, after an electrical fault was detected while plug points inside the ICU were being checked. No patients were inside the ICU when the fire broke out, and no one was hurt.\n\nGMCH Additional Superintendent Dr Raktim Pratim Tamuli said the hospital's firefighting system responded immediately and brought the fire under control. But he raised serious questions about the electrical work in the new building, particularly the plug points meant to power critical medical equipment such as ventilators.\n\n\"Who is responsible for the plug points? If a ventilator cannot remain operational even for 15 minutes, how can such a facility function?\" Dr Tamuli asked, suggesting there may have been negligence in the electrical work.\n\nGMCH has ordered a detailed investigation to establish responsibility. Dr Tamuli said the probe would not be limited to the contractor who did the work — officials and employees of the Public Works Department (PWD) and the Electricity Department would also come under its scope.\n\n\"We cannot allow patients' lives to be put at risk like this,\" he said, adding that accountability would be fixed after every aspect of the incident had been examined. The fire has put the spotlight on the electrical safety of the new building, which was meant to add modern critical-care capacity to Assam's largest government hospital.\n\nPhoto: Pratidin Time",
+    "summary": "A fire broke out in the ICU of the newly built block of Gauhati Medical College and Hospital in Guwahati on Tuesday night after an electrical fault was found at a plug point. No patients were inside the ICU, so no one was hurt, but the hospital has ordered a detailed probe covering the contractor, the PWD and the Electricity Department.",
+    "title": "Fire in ICU of Guwahati's GMCH new building; no patients inside, probe ordered into plug points"
+   },
+   "featured": false,
+   "hi": {
+    "body": "गुवाहाटी: गुवाहाटी मेडिकल कॉलेज अस्पताल (जीएमसीएच) की नई बनी इमारत के गहन चिकित्सा कक्ष (आईसीयू) में मंगलवार रात आग लग गई। आईसीयू के अंदर प्लग पॉइंट की जाँच के दौरान बिजली में खराबी पाई गई थी, जिसके बाद आग भड़क उठी। आग लगने के समय आईसीयू के अंदर कोई मरीज़ नहीं था, इसलिए कोई घायल नहीं हुआ।\n\nजीएमसीएच के अतिरिक्त अधीक्षक डॉ. राक्तिम प्रतिम तमुली ने बताया कि अस्पताल की अग्निशमन व्यवस्था ने तुरंत काम किया और आग पर काबू पा लिया गया। लेकिन उन्होंने नई इमारत के बिजली के काम पर गंभीर सवाल उठाए, खासकर उन प्लग पॉइंट पर जो वेंटिलेटर जैसे ज़रूरी चिकित्सा उपकरणों को बिजली देते हैं।\n\n'प्लग पॉइंट के लिए ज़िम्मेदार कौन है? अगर वेंटिलेटर 15 मिनट भी नहीं चल सकता, तो ऐसी सुविधा कैसे काम करेगी?' डॉ. तमुली ने सवाल उठाते हुए कहा कि बिजली के काम में लापरवाही हुई हो सकती है।\n\nजीएमसीएच ने ज़िम्मेदारी तय करने के लिए विस्तृत जाँच के आदेश दिए हैं। डॉ. तमुली ने कहा कि जाँच सिर्फ काम करने वाले ठेकेदार तक सीमित नहीं रहेगी — लोक निर्माण विभाग (पीडब्ल्यूडी) और बिजली विभाग के अधिकारी और कर्मचारी भी इसके दायरे में आएँगे।\n\n'हम मरीज़ों की जान को इस तरह खतरे में नहीं डाल सकते,' उन्होंने कहा। उन्होंने कहा कि घटना के हर पहलू की जाँच के बाद ज़िम्मेदारी तय की जाएगी। इस आग ने नई इमारत की बिजली सुरक्षा पर सवाल खड़े कर दिए हैं, जबकि यह इमारत असम के सबसे बड़े सरकारी अस्पताल में आधुनिक गहन चिकित्सा सुविधा जोड़ने के लिए बनाई गई थी।\n\nफ़ोटो साभार: प्रतिदिन टाइम",
+    "summary": "गुवाहाटी मेडिकल कॉलेज अस्पताल (जीएमसीएच) की नई बनी इमारत के आईसीयू में मंगलवार रात प्लग पॉइंट में बिजली की खराबी के बाद आग लग गई। आईसीयू के अंदर कोई मरीज़ नहीं था, इसलिए कोई घायल नहीं हुआ। अस्पताल ने ठेकेदार, पीडब्ल्यूडी और बिजली विभाग को जाँच के दायरे में रखते हुए विस्तृत जाँच के आदेश दिए हैं।",
+    "title": "गुवाहाटी के जीएमसीएच की नई इमारत के आईसीयू में आग, कोई मरीज़ नहीं था; प्लग पॉइंट की जाँच के आदेश"
+   },
+   "id": "gmch-icu-fire-guwahati-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gmch-icu-fire-guwahati-december-09.jpg",
+   "publishedAt": "2026-12-09T12:36:37+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Assam",
+   "sub": "Others",
+   "trending": true
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmedabad-crime-branch-mephedrone-factory-gurugram-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmedabad-crime-branch-mephedrone-factory-gurugram-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Gurugram",
+   "en": {
+    "body": "Gurugram: The Ahmedabad Crime Branch and Gurugram police have, in a joint operation, busted a mephedrone manufacturing unit in Haryana's Gurugram district, arresting three Nigerian nationals and seizing around 10 kg of the synthetic drug, officials said on Wednesday.\n\n\"Ahmedabad Crime Branch has busted an MD (mephedrone) drug factory in Gurugram in a joint operation with Gurugram police,\" Deputy Commissioner of Police (Crime) Ajit Rajian said.\n\nThe factory was being run from a farmhouse in the Sohna area of Gurugram, in an isolated house in Ranika Singola village, about 5 km from the main road. Police said the unit had allegedly been operating for about a year, chosen for its secluded location so the manufacturing could go on without attracting attention.\n\nThe police seized around 10 kg of ready-to-sell mephedrone (MD), 500 gm of ganja and 50-60 kg of raw materials used in manufacturing the synthetic drug from the unit. Officials said the seizure and counting process was still under way, and the final quantity would be confirmed after the assessment is complete.\n\nThe arrested accused have been identified as Dabo Jean Michel, Onyeagbor Samuel Ifeanyi and Livinus Okoro Izunna. According to preliminary information, the three had entered India on medical or tourist visas. An FIR has been registered under the Narcotic Drugs and Psychotropic Substances (NDPS) Act, and the accused are in police custody for questioning.\n\nGujarat Deputy Chief Minister Harsh Sanghavi said the trail began 20 days ago with a peddler caught in Ahmedabad, and the investigation led the police from that small seizure to the factory in Gurugram. \"From the small seller to the maker, the whole chain is broken,\" he wrote in a post on X.\n\nPolice said the investigation would now trace the source of the raw materials, the intended supply network and whether others were involved in manufacturing and distribution. The Crime Branch also clarified that this factory has no link to the drug case Delhi Police busted in the National Capital Region two days earlier, and the two are being treated as separate networks.\n\nPhoto: Pexels / Kat Wilcox",
+    "summary": "The Ahmedabad Crime Branch and Gurugram police have busted a mephedrone factory in a farmhouse in Gurugram's Sohna area, arresting three Nigerian nationals. Around 10 kg of finished mephedrone, 500 gm of ganja and 50-60 kg of raw material were seized from a unit that had allegedly been running for about a year.",
+    "title": "Mephedrone factory busted in Gurugram's Sohna: 10 kg MD seized, three Nigerian nationals arrested"
+   },
+   "featured": false,
+   "hi": {
+    "body": "गुरुग्राम: अहमदाबाद क्राइम ब्रांच और गुरुग्राम पुलिस ने संयुक्त कार्रवाई में हरियाणा के गुरुग्राम जिले में मेफेड्रोन बनाने वाली एक फैक्ट्री का भंडाफोड़ किया है। पुलिस ने 3 नाइजीरियाई नागरिकों को गिरफ्तार किया है और करीब 10 किलो सिंथेटिक ड्रग जब्त की है। अधिकारियों ने बुधवार को यह जानकारी दी।\n\nअपराध शाखा के पुलिस उपायुक्त (क्राइम) अजित राजियान ने कहा, 'अहमदाबाद क्राइम ब्रांच ने गुरुग्राम पुलिस के साथ संयुक्त कार्रवाई में गुरुग्राम में एमडी (मेफेड्रोन) ड्रग फैक्ट्री का भंडाफोड़ किया है।'\n\nयह फैक्ट्री गुरुग्राम के सोहना इलाके में एक फार्महाउस में चल रही थी — रानिका सिंगोला गाँव में मुख्य सड़क से करीब 5 किलोमीटर दूर स्थित एक सुनसान मकान में। पुलिस के अनुसार यह इकाई करीब 1 साल से चल रही थी, और इसे जानबूझकर सुनसान जगह पर बनाया गया था ताकि बिना किसी की नज़र में आए ड्रग बनाई जा सके।\n\nछापे में पुलिस ने करीब 10 किलो तैयार मेफेड्रोन (एमडी), 500 ग्राम गांजा और ड्रग बनाने में इस्तेमाल होने वाला 50-60 किलो कच्चा माल जब्त किया है। अधिकारियों ने बताया कि जब्त सामान की गिनती और जाँच अभी चल रही है, और आकलन पूरा होने के बाद अंतिम मात्रा की पुष्टि की जाएगी।\n\nगिरफ्तार आरोपियों की पहचान डाबो जीन मिशेल, ओन्यागबोर सैमुअल इफेयानी और लिविनस ओकोरो इज़ुन्ना के रूप में हुई है। शुरुआती जानकारी के अनुसार तीनों मेडिकल या पर्यटक वीज़ा पर भारत आए थे। उनके खिलाफ नारकोटिक ड्रग्स एंड साइकोट्रॉपिक सब्सटेंस (एनडीपीएस) एक्ट के तहत मामला दर्ज किया गया है और पूछताछ के लिए वे पुलिस हिरासत में हैं।\n\nगुजरात के उपमुख्यमंत्री हर्ष संघवी ने बताया कि इस मामले की शुरुआत 20 दिन पहले अहमदाबाद में एक छोटे विक्रेता की गिरफ्तारी से हुई थी, और जाँच उसी छोटी जब्ती से गुरुग्राम की फैक्ट्री तक पहुँची। उन्होंने एक्स पर लिखा, 'छोटे विक्रेता से लेकर बनाने वाले तक, पूरी कड़ी टूट गई है।'\n\nपुलिस अब कच्चे माल के स्रोत, सप्लाई के नेटवर्क और इसमें शामिल अन्य लोगों का पता लगा रही है। क्राइम ब्रांच ने यह भी साफ किया कि इस फैक्ट्री का 2 दिन पहले दिल्ली पुलिस द्वारा राष्ट्रीय राजधानी क्षेत्र में भंडाफोड़ किए गए ड्रग मामले से कोई संबंध नहीं है, और दोनों को अलग-अलग नेटवर्क माना जा रहा है।\n\nफ़ोटो साभार: पेक्सल्स / कैट विल्कॉक्स",
+    "summary": "अहमदाबाद क्राइम ब्रांच और गुरुग्राम पुलिस ने गुरुग्राम के सोहना इलाके में एक फार्महाउस में चल रही मेफेड्रोन फैक्ट्री का भंडाफोड़ किया है। 3 नाइजीरियाई नागरिक गिरफ्तार हुए हैं। करीब 10 किलो तैयार मेफेड्रोन, 500 ग्राम गांजा और 50-60 किलो कच्चा माल जब्त हुआ है। यह इकाई करीब 1 साल से चल रही थी।",
+    "title": "गुरुग्राम के सोहना में एमडी ड्रग फैक्ट्री का भंडाफोड़, 10 किलो मेफेड्रोन जब्त; 3 नाइजीरियाई गिरफ्तार"
+   },
+   "id": "ahmedabad-crime-branch-mephedrone-factory-gurugram-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ahmedabad-crime-branch-mephedrone-factory-gurugram-december-09.jpg",
+   "publishedAt": "2026-12-09T12:36:37+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Haryana",
+   "sub": "Police & Crime",
+   "trending": true
+  },
+  {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/howrah-sankrail-adulterated-milk-raid-chandan-yadav-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/howrah-sankrail-adulterated-milk-raid-chandan-yadav-december-09-hi.mp3",
    "breaking": false,
@@ -90430,5 +90480,5 @@
    "trending": false
   }
  ],
- "updatedAt": "2026-12-09T12:27:35+05:30"
+ "updatedAt": "2026-12-09T12:37:37+05:30"
 }
