@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T02:14:58+05:30",
+ "updatedAt": "2026-12-10T02:38:43+05:30",
  "articles": [
+  {
+   "id": "bahraich-encounter-rs-25000-reward-history-sheeter-rizwan-arrested-december-09",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-10T02:38:43+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Bahraich",
+   "state": "Uttar Pradesh",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bahraich-encounter-rs-25000-reward-history-sheeter-rizwan-arrested-december-09.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bahraich-encounter-rs-25000-reward-history-sheeter-rizwan-arrested-december-09-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bahraich-encounter-rs-25000-reward-history-sheeter-rizwan-arrested-december-09-en.mp3",
+   "hi": {
+    "title": "बहराइच में मुठभेड़ के बाद 25,000 रुपये के इनामी हिस्ट्रीशीटर को गोली लगी, गिरफ्तार",
+    "summary": "बहराइच के हरदी थाना क्षेत्र में मंगलवार की देर रात मुठभेड़ के बाद पुलिस ने 25,000 रुपये के इनामी हिस्ट्रीशीटर रिज़वान को गिरफ्तार कर लिया। पुलिस के मुताबिक, उसने पुलिस दल पर गोली चलाई थी, जिसके जवाब में उसके दाएँ पैर में गोली लगी। मौके से 1 देसी पिस्तौल बरामद हुई है।"
+   },
+   "en": {
+    "title": "₹25,000-reward history-sheeter held after encounter in Bahraich, shot in the leg",
+    "summary": "Police in Bahraich arrested Rizwan, a history-sheeter carrying a ₹25,000 reward and 24 criminal cases, after an encounter late on Tuesday night in the Hardi police station area. He was shot in the right leg after allegedly opening fire at a police team, and a country-made pistol was recovered from the spot."
+   }
+  },
+  {
+   "id": "hargreaves-lansdown-cyberattack-client-data-stolen-december-09",
+   "category": "Business",
+   "sub": "Banking & Finance",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-10T02:38:43+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hargreaves-lansdown-cyberattack-client-data-stolen-december-09.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hargreaves-lansdown-cyberattack-client-data-stolen-december-09-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hargreaves-lansdown-cyberattack-client-data-stolen-december-09-en.mp3",
+   "hi": {
+    "title": "हारग्रीव्स लैंसडाउन पर साइबर हमला; हैकर्स ने ग्राहकों के नाम, एनआई नंबर और बैलेंस चुराए",
+    "summary": "ब्रिटिश निवेश मंच हारग्रीव्स लैंसडाउन ने कहा है कि हैकर्स ने कुछ ग्राहकों की निजी और खाते से जुड़ी जानकारी हासिल कर ली है, जिसमें नाम, जन्म तिथि, नेशनल इंश्योरेंस नंबर और निवेश का बैलेंस शामिल है। कंपनी ने कहा है कि ग्राहकों का पैसा और निवेश सुरक्षित है और घटना पर काबू पा लिया गया है।"
+   },
+   "en": {
+    "title": "Hargreaves Lansdown hit by cyberattack; hackers got client names, NI numbers and balances",
+    "summary": "British investment platform Hargreaves Lansdown said hackers obtained personal and account information of some clients, including names, dates of birth, National Insurance numbers and investment balances. Client money and investments are safe, the firm said, and the incident has been contained."
+   }
+  },
   {
    "id": "uk-blames-iran-july-cyberattack-industrial-devices-december-09",
    "category": "World",
@@ -3237,50 +3281,6 @@
    "en": {
     "title": "Kapurthala: Pickup carrying family back from ash immersion hits tractor-trolley, 2 women killed, 20 injured",
     "summary": "2 women were killed and around 20 people, including children, were injured when a Mahindra pickup carrying around 22 family members back from immersing ashes at Goindwal Sahib collided with a tractor-trolley near Tarpur village in Kapurthala district late on Monday night. 3 people with serious head injuries were referred to Amritsar Medical College; police are investigating the cause."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patna-firing-former-rjd-mla-mukesh-raushan-residence-december-08-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patna-firing-former-rjd-mla-mukesh-raushan-residence-december-08-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Patna",
-   "featured": false,
-   "id": "patna-firing-former-rjd-mla-mukesh-raushan-residence-december-08",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/patna-firing-former-rjd-mla-mukesh-raushan-residence-december-08.jpg",
-   "publishedAt": "2026-12-09T08:06:29+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Bihar",
-   "sub": "Police & Crime",
-   "trending": true,
-   "hi": {
-    "title": "पटना में पूर्व आरजेडी विधायक मुकेश रौशन के घर के बाहर 6-7 राउंड फायरिंग, 2 पकड़े गए",
-    "summary": "मंगलवार शाम करीब 7 बजे अगमकुआँ थाना क्षेत्र की बहादुरपुर हाउसिंग कॉलोनी में पूर्व महुआ विधायक मुकेश कुमार रौशन के आवास के बाहर 6 से 7 राउंड फायरिंग हुई। रौशन के सुरक्षाकर्मियों ने 2 लोगों को पकड़कर पुलिस के हवाले कर दिया, जबकि 7 से 8 लोग बिना नंबर प्लेट वाली स्कूटरों पर भाग निकले। पुलिस का कहना है कि शुरुआती जाँच में मामला वाहन मोड़ने को लेकर हुए विवाद से जुड़ा लग रहा है; तेजस्वी यादव ने कहा कि बिहार में कानून-व्यवस्था पूरी तरह ध्वस्त हो चुकी है।"
-   },
-   "en": {
-    "title": "Firing outside former RJD MLA Mukesh Raushan's Patna home: 6-7 rounds, 2 detained",
-    "summary": "6 to 7 rounds were fired outside the Patna residence of former RJD MLA Mukesh Kumar Raushan on Tuesday evening, near Bahadurpur Housing Colony in the Agamkuan police station area. His private security guards caught 2 suspects and handed them to police, while 7 to 8 others fled on scooters without number plates. Police say preliminary findings point to a dispute over manoeuvring a vehicle; Tejashwi Yadav, who visited Raushan, said law and order in Bihar has completely collapsed."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/eetha-day-5-box-office-41-crore-maatrubhumi-26-crore-december-08-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/eetha-day-5-box-office-41-crore-maatrubhumi-26-crore-december-08-hi.mp3",
-   "breaking": false,
-   "category": "Entertainment",
-   "featured": false,
-   "id": "eetha-day-5-box-office-41-crore-maatrubhumi-26-crore-december-08",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/eetha-day-5-box-office-41-crore-maatrubhumi-26-crore-december-08.jpg",
-   "publishedAt": "2026-12-09T08:06:29+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Bollywood",
-   "trending": true,
-   "hi": {
-    "title": "‘ईथा’ ने 5वें दिन कमाए 7 करोड़, कुल 41.75 करोड़; सलमान की ‘मातृभूमि’ 26.50 करोड़ पर अटकी",
-    "summary": "श्रद्धा कपूर की 'ईथा' ने मंगलवार को 5वें दिन 7 करोड़ रुपये कमाए, जिससे भारत में इसका कुल नेट 41.75 करोड़ रुपये और दुनियाभर का ग्रॉस 56.83 करोड़ रुपये हो गया। उसी दिन रिलीज़ हुई सलमान खान की 'मातृभूमि: मे वॉर रेस्ट इन पीस' 5वें दिन 2.50 करोड़ रुपये ही कमा सकी और भारत में 26.50 करोड़ रुपये नेट पर है, जबकि दुनियाभर में इसका ग्रॉस 41.45 करोड़ रुपये है।"
-   },
-   "en": {
-    "title": "Eetha earns Rs 7 crore on Day 5, total Rs 41.75 crore; Salman Khan's Maatrubhumi stuck at Rs 26.50 crore",
-    "summary": "Shraddha Kapoor's Eetha earned Rs 7 crore net in India on Tuesday, its 5th day, taking its India net total to Rs 41.75 crore and its worldwide gross to Rs 56.83 crore. Salman Khan's Maatrubhumi: May War Rest in Peace, released the same day, managed Rs 2.50 crore on Day 5 and stands at Rs 26.50 crore net in India, with a worldwide gross of Rs 41.45 crore."
    }
   }
  ]
