@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T12:37:37+05:30",
+ "updatedAt": "2026-12-09T12:48:31+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hazratbal-gate-row-omar-abdullah-waqf-board-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hazratbal-gate-row-omar-abdullah-waqf-board-december-09-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "district": "Srinagar",
+   "en": {
+    "title": "Hazratbal gate row: Omar Abdullah asks Waqf Board to show proof predating December 5, 2025",
+    "summary": "Chief Minister Omar Abdullah has challenged the Jammu and Kashmir Waqf Board and critics of the naming of Dargah Hazratbal's new gates to produce photographs, orders or records predating December 5, 2025. The row is over two new gateways named 'Bab-us-Salam' and 'Bab-un-Noor', inaugurated on December 5 at a combined cost of Rs 129.68 lakh."
+   },
+   "featured": false,
+   "hi": {
+    "title": "हज़रतबल गेट विवाद: उमर अब्दुल्ला ने वक्फ बोर्ड से माँगा 5 दिसंबर 2025 से पहले का सबूत",
+    "summary": "मुख्यमंत्री उमर अब्दुल्ला ने जम्मू-कश्मीर वक्फ बोर्ड और दरगाह हज़रतबल के नए गेटों के नामकरण पर सवाल उठाने वालों से कहा है कि वे 5 दिसंबर 2025 से पहले के फोटो, आदेश या दस्तावेज़ पेश करें। विवाद 2 नए गेटों 'बाब-उस-सलाम' और 'बाब-उन-नूर' के नाम पर है, जिनका उद्घाटन 5 दिसंबर को हुआ था और जिन पर कुल 129.68 लाख रुपये खर्च हुए हैं।"
+   },
+   "id": "hazratbal-gate-row-omar-abdullah-waqf-board-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hazratbal-gate-row-omar-abdullah-waqf-board-december-09.jpg",
+   "publishedAt": "2026-12-09T12:47:24+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Jammu and Kashmir",
+   "sub": "Others",
+   "trending": false
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manoj-kumar-bhatia-dies-dhamaal-cid-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manoj-kumar-bhatia-dies-dhamaal-cid-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Entertainment",
+   "en": {
+    "title": "Dhamaal and CID actor Manoj Kumar Bhatia dies; CINTAA pays tribute",
+    "summary": "Veteran actor Manoj Kumar Bhatia, known for Dhamaal, Junooniyat and a long list of television shows including Chandrakanta and CID, died on December 7 after a career spanning more than 300 films and TV shows. CINTAA confirmed his death; the cause has not been disclosed."
+   },
+   "featured": false,
+   "hi": {
+    "title": "धमाल और सीआईडी के अभिनेता मनोज कुमार भाटिया का निधन, सिनेमा और टीवी में 300 से ज्यादा काम",
+    "summary": "धमाल, जुनूनियत और चंद्रकांता व सीआईडी समेत टीवी के कई लोकप्रिय शो के लिए जाने जाने वाले दिग्गज अभिनेता मनोज कुमार भाटिया का 7 दिसंबर को निधन हो गया। उनका करियर 300 से ज्यादा फिल्मों और टीवी शो तक फैला था। सिंटा ने उनके निधन की पुष्टि की है; मौत की वजह का खुलासा नहीं हुआ है।"
+   },
+   "id": "manoj-kumar-bhatia-dies-dhamaal-cid-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/manoj-kumar-bhatia-dies-dhamaal-cid-december-09.jpg",
+   "publishedAt": "2026-12-09T12:47:24+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Bollywood",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gmch-icu-fire-guwahati-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gmch-icu-fire-guwahati-december-09-hi.mp3",
@@ -3285,50 +3329,6 @@
    "publishedAt": "2026-11-26T19:53:42+05:30",
    "source": "PrimeFeed Desk",
    "sub": "Parliament",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/belagavi-district-court-bomb-threat-hoax-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/belagavi-district-court-bomb-threat-hoax-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Belagavi",
-   "en": {
-    "title": "Bomb threat email to Belagavi District Court turns out to be a hoax; bomb squad finds nothing after full search",
-    "summary": "A threatening email claiming a bomb had been planted in the Belagavi District Court triggered panic on Thursday, with the bomb squad and dog squad searching the premises and the vehicles parked there. Police found nothing and declared it a hoax, and are now tracing the source of the email. A similar threat to the Belagavi City Corporation earlier this month had also turned out to be false."
-   },
-   "featured": false,
-   "hi": {
-    "title": "बेलगावि जिला अदालत को बम से उड़ाने की धमकी निकली अफवाह, बम निरोधक दस्ते को कुछ नहीं मिला",
-    "summary": "बेलगावि जिला अदालत में बम रखे होने की धमकी वाला ईमेल मिलने के बाद गुरुवार को हड़कंप मच गया। बम निरोधक दस्ते और श्वान दस्ते ने अदालत परिसर और वहाँ खड़े वाहनों की पूरी तलाशी ली, लेकिन कुछ नहीं मिला। पुलिस ने धमकी को अफवाह बताया है और ईमेल भेजने वाले की तलाश कर रही है। इस महीने की शुरुआत में बेलगावि नगर निगम को मिली ऐसी ही धमकी भी झूठी निकली थी।"
-   },
-   "id": "belagavi-district-court-bomb-threat-hoax-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/belagavi-district-court-bomb-threat-hoax-november-26.jpg",
-   "publishedAt": "2026-11-26T19:32:47+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Karnataka",
-   "sub": "Police & Crime",
-   "trending": false
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ibm-ends-h1b-green-card-sponsorship-indian-employees-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ibm-ends-h1b-green-card-sponsorship-indian-employees-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "en": {
-    "title": "IBM ends H-1B and green card sponsorship for most consulting roles; Indian employees face relocation or exit by December 31",
-    "summary": "IBM is ending US visa and green card sponsorship for most positions in its consulting division, its largest business with more than 150,000 employees. Affected foreign workers, including Indian professionals, have 3 weeks to choose between relocating to an IBM role outside the US or leaving the company by December 31, with 3 months' severance for those who do not move. One employee estimated that relocating to India could mean an 80% pay cut."
-   },
-   "featured": false,
-   "hi": {
-    "title": "आईबीएम ने कंसल्टिंग के अधिकतर पदों पर एच-1बी और ग्रीन कार्ड स्पॉन्सरशिप खत्म की, भारतीय कर्मचारियों के सामने तबादला या नौकरी छोड़ने का विकल्प",
-    "summary": "आईबीएम अपनी सबसे बड़ी इकाई कंसल्टिंग डिवीजन के अधिकतर पदों पर अमेरिका में वीजा और ग्रीन कार्ड स्पॉन्सरशिप खत्म कर रहा है। भारतीय पेशेवरों समेत प्रभावित विदेशी कर्मचारियों को 3 हफ्ते में फैसला करना है — अमेरिका से बाहर आईबीएम की किसी भूमिका में तबादला लें या 31 दिसंबर तक कंपनी छोड़ दें। तबादला न लेने वालों को 3 महीने का सेवरेंस मिलेगा। 1 कर्मचारी का अनुमान है कि भारत तबादले पर वेतन में 80% की कटौती हो सकती है।"
-   },
-   "id": "ibm-ends-h1b-green-card-sponsorship-indian-employees-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ibm-ends-h1b-green-card-sponsorship-indian-employees-november-26.jpg",
-   "publishedAt": "2026-11-26T19:32:47+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Economy",
    "trending": true
   }
  ]
