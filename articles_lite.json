@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-09T19:11:27+05:30",
+ "updatedAt": "2026-12-09T19:30:14+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-korea-multiple-ballistic-missiles-first-test-40-days-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-korea-multiple-ballistic-missiles-first-test-40-days-december-09-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "north-korea-multiple-ballistic-missiles-first-test-40-days-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/north-korea-multiple-ballistic-missiles-first-test-40-days-december-09.jpg",
+   "publishedAt": "2026-12-09T19:27:10+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Asia",
+   "trending": true,
+   "hi": {
+    "title": "उत्तर कोरिया ने दागीं कई कम दूरी की बैलिस्टिक मिसाइलें, करीब 40 दिन में पहला परीक्षण",
+    "summary": "उत्तर कोरिया ने बुधवार को जापान सागर की ओर कई कम दूरी की बैलिस्टिक मिसाइलें दागीं। दक्षिण कोरिया और जापान के अनुसार मिसाइलें 800 किलोमीटर से अधिक दूर तक गईं और यह करीब 40 दिन में पहला ज्ञात परीक्षण है।"
+   },
+   "en": {
+    "title": "North Korea fires multiple short-range ballistic missiles, its first test in about 40 days",
+    "summary": "North Korea fired multiple short-range ballistic missiles toward the Sea of Japan on Wednesday, its first such test in about 40 days. South Korea said the missiles flew more than 800 km, while Japan detected two missiles and lodged a protest, calling the launches a violation of UN Security Council resolutions."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cabinet-approves-gumani-malda-rail-line-ganga-bridge-5451-crore-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cabinet-approves-gumani-malda-rail-line-ganga-bridge-5451-crore-december-09-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "cabinet-approves-gumani-malda-rail-line-ganga-bridge-5451-crore-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cabinet-approves-gumani-malda-rail-line-ganga-bridge-5451-crore-december-09.jpg",
+   "publishedAt": "2026-12-09T19:27:10+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Government & Policy",
+   "trending": true,
+   "hi": {
+    "title": "कैबिनेट ने मंज़ूर की गुमानी-मालदा के बीच 5,451 करोड़ रुपये की रेल लाइन, गंगा पर बनेगा नया पुल",
+    "summary": "केंद्रीय मंत्रिमंडल ने झारखंड के गुमानी और पश्चिम बंगाल के मालदा टाउन के बीच तीसरी और चौथी रेल लाइन को मंज़ूरी दे दी है। गंगा पर नया पुल भी बनेगा और परियोजना की लागत करीब 5,451 करोड़ रुपये है। बैठक में पूर्वोत्तर की योजनाएँ बढ़ाने, धरोहर नीति और खोपरा का समर्थन मूल्य बढ़ाने को भी मंज़ूरी मिली।"
+   },
+   "en": {
+    "title": "Cabinet clears Rs 5,451 crore Gumani-Malda rail line with new bridge over the Ganga",
+    "summary": "The Union Cabinet has cleared third and fourth railway lines between Gumani in Jharkhand and Malda Town in West Bengal, including a new bridge over the Ganga, at a cost of about Rs 5,451 crore. The meeting also extended Northeast development schemes, cleared a heritage partnership policy and raised the copra support price."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bangladesh-new-ganges-water-pact-guarantee-clause-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bangladesh-new-ganges-water-pact-guarantee-clause-december-09-hi.mp3",
@@ -3269,52 +3311,6 @@
    "en": {
     "title": "Bank strike hits services at some PSU banks over IDBI privatisation",
     "summary": "Banking services at some public sector bank branches were hit on Thursday as employees and officers observed a one-day nationwide strike against the proposed sale of a 60 per cent stake in IDBI Bank to Canada's Fairfax Financial Holdings. About 2.5 lakh employees and officers took part in the strike, while the State Bank of India remained unaffected."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ipl-2027-auction-282-players-ben-stokes-december-03-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ipl-2027-auction-282-players-ben-stokes-december-03-hi.mp3",
-   "breaking": false,
-   "category": "Sports",
-   "district": "",
-   "featured": false,
-   "id": "ipl-2027-auction-282-players-ben-stokes-december-03",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ipl-2027-auction-282-players-ben-stokes-december-03.jpg",
-   "publishedAt": "2026-12-04T08:43:29+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Goa",
-   "sub": "Cricket",
-   "trending": true,
-   "hi": {
-    "title": "आईपीएल 2027 नीलामी: बेन स्टोक्स समेत 282 खिलाड़ी शॉर्टलिस्ट, 16 दिसंबर को गोवा में नीलामी",
-    "summary": "इंग्लैंड के पूर्व कप्तान बेन स्टोक्स उन 282 खिलाड़ियों में शामिल हैं, जिन्हें 16 दिसंबर को गोवा में होने वाली इंडियन प्रीमियर लीग 2027 की नीलामी के लिए शॉर्टलिस्ट किया गया है। बीसीसीआई ने गुरुवार को अंतिम सूची जारी की, जिसमें 208 भारतीय और 74 विदेशी खिलाड़ी हैं। 10 फ्रेंचाइज़ियों के 66 स्लॉट के लिए बोली लगेगी।"
-   },
-   "en": {
-    "title": "IPL 2027 auction: Ben Stokes among 282 players shortlisted for Goa auction",
-    "summary": "Former England captain Ben Stokes is among 282 players shortlisted for the Indian Premier League 2027 auction, to be held in Goa on December 16. The list, finalised by the BCCI on Thursday, includes 208 Indian and 74 overseas players, who will compete for 66 slots across the 10 franchises."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nvidia-ceo-jensen-huang-senate-hearing-ai-chips-smuggled-china-december-03-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nvidia-ceo-jensen-huang-senate-hearing-ai-chips-smuggled-china-december-03-hi.mp3",
-   "breaking": false,
-   "category": "International",
-   "district": "",
-   "featured": false,
-   "id": "nvidia-ceo-jensen-huang-senate-hearing-ai-chips-smuggled-china-december-03",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nvidia-ceo-jensen-huang-senate-hearing-ai-chips-smuggled-china-december-03.jpg",
-   "publishedAt": "2026-12-04T08:38:29+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "",
-   "sub": "Technology",
-   "trending": false,
-   "hi": {
-    "title": "एनवीडिया प्रमुख जेनसन हुआंग ने अमेरिकी सीनेट में माना, एआई चिप्स की चीन में तस्करी हो रही है",
-    "summary": "एनवीडिया के मुख्य कार्यकारी जेनसन हुआंग ने गुरुवार को अमेरिकी सीनेट की एक समिति को बताया कि उनका मानना है कि कंपनी के उन्नत एआई चिप्स वाले कंप्यूटरों की चीन में तस्करी हो रही है। उन्होंने कम से कम एक ऐसा मामला स्वीकार किया, जिसमें एक सिस्टम निर्माता ने एनवीडिया चिप्स वाले कंप्यूटर सिस्टम चीन भेजे थे, और कहा कि कंपनी ने इस मामले में कानून प्रवर्तन एजेंसियों के साथ काम किया था।"
-   },
-   "en": {
-    "title": "Nvidia chief Jensen Huang tells US Senate he believes AI chips are being smuggled into China",
-    "summary": "Nvidia chief executive Jensen Huang told a US Senate committee on Thursday that he believes computers containing the company's advanced AI chips are being smuggled into China. He acknowledged at least one case in which a system maker diverted computer systems fitted with Nvidia chips into China, and said the company had worked with law enforcement in the matter."
    }
   }
  ]
