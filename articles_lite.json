@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T18:00:06+05:30",
+ "updatedAt": "2026-12-09T18:08:26+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/biswanath-mg-hector-e-rickshaw-crash-three-killed-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/biswanath-mg-hector-e-rickshaw-crash-three-killed-december-09-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "district": "Biswanath",
+   "featured": false,
+   "id": "biswanath-mg-hector-e-rickshaw-crash-three-killed-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/biswanath-mg-hector-e-rickshaw-crash-three-killed-december-09.jpg",
+   "publishedAt": "2026-12-09T18:06:50+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Assam",
+   "sub": "Others",
+   "trending": true,
+   "hi": {
+    "title": "बिस्वनाथ में एमजी हेक्टर ने ई-रिक्शा को टक्कर मारी, 3 की मौत, 4 घायल",
+    "summary": "असम के बिस्वनाथ जिले में मंगलवार देर रात राष्ट्रीय राजमार्ग 15 पर 1 एमजी हेक्टर कार ने पीछे से ई-रिक्शा को टक्कर मार दी। हादसे में 3 युवकों की मौत हो गई, जबकि 4 लोग गंभीर रूप से घायल हैं। कार में सवार लोग मौके से भाग गए।"
+   },
+   "en": {
+    "title": "Three killed, four injured as MG Hector rams e-rickshaw in Assam's Biswanath",
+    "summary": "Three young men were killed and four others critically injured when an MG Hector rammed into an e-rickshaw from behind on National Highway 15 in Assam's Biswanath district late on Tuesday night. The car's occupants allegedly fled the scene."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/yasin-malik-delhi-hc-medical-check-tihar-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/yasin-malik-delhi-hc-medical-check-tihar-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "yasin-malik-delhi-hc-medical-check-tihar-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/yasin-malik-delhi-hc-medical-check-tihar-december-09.jpg",
+   "publishedAt": "2026-12-09T18:06:50+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": true,
+   "hi": {
+    "title": "यासीन मलिक ने जेल में इलाज न मिलने की शिकायत की, दिल्ली हाई कोर्ट ने मेडिकल जाँच का आदेश दिया",
+    "summary": "दिल्ली हाई कोर्ट ने बुधवार को तिहाड़ जेल प्रशासन को निर्देश दिया कि अलगाववादी नेता यासीन मलिक की मेडिकल जाँच कराई जाए। मलिक ने अदालत से कहा था कि जेल में उन्हें सही इलाज नहीं मिल रहा है। अदालत ने उनके दावों पर कोई राय नहीं बनाई और इलाज का फैसला जेल के डॉक्टरों पर छोड़ दिया।"
+   },
+   "en": {
+    "title": "Delhi HC orders medical check of Yasin Malik after he says jail denying him treatment",
+    "summary": "The Delhi High Court on Wednesday directed Tihar Jail authorities to get separatist leader Yasin Malik medically examined, after he told the court he was not receiving proper medical treatment in prison. The court formed no opinion on his claims and left the medical call to the jail's doctors."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-suspected-case-nagarkurnool-jagtial-death-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-suspected-case-nagarkurnool-jagtial-death-december-09-hi.mp3",
@@ -3273,48 +3317,6 @@
    "en": {
     "title": "Allahabad HC takes suo motu PIL on state use of private land, warns of 'serious penal consequences'",
     "summary": "The Allahabad High Court has taken up on its own a public interest litigation over state authorities allegedly using private land without acquiring it or buying it, warning that violations of landowners' rights would invite 'serious penal consequences'. A Lucknow bench of Justices Rajan Roy and Manjive Shukla directed the registry to register the PIL and issue notices to the state government and the National Highways Authority of India. The court said the issue touches the right to property under Article 300-A of the Constitution."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/president-murmu-six-day-tour-kerala-mizoram-nagaland-november-27-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/president-murmu-six-day-tour-kerala-mizoram-nagaland-november-27-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "featured": false,
-   "id": "president-murmu-six-day-tour-kerala-mizoram-nagaland-november-27",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/president-murmu-six-day-tour-kerala-mizoram-nagaland-november-27.jpg",
-   "publishedAt": "2026-11-27T03:41:24+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "National",
-   "trending": true,
-   "hi": {
-    "title": "राष्ट्रपति मुर्मू आज से केरल, मिजोरम और नागालैंड के 6 दिन के दौरे पर",
-    "summary": "राष्ट्रपति द्रौपदी मुर्मू शुक्रवार से केरल, मिजोरम और नागालैंड के 6 दिन के दौरे पर जा रही हैं। वह कलाडी में आदि शंकराचार्य के जन्मस्थान जाएंगी, केरल में वैद्यरत्नम आयुर्वेद कॉलेज के स्वर्ण जयंती समारोह में शामिल होंगी, भारतीय नौसेना अकादमी की पासिंग आउट परेड की सलामी लेंगी, मिजोरम विश्वविद्यालय के दीक्षांत समारोह में जाएंगी और 1 दिसंबर को नागालैंड के किसामा में 27वें हॉर्नबिल उत्सव का उद्घाटन करेंगी।"
-   },
-   "en": {
-    "title": "President Murmu begins 6-day tour of Kerala, Mizoram and Nagaland today",
-    "summary": "President Droupadi Murmu begins a 6-day tour of Kerala, Mizoram and Nagaland on Friday, her office said on Thursday. She will visit Adi Shankaracharya's birthplace at Kalady and attend the golden jubilee valedictory of the Vaidyaratnam Ayurveda College in Kerala, review the passing out parade at the Indian Naval Academy, attend Mizoram University's convocation, and inaugurate the 27th Hornbill Festival at Kisama in Nagaland on December 1."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-win-toss-bowl-first-gurnoor-brar-debut-second-test-christchurch-november-27-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-win-toss-bowl-first-gurnoor-brar-debut-second-test-christchurch-november-27-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "india-win-toss-bowl-first-gurnoor-brar-debut-second-test-christchurch-november-27",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-win-toss-bowl-first-gurnoor-brar-debut-second-test-christchurch-november-27.jpg",
-   "publishedAt": "2026-11-27T03:20:44+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cricket",
-   "trending": true,
-   "hi": {
-    "title": "गुरनूर बराड़ का डेब्यू, भारत ने क्राइस्टचर्च के निर्णायक टेस्ट में गेंदबाजी चुनी",
-    "summary": "भारत ने शुक्रवार को क्राइस्टचर्च के हेग्ले ओवल में न्यूज़ीलैंड के खिलाफ दूसरे टेस्ट में टॉस जीतकर पहले गेंदबाजी करने का फैसला किया। निर्णायक टेस्ट में तेज़ गेंदबाज़ गुरनूर बराड़ को टेस्ट डेब्यू का मौका मिला है। बराड़ प्रसिद्ध कृष्णा की जगह टीम में आए हैं और जसप्रीत बुमराह ने उन्हें टेस्ट कैप दी। न्यूज़ीलैंड ने अपनी टीम में कोई बदलाव नहीं किया है। वेलिंगटन में पहला टेस्ट ड्रॉ रहा था, जिसमें भारत ने 720/9 पर पारी घोषित की थी।"
-   },
-   "en": {
-    "title": "Brar debuts as India opt to bowl first in Christchurch series decider",
-    "summary": "India won the toss and chose to bowl first in the second Test against New Zealand at Hagley Oval in Christchurch on Friday, handing fast bowler Gurnoor Brar his Test debut in the series decider. Brar, who replaces Prasidh Krishna in India's only change, received his cap from Jasprit Bumrah before play, while New Zealand named an unchanged XI. The first Test in Wellington was drawn after India declared on 720 for 9."
    }
   }
  ]
