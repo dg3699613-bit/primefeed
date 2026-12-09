@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-09T11:11:49+05:30",
+ "updatedAt": "2026-12-09T11:25:07+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/air-india-first-airbus-a350-1000-arrives-delhi-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/air-india-first-airbus-a350-1000-arrives-delhi-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "en": {
+    "title": "Air India's first Airbus A350-1000 lands in Delhi — a first for Indian aviation",
+    "summary": "Air India's first Airbus A350-1000, registered VT-JRP, landed at Delhi's Indira Gandhi International Airport on Wednesday after a non-stop, 8.5-hour delivery flight from Toulouse — the first aircraft of its type registered in India, and the seventh A350 in the airline's fleet."
+   },
+   "featured": false,
+   "hi": {
+    "title": "एयर इंडिया का पहला एयरबस ए350-1000 दिल्ली पहुँचा — भारतीय विमानन के लिए पहली बार",
+    "summary": "एयर इंडिया का पहला एयरबस ए350-1000, पंजीकरण वीटी-जेआरपी, बुधवार को टूलूज़ से 8.5 घंटे की नॉन-स्टॉप डिलीवरी उड़ान के बाद दिल्ली के इंदिरा गांधी अंतरराष्ट्रीय हवाई अड्डे पर उतरा — यह इस प्रकार का भारत में पंजीकृत पहला विमान है और एयरलाइन के बेड़े का 7वाँ ए350 है।"
+   },
+   "id": "air-india-first-airbus-a350-1000-arrives-delhi-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/air-india-first-airbus-a350-1000-arrives-delhi-december-09.jpg",
+   "publishedAt": "2026-12-09T11:23:38+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Aviation",
+   "trending": true
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jk-scraps-one-crore-endowment-fund-private-universities-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jk-scraps-one-crore-endowment-fund-private-universities-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Education",
+   "en": {
+    "title": "J&K scraps Rs 1 crore endowment fund rule for private universities",
+    "summary": "The Jammu and Kashmir government has done away with the Rs 1 crore minimum endowment fund that private universities needed to set up in the Union Territory, amending the Private University Rules, 2026 — a move that lowers the entry barrier for new institutions while leaving all other conditions in place."
+   },
+   "featured": false,
+   "hi": {
+    "title": "जम्मू-कश्मीर में निजी विश्वविद्यालयों के लिए 1 करोड़ रुपये की एंडोमेंट फंड शर्त खत्म",
+    "summary": "जम्मू-कश्मीर सरकार ने केंद्र शासित प्रदेश में निजी विश्वविद्यालय स्थापित करने के लिए ज़रूरी 1 करोड़ रुपये की न्यूनतम एंडोमेंट फंड की शर्त खत्म कर दी है। निजी विश्वविद्यालय नियम, 2026 में संशोधन के बाद नए संस्थानों के लिए प्रवेश की बाधा कम होगी, जबकि बाकी सभी शर्तें पहले जैसी रहेंगी।"
+   },
+   "id": "jk-scraps-one-crore-endowment-fund-private-universities-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jk-scraps-one-crore-endowment-fund-private-universities-december-09.jpg",
+   "publishedAt": "2026-12-09T11:23:38+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Admissions",
+   "trending": false
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kaziranga-picnic-season-quiet-after-rongajan-crash-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kaziranga-picnic-season-quiet-after-rongajan-crash-december-09-hi.mp3",
@@ -3281,48 +3323,6 @@
    "publishedAt": "2026-11-26T17:36:11+05:30",
    "source": "PrimeFeed Desk",
    "sub": "Scams & Fraud",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bangkok-bangchak-refinery-explosion-seven-injured-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bangkok-bangchak-refinery-explosion-seven-injured-november-26-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "en": {
-    "title": "Explosion rocks Bangkok oil refinery, 7 injured, 4 critical; all units shut down",
-    "summary": "A powerful explosion and fire at Bangchak's Phra Khanong oil refinery in Bangkok injured 7 people, 4 of them critically, and forced nearby residents to evacuate on Thursday. The fire was brought under control in about 30 minutes and the company has shut down all production units at the 120,000 barrel a day refinery, the only one in an urban area in Thailand. The cause is under investigation."
-   },
-   "featured": false,
-   "hi": {
-    "title": "बैंकॉक की तेल रिफाइनरी में जोरदार विस्फोट, 7 घायल, 4 की हालत गंभीर; सभी यूनिट बंद",
-    "summary": "बैंकॉक में बंगचक की फ्रा खानॉन्ग तेल रिफाइनरी में गुरुवार को जोरदार विस्फोट और आग से 7 लोग घायल हो गए, जिनमें 4 की हालत गंभीर है। आसपास के लोगों को तुरंत इलाका खाली करने को कहा गया। करीब 30 मिनट में आग पर काबू पा लिया गया और कंपनी ने 120,000 बैरल प्रतिदिन क्षमता वाली रिफाइनरी की सभी यूनिट बंद कर दी हैं। यह थाईलैंड की इकलौती ऐसी रिफाइनरी है जो शहरी इलाके में स्थित है। हादसे की वजह की जांच की जा रही है।"
-   },
-   "id": "bangkok-bangchak-refinery-explosion-seven-injured-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bangkok-bangchak-refinery-explosion-seven-injured-november-26.jpg",
-   "publishedAt": "2026-11-26T17:18:44+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Asia",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/generic-lenacapavir-hiv-prevention-africa-hetero-shipments-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/generic-lenacapavir-hiv-prevention-africa-hetero-shipments-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Health",
-   "en": {
-    "title": "Generic HIV prevention jab reaches Africa as India's Hetero begins shipments",
-    "summary": "The first shipments of a cheaper generic version of lenacapavir, a twice yearly injection that is nearly 100 percent effective at preventing HIV, have arrived in Zambia, with Uganda next and Zimbabwe to follow. India's Hetero has begun shipping 300,000 vials to the 3 countries, and the generic is expected to cost about 40 dollars per person a year, against about 28,000 dollars for the branded drug in the United States."
-   },
-   "featured": false,
-   "hi": {
-    "title": "अफ्रीका पहुंचा सस्ता एचआईवी बचाव इंजेक्शन, भारत की हेटेरो ने शिपमेंट शुरू किया",
-    "summary": "एचआईवी से बचाव के लिए साल में 2 बार लगने वाले इंजेक्शन लेनाकैपाविर का सस्ता जेनेरिक संस्करण अफ्रीका पहुंच गया है। पहली खेप ज़ाम्बिया पहुंची है, युगांडा और ज़िम्बाब्वे में भी जल्द आपूर्ति होगी। भारत की हेटेरो कंपनी ने इन 3 देशों के लिए 300,000 वायल भेजना शुरू कर दिया है। जेनेरिक की कीमत करीब 40 डॉलर प्रति व्यक्ति प्रति साल रहने की उम्मीद है, जबकि अमेरिका में ब्रांडेड दवा की कीमत करीब 28,000 डॉलर सालाना है।"
-   },
-   "id": "generic-lenacapavir-hiv-prevention-africa-hetero-shipments-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/generic-lenacapavir-hiv-prevention-africa-hetero-shipments-november-26.jpg",
-   "publishedAt": "2026-11-26T17:18:44+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Diseases",
    "trending": true
   }
  ]
