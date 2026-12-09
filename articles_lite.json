@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-10T00:30:59+05:30",
+ "updatedAt": "2026-12-10T00:47:38+05:30",
  "articles": [
+  {
+   "id": "nanded-minibus-tractor-collision-2-killed-27-injured-december-09",
+   "category": "State & Local",
+   "sub": "Maharashtra",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-10T00:47:38+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nanded-minibus-tractor-collision-2-killed-27-injured-december-09.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nanded-minibus-tractor-collision-2-killed-27-injured-december-09-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nanded-minibus-tractor-collision-2-killed-27-injured-december-09-en.mp3",
+   "district": "Nanded",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "नांदेड़ में मिनी बस-ट्रैक्टर की टक्कर, 2 की मौत और 27 घायल; लातूर से मध्य प्रदेश जा रही थी बस",
+    "summary": "महाराष्ट्र के नांदेड़ जिले में बुधवार सुबह करीब 5 बजे लातूर से मध्य प्रदेश जा रही मिनी बस ने ट्रैक्टर को पीछे से टक्कर मार दी। हादसे में 2 यात्रियों की मौके पर ही मौत हो गई और 27 घायल हो गए। घायलों को नांदेड़ के सरकारी चिकित्सा महाविद्यालय एवं अस्पताल में भर्ती कराया गया है।"
+   },
+   "en": {
+    "title": "Minibus rams tractor near Nanded, 2 killed and 27 injured; bus was travelling from Latur to Madhya Pradesh",
+    "summary": "A minibus travelling from Latur to Madhya Pradesh rammed a tractor from behind near Pardi village in Maharashtra's Nanded district early on Wednesday morning. 2 passengers were killed on the spot and 27 others were injured; the injured were taken to the Government Medical College and Hospital in Nanded."
+   }
+  },
+  {
+   "id": "cbi-arrests-sbi-deputy-manager-basudev-chatterjee-guwahati-december-08",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-10T00:47:38+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cbi-arrests-sbi-deputy-manager-basudev-chatterjee-guwahati-december-08.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cbi-arrests-sbi-deputy-manager-basudev-chatterjee-guwahati-december-08-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cbi-arrests-sbi-deputy-manager-basudev-chatterjee-guwahati-december-08-en.mp3",
+   "district": "Kamrup Metropolitan",
+   "state": "Assam",
+   "hi": {
+    "title": "गुवाहाटी में सीबीआई ने एसबीआई के डिप्टी मैनेजर को किया गिरफ्तार, भ्रष्टाचार के मामले में रातभर चला ऑपरेशन",
+    "summary": "सीबीआई ने गुवाहाटी में एसबीआई के डिप्टी मैनेजर बसुदेव चटर्जी को कथित भ्रष्टाचार के मामले में गिरफ्तार किया है। 7 दिसंबर की रात 9 बजे शुरू हुआ ऑपरेशन 8 दिसंबर की सुबह करीब 4:30 बजे गिरफ्तारी पर खत्म हुआ। कोर्ट ने उन्हें सीबीआई हिरासत में भेजा है; 11 दिसंबर को फिर पेशी होगी।"
+   },
+   "en": {
+    "title": "CBI arrests SBI deputy manager in Guwahati after overnight operation in alleged corruption case",
+    "summary": "The CBI has arrested SBI Deputy Manager Basudev Chatterjee in Guwahati in an alleged corruption case after an overnight operation at his residence. The operation began at around 9 pm on December 7 and ended with his arrest at around 4:30 am on December 8. A court has remanded him to CBI custody; he will be produced again on December 11."
+   }
+  },
   {
    "id": "three-northeast-states-ratify-132nd-amendment-december-09",
    "category": "Politics",
@@ -3243,50 +3289,6 @@
    "en": {
     "title": "Fire rips through multi-storey building in Delhi's Chhatarpur, 1 person dead",
     "summary": "A fire broke out in a multi-storey residential building in Delhi's Chhatarpur village area late on Tuesday night, killing 1 person whose burnt body was found on the third floor after firefighters brought the blaze under control around 2:40 am. 6 to 7 fire tenders were pressed into service; the cause of the fire is yet to be established."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/houthi-missile-hits-riyadh-kingdom-tower-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/houthi-missile-hits-riyadh-kingdom-tower-december-09-hi.mp3",
-   "breaking": true,
-   "category": "World",
-   "featured": false,
-   "id": "houthi-missile-hits-riyadh-kingdom-tower-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/houthi-missile-hits-riyadh-kingdom-tower-december-09.jpg",
-   "publishedAt": "2026-12-09T07:06:42+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Middle East",
-   "trending": true,
-   "hi": {
-    "title": "हूती चेतावनी के कुछ घंटों बाद रियाद के किंगडम टावर पर मिसाइल हमला",
-    "summary": "यमन के हूती समूह की ओर से 99 मंज़िला किंगडम टावर खाली करने की चेतावनी के कुछ घंटों बाद बुधवार तड़के रियाद की इस प्रसिद्ध इमारत पर 1 प्रक्षेपास्त्र गिरा। सऊदी वायु रक्षा ने कहा कि राजधानी की ओर आ रही 2 बैलिस्टिक मिसाइलों को रोककर नष्ट कर दिया गया; टावर के मालिक ने मरम्मत का काम शुरू करने का आदेश दिया है और किसी के घायल होने की खबर नहीं है।"
-   },
-   "en": {
-    "title": "Houthi missile hits Riyadh's iconic Kingdom Tower hours after evacuation warning",
-    "summary": "A projectile struck Riyadh's landmark Kingdom Tower early on Wednesday, hours after Yemen's Houthi group warned people to evacuate the 99-storey skyscraper and called it a legitimate target. Saudi air defences said they intercepted 2 ballistic missiles headed for the capital, and the tower's owner has ordered repair work to begin; no injuries have been reported."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sone-river-boat-capsize-rohtas-nine-dead-december-08-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sone-river-boat-capsize-rohtas-nine-dead-december-08-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "district": "Rohtas",
-   "featured": false,
-   "id": "sone-river-boat-capsize-rohtas-nine-dead-december-08",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sone-river-boat-capsize-rohtas-nine-dead-december-08.jpg",
-   "publishedAt": "2026-12-09T06:55:26+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Bihar",
-   "sub": "Bihar",
-   "trending": true,
-   "hi": {
-    "title": "बिहार की सोन नदी में तिलक मेहमानों से भरी नाव पलटी, 5 बच्चों समेत 9 की मौत",
-    "summary": "बिहार के रोहतास जिले के चैनपुर गाँव के पास सोन नदी में मंगलवार दोपहर 17 यात्रियों से भरी देसी नाव पलट गई, जिससे 5 बच्चों समेत 9 लोगों की मौत हो गई। मुख्यमंत्री सम्राट चौधरी ने मृतकों के आश्रितों को 4-4 लाख रुपये की अनुग्रह राशि देने की घोषणा की है; नाव को जब्त कर लिया गया है और हादसे की जाँच जारी है।"
-   },
-   "en": {
-    "title": "Boat carrying tilak guests capsizes in Bihar's Sone river, 9 dead including 5 children",
-    "summary": "A country boat carrying 17 passengers capsized in the Sone river near Chainpur village in Bihar's Rohtas district on Tuesday afternoon, killing 9 people, including 5 children. The passengers, relatives of a local resident, had gathered for a tilak ceremony and had gone boating on the river; Chief Minister Samrat Choudhary has announced an ex-gratia payment of Rs 4 lakh each to the families of the dead, and the boat has been seized pending an investigation."
    }
   }
  ]
