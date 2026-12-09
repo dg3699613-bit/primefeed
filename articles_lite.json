@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-09T12:27:35+05:30",
+ "updatedAt": "2026-12-09T12:37:37+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gmch-icu-fire-guwahati-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gmch-icu-fire-guwahati-december-09-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "district": "Kamrup Metro",
+   "en": {
+    "title": "Fire in ICU of Guwahati's GMCH new building; no patients inside, probe ordered into plug points",
+    "summary": "A fire broke out in the ICU of the newly built block of Gauhati Medical College and Hospital in Guwahati on Tuesday night after an electrical fault was found at a plug point. No patients were inside the ICU, so no one was hurt, but the hospital has ordered a detailed probe covering the contractor, the PWD and the Electricity Department."
+   },
+   "featured": false,
+   "hi": {
+    "title": "गुवाहाटी के जीएमसीएच की नई इमारत के आईसीयू में आग, कोई मरीज़ नहीं था; प्लग पॉइंट की जाँच के आदेश",
+    "summary": "गुवाहाटी मेडिकल कॉलेज अस्पताल (जीएमसीएच) की नई बनी इमारत के आईसीयू में मंगलवार रात प्लग पॉइंट में बिजली की खराबी के बाद आग लग गई। आईसीयू के अंदर कोई मरीज़ नहीं था, इसलिए कोई घायल नहीं हुआ। अस्पताल ने ठेकेदार, पीडब्ल्यूडी और बिजली विभाग को जाँच के दायरे में रखते हुए विस्तृत जाँच के आदेश दिए हैं।"
+   },
+   "id": "gmch-icu-fire-guwahati-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gmch-icu-fire-guwahati-december-09.jpg",
+   "publishedAt": "2026-12-09T12:36:37+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Assam",
+   "sub": "Others",
+   "trending": true
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmedabad-crime-branch-mephedrone-factory-gurugram-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmedabad-crime-branch-mephedrone-factory-gurugram-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Gurugram",
+   "en": {
+    "title": "Mephedrone factory busted in Gurugram's Sohna: 10 kg MD seized, three Nigerian nationals arrested",
+    "summary": "The Ahmedabad Crime Branch and Gurugram police have busted a mephedrone factory in a farmhouse in Gurugram's Sohna area, arresting three Nigerian nationals. Around 10 kg of finished mephedrone, 500 gm of ganja and 50-60 kg of raw material were seized from a unit that had allegedly been running for about a year."
+   },
+   "featured": false,
+   "hi": {
+    "title": "गुरुग्राम के सोहना में एमडी ड्रग फैक्ट्री का भंडाफोड़, 10 किलो मेफेड्रोन जब्त; 3 नाइजीरियाई गिरफ्तार",
+    "summary": "अहमदाबाद क्राइम ब्रांच और गुरुग्राम पुलिस ने गुरुग्राम के सोहना इलाके में एक फार्महाउस में चल रही मेफेड्रोन फैक्ट्री का भंडाफोड़ किया है। 3 नाइजीरियाई नागरिक गिरफ्तार हुए हैं। करीब 10 किलो तैयार मेफेड्रोन, 500 ग्राम गांजा और 50-60 किलो कच्चा माल जब्त हुआ है। यह इकाई करीब 1 साल से चल रही थी।"
+   },
+   "id": "ahmedabad-crime-branch-mephedrone-factory-gurugram-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ahmedabad-crime-branch-mephedrone-factory-gurugram-december-09.jpg",
+   "publishedAt": "2026-12-09T12:36:37+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Haryana",
+   "sub": "Police & Crime",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/howrah-sankrail-adulterated-milk-raid-chandan-yadav-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/howrah-sankrail-adulterated-milk-raid-chandan-yadav-december-09-hi.mp3",
@@ -3283,50 +3329,6 @@
    "publishedAt": "2026-11-26T19:32:47+05:30",
    "source": "PrimeFeed Desk",
    "sub": "Economy",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gwalior-dabra-rooftop-firing-stone-pelting-bike-dispute-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gwalior-dabra-rooftop-firing-stone-pelting-bike-dispute-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Gwalior",
-   "en": {
-    "title": "Gwalior: rooftop rifle firing and stone pelting after bike dispute in Dabra village, 1 injured; police detain 1 youth",
-    "summary": "A bike dispute in Patha Panihar village in Gwalior's Dabra area turned violent late at night, with men firing a rifle from a rooftop while the other side pelted stones. A 43-year-old man who tried to intervene was injured in the leg, police detained 1 youth, and a force has been deployed in the village as a video of the firing goes viral."
-   },
-   "featured": false,
-   "hi": {
-    "title": "ग्वालियर: डबरा गाँव में बाइक विवाद के बाद छत से राइफल फायरिंग और पथराव, 1 घायल; पुलिस ने 1 युवक को हिरासत में लिया",
-    "summary": "ग्वालियर के डबरा इलाके के पठा पनिहार गाँव में बाइक निकालने को लेकर हुआ विवाद देर रात हिंसक हो गया — 1 पक्ष के युवकों ने मकान की छत से राइफल से फायरिंग की, जबकि दूसरे पक्ष ने पथराव किया। बीच-बचाव करने पहुंचे 43 वर्षीय व्यक्ति के पैर में चोट लगी, पुलिस ने 1 युवक को हिरासत में लिया है और फायरिंग का वीडियो वायरल हो रहा है। गाँव में पुलिस बल तैनात है।"
-   },
-   "id": "gwalior-dabra-rooftop-firing-stone-pelting-bike-dispute-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gwalior-dabra-rooftop-firing-stone-pelting-bike-dispute-november-26.jpg",
-   "publishedAt": "2026-11-26T19:12:34+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Madhya Pradesh",
-   "sub": "Police & Crime",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sheikh-hasina-ex-deputy-press-secretary-km-shakhawat-moon-arrested-dhaka-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sheikh-hasina-ex-deputy-press-secretary-km-shakhawat-moon-arrested-dhaka-november-26-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "en": {
-    "title": "Hasina's former deputy press secretary KM Shakhawat Moon arrested in Dhaka days before her planned return",
-    "summary": "KM Shakhawat Moon, former deputy press secretary to ousted Bangladesh prime minister Sheikh Hasina, was arrested in Dhaka early on Thursday along with 2 others, days before Hasina's planned return on December 16. Activists of the BNP's student wing first detained the 3 men in the Dhanmondi area and handed them to police, as the government deployed 108 paramilitary platoons across the country."
-   },
-   "featured": false,
-   "hi": {
-    "title": "हसीना के पूर्व उप प्रेस सचिव केएम शाखावत मून ढाका में गिरफ्तार, वापसी से पहले बांग्लादेश में सुरक्षा कड़ी",
-    "summary": "बांग्लादेश की अपदस्थ प्रधानमंत्री शेख हसीना के पूर्व उप प्रेस सचिव केएम शाखावत मून को गुरुवार तड़के ढाका में 2 अन्य लोगों के साथ गिरफ्तार किया गया। हसीना की 16 दिसंबर को होने वाली नियोजित वापसी से पहले बीएनपी की छात्र शाखा के कार्यकर्ताओं ने पहले 3 लोगों को धनमंडी इलाके में पकड़ा और फिर पुलिस को सौंप दिया। देश भर में अर्धसैनिक बल की 108 टुकड़ियाँ तैनात की गई हैं।"
-   },
-   "id": "sheikh-hasina-ex-deputy-press-secretary-km-shakhawat-moon-arrested-dhaka-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sheikh-hasina-ex-deputy-press-secretary-km-shakhawat-moon-arrested-dhaka-november-26.jpg",
-   "publishedAt": "2026-11-26T19:12:34+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Asia",
    "trending": true
   }
  ]
