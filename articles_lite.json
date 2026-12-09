@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-09T18:46:28+05:30",
+ "updatedAt": "2026-12-09T18:57:34+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karnataka-tables-bill-repeal-anti-conversion-law-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karnataka-tables-bill-repeal-anti-conversion-law-december-09-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "karnataka-tables-bill-repeal-anti-conversion-law-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/karnataka-tables-bill-repeal-anti-conversion-law-december-09.jpg",
+   "publishedAt": "2026-12-09T18:55:51+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": true,
+   "hi": {
+    "title": "कर्नाटक विधानसभा में भाजपा-काल के धर्मांतरण विरोधी कानून को निरस्त करने का विधेयक पेश, सार्वजनिक संपत्ति के इस्तेमाल पर भी नया विधेयक",
+    "summary": "कर्नाटक सरकार ने बुधवार को बेलगावी में चल रहे शीतकालीन सत्र में 2022 के धर्मांतरण विरोधी कानून को निरस्त करने का विधेयक विधानसभा में पेश किया। साथ ही सरकारी परिसरों और सार्वजनिक संपत्ति के इस्तेमाल के लिए अनुमति की व्यवस्था वाला दूसरा विधेयक भी पेश हुआ।"
+   },
+   "en": {
+    "title": "Karnataka tables Bill to repeal BJP-era anti-conversion law, and a second Bill to regulate use of public property",
+    "summary": "The Karnataka government on Wednesday tabled a Bill in the Assembly in Belagavi to repeal the 2022 anti-conversion law enacted under the previous BJP government. A second Bill to regulate the use of government premises and public property by private organisations was tabled alongside."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madhapur-robbery-delivery-boy-photo-four-arrested-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madhapur-robbery-delivery-boy-photo-four-arrested-december-09-hi.mp3",
@@ -3298,27 +3319,6 @@
    "en": {
     "title": "Gonda: car returning from wedding hits culvert, 1 dead, 5 seriously injured",
     "summary": "A car returning from a wedding crashed into a culvert on the Karnailganj-Huzurpur road in Gonda late on Wednesday night. Of the 6 people in the car, Shiv Shankar Pandey (45) was declared dead at the community health centre in Karnailganj, and 5 others were referred to the district hospital in Gonda. The impact was so severe that the car's engine separated and its front wheels landed in a field."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/urban-challenge-fund-50000-crore-projects-16-states-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/urban-challenge-fund-50000-crore-projects-16-states-november-26-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "featured": false,
-   "id": "urban-challenge-fund-50000-crore-projects-16-states-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/urban-challenge-fund-50000-crore-projects-16-states-november-26.jpg",
-   "publishedAt": "2026-11-27T04:50:19+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Government & Policy",
-   "trending": true,
-   "hi": {
-    "title": "शहरी चुनौती कोष: 16 राज्यों में 50,000 करोड़ रुपये से अधिक की शहरी परियोजनाएँ मंजूर",
-    "summary": "केंद्र सरकार ने शहरी चुनौती कोष के तहत 16 राज्यों और केंद्र शासित प्रदेशों में 50,000 करोड़ रुपये से अधिक की शहरी बुनियादी ढांचा परियोजनाओं को मंजूरी दी है। कोष के तहत 1 लाख करोड़ रुपये की केंद्रीय सहायता से करीब 4 लाख करोड़ रुपये का निवेश आकर्षित करने का लक्ष्य है। पटना, लखनऊ और वाराणसी में रचनात्मक पुनर्विकास, वारंगल का समग्र विकास, लखनऊ में कचरे से ऊर्जा और तमिलनाडु, गुवाहाटी व गंगटोक की परियोजनाएँ मंजूर की गई हैं।"
-   },
-   "en": {
-    "title": "Centre clears urban projects worth over Rs 50,000 crore in 16 states under Urban Challenge Fund",
-    "summary": "The Centre has approved urban infrastructure projects worth more than Rs 50,000 crore across 16 states and Union Territories under the Urban Challenge Fund. The fund provides Rs 1 lakh crore in central assistance to catalyse nearly Rs 4 lakh crore of investment. Notable approvals include creative redevelopment projects in Patna, Lucknow and Varanasi, comprehensive development of Warangal, a waste-to-energy project in Lucknow, and projects in Tamil Nadu, Guwahati and Gangtok."
    }
   }
  ]
