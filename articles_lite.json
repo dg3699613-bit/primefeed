@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T15:48:06+05:30",
+ "updatedAt": "2026-12-09T16:00:44+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhubaneswar-fake-call-centre-raid-27-detained-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhubaneswar-fake-call-centre-raid-27-detained-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Khordha",
+   "featured": false,
+   "id": "bhubaneswar-fake-call-centre-raid-27-detained-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhubaneswar-fake-call-centre-raid-27-detained-december-09.jpg",
+   "publishedAt": "2026-12-09T15:59:03+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Odisha",
+   "sub": "Cyber Crime",
+   "trending": true,
+   "hi": {
+    "title": "भुवनेश्वर में फर्जी कॉल सेंटर पर छापा, 27 हिरासत में; 60 लैपटॉप जब्त",
+    "summary": "कमिश्नरेट पुलिस ने पश्चिम बंगाल पुलिस के साथ मिलकर मंगलवार रात भुवनेश्वर के बापूजी नगर में चल रहे संदिग्ध साइबर ठगी कॉल सेंटर पर छापा मारा। 27 लोग हिरासत में लिए गए, करीब 60 लैपटॉप और मोबाइल जब्त हुए।"
+   },
+   "en": {
+    "title": "Fake call centre busted in Bhubaneswar; 27 detained, 60 laptops seized",
+    "summary": "Commissionerate Police, working with West Bengal Police, raided a suspected cyber fraud call centre in Bhubaneswar's Bapuji Nagar on Tuesday night, detaining 27 people and seizing around 60 laptops and mobile phones."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cabinet-approves-sagarmala-2-0-rs-8872-crore-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cabinet-approves-sagarmala-2-0-rs-8872-crore-december-09-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "cabinet-approves-sagarmala-2-0-rs-8872-crore-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cabinet-approves-sagarmala-2-0-rs-8872-crore-december-09.jpg",
+   "publishedAt": "2026-12-09T15:59:03+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Government & Policy",
+   "trending": true,
+   "hi": {
+    "title": "कैबिनेट ने सागरमाला 2.0 को मंजूरी दी, बंदरगाहों के लिए 8,872.85 करोड़ रुपये",
+    "summary": "केंद्रीय कैबिनेट ने सागरमाला कार्यक्रम के दूसरे चरण को मंजूरी दी है। 10 साल में बंदरगाहों के आधुनिकीकरण, नई क्षमता और तटीय इलाकों की कनेक्टिविटी पर 8,872.85 करोड़ रुपये खर्च होंगे।"
+   },
+   "en": {
+    "title": "Cabinet clears Sagarmala 2.0 with Rs 8,872.85 crore for ports over 10 years",
+    "summary": "The Union Cabinet has approved the second phase of the Sagarmala programme, with a budgetary outlay of Rs 8,872.85 crore spread over 10 years to modernise ports, build new capacity and improve connectivity to coastal communities."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guruvayur-adani-gas-facility-stop-memo-thrissur-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guruvayur-adani-gas-facility-stop-memo-thrissur-december-09-hi.mp3",
@@ -3265,52 +3309,6 @@
    "en": {
     "title": "India, UAE agree to fast-track joint development of next-generation defence equipment",
     "summary": "India and the United Arab Emirates have agreed to accelerate co-development and co-production partnerships in next-generation defence equipment at the 14th meeting of the India-UAE Joint Defence Cooperation Committee in Abu Dhabi on Thursday. The meeting, co-chaired by Defence Secretary Rajesh Kumar Singh and UAE Under Secretary of Defence Lieutenant General Ibrahim Nasser M. Al Alawi, gave strategic direction to initiatives under the India-UAE Strategic Defence Partnership Framework signed in May 2026."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kallakurichi-collector-statement-magistrate-mla-arul-vignesh-summons-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kallakurichi-collector-statement-magistrate-mla-arul-vignesh-summons-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Kallakurichi",
-   "featured": false,
-   "id": "kallakurichi-collector-statement-magistrate-mla-arul-vignesh-summons-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kallakurichi-collector-statement-magistrate-mla-arul-vignesh-summons-november-26.jpg",
-   "publishedAt": "2026-11-26T23:57:30+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Tamil Nadu",
-   "sub": "Police & Crime",
-   "trending": true,
-   "hi": {
-    "title": "कल्लाकुरिची कलेक्टर ने मजिस्ट्रेट के सामने 3 घंटे तक बयान दर्ज कराया, टीवीके विधायक अरुल विग्नेश को पूछताछ के लिए समन",
-    "summary": "कल्लाकुरिची जिले की प्रमुख महिला आईएएस अधिकारी ने गुरुवार को फास्ट-ट्रैक कोर्ट की न्यायाधीश के सामने 3 घंटे से ज्यादा समय तक अपना बयान दर्ज कराया, जबकि टीवीके विधायक सी. अरुल विग्नेश के खिलाफ उनकी यौन उत्पीड़न की शिकायत की जांच दूसरे दिन में पहुंच गई है। पुलिस ने विग्नेश को समन देकर पूछताछ के लिए पेश होने को कहा है, और अपर मुख्य सचिव काकरला उषा की अध्यक्षता वाली राज्य स्तरीय जांच समिति शुक्रवार को कल्लाकुरिची जाएगी।"
-   },
-   "en": {
-    "title": "Kallakurichi collector records statement before magistrate for over 3 hours; TVK MLA Arul Vignesh summoned in harassment case",
-    "summary": "The woman IAS officer who heads Kallakurichi district recorded her statement before a fast-track court judge for over 3 hours on Thursday, as the probe into her sexual harassment complaint against TVK MLA C. Arul Vignesh entered its second day. Police have served summons on Vignesh, and a state inquiry committee headed by additional chief secretary Kakarla Usha will visit Kallakurichi on Friday."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/alok-singh-appointed-uppsc-chairman-tenure-january-2029-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/alok-singh-appointed-uppsc-chairman-tenure-january-2029-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Rozgar",
-   "district": "Prayagraj",
-   "featured": false,
-   "id": "alok-singh-appointed-uppsc-chairman-tenure-january-2029-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/alok-singh-appointed-uppsc-chairman-tenure-january-2029-november-26.jpg",
-   "publishedAt": "2026-11-26T23:57:30+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Uttar Pradesh",
-   "sub": "Sarkari Naukri",
-   "trending": false,
-   "hi": {
-    "title": "आईपीएस अधिकारी आलोक सिंह बने यूपीपीएससी के अध्यक्ष, 23 जनवरी 2029 तक रहेगा कार्यकाल",
-    "summary": "उत्तर प्रदेश सरकार ने गुरुवार को वरिष्ठ आईपीएस अधिकारी आलोक सिंह को प्रयागराज स्थित उत्तर प्रदेश लोक सेवा आयोग का अध्यक्ष नियुक्त किया है, और उनका कार्यकाल 23 जनवरी 2029 तक रहेगा। 1995 बैच के अधिकारी सिंह इस समय प्रांतीय सशस्त्र पुलिस के महानिदेशक हैं और 21 नवंबर को सेवानिवृत्त हुए संजय श्रीनेत की जगह लेंगे। इस नियुक्ति के साथ ही राज्य के सभी 4 प्रमुख भर्ती निकायों का नेतृत्व अब आईपीएस अधिकारियों के हाथ में आ गया है।"
-   },
-   "en": {
-    "title": "IPS officer Alok Singh appointed UPPSC chairman, to serve till 23 January 2029",
-    "summary": "The Uttar Pradesh government on Thursday appointed senior IPS officer Alok Singh as chairman of the Uttar Pradesh Public Service Commission in Prayagraj, with his tenure running until 23 January 2029. Singh, a 1995-batch officer who currently heads the Provincial Armed Constabulary, succeeds Sanjay Shrinet, who retired on 21 November; with this appointment, all 4 of the state's major recruitment bodies are now headed by IPS officers."
    }
   }
  ]
