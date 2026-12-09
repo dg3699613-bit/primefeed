@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T02:57:57+05:30",
+ "updatedAt": "2026-12-10T03:13:44+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barabanki-court-acquits-two-dream-case-nine-years-december-08-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barabanki-court-acquits-two-dream-case-nine-years-december-08-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Barabanki",
+   "featured": false,
+   "id": "barabanki-court-acquits-two-dream-case-nine-years-december-08",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/barabanki-court-acquits-two-dream-case-nine-years-december-08.jpg",
+   "publishedAt": "2026-12-10T03:11:57+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Uttar Pradesh",
+   "sub": "Courts",
+   "trending": true,
+   "hi": {
+    "title": "बाराबंकी: 9 साल पुराने मामले में 2 लोग बरी, शिकायतकर्ता ने कहा कथित हमला सिर्फ सपना था",
+    "summary": "बाराबंकी की फास्ट ट्रैक अदालत ने 9 साल पुराने मामले में रामकिशुन कश्यप और संजय रावत को बरी कर दिया है। शिकायतकर्ता ने अदालत में कहा कि कथित हमला सिर्फ एक सपना था। अदालत ने शिकायतकर्ता और उसकी माँ के खिलाफ दंड प्रक्रिया संहिता की धारा 344 के तहत कार्रवाई का निर्देश दिया है।"
+   },
+   "en": {
+    "title": "Barabanki court acquits 2 men in 9-year-old case after complainant says alleged assault was a dream",
+    "summary": "A fast-track court in Barabanki has acquitted Ramkishun Kashyap and Sanjay Rawat in a 9-year-old case after the complainant told the court the alleged assault had only happened in a dream. The court has ordered proceedings against the complainant and her mother under Section 344 of the Code of Criminal Procedure."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/javed-akhtar-denied-uae-visa-dubai-events-cancelled-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/javed-akhtar-denied-uae-visa-dubai-events-cancelled-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Entertainment",
+   "featured": false,
+   "id": "javed-akhtar-denied-uae-visa-dubai-events-cancelled-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/javed-akhtar-denied-uae-visa-dubai-events-cancelled-december-09.jpg",
+   "publishedAt": "2026-12-10T03:11:57+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Bollywood",
+   "trending": true,
+   "hi": {
+    "title": "जावेद अख्तर को दुबई का वीज़ा नहीं मिला, लिखित आश्वासन के बावजूद; 3 कार्यक्रम रद्द",
+    "summary": "रिपोर्टों के मुताबिक मशहूर गीतकार जावेद अख्तर को धर्म या राजनीति पर बात न करने का लिखित आश्वासन देने के बावजूद दुबई जाने का वीज़ा नहीं मिला है। 10 से 13 दिसंबर के बीच होने वाले उनके 3 कार्यक्रम रद्द हो गए हैं।"
+   },
+   "en": {
+    "title": "Javed Akhtar denied UAE visa for Dubai despite signing undertaking; 3 events cancelled",
+    "summary": "Veteran lyricist Javed Akhtar has reportedly been denied a visa to travel to Dubai despite signing a written undertaking not to discuss religion or politics, forcing the cancellation of three events scheduled between December 10 and December 13."
+   }
+  },
   {
    "id": "parvati-arga-wetland-rs-2299-crore-conservation-gonda-december-09",
    "category": "Science",
@@ -3237,50 +3281,6 @@
    "en": {
     "title": "Delhi approves new excise policy, liquor to cost 20-25% more from April 1",
     "summary": "The Delhi Cabinet has approved a new excise policy under which liquor prices in the capital will rise by 20 to 25 per cent from April 1, 2027. Excise duty will go up by 20 to 25 per cent, licence fees will rise, more than 75 liquor shops will shut, and a single government corporation will run all retail liquor sales in the city."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guwahati-adabari-fire-five-shops-gutted-losses-60-lakh-december-08-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guwahati-adabari-fire-five-shops-gutted-losses-60-lakh-december-08-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "district": "Kamrup Metro",
-   "featured": false,
-   "id": "guwahati-adabari-fire-five-shops-gutted-losses-60-lakh-december-08",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/guwahati-adabari-fire-five-shops-gutted-losses-60-lakh-december-08.jpg",
-   "publishedAt": "2026-12-09T08:25:53+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Assam",
-   "sub": "Others",
-   "trending": false,
-   "hi": {
-    "title": "गुवाहाटी के अडाबारी में सुबह 3 बजे लगी आग में 5 दुकानें खाक, 60 लाख रुपये से ज़्यादा का नुकसान",
-    "summary": "गुवाहाटी के अडाबारी इलाके में मंगलवार तड़के करीब 3 बजे लगी आग में 5 दुकानें जलकर खाक हो गईं, जिनमें किराना थोक विक्रेता सिनाकी स्टोर की 4 इकाइयाँ, गुवाहाटी टी हाउस, प्लाईवुड की 1 दुकान और 1 छापाखाना शामिल हैं। 60 लाख रुपये से ज़्यादा का नुकसान हुआ है और 7 दमकल गाड़ियों ने करीब 1 घंटे में आग पर काबू पाया।"
-   },
-   "en": {
-    "title": "Fire at 3 am guts 5 shops in Guwahati's Adabari, losses cross 60 lakh rupees",
-    "summary": "A fire that broke out at around 3 am on Tuesday in Guwahati's Adabari area gutted 5 shops, including 4 units of grocery wholesaler Sinaki Store, Guwahati Tea House, a plywood shop and a printing press. Losses have crossed 60 lakh rupees, and 7 fire tenders brought the blaze under control in about an hour."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/zubeen-garg-case-supreme-court-rejects-bail-shyamkanu-siddharth-december-08-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/zubeen-garg-case-supreme-court-rejects-bail-shyamkanu-siddharth-december-08-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "zubeen-garg-case-supreme-court-rejects-bail-shyamkanu-siddharth-december-08",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/zubeen-garg-case-supreme-court-rejects-bail-shyamkanu-siddharth-december-08.jpg",
-   "publishedAt": "2026-12-09T08:25:53+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "hi": {
-    "title": "ज़ुबीन गर्ग केस: सुप्रीम कोर्ट ने श्यामकानू महंता और सिद्धार्थ शर्मा की जमानत खारिज की, ट्रायल 3 महीने में पूरा होने की उम्मीद",
-    "summary": "सुप्रीम कोर्ट ने मंगलवार को ज़ुबीन गर्ग की मौत के मामले में श्यामकानू महंता और सिद्धार्थ शर्मा की जमानत याचिकाएँ खारिज कर दीं। अदालत ने असम सरकार की अपील भी खारिज की, जिसमें 2 अन्य आरोपियों को मिली जमानत को चुनौती दी गई थी। राज्य को उम्मीद है कि ट्रायल 2.5 से 3 महीने में पूरा हो जाएगा।"
-   },
-   "en": {
-    "title": "Zubeen Garg case: Supreme Court rejects bail pleas of Shyamkanu Mahanta and Siddharth Sharma, trial likely in 3 months",
-    "summary": "The Supreme Court on Tuesday rejected the bail pleas of Shyamkanu Mahanta and Siddharth Sharma in the Zubeen Garg death case, and dismissed the Assam government's appeal against the bail granted to 2 other accused. The state told the court it hopes to complete the trial within 2.5 to 3 months."
    }
   }
  ]
