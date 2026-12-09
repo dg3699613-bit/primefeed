@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-09T18:33:54+05:30",
+ "updatedAt": "2026-12-09T18:46:28+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madhapur-robbery-delivery-boy-photo-four-arrested-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madhapur-robbery-delivery-boy-photo-four-arrested-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Hyderabad",
+   "featured": false,
+   "id": "madhapur-robbery-delivery-boy-photo-four-arrested-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/madhapur-robbery-delivery-boy-photo-four-arrested-december-09.jpg",
+   "publishedAt": "2026-12-09T18:43:44+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Telangana",
+   "sub": "Police & Crime",
+   "trending": true,
+   "hi": {
+    "title": "माधापुर लूट: डिलीवरी बॉय की 1 फोटो से खुला राज, 52.8 लाख की लूट में 4 आरोपी गिरफ्तार",
+    "summary": "हैदराबाद के माधापुर में 3 दिसंबर को हुई 52.8 लाख रुपये की लूट सुलझ गई है। पुलिस ने 4 आरोपियों को गिरफ्तार करके 29.7 लाख रुपये बरामद किए हैं, और मामले को सुलझाने में 1 डिलीवरी बॉय की ली गई फोटो ने अहम भूमिका निभाई।"
+   },
+   "en": {
+    "title": "Madhapur robbery cracked by a delivery boy's photo: 4 arrested in ₹52.8 lakh loot",
+    "summary": "Police in Hyderabad have cracked the ₹52.8 lakh daylight robbery in Madhapur, arresting four persons and recovering ₹29.7 lakh. A photograph taken by a delivery executive who chased the fleeing auto-rickshaw proved to be the key lead."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karauli-hindaun-two-minors-shot-dead-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karauli-hindaun-two-minors-shot-dead-december-09-hi.mp3",
@@ -3296,27 +3319,6 @@
    "en": {
     "title": "Centre clears urban projects worth over Rs 50,000 crore in 16 states under Urban Challenge Fund",
     "summary": "The Centre has approved urban infrastructure projects worth more than Rs 50,000 crore across 16 states and Union Territories under the Urban Challenge Fund. The fund provides Rs 1 lakh crore in central assistance to catalyse nearly Rs 4 lakh crore of investment. Notable approvals include creative redevelopment projects in Patna, Lucknow and Varanasi, comprehensive development of Warangal, a waste-to-energy project in Lucknow, and projects in Tamil Nadu, Guwahati and Gangtok."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sbi-clerk-mains-result-2026-1540-selected-1538-posts-november-25-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sbi-clerk-mains-result-2026-1540-selected-1538-posts-november-25-hi.mp3",
-   "breaking": false,
-   "category": "Rozgar",
-   "featured": false,
-   "id": "sbi-clerk-mains-result-2026-1540-selected-1538-posts-november-25",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sbi-clerk-mains-result-2026-1540-selected-1538-posts-november-25.jpg",
-   "publishedAt": "2026-11-27T04:32:53+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Bank Jobs",
-   "trending": true,
-   "hi": {
-    "title": "एसबीआई क्लर्क मेन्स परिणाम 2026 जारी: 1,538 पदों पर 1,540 उम्मीदवार चयनित",
-    "summary": "भारतीय स्टेट बैंक ने जूनियर एसोसिएट पदों के लिए क्लर्क भर्ती का मेन्स परिणाम जारी कर दिया है। अनुसूचित जाति, अनुसूचित जनजाति और अन्य पिछड़ा वर्ग के लिए आरक्षित 1,538 बैकलॉग पदों पर 1,540 उम्मीदवारों को अस्थायी रूप से चुना गया है। मुख्य परीक्षा 29 अक्टूबर, 2026 को हुई थी और परिणाम बैंक की वेबसाइट पर रोल नंबरों की पीडीएफ सूची के रूप में उपलब्ध है।"
-   },
-   "en": {
-    "title": "SBI Clerk Mains result 2026 out: 1,540 candidates selected for 1,538 Junior Associate posts",
-    "summary": "The State Bank of India has declared the Mains result for its Clerk recruitment for Junior Associate posts, provisionally selecting 1,540 candidates against 1,538 backlog vacancies reserved for SC, ST and OBC candidates. The result, released on November 25, is available as a PDF list of roll numbers on sbi.bank.in. The Main Examination was held on October 29, 2026."
    }
   }
  ]
