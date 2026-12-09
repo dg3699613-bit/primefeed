@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-09T12:48:31+05:30",
+ "updatedAt": "2026-12-09T12:58:27+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/modi-four-nation-tour-g20-india-eu-fta-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/modi-four-nation-tour-g20-india-eu-fta-december-10-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "en": {
+    "title": "PM Modi begins 8-day, four-nation tour tomorrow: G20 Summit in Miami, India-EU trade deal signing on December 16",
+    "summary": "Prime Minister Narendra Modi leaves on Thursday on an eight-day, four-nation tour from December 10 to 17: Prague, Canada, the G20 Summit in Miami and Belgium, where the India-EU free trade agreement is reported to be signed on December 16. Trade and investment anchor every leg of the visit."
+   },
+   "featured": false,
+   "hi": {
+    "title": "कल से मोदी का 4 देशों का दौरा: मियामी में जी20 शिखर सम्मेलन, 16 दिसंबर को भारत-ईयू व्यापार समझौते पर हस्ताक्षर",
+    "summary": "प्रधानमंत्री नरेंद्र मोदी गुरुवार को 10 से 17 दिसंबर तक 4 देशों के 8 दिन के दौरे पर रवाना होंगे: प्राग, कनाडा, मियामी में जी20 शिखर सम्मेलन और बेल्जियम, जहाँ 16 दिसंबर को भारत-ईयू मुक्त व्यापार समझौते पर हस्ताक्षर की खबर है। दौरे के हर पड़ाव पर व्यापार और निवेश केंद्र में रहेगा।"
+   },
+   "id": "modi-four-nation-tour-g20-india-eu-fta-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/modi-four-nation-tour-g20-india-eu-fta-december-10.jpg",
+   "publishedAt": "2026-12-09T12:56:46+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Government & Policy",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hazratbal-gate-row-omar-abdullah-waqf-board-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hazratbal-gate-row-omar-abdullah-waqf-board-december-09-hi.mp3",
@@ -3309,27 +3330,6 @@
    "state": "Jammu and Kashmir",
    "sub": "Scams & Fraud",
    "trending": false
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/special-parliament-session-november-30-december-2-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/special-parliament-session-november-30-december-2-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "en": {
-    "title": "Government calls special Parliament session: Lok Sabha to reconvene on November 30, Rajya Sabha on December 2",
-    "summary": "The government has proposed a special sitting of Parliament, with the Lok Sabha reconvening on November 30 and the Rajya Sabha on December 2, Parliamentary Affairs Minister Kiren Rijiju announced on Thursday. The sittings, called to transact essential government business, may conclude on December 3, and there will be no Question Hour, Zero Hour or Private Members' business. The agenda has not been officially confirmed, amid speculation that the Delimitation Bill could be taken up."
-   },
-   "featured": false,
-   "hi": {
-    "title": "सरकार ने संसद का विशेष सत्र बुलाया: लोकसभा 30 नवंबर को, राज्यसभा 2 दिसंबर को फिर से बैठेगी",
-    "summary": "सरकार ने संसद का विशेष सत्र बुलाने का प्रस्ताव किया है। लोकसभा 30 नवंबर को और राज्यसभा 2 दिसंबर को फिर से बैठेगी। संसदीय कार्य मंत्री किरेन रिजिजू ने गुरुवार को यह घोषणा की। सरकारी कामकाज निपटाने के लिए बुलाई गई इन बैठकों के दौरान प्रश्नकाल, शून्यकाल और निजी सदस्यों का कामकाज नहीं होगा। सत्र का एजेंडा आधिकारिक तौर पर नहीं बताया गया है, लेकिन अटकलें हैं कि इसमें परिसीमन विधेयक लाया जा सकता है।"
-   },
-   "id": "special-parliament-session-november-30-december-2-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/special-parliament-session-november-30-december-2-november-26.jpg",
-   "publishedAt": "2026-11-26T19:53:42+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Parliament",
-   "trending": true
   }
  ]
 }
