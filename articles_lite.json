@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-09T21:52:29+05:30",
+ "updatedAt": "2026-12-09T22:03:59+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/azamgarh-mubarakpur-muharram-unrest-25-convicted-28-acquitted-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/azamgarh-mubarakpur-muharram-unrest-25-convicted-28-acquitted-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Azamgarh",
+   "featured": false,
+   "id": "azamgarh-mubarakpur-muharram-unrest-25-convicted-28-acquitted-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/azamgarh-mubarakpur-muharram-unrest-25-convicted-28-acquitted-december-09.jpg",
+   "publishedAt": "2026-12-09T22:02:47+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Uttar Pradesh",
+   "sub": "Courts",
+   "trending": true,
+   "hi": {
+    "title": "आजमगढ़: 27 साल पुराने मुबारकपुर मोहर्रम बवाल में 25 दोषी करार, 28 बरी; सजा 11 दिसंबर को",
+    "summary": "27 अप्रैल 1999 को मुबारकपुर में मोहर्रम जुलूस के दौरान हुए बवाल, आगजनी और लूटपाट के मामले में आजमगढ़ की अदालत ने बुधवार को 25 आरोपियों को दोषी करार दिया और 28 को बरी कर दिया। दोषियों की सजा पर सुनवाई 11 दिसंबर को होगी।"
+   },
+   "en": {
+    "title": "Azamgarh: 25 convicted, 28 acquitted in 27-year-old Mubarakpur Muharram unrest case; sentencing on December 11",
+    "summary": "A court in Azamgarh on Wednesday convicted 25 accused of loot and arson in the 27-year-old Mubarakpur Muharram unrest case of April 27, 1999, and acquitted 28 others. The sentence will be pronounced on December 11."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/koraput-vigilance-arrests-four-rs-282-crore-salary-scam-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/koraput-vigilance-arrests-four-rs-282-crore-salary-scam-december-09-hi.mp3",
@@ -3274,29 +3297,6 @@
    "en": {
     "title": "Parliament's Winter Session from December 21 to 30; Christmas break leaves seven working days",
     "summary": "The Winter Session of Parliament will be held from December 21 to December 30, Union Parliamentary Affairs Minister Kiren Rijiju announced on Saturday. President Droupadi Murmu has approved the summoning of both Houses. With the Christmas break from December 25 to 27, the session will have only seven working days."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sc-five-judge-bench-cec-appointments-law-december-08-december-06-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sc-five-judge-bench-cec-appointments-law-december-08-december-06-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "district": "New Delhi",
-   "featured": false,
-   "id": "sc-five-judge-bench-cec-appointments-law-december-08-december-06",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sc-five-judge-bench-cec-appointments-law-december-08-december-06.jpg",
-   "publishedAt": "2026-12-06T19:15:07+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Delhi",
-   "sub": "Judiciary",
-   "trending": true,
-   "hi": {
-    "title": "2023 के सीईसी नियुक्ति कानून को चुनौती देने वाली याचिकाओं पर 8 दिसंबर को सुनवाई करेगी सुप्रीम कोर्ट की पाँच जजों की बेंच",
-    "summary": "सुप्रीम कोर्ट की पाँच जजों की संविधान पीठ 8 दिसंबर को उन याचिकाओं पर सुनवाई करेगी जिनमें 2023 के उस कानून को चुनौती दी गई है, जिसके तहत मुख्य चुनाव आयुक्त और चुनाव आयुक्तों के चयन पैनल से भारत के मुख्य न्यायाधीश को हटा दिया गया था। पीठ की अध्यक्षता न्यायमूर्ति एम. एम. सुंदरेश करेंगे।"
-   },
-   "en": {
-    "title": "Five-judge Supreme Court bench to hear pleas against 2023 CEC appointments law on December 8",
-    "summary": "A five-judge Constitution Bench of the Supreme Court headed by Justice M.M. Sundresh will hear on December 8 a batch of pleas challenging the 2023 law that dropped the Chief Justice of India from the panel that selects the Chief Election Commissioner and Election Commissioners."
    }
   }
  ]
