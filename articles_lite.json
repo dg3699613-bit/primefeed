@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-10T05:05:29+05:30",
+ "updatedAt": "2026-12-10T05:26:23+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nvidia-files-delayed-10-q-huang-1-dollar-salary-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nvidia-files-delayed-10-q-huang-1-dollar-salary-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "featured": true,
+   "id": "nvidia-files-delayed-10-q-huang-1-dollar-salary-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nvidia-files-delayed-10-q-huang-1-dollar-salary-december-09.jpg",
+   "publishedAt": "2026-12-10T05:23:43+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Share Market",
+   "trending": true,
+   "hi": {
+    "title": "एनवीडिया ने समय सीमा से कुछ घंटे पहले देरी वाली तिमाही रिपोर्ट दाखिल की, हुआंग का वेतन 1 डॉलर हुआ",
+    "summary": "एनवीडिया ने बुधवार को अमेरिकी प्रतिभूति नियामक के पास अपनी देरी वाली तिमाही रिपोर्ट दाखिल कर दी, समय सीमा खत्म होने से कुछ घंटे पहले। कंपनी ने यह भी बताया कि मुख्य कार्यकारी जेन्सन हुआंग का सालाना वेतन घटाकर 1 डॉलर कर दिया गया है और उन्होंने करीब 189 मिलियन डॉलर के शेयर पुरस्कार भी छोड़ दिए हैं।"
+   },
+   "en": {
+    "title": "Nvidia files its delayed 10-Q hours before the deadline as Huang's pay is cut to $1",
+    "summary": "Nvidia filed its delayed quarterly report with the US securities regulator on Wednesday, hours before its extended deadline ran out, and disclosed that chief executive Jensen Huang's annual salary has been cut to $1 and he has given up unvested stock awards worth about $189 million."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/egypt-raises-fuel-prices-10-percent-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/egypt-raises-fuel-prices-10-percent-december-09-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "egypt-raises-fuel-prices-10-percent-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/egypt-raises-fuel-prices-10-percent-december-09.jpg",
+   "publishedAt": "2026-12-10T05:23:43+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Middle East",
+   "trending": true,
+   "hi": {
+    "title": "मिस्र में ईंधन करीब 10% महंगा, डीज़ल 22.50 पाउंड प्रति लीटर",
+    "summary": "मिस्र ने ईंधन की कीमतों में करीब 10% की बढ़ोतरी की है, पेट्रोलियम मंत्रालय ने बुधवार को बताया। इस साल यह दूसरी बढ़ोतरी है, क्योंकि सरकार कच्चे तेल की बढ़ती वैश्विक कीमतों और कमजोर पाउंड का बोझ उपभोक्ताओं तक पहुंचा रही है।"
+   },
+   "en": {
+    "title": "Egypt raises fuel prices by about 10%, diesel now 22.50 pounds a litre",
+    "summary": "Egypt has raised fuel prices by around 10%, the petroleum ministry said on Wednesday, the second increase this year as the government passes on higher global oil prices and a weaker pound to consumers."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sc-declares-vijaypur-congress-mla-mukesh-malhotra-election-void-rawat-elected-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sc-declares-vijaypur-congress-mla-mukesh-malhotra-election-void-rawat-elected-december-09-hi.mp3",
@@ -664,7 +706,7 @@
    "category": "Politics",
    "sub": "Parliament",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "publishedAt": "2026-12-10T00:30:59+05:30",
    "source": "PrimeFeed Desk",
@@ -3243,48 +3285,6 @@
    "en": {
     "title": "32,000-page chargesheet against Majithia in Mohali court in 2021 drugs case",
     "summary": "A Punjab Police SIT on Tuesday filed a 32,000-page chargesheet against SAD leader and former minister Bikram Singh Majithia in a Mohali court in the 2021 NDPS case. The documents were brought in four sealed trunks, and the SIT alleges Majithia ran a drug-trafficking network for a decade while a minister."
-   }
-  },
-  {
-   "id": "six-states-ratify-132nd-amendment-womens-reservation-december-08",
-   "category": "Politics",
-   "sub": "Parliament",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-09T09:56:53+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/six-states-ratify-132nd-amendment-womens-reservation-december-08.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/six-states-ratify-132nd-amendment-womens-reservation-december-08-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/six-states-ratify-132nd-amendment-womens-reservation-december-08-en.mp3",
-   "hi": {
-    "title": "महिला आरक्षण संशोधन को 6 राज्यों की मंज़ूरी, राष्ट्रपति की सहमति के लिए अब 8 और राज्य चाहिए",
-    "summary": "सोमवार को बिहार, असम, मध्य प्रदेश, आंध्र प्रदेश और मणिपुर ने संविधान (132वाँ संशोधन) विधेयक, 2026 को मंज़ूरी दी, और मंगलवार को महाराष्ट्र छठा राज्य बन गया। 33 प्रतिशत महिला आरक्षण और परिसीमन से जुड़े इस संशोधन को राष्ट्रपति के पास भेजने से पहले कम से कम 14 राज्यों की मंज़ूरी ज़रूरी है।"
-   },
-   "en": {
-    "title": "Six states ratify 132nd Amendment on women's quota and delimitation; 8 more needed before Presidential assent",
-    "summary": "Bihar, Assam, Madhya Pradesh, Andhra Pradesh and Manipur ratified the Constitution (132nd Amendment) Bill, 2026, on Monday, and Maharashtra became the sixth state on Tuesday. The amendment, which ties 33 per cent reservation for women to a fresh delimitation, needs ratification by at least 14 states before it can go to the President."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/samsung-to-buy-modexus-for-14-5-billion-in-largest-ever-deal-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/samsung-to-buy-modexus-for-14-5-billion-in-largest-ever-deal-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "featured": false,
-   "id": "samsung-to-buy-modexus-for-14-5-billion-in-largest-ever-deal",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/samsung-to-buy-modexus-for-14-5-billion-in-largest-ever-deal.jpg",
-   "publishedAt": "2026-12-09T09:47:20+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Economy",
-   "trending": true,
-   "hi": {
-    "title": "सैमसंग का अब तक का सबसे बड़ा सौदा: मोडेक्सस को 14.5 अरब डॉलर में खरीदेगा",
-    "summary": "सैमसंग इलेक्ट्रॉनिक्स ने अमेरिकी कूलिंग सिस्टम निर्माता मोडेक्सस सॉल्यूशंस को करीब 14.5 अरब डॉलर नकद में खरीदने का समझौता किया है। यह कंपनी के इतिहास का सबसे बड़ा अधिग्रहण है, जिसका मकसद दुनिया भर में बन रहे एआई डेटा सेंटरों को कूलिंग देना है।"
-   },
-   "en": {
-    "title": "Samsung to buy Modexus for $14.5 billion in its largest-ever acquisition",
-    "summary": "Samsung Electronics has agreed to buy US cooling-systems maker Modexus Solutions for about $14.5 billion in cash — its largest-ever acquisition — as it moves to supply cooling for the AI data centres being built around the world."
    }
   }
  ]
