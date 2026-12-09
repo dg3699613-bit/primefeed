@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T11:25:07+05:30",
+ "updatedAt": "2026-12-09T11:39:57+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-deaths-rise-four-confirmed-karimnagar-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-deaths-rise-four-confirmed-karimnagar-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Health",
+   "district": "Jagtial",
+   "en": {
+    "title": "Nipah toll rises in Telangana: 4 deaths confirmed, 2 more suspected as outbreak reaches Karimnagar",
+    "summary": "Four deaths have now been confirmed as Nipah-related in Telangana, with two more deaths suspected, as the outbreak spreads from Jagtial into neighbouring Karimnagar. More than 450 contacts have been traced in Jagtial alone, toddy sales have been banned in both districts, and the Centre has sent an outbreak response team and a mobile testing laboratory."
+   },
+   "featured": false,
+   "hi": {
+    "title": "तेलंगाना में निपाह का कहर बढ़ा: 4 मौतों की पुष्टि, 2 और संदिग्ध; करीमनगर तक पहुँचा प्रकोप",
+    "summary": "तेलंगाना में निपाह से 4 मौतों की पुष्टि हो गई है, 2 और मौतों का संदेह है, और प्रकोप जगतियाल से निकलकर पड़ोसी करीमनगर तक पहुँच गया है। सिर्फ़ जगतियाल में 450 से ज़्यादा संपर्कों का पता चला है, दोनों जिलों में ताड़ी की बिक्री पर रोक है, और केंद्र ने प्रकोप प्रतिक्रिया दल और मोबाइल जाँच प्रयोगशाला भेजी है।"
+   },
+   "id": "nipah-deaths-rise-four-confirmed-karimnagar-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nipah-deaths-rise-four-confirmed-karimnagar-december-09.jpg",
+   "publishedAt": "2026-12-09T11:38:39+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Telangana",
+   "sub": "Diseases",
+   "trending": true
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-stray-dog-notices-indore-surat-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-stray-dog-notices-indore-surat-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "en": {
+    "title": "Supreme Court pulls up Indore, Surat civic bodies after stray dog attacks leave judge paralysed, 20 bitten in a day",
+    "summary": "The Supreme Court has issued show-cause notices to the civic bodies of Indore and Surat and Rajasthan's urban development department over their failure to prevent stray dog attacks — citing a retired Rajasthan High Court judge left paralysed by a bite, 20 people bitten in Surat within 24 hours, and a 73-year-old woman in Indore who needed reconstructive surgery."
+   },
+   "featured": false,
+   "hi": {
+    "title": "सुप्रीम कोर्ट की इंदौर-सूरत नगर निगमों को फटकार: कुत्तों के हमले में जज अपाहिज, 24 घंटे में 20 लोग घायल",
+    "summary": "सुप्रीम कोर्ट ने आवारा कुत्तों के हमले रोकने में नाकाम रहने पर इंदौर और सूरत के नगर निगमों और राजस्थान के शहरी विकास विभाग को कारण बताओ नोटिस जारी किए हैं — राजस्थान हाई कोर्ट के एक सेवानिवृत्त जज कुत्ते के काटने से अपाहिज हो गए, सूरत में 24 घंटे में 20 लोग घायल हुए, और इंदौर में 73 साल की महिला की पुनर्निर्माण सर्जरी करनी पड़ी।"
+   },
+   "id": "supreme-court-stray-dog-notices-indore-surat-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/supreme-court-stray-dog-notices-indore-surat-december-09.jpg",
+   "publishedAt": "2026-12-09T11:38:39+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/air-india-first-airbus-a350-1000-arrives-delhi-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/air-india-first-airbus-a350-1000-arrives-delhi-december-09-hi.mp3",
@@ -3281,48 +3325,6 @@
    "publishedAt": "2026-11-26T17:49:40+05:30",
    "source": "PrimeFeed Desk",
    "sub": "Elections",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nepal-213-indians-missing-august-floods-presumed-dead-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nepal-213-indians-missing-august-floods-presumed-dead-november-26-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "en": {
-    "title": "Nepal begins process to declare 213 Indians missing in August flash floods presumed dead",
-    "summary": "Nepal has begun the process of declaring 213 Indian nationals missing since the August 26 flash floods in the Trishuli-Bhote Koshi river system presumed dead. The disaster authority has published the list and invited objections by December 2, the Indian Embassy in Kathmandu said."
-   },
-   "featured": false,
-   "hi": {
-    "title": "नेपाल में अगस्त की बाढ़ में लापता 213 भारतीयों को मृत घोषित करने की प्रक्रिया शुरू",
-    "summary": "नेपाल सरकार ने 26 अगस्त को त्रिशूली-भोटे कोशी नदी तंत्र में आई बाढ़ के बाद से लापता 213 भारतीय नागरिकों को मृत घोषित करने की प्रक्रिया शुरू कर दी है। आपदा प्राधिकरण ने सूची प्रकाशित कर 2 दिसंबर तक आपत्तियां मांगी हैं, काठमांडू स्थित भारतीय दूतावास ने यह जानकारी दी है।"
-   },
-   "id": "nepal-213-indians-missing-august-floods-presumed-dead-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nepal-213-indians-missing-august-floods-presumed-dead-november-26.jpg",
-   "publishedAt": "2026-11-26T17:36:11+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Asia",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-attaches-ozone-group-properties-702-crore-homebuyers-fraud-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-attaches-ozone-group-properties-702-crore-homebuyers-fraud-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "en": {
-    "title": "ED attaches Ozone Group flats, land worth Rs 702.70 crore in Rs 1,305 crore homebuyers fraud case",
-    "summary": "The Enforcement Directorate has attached flats and land worth Rs 702.70 crore in a money-laundering case linked to Ozone Group companies, through a provisional attachment order dated November 25. The agency alleges the group defrauded homebuyers of Rs 1,305.11 crore across 5 projects and diverted the money to repay loans and meet corporate expenses."
-   },
-   "featured": false,
-   "hi": {
-    "title": "ईडी ने ओज़ोन समूह की 702.70 करोड़ रुपये की संपत्ति कुर्क की, घर खरीदारों से 1,305.11 करोड़ रुपये की धोखाधड़ी का आरोप",
-    "summary": "प्रवर्तन निदेशालय ने ओज़ोन समूह की कंपनियों से जुड़े धन शोधन मामले में 25 नवंबर के अस्थायी कुर्की आदेश से 702.70 करोड़ रुपये के फ्लैट और जमीन कुर्क किए हैं। एजेंसी का आरोप है कि समूह ने 5 परियोजनाओं में घर खरीदारों से 1,305.11 करोड़ रुपये की धोखाधड़ी की और पैसा कर्ज चुकाने व कंपनी के खर्चों में लगा दिया।"
-   },
-   "id": "ed-attaches-ozone-group-properties-702-crore-homebuyers-fraud-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ed-attaches-ozone-group-properties-702-crore-homebuyers-fraud-november-26.jpg",
-   "publishedAt": "2026-11-26T17:36:11+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Scams & Fraud",
    "trending": true
   }
  ]
