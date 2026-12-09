@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-09T15:06:06+05:30",
+ "updatedAt": "2026-12-09T15:23:16+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uk-man-charged-spying-foreign-office-staff-iran-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uk-man-charged-spying-foreign-office-staff-iran-december-09-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "uk-man-charged-spying-foreign-office-staff-iran-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/uk-man-charged-spying-foreign-office-staff-iran-december-09.jpg",
+   "publishedAt": "2026-12-09T15:22:53+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Europe",
+   "trending": true,
+   "hi": {
+    "title": "ब्रिटेन में विदेश कार्यालय के कर्मचारियों की जासूसी के आरोप में 45 साल के शख्स पर मुकदमा, ईरान के राजदूत तलब",
+    "summary": "45 साल के सियावश रस्तिनीफ़र्द पर आरोप है कि उन्होंने 1 मई 2025 से 31 मार्च 2026 के बीच ईरान की खुफिया सेवा की मदद के लिए विदेश कार्यालय के कर्मचारियों की निगरानी की। ब्रिटेन ने ईरान के राजदूत को तलब किया है।"
+   },
+   "en": {
+    "title": "Man charged in UK over alleged spying on Foreign Office staff for Iran; Iranian ambassador summoned",
+    "summary": "Siavash Rastinifard, 45, a dual British-Iranian national, has been charged under the National Security Act over alleged surveillance of Foreign Office staff for Iran. Britain has summoned the Iranian ambassador."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vietnam-us-trade-deal-talks-completed-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vietnam-us-trade-deal-talks-completed-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "featured": false,
+   "id": "vietnam-us-trade-deal-talks-completed-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vietnam-us-trade-deal-talks-completed-december-09.jpg",
+   "publishedAt": "2026-12-09T15:22:53+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Economy",
+   "trending": true,
+   "hi": {
+    "title": "वियतनाम-अमेरिका व्यापार समझौते पर बातचीत पूरी, जल्द होगा ऐलान; 20% शुल्क बरकरार रहने का खाका",
+    "summary": "वियतनाम के प्रधानमंत्री ले मिन्ह हंग ने हनोई में कहा कि अमेरिका के साथ पारस्परिक व्यापार समझौते पर बातचीत पूरी हो गई है। खाके के तहत अमेरिकी सामानों पर 20% शुल्क बरकरार रहेगा, जबकि कुछ उत्पादों पर शून्य शुल्क मिलेगा।"
+   },
+   "en": {
+    "title": "Vietnam says trade deal talks with US are complete, announcement coming soon",
+    "summary": "Vietnam's Prime Minister Le Minh Hung said negotiations on a reciprocal trade agreement with the United States are complete, with the results to be announced soon. Under the framework, the US would keep a 20 per cent tariff on Vietnamese goods, with zero tariffs for some products."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jagatsinghpur-fake-doctor-clinic-sealed-sanjay-sahu-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jagatsinghpur-fake-doctor-clinic-sealed-sanjay-sahu-december-09-hi.mp3",
@@ -3275,50 +3317,6 @@
    "en": {
     "title": "Delhi Police bust 'cyber slavery' racket in Noida, rescue 164 Indonesians and Malaysians",
     "summary": "Delhi Police's Crime Branch has rescued 164 foreign nationals - 92 Indonesians and 72 Malaysians - from a call centre in Noida's Sector 136, busting what it called a transnational 'cyber slavery' racket that lured people with job offers and forced them to run online investment scams. A 25-year-old Malaysian national was arrested and 549 digital devices and 174 passports were seized."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/two-italians-killed-iranian-drone-attack-kuwait-air-defence-site-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/two-italians-killed-iranian-drone-attack-kuwait-air-defence-site-november-26-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "two-italians-killed-iranian-drone-attack-kuwait-air-defence-site-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/two-italians-killed-iranian-drone-attack-kuwait-air-defence-site-november-26.jpg",
-   "publishedAt": "2026-11-26T23:05:20+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Middle East",
-   "trending": true,
-   "hi": {
-    "title": "कुवैत में ईरानी ड्रोन हमला: वायु रक्षा केंद्र पर काम कर रहे 2 इतालवी तकनीशियन मारे गए",
-    "summary": "कुवैत में गुरुवार को सैन्य स्थल पर हुए ईरानी ड्रोन हमले में वायु रक्षा प्रणाली पर काम कर रहे 2 इतालवी तकनीशियन मारे गए। हमले में 2 अन्य लोग घायल हुए हैं। तेहरान ने हमले से इनकार किया है।"
-   },
-   "en": {
-    "title": "2 Italians killed as Iranian drones strike Kuwait air-defence site",
-    "summary": "2 Italian technicians working on an air-defence system were killed in Kuwait on Thursday after Iranian drones struck a military site, Kuwait's Defence Ministry and Italy said. 2 more people were injured, and Tehran denied carrying out the attack."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pune-court-attack-six-remanded-police-custody-december-2-victim-critical-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pune-court-attack-six-remanded-police-custody-december-2-victim-critical-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Pune",
-   "featured": false,
-   "id": "pune-court-attack-six-remanded-police-custody-december-2-victim-critical-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pune-court-attack-six-remanded-police-custody-december-2-victim-critical-november-26.jpg",
-   "publishedAt": "2026-11-26T22:45:20+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Maharashtra",
-   "sub": "Courts",
-   "trending": true,
-   "hi": {
-    "title": "पुणे कोर्ट हमला: 6 आरोपी 2 दिसंबर तक पुलिस हिरासत में; किवळे की हालत अब भी गंभीर, 8वां आरोपी गिरफ्तार",
-    "summary": "पुणे की अदालत ने गुरुवार को शिवाजीनगर कोर्ट परिसर के बाहर हत्या के आरोपी मंदार किवळे पर हुए हमले के मामले में 6 आरोपियों को 2 दिसंबर तक 6 दिन की पुलिस हिरासत में भेज दिया है। घायल किवळे की हालत ससून अस्पताल में अब भी गंभीर है। पुलिस ने 9 आरोपियों की पहचान की है, जिनमें 1 नाबालिग भी है, और अब तक 8 लोगों को गिरफ्तार किया जा चुका है। पुलिस ने हमले में इस्तेमाल हुए 2 कोयते बरामद करने और साजिश का पता लगाने के लिए 10 दिन की हिरासत माँगी थी।"
-   },
-   "en": {
-    "title": "Pune court attack: 6 accused remanded in police custody till December 2; victim still critical, 8th suspect arrested",
-    "summary": "A Pune court on Thursday remanded 6 accused in police custody for 6 days, till December 2, in the daylight attack on murder accused Mandar Kivale outside the Shivajinagar court complex, while Kivale remained in critical condition at Sassoon Hospital. Police have identified 9 accused, including 1 minor, and arrested 8 so far, including Prathamesh Yenpure, who had fled into a field on Wednesday night. The police had sought 10 days of custody to recover the 2 billhooks used in the attack and trace the suspected conspiracy."
    }
   }
  ]
