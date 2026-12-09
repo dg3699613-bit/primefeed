@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T10:40:12+05:30",
+ "updatedAt": "2026-12-09T10:47:58+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/morigaon-defence-park-violence-12-arrested-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/morigaon-defence-park-violence-12-arrested-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Morigaon",
+   "en": {
+    "title": "Morigaon Defence Park meeting turns violent, several policemen injured; 12 arrested",
+    "summary": "A consultation meeting on land acquisition for a proposed Defence Park at Bhogdoba Habi in Nellie, Morigaon district, turned violent on Tuesday as a mob pelted stones at officials and policemen, damaging government vehicles and injuring several policemen. One officer was rushed to GMCH in serious condition; 12 people have been arrested."
+   },
+   "featured": false,
+   "hi": {
+    "title": "मोरीगाँव में डिफेंस पार्क की बैठक में हिंसा, कई पुलिसकर्मी घायल; 12 गिरफ्तार",
+    "summary": "मोरीगाँव जिले के नेली के भोगदोबा हाबी में प्रस्तावित डिफेंस पार्क के लिए भूमि अधिग्रहण पर चर्चा के दौरान मंगलवार को बैठक हिंसक हो गई, जब भीड़ ने अधिकारियों और पुलिसकर्मियों पर पथराव किया, सरकारी वाहनों को नुकसान पहुँचाया और कई पुलिसकर्मी घायल हो गए। एक अधिकारी गंभीर हालत में जीएमसीएच भेजा गया है; 12 लोग गिरफ्तार किए गए हैं।"
+   },
+   "id": "morigaon-defence-park-violence-12-arrested-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/morigaon-defence-park-violence-12-arrested-december-09.jpg",
+   "publishedAt": "2026-12-09T10:46:43+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Assam",
+   "sub": "Police & Crime",
+   "trending": true
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/janhvi-kapoor-bandra-home-theft-accused-arrested-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/janhvi-kapoor-bandra-home-theft-accused-arrested-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Entertainment",
+   "en": {
+    "title": "Man posing as story writer slips into Janhvi Kapoor's Bandra home, steals clothes worth Rs 50,000; arrested",
+    "summary": "A 33-year-old man posing as a story writer tricked security staff and entered actor Janhvi Kapoor's Bandra residence, stealing designer clothes worth around Rs 50,000 and allegedly misbehaving with a domestic help. Khar police have arrested the accused, Nitish Sadanandan Kalarikkal, and registered a case."
+   },
+   "featured": false,
+   "hi": {
+    "title": "कहानी लेखक बनकर जान्हवी कपूर के घर में घुसा शख्स, ₹50,000 के कपड़े चुराए; गिरफ्तार",
+    "summary": "कहानी लेखक बनकर एक 33 साल के शख्स ने अभिनेत्री जान्हवी कपूर के बांद्रा स्थित घर में घुसकर करीब ₹50,000 के डिज़ाइनर कपड़े चुरा लिए और घर में काम करने वाली महिला के साथ कथित तौर पर बदसलूकी की। खार पुलिस ने आरोपी नितीश सदानंदन कलरीक्कल को गिरफ्तार कर मामला दर्ज कर लिया है।"
+   },
+   "id": "janhvi-kapoor-bandra-home-theft-accused-arrested-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/janhvi-kapoor-bandra-home-theft-accused-arrested-december-09.jpg",
+   "publishedAt": "2026-12-09T10:46:43+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Celebrity",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/apple-app-store-music-tv-outage-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/apple-app-store-music-tv-outage-december-09-hi.mp3",
@@ -3279,52 +3323,6 @@
    "publishedAt": "2026-11-26T16:44:26+05:30",
    "source": "PrimeFeed Desk",
    "sub": "Courts",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuttack-ama-bus-runs-over-woman-leg-link-road-dashcam-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuttack-ama-bus-runs-over-woman-leg-link-road-dashcam-november-26-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "district": "Cuttack",
-   "en": {
-    "title": "Ama Bus runs over woman's leg on Cuttack's Link Road, dashcam shows how she fell under the wheel",
-    "summary": "A woman was critically injured on Thursday after an Ama Bus ran over her leg on Link Road in Cuttack, near the BSNL office. Dashboard camera footage shows a scooter rider colliding with an auto-rickshaw and falling onto the road before the woman came under the bus's wheel. She was rushed to a private hospital, where she remains in critical condition."
-   },
-   "featured": false,
-   "hi": {
-    "title": "कटक की लिंक रोड पर अमा बस महिला के पैर पर चढ़ी, डैशकैम में दिखा हादसा कैसे हुआ",
-    "summary": "कटक की लिंक रोड पर गुरुवार को बीएसएनएल दफ्तर के पास 1 अमा बस महिला के पैर पर चढ़ गई, जिससे वह गंभीर रूप से घायल हो गई। डैशबोर्ड कैमरे में दिखता है कि 1 स्कूटर सवार ऑटो-रिक्शा से टकराकर सड़क पर गिर गया, जिसके बाद महिला बस के पहिये के नीचे आ गई। उसे निजी अस्पताल ले जाया गया, जहां उसकी हालत गंभीर बनी हुई है।"
-   },
-   "id": "cuttack-ama-bus-runs-over-woman-leg-link-road-dashcam-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cuttack-ama-bus-runs-over-woman-leg-link-road-dashcam-november-26.jpg",
-   "publishedAt": "2026-11-26T16:44:26+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Odisha",
-   "sub": "Others",
-   "trending": false
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ladakh-polls-row-wangchuk-summoned-peace-bond-december-4-vote-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ladakh-polls-row-wangchuk-summoned-peace-bond-december-4-vote-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "district": "Leh",
-   "en": {
-    "title": "Ladakh polls row: Wangchuk summoned over peace bond as administration holds December 4 vote",
-    "summary": "Climate activist Sonam Wangchuk has been summoned to appear before a magistrate in Leh on Thursday and explain why he should not be made to sign a peace bond, as the Ladakh administration refused to defer the December 4 hill council elections despite the Leh Apex Body's protest entering its third week."
-   },
-   "featured": false,
-   "hi": {
-    "title": "लद्दाख चुनाव विवाद: शांति बॉन्ड को लेकर सोनम वांगचुक तलब, प्रशासन 4 दिसंबर को मतदान पर अड़ा",
-    "summary": "जलवायु कार्यकर्ता सोनम वांगचुक को गुरुवार को लेह में मजिस्ट्रेट के सामने पेश होकर यह बताना है कि उनसे शांति बॉन्ड क्यों न भरवाया जाए, जबकि लद्दाख प्रशासन ने लेह एपेक्स बॉडी के विरोध के तीसरे हफ्ते में भी 4 दिसंबर को होने वाले पहाड़ी परिषद चुनाव टालने से इनकार कर दिया है।"
-   },
-   "id": "ladakh-polls-row-wangchuk-summoned-peace-bond-december-4-vote-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ladakh-polls-row-wangchuk-summoned-peace-bond-december-4-vote-november-26.jpg",
-   "publishedAt": "2026-11-26T16:26:58+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Ladakh",
-   "sub": "Elections",
    "trending": true
   }
  ]
