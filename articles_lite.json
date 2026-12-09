@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T00:47:38+05:30",
+ "updatedAt": "2026-12-10T01:02:04+05:30",
  "articles": [
+  {
+   "id": "us-fed-raises-rates-25-basis-points-4-425-percent-december-09",
+   "category": "Business",
+   "sub": "Economy",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-10T01:02:04+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/us-fed-raises-rates-25-basis-points-4-425-percent-december-09.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-fed-raises-rates-25-basis-points-4-425-percent-december-09-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-fed-raises-rates-25-basis-points-4-425-percent-december-09-en.mp3",
+   "hi": {
+    "title": "अमेरिकी फेड ने ब्याज दर 0.25 प्रतिशत बढ़ाकर 4-4.25 प्रतिशत की; ट्रंप की कटौती की माँग ठुकराई, 2027 में और बढ़ोतरी के संकेत",
+    "summary": "अमेरिका के फेडरल रिज़र्व ने बुधवार को अपनी प्रमुख ब्याज दर 0.25 प्रतिशत बढ़ाकर 4-4.25 प्रतिशत कर दी है। 2026 में यह दूसरी बढ़ोतरी है, और फैसला सर्वसम्मति से लिया गया। यह कदम राष्ट्रपति डॉनल्ड ट्रंप की कटौती की खुली माँग के खिलाफ गया है, और फेड के नए अनुमानों में 2027 में 2 और बढ़ोतरी के संकेत हैं।"
+   },
+   "en": {
+    "title": "US Fed raises rates by 25 basis points to 4-4.25%, defying Trump's call for a cut; more hikes signalled for 2027",
+    "summary": "The US Federal Reserve raised its benchmark rate by a quarter of a percentage point to 4-4.25% on Wednesday, its second hike of 2026, in a unanimous 12-0 vote. The move defied President Donald Trump's public demand for a cut, and the Fed's new projections point to 2 more hikes in 2027."
+   }
+  },
+  {
+   "id": "farrukhabad-cmo-anand-upadhyay-suspended-commission-allegations-december-09",
+   "category": "State & Local",
+   "sub": "Uttar Pradesh",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-10T01:02:04+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/farrukhabad-cmo-anand-upadhyay-suspended-commission-allegations-december-09.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/farrukhabad-cmo-anand-upadhyay-suspended-commission-allegations-december-09-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/farrukhabad-cmo-anand-upadhyay-suspended-commission-allegations-december-09-en.mp3",
+   "district": "Farrukhabad",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "फर्रुखाबाद के सीएमओ निलंबित; ठेकेदार से 45 प्रतिशत कमीशन माँगने का आरोप, जाँच में आरोप सही पाए गए",
+    "summary": "फर्रुखाबाद के मुख्य चिकित्सा अधिकारी डॉ. आनंद उपाध्याय को ठेकेदार से 45 प्रतिशत कमीशन माँगने के आरोप में निलंबित कर दिया गया है। जाँच में आरोप सही पाए गए हैं। वायरल ऑडियो के बाद उपमुख्यमंत्री ब्रजेश पाठक ने जाँच के आदेश दिए थे।"
+   },
+   "en": {
+    "title": "Farrukhabad CMO suspended over alleged 45% commission demand from contractor; inquiry found charges true",
+    "summary": "Farrukhabad chief medical officer Dr Anand Upadhyay has been suspended after an inquiry found true the allegation that he demanded a 45 per cent commission from a contractor. The action followed a viral audio clip of the purported conversation; Deputy Chief Minister Brajesh Pathak had ordered the probe."
+   }
+  },
   {
    "id": "nanded-minibus-tractor-collision-2-killed-27-injured-december-09",
    "category": "State & Local",
@@ -3245,50 +3289,6 @@
    "en": {
     "title": "Escaped Vandalur tiger T37 spotted on road, slips back into forest; Madras High Court orders capture alive",
     "summary": "The 12-year-old tiger T37, which escaped from the Vandalur rescue centre on Saturday, was spotted on a main road on Tuesday morning before slipping back into the forest. The Madras High Court has ordered it to be captured alive, as NSG commandos, 2 kumki elephants and more than 300 personnel continue the search."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/wing-commander-khushboo-gupta-first-woman-command-iaf-flying-unit-december-07-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/wing-commander-khushboo-gupta-first-woman-command-iaf-flying-unit-december-07-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "featured": false,
-   "id": "wing-commander-khushboo-gupta-first-woman-command-iaf-flying-unit-december-07",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/wing-commander-khushboo-gupta-first-woman-command-iaf-flying-unit-december-07.jpg",
-   "publishedAt": "2026-12-09T07:17:34+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Defence",
-   "trending": true,
-   "hi": {
-    "title": "विंग कमांडर खुशबू गुप्ता ने रचा इतिहास, वायुसेना की फ्रंटलाइन हेलिकॉप्टर यूनिट की कमान संभालने वाली पहली महिला बनीं",
-    "summary": "विंग कमांडर खुशबू गुप्ता ने सोमवार को फ्रंटलाइन हेलिकॉप्टर यूनिट की कमान संभाली और वायुसेना की किसी ऑपरेशनल फ्लाइंग यूनिट का नेतृत्व करने वाली पहली महिला अधिकारी बन गईं। जून 2007 में कमीशन हुई गुप्ता के नाम 4,200 से ज़्यादा उड़ान घंटे हैं।"
-   },
-   "en": {
-    "title": "Wing Commander Khushboo Gupta scripts history, first woman to command an IAF frontline flying unit",
-    "summary": "Wing Commander Khushboo Gupta took command of a frontline helicopter unit on Monday, becoming the first woman officer in IAF history to lead an operational flying unit. Commissioned in June 2007, she has logged more than 4,200 flying hours."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-chhatarpur-building-fire-one-dead-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-chhatarpur-building-fire-one-dead-december-09-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "district": "South Delhi",
-   "featured": false,
-   "id": "delhi-chhatarpur-building-fire-one-dead-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-chhatarpur-building-fire-one-dead-december-09.jpg",
-   "publishedAt": "2026-12-09T07:06:42+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Delhi",
-   "sub": "Delhi",
-   "trending": true,
-   "hi": {
-    "title": "दिल्ली के छतरपुर में बहुमंजिला इमारत में भीषण आग, 1 व्यक्ति की मौत",
-    "summary": "दिल्ली के छतरपुर गाँव इलाके की बहुमंजिला आवासीय इमारत में मंगलवार देर रात भीषण आग लग गई, जिसमें 1 व्यक्ति की मौत हो गई। दमकलकर्मियों ने करीब 2:40 बजे आग पर काबू पाया, जिसके बाद तलाशी में तीसरी मंज़िल से जला हुआ शव बरामद हुआ। आग बुझाने में 6 से 7 दमकल गाड़ियाँ लगी थीं; आग लगने का कारण अभी पता नहीं चला है।"
-   },
-   "en": {
-    "title": "Fire rips through multi-storey building in Delhi's Chhatarpur, 1 person dead",
-    "summary": "A fire broke out in a multi-storey residential building in Delhi's Chhatarpur village area late on Tuesday night, killing 1 person whose burnt body was found on the third floor after firefighters brought the blaze under control around 2:40 am. 6 to 7 fire tenders were pressed into service; the cause of the fire is yet to be established."
    }
   }
  ]
