@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T10:47:58+05:30",
+ "updatedAt": "2026-12-09T11:01:36+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/aravalli-ashu-bishnoi-shot-leg-half-encounter-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/aravalli-ashu-bishnoi-shot-leg-half-encounter-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Aravalli",
+   "en": {
+    "title": "Bishnoi gang accused shot in leg after snatching ASI's pistol and firing at SOG team in Aravalli",
+    "summary": "Ashu Bishnoi, an accused linked to the Bishnoi gang, was shot in the leg near Malpur in Gujarat's Aravalli district after he allegedly snatched an ASI's pistol and fired at the SOG team escorting him back from Madhya Pradesh. An ASI was also injured in the exchange of fire."
+   },
+   "featured": false,
+   "hi": {
+    "title": "अरावली में बिश्नोई गैंग के आरोपी को पैर में गोली, एएसआई की पिस्टल छीनकर एसओजी टीम पर की थी फायरिंग",
+    "summary": "गुजरात के अरावली जिले के मालपुर के पास बिश्नोई गैंग से जुड़े आरोपी आशु बिश्नोई को पैर में गोली लगी, जब उसने मध्य प्रदेश से लौट रही एसओजी टीम के एक एएसआई की पिस्टल छीनकर पुलिस पर फायरिंग कर दी। इस घटना में एक एएसआई भी घायल हुए हैं।"
+   },
+   "id": "aravalli-ashu-bishnoi-shot-leg-half-encounter-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/aravalli-ashu-bishnoi-shot-leg-half-encounter-december-09.jpg",
+   "publishedAt": "2026-12-09T11:00:16+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Gujarat",
+   "sub": "Police & Crime",
+   "trending": true
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kingdom-tower-houthi-missile-13-injured-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kingdom-tower-houthi-missile-13-injured-december-09-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "en": {
+    "title": "13 injured, including an Indian, as Houthi missile hits Riyadh's Kingdom Tower",
+    "summary": "Saudi Civil Defence said 13 people were injured when a projectile fired by Yemen's Houthis hit Riyadh's landmark Kingdom Tower early on Wednesday, hours after the group warned people to evacuate the 99-storey building. Seven of the injured are Saudi citizens and 6 are foreign residents, including an Indian."
+   },
+   "featured": true,
+   "hi": {
+    "title": "रियाद के किंगडम टावर पर हूती मिसाइल हमले में 13 घायल, एक भारतीय भी शामिल",
+    "summary": "सऊदी नागरिक सुरक्षा विभाग ने कहा कि यमन के हूती समूह की ओर से दागा गया प्रक्षेपास्त्र बुधवार तड़के रियाद के प्रसिद्ध किंगडम टावर से टकरा गया, जिसमें 13 लोग घायल हो गए। हमले से कुछ घंटे पहले ही समूह ने लोगों से 99 मंज़िला इमारत खाली करने की चेतावनी दी थी। घायलों में 7 सऊदी नागरिक और 6 विदेशी निवासी शामिल हैं, जिनमें एक भारतीय भी है।"
+   },
+   "id": "kingdom-tower-houthi-missile-13-injured-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kingdom-tower-houthi-missile-13-injured-december-09.jpg",
+   "publishedAt": "2026-12-09T11:00:16+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Middle East",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/morigaon-defence-park-violence-12-arrested-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/morigaon-defence-park-violence-12-arrested-december-09-hi.mp3",
@@ -886,7 +930,7 @@
     "title": "Houthi missile hits Riyadh's iconic Kingdom Tower hours after evacuation warning",
     "summary": "A projectile struck Riyadh's landmark Kingdom Tower early on Wednesday, hours after Yemen's Houthi group warned people to evacuate the 99-storey skyscraper and called it a legitimate target. Saudi air defences said they intercepted 2 ballistic missiles headed for the capital, and the tower's owner has ordered repair work to begin; no injuries have been reported."
    },
-   "featured": true,
+   "featured": false,
    "hi": {
     "title": "हूती चेतावनी के कुछ घंटों बाद रियाद के किंगडम टावर पर मिसाइल हमला",
     "summary": "यमन के हूती समूह की ओर से 99 मंज़िला किंगडम टावर खाली करने की चेतावनी के कुछ घंटों बाद बुधवार तड़के रियाद की इस प्रसिद्ध इमारत पर 1 प्रक्षेपास्त्र गिरा। सऊदी वायु रक्षा ने कहा कि राजधानी की ओर आ रही 2 बैलिस्टिक मिसाइलों को रोककर नष्ट कर दिया गया; टावर के मालिक ने मरम्मत का काम शुरू करने का आदेश दिया है और किसी के घायल होने की खबर नहीं है।"
@@ -3279,50 +3323,6 @@
    "publishedAt": "2026-11-26T17:05:32+05:30",
    "source": "PrimeFeed Desk",
    "sub": "Government & Policy",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/deepathoon-contempt-pleas-sc-hearing-november-27-madurai-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/deepathoon-contempt-pleas-sc-hearing-november-27-madurai-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Madurai",
-   "en": {
-    "title": "Deepathoon row: Supreme Court to hear contempt pleas on November 27; petition questions CM Vijay's role",
-    "summary": "The Supreme Court on Thursday fixed November 27 for hearing the contempt petitions in the Thirupparankundram Deepathoon case, along with a fresh plea to light the lamp from the flame still burning at the Deepa Mandapam. Petitioner Rama Ravikumar has asked whether Chief Minister Vijay or his ministers issued instructions against implementing the court's November 20 order."
-   },
-   "featured": false,
-   "hi": {
-    "title": "दीपस्तंभ विवाद: सुप्रीम कोर्ट 27 नवंबर को सुनेगा अवमानना याचिकाएँ, मुख्यमंत्री विजय की भूमिका पर भी सवाल",
-    "summary": "सुप्रीम कोर्ट ने गुरुवार को तिरुप्परंकुंद्रम दीपस्तंभ मामले में अवमानना याचिकाओं और दीप जलाने की नई अर्जी पर सुनवाई 27 नवंबर को तय की। याचिकाकर्ता रामा रविकुमार ने पूछा है कि क्या मुख्यमंत्री विजय या उनके मंत्रियों ने 20 नवंबर के आदेश पर अमल रोकने के निर्देश दिए थे।"
-   },
-   "id": "deepathoon-contempt-pleas-sc-hearing-november-27-madurai-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/deepathoon-contempt-pleas-sc-hearing-november-27-madurai-november-26.jpg",
-   "publishedAt": "2026-11-26T16:53:54+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Tamil Nadu",
-   "sub": "Courts",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-high-court-upholds-irctc-charges-lalu-rabri-tejashwi-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-high-court-upholds-irctc-charges-lalu-rabri-tejashwi-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "en": {
-    "title": "Delhi High Court upholds IRCTC charges against Lalu Yadav, Rabri Devi and Tejashwi Yadav",
-    "summary": "The Delhi High Court on Thursday dismissed the petitions filed by Lalu Prasad Yadav, Rabri Devi and Tejashwi Yadav against the framing of criminal charges against them in the alleged IRCTC hotel scam, upholding the trial court's October 13, 2025 order. The court said all petitions are dismissed and the order on charge stands, clearing the way for the trial to proceed at the Rouse Avenue court."
-   },
-   "featured": false,
-   "hi": {
-    "title": "दिल्ली हाई कोर्ट ने आईआरसीटीसी मामले में लालू यादव, राबड़ी देवी और तेजस्वी यादव के खिलाफ आरोप बरकरार रखे",
-    "summary": "दिल्ली हाई कोर्ट ने गुरुवार को लालू प्रसाद यादव, राबड़ी देवी और तेजस्वी यादव की याचिकाएं खारिज करते हुए कथित आईआरसीटीसी होटल घोटाले में उनके खिलाफ आरोप तय करने का ट्रायल कोर्ट का 13 अक्टूबर, 2025 का आदेश बरकरार रखा। कोर्ट ने कहा कि सभी याचिकाएं खारिज की जाती हैं और आरोप तय करने का आदेश बरकरार रहेगा, जिससे राउज एवेन्यू कोर्ट में मुकदमा आगे बढ़ सकेगा।"
-   },
-   "id": "delhi-high-court-upholds-irctc-charges-lalu-rabri-tejashwi-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-high-court-upholds-irctc-charges-lalu-rabri-tejashwi-november-26.jpg",
-   "publishedAt": "2026-11-26T16:44:26+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
    "trending": true
   }
  ]
