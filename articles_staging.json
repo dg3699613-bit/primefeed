@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T00:23:29.781991+00:00",
-  "articleCount": 1642,
+  "updatedAt": "2026-12-09T00:34:24.365232+00:00",
+  "articleCount": 1643,
   "articles": [
     {
       "id": "c774f486b0c4eed2f6c2fe33",
@@ -640,6 +640,70 @@
       "featured": false,
       "trending": true,
       "image": "",
+      "imageCredit": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "31fe6c9a00f2c68c58e47c51",
+      "schemaTag": "v6_desk",
+      "title": "'Temple misused and abused': SC pulls up Banke Bihari temple management - Rediff.com",
+      "summary": "'Temple misused and abused': SC pulls up Banke Bihari temple management Rediff.com",
+      "en": {
+        "title": "'Temple misused and abused': SC pulls up Banke Bihari temple management - Rediff.com",
+        "summary": "'Temple misused and abused': SC pulls up Banke Bihari temple management Rediff.com",
+        "body": "'Temple misused and abused': SC pulls up Banke Bihari temple management Rediff.com\n\nSource: Rediff.com"
+      },
+      "hi": {
+        "title": "'Temple misused and abused': SC pulls up Banke Bihari temple management - Rediff.com",
+        "summary": "'Temple misused and abused': SC pulls up Banke Bihari temple management Rediff.com",
+        "body": "'Temple misused and abused': SC pulls up Banke Bihari temple management Rediff.com\n\nस्रोत: Rediff.com"
+      },
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRElBVXZzcDVyVkl6d1FoTnFEV1NsaHd4YXJka01kbnUyS2hRN1NvVWo4OHVMRXJJZ2J5Q3dtZnhLV25INFBleXZDcUpmcFVOSm9CVTB5a3lqc1oyb1NNWjlIR0lKaWNXN3Rpdk9jVXlzZnZrTnQ0Q0Y4alQybS1UVUVJdmFtOE5HTFNnTnhGbWY4YV9yQ2tDNVF3ZHEyWm5xSjg2Qm40OWUyVlg4Qk1LM1BjQkU0LWvSAboBQVVfeXFMT3dYanFDc0dqLTQ4eERYS3ZldTVrY1lZcjJnWmtMRWwwekt0RDhzU3hnaElFUFNUaXJtOXFEcTEyX3MxWjg0LWplcFRCVnZHSFRQZzM3UU14WE9mMG1WU1VfSl8yNEJ1aVpHenM4Z1hWcWd0UkpqNmZEYUljaG5femU1RW5nUTE2a2JhSDAzZzdMM3JYOVpZUk9IRlE5bXlXWGZRQk56UERhaS1JMEc5OWU1WE12YUlZZy13?oc=5",
+      "originalUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRElBVXZzcDVyVkl6d1FoTnFEV1NsaHd4YXJka01kbnUyS2hRN1NvVWo4OHVMRXJJZ2J5Q3dtZnhLV25INFBleXZDcUpmcFVOSm9CVTB5a3lqc1oyb1NNWjlIR0lKaWNXN3Rpdk9jVXlzZnZrTnQ0Q0Y4alQybS1UVUVJdmFtOE5HTFNnTnhGbWY4YV9yQ2tDNVF3ZHEyWm5xSjg2Qm40OWUyVlg4Qk1LM1BjQkU0LWvSAboBQVVfeXFMT3dYanFDc0dqLTQ4eERYS3ZldTVrY1lZcjJnWmtMRWwwekt0RDhzU3hnaElFUFNUaXJtOXFEcTEyX3MxWjg0LWplcFRCVnZHSFRQZzM3UU14WE9mMG1WU1VfSl8yNEJ1aVpHenM4Z1hWcWd0UkpqNmZEYUljaG5femU1RW5nUTE2a2JhSDAzZzdMM3JYOVpZUk9IRlE5bXlXWGZRQk56UERhaS1JMEc5OWU1WE12YUlZZy13?oc=5",
+      "sourceId": "google_news_up",
+      "publisherName": "Rediff.com",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "discovery",
+      "country": "India",
+      "state": "Uttar Pradesh",
+      "district": "",
+      "sub": "Uttar Pradesh",
+      "language": "en",
+      "category": "State & Local",
+      "publishedAt": "2026-12-08T20:31:13+00:00",
+      "collectedAt": "2026-12-09T00:34:24.262066+00:00",
+      "verificationStatus": "NEEDS_REVIEW",
+      "translationStatus": "TRANSLATION_FAILED",
+      "translationMethod": "deep_translator_google_failed",
+      "translationModel": "",
+      "holdReason": "translation_failed",
+      "holdReasons": [
+        "translation_failed",
+        "awaiting_verification",
+        "meaning_check_not_tested"
+      ],
+      "gateResults": {
+        "verification": "NOT_TESTED",
+        "dedupExactLink": "PASS",
+        "dedupStory": "NOT_TESTED",
+        "category": "NOT_TESTED",
+        "district": "NOT_TESTED",
+        "translation": "FAIL",
+        "meaningCheck": "NOT_TESTED",
+        "hold": "NOT_TESTED",
+        "attribution": "PASS",
+        "imageCredit": "NOT_TESTED"
+      },
+      "dedupKey": "31fe6c9a00f2c68c58e47c51",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRElBVXZzcDVyVkl6d1FoTnFEV1NsaHd4YXJka01kbnUyS2hRN1NvVWo4OHVMRXJJZ2J5Q3dtZnhLV25INFBleXZDcUpmcFVOSm9CVTB5a3lqc1oyb1NNWjlIR0lKaWNXN3Rpdk9jVXlzZnZrTnQ0Q0Y4alQybS1UVUVJdmFtOE5HTFNnTnhGbWY4YV9yQ2tDNVF3ZHEyWm5xSjg2Qm40OWUyVlg4Qk1LM1BjQkU0LWvSAboBQVVfeXFMT3dYanFDc0dqLTQ4eERYS3ZldTVrY1lZcjJnWmtMRWwwekt0RDhzU3hnaElFUFNUaXJtOXFEcTEyX3MxWjg0LWplcFRCVnZHSFRQZzM3UU14WE9mMG1WU1VfSl8yNEJ1aVpHenM4Z1hWcWd0UkpqNmZEYUljaG5femU1RW5nUTE2a2JhSDAzZzdMM3JYOVpZUk9IRlE5bXlXWGZRQk56UERhaS1JMEc5OWU1WE12YUlZZy13?oc=5",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Mohammad_Azam_Khan_1.jpg/960px-Mohammad_Azam_Khan_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "imageCredit": "",
       "audioEn": "",
       "audioHi": ""
