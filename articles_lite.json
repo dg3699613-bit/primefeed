@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-09T20:41:32+05:30",
+ "updatedAt": "2026-12-09T20:56:45+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-assembly-paschimbanga-rename-resolution-december-10-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-assembly-paschimbanga-rename-resolution-december-10-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "west-bengal-assembly-paschimbanga-rename-resolution-december-10-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/west-bengal-assembly-paschimbanga-rename-resolution-december-10-december-09.jpg",
+   "publishedAt": "2026-12-09T20:55:02+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Parliament",
+   "trending": true,
+   "hi": {
+    "title": "पश्चिम बंगाल विधानसभा में 10 दिसंबर को 'पश्चिमबंगा' नाम बदलने का प्रस्ताव",
+    "summary": "पश्चिम बंगाल विधानसभा गुरुवार, 10 दिसंबर को राज्य का नाम अंग्रेजी में 'पश्चिमबंगा' करने का सरकारी प्रस्ताव लेगी, जो बंगाली में पहले से इस्तेमाल हो रहे नाम के अनुरूप होगा। कैबिनेट ने 23 नवंबर को प्रस्ताव को मंजूरी दी थी, लेकिन अकेले प्रस्ताव से नाम नहीं बदलता — इसके लिए संसद की मंजूरी जरूरी है।"
+   },
+   "en": {
+    "title": "West Bengal Assembly to take up 'Paschimbanga' renaming resolution on 10 December",
+    "summary": "The West Bengal Assembly will take up a government resolution on Thursday, 10 December, to rename the state 'Paschimbanga' in English, bringing it in line with the name already used in Bengali. The cabinet cleared the proposal on 23 November, but a resolution alone cannot change the state's name — that needs Parliament."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mon-police-bust-inter-state-vehicle-theft-racket-150-vehicles-seized-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mon-police-bust-inter-state-vehicle-theft-racket-150-vehicles-seized-december-09-hi.mp3",
@@ -3284,29 +3305,6 @@
    "en": {
     "title": "DGCA cuts SpiceJet's flights to 20 a day as fleet shrinks to six aircraft",
     "summary": "Aviation regulator DGCA has cut SpiceJet's approved daily flights from 66 to 20 after finding the airline's response to a show-cause notice unsatisfactory. The carrier now operates only six aircraft and flew just 82 flights between November 26 and 30."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ladakh-first-simultaneous-hill-council-polls-voting-december-04-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ladakh-first-simultaneous-hill-council-polls-voting-december-04-hi.mp3",
-   "breaking": false,
-   "category": "National",
-   "district": "",
-   "featured": false,
-   "id": "ladakh-first-simultaneous-hill-council-polls-voting-december-04",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ladakh-first-simultaneous-hill-council-polls-voting-december-04.jpg",
-   "publishedAt": "2026-12-04T14:33:48+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Ladakh",
-   "sub": "Ladakh",
-   "trending": false,
-   "hi": {
-    "title": "लद्दाख में पहली बार आठों पर्वतीय विकास परिषदों के चुनाव, दोपहर तक 39.84% मतदान",
-    "summary": "लद्दाख में शुक्रवार को पहली बार सभी आठ स्वायत्त पर्वतीय विकास परिषदों के चुनाव एक साथ हो रहे हैं। 1.82 लाख से ज़्यादा मतदाता 266 उम्मीदवारों का भाग्य तय कर रहे हैं। दोपहर तक 39.84% मतदान हुआ।"
-   },
-   "en": {
-    "title": "Ladakh votes in first simultaneous polls to all eight hill development councils",
-    "summary": "Polling was under way across Ladakh on Friday in the first-ever simultaneous elections to all eight autonomous hill development councils. Over 1.82 lakh voters are deciding the fate of 266 candidates, with turnout at 39.84% till noon."
    }
   }
  ]
