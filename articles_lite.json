@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-09T11:56:38+05:30",
+ "updatedAt": "2026-12-09T12:02:41+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-28000-police-recruitment-by-2027-december-08-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-28000-police-recruitment-by-2027-december-08-hi.mp3",
+   "breaking": false,
+   "category": "Rozgar",
+   "en": {
+    "title": "West Bengal to recruit 28,000 police personnel by 2027; 1,000 new constables get appointment letters",
+    "summary": "West Bengal Chief Minister Suvendu Adhikari on Tuesday announced that 28,000 police personnel will be recruited by 2027, handing appointment letters to 1,000 newly recruited constables at a programme in Kolkata's New Town."
+   },
+   "featured": false,
+   "hi": {
+    "title": "पश्चिम बंगाल में 2027 तक पुलिस में 28,000 भर्तियाँ, 1,000 नए सिपाहियों को नियुक्ति पत्र सौंपे गए",
+    "summary": "पश्चिम बंगाल के मुख्यमंत्री सुवेंदु अधिकारी ने मंगलवार को कहा कि राज्य में 2027 तक पुलिस बल में 28,000 कर्मियों की भर्ती की जाएगी। न्यू टाउन में आयोजित कार्यक्रम में उन्होंने 1,000 नए सिपाहियों को नियुक्ति पत्र सौंपे।"
+   },
+   "id": "west-bengal-28000-police-recruitment-by-2027-december-08",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/west-bengal-28000-police-recruitment-by-2027-december-08.jpg",
+   "publishedAt": "2026-12-09T12:02:09+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Sarkari Naukri",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mayawati-attacks-akhilesh-ayodhya-visit-staged-drama-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mayawati-attacks-akhilesh-ayodhya-visit-staged-drama-december-09-hi.mp3",
@@ -3302,29 +3323,6 @@
    "source": "PrimeFeed Desk",
    "state": "Punjab",
    "sub": "Scams & Fraud",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/assam-transport-strike-continues-talks-end-deadlock-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/assam-transport-strike-continues-talks-end-deadlock-november-26-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "district": "Kamrup Metro",
-   "en": {
-    "title": "Assam transport strike to continue as first talks with government end in deadlock",
-    "summary": "Commercial transport operators in Assam have refused to call off their indefinite strike after the first round of talks with the Transport Department ended without a breakthrough, with the operators insisting on a written assurance on their demands."
-   },
-   "featured": false,
-   "hi": {
-    "title": "सरकार से पहली बातचीत बेनतीजा, असम में परिवहन हड़ताल जारी रहेगी",
-    "summary": "असम में वाणिज्यिक परिवहन ऑपरेटरों ने परिवहन विभाग के साथ पहले दौर की बातचीत बेनतीजा रहने के बाद अनिश्चितकालीन हड़ताल वापस लेने से इनकार कर दिया है। ऑपरेटर अपनी मांगों पर लिखित आश्वासन चाहते हैं।"
-   },
-   "id": "assam-transport-strike-continues-talks-end-deadlock-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/assam-transport-strike-continues-talks-end-deadlock-november-26.jpg",
-   "publishedAt": "2026-11-26T18:19:24+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Assam",
-   "sub": "Others",
    "trending": true
   }
  ]
