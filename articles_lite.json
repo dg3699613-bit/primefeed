@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-09T14:23:25+05:30",
+ "updatedAt": "2026-12-09T14:55:32+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cyclone-kaani-sri-lanka-23713-affected-2412-shelters-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cyclone-kaani-sri-lanka-23713-affected-2412-shelters-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "cyclone-kaani-sri-lanka-23713-affected-2412-shelters-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cyclone-kaani-sri-lanka-23713-affected-2412-shelters-december-09.jpg",
+   "publishedAt": "2026-12-09T14:53:40+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cyclone",
+   "trending": true,
+   "hi": {
+    "title": "चक्रवात कानी का श्रीलंका पर कहर: 14 जिलों में 23,713 लोग प्रभावित, 2,412 सुरक्षित केंद्रों में",
+    "summary": "चक्रवाती तूफान कानी और मानसूनी बारिश से श्रीलंका के 14 जिलों में 7,758 परिवारों के 23,713 लोग प्रभावित हुए हैं। 2,412 लोगों को 42 सुरक्षित केंद्रों में पहुंचाया गया है, 1 व्यक्ति घायल और 1 लापता है। मौसम विभाग ने रेड अलर्ट जारी किया है।"
+   },
+   "en": {
+    "title": "Cyclone Kaani batters Sri Lanka: 23,713 people hit across 14 districts, 2,412 moved to shelters",
+    "summary": "Cyclone Kaani and monsoon rains have affected 23,713 people from 7,758 families across 14 districts of Sri Lanka. 2,412 people have been moved to 42 safety centres, one person is injured and one is missing. The weather department has issued a red warning."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/japan-airlines-ana-system-failure-110-flights-cancelled-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/japan-airlines-ana-system-failure-110-flights-cancelled-december-09-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "japan-airlines-ana-system-failure-110-flights-cancelled-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/japan-airlines-ana-system-failure-110-flights-cancelled-december-09.jpg",
+   "publishedAt": "2026-12-09T14:53:40+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Asia",
+   "trending": false,
+   "hi": {
+    "title": "सिस्टम फेल होने से जापान की उड़ानें ठप: जेएएल की 110 उड़ानें रद्द, 15,000 यात्री प्रभावित",
+    "summary": "जापान की 2 सबसे बड़ी एयरलाइनों — जापान एयरलाइंस और एएनए — की यात्री प्रणाली बुधवार दोपहर ठप हो गई। जेएएल को 110 से ज़्यादा घरेलू उड़ानें रद्द करनी पड़ीं, जिनसे करीब 15,000 यात्री प्रभावित हुए। दोनों एयरलाइनों की प्रणाली शाम तक बहाल हो गई।"
+   },
+   "en": {
+    "title": "System failure grounds Japan's biggest airlines: JAL cancels 110 flights, 15,000 passengers hit",
+    "summary": "The passenger systems of Japan's two biggest airlines — Japan Airlines and ANA — failed on Wednesday afternoon, disrupting flights across the country. JAL cancelled more than 110 domestic flights, affecting nearly 15,000 passengers. Both airlines' systems were restored by the evening."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sri-lanka-navy-arrests-15-indian-fishermen-delft-island-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sri-lanka-navy-arrests-15-indian-fishermen-delft-island-december-09-hi.mp3",
@@ -3277,50 +3319,6 @@
    "en": {
     "title": "Allahabad High Court sets aside BJP MLA Om Kumar's election from Nehtaur over faulty nomination papers",
     "summary": "The Allahabad High Court has set aside the election of BJP MLA Om Kumar from the Nehtaur Assembly seat in Uttar Pradesh's Bijnor district, holding that his nomination paper in the 2022 election was wrongly accepted because his Form 26 affidavit had a defect of substantial character. Justice Salil Kumar Rai stayed the order's operation for 15 days; Kumar won the seat in 2022 by 258 votes over RLD's Munshi Ram, whose plea to be declared elected was rejected."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/andhra-pradesh-first-phase-panchayat-polls-nda-backed-candidates-lead-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/andhra-pradesh-first-phase-panchayat-polls-nda-backed-candidates-lead-november-26-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "andhra-pradesh-first-phase-panchayat-polls-nda-backed-candidates-lead-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/andhra-pradesh-first-phase-panchayat-polls-nda-backed-candidates-lead-november-26.jpg",
-   "publishedAt": "2026-11-26T22:26:42+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "South India",
-   "trending": true,
-   "hi": {
-    "title": "आंध्र प्रदेश पंचायत चुनाव: पहले चरण के नतीजों में एनडीए समर्थित उम्मीदवार आगे",
-    "summary": "आंध्र प्रदेश में ग्राम पंचायत चुनाव के पहले चरण में गुरुवार को टीडीपी के नेतृत्व वाले एनडीए के समर्थित उम्मीदवारों ने शुरुआती नतीजों में साफ बढ़त बना ली। शाम 6 बजे तक अन्नमय्या जिले में टीडीपी समर्थित 72 उम्मीदवार जीत चुके थे। 26 जिलों की 3,240 ग्राम पंचायतों में मतदान हुआ और चित्तूर, अन्नमय्या व श्री सत्य साईं जिलों में मतदान 75% से ऊपर रहा। दूसरा चरण 29 नवंबर को होगा।"
-   },
-   "en": {
-    "title": "Andhra Pradesh panchayat polls: NDA-backed candidates surge ahead in first-phase results",
-    "summary": "Candidates backed by the TDP-led NDA took a clear early lead in the first phase of Andhra Pradesh's gram panchayat elections on Thursday, with 72 TDP-backed winners reported in Annamayya district by 6 pm. Polling was held in 3,240 gram panchayats across 26 districts, turnout crossed 75% in Chittoor, Annamayya and Sri Sathya Sai districts, and the second phase will be held on November 29."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sujith-kumar-arrested-thrissur-dhanesh-murder-16-years-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sujith-kumar-arrested-thrissur-dhanesh-murder-16-years-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Thrissur",
-   "featured": false,
-   "id": "sujith-kumar-arrested-thrissur-dhanesh-murder-16-years-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sujith-kumar-arrested-thrissur-dhanesh-murder-16-years-november-26.jpg",
-   "publishedAt": "2026-11-26T22:14:55+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Kerala",
-   "sub": "Police & Crime",
-   "trending": true,
-   "hi": {
-    "title": "16 साल से फरार: 2008 में त्रिशूर में डीवाईएफआई नेता की हत्या का मुख्य आरोपी अबू धाबी से लाकर गिरफ्तार",
-    "summary": "त्रिशूर ग्रामीण पुलिस ने 2008 में वडानप्पल्ली में डीवाईएफआई नेता आई के धनेश की हत्या के मुख्य आरोपी सुजित कुमार (46) को गिरफ्तार कर लिया है। उसे इंटरपोल के रेड कॉर्नर नोटिस के बाद प्रत्यर्पण की कार्रवाई से अबू धाबी से वापस लाया गया। जमानत मिलने के बाद वह 16 साल से फरार था। पिछले हफ्ते इसी मामले के तीसरे आरोपी को दुबई से 18 साल बाद वापस लाया गया था।"
-   },
-   "en": {
-    "title": "16 years on the run: Prime accused in 2008 Thrissur murder of DYFI leader brought back from Abu Dhabi, arrested",
-    "summary": "Thrissur Rural police have arrested Sujith Kumar (46), the prime accused in the 2008 murder of DYFI leader I K Dhanesh at Vadanappally, after bringing him back from Abu Dhabi through extradition proceedings following an Interpol Red Corner Notice. Kumar had been absconding for 16 years after getting bail; last week, the third accused in the same case was brought back from Dubai after 18 years."
    }
   }
  ]
