@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-09T12:10:01+05:30",
+ "updatedAt": "2026-12-09T12:18:33+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagpur-traffic-asi-someshwar-kolhe-run-over-bus-nakabandi-december-08-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagpur-traffic-asi-someshwar-kolhe-run-over-bus-nakabandi-december-08-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Nagpur",
+   "en": {
+    "title": "Nagpur traffic policeman killed after bus he signalled to stop runs him over, drags him 70 feet",
+    "summary": "Assistant Sub-Inspector Someshwar Kolhe of the Sonegaon Traffic Division was killed in Nagpur on Monday night after a private bus he signalled to stop for checking ran him over and dragged him 70 to 80 feet. The driver fled the scene and police are searching for him."
+   },
+   "featured": false,
+   "hi": {
+    "title": "नागपुर में नाकाबंदी के दौरान ट्रैफिक पुलिसकर्मी को बस ने कुचला, 70 फीट तक घसीटा; चालक फरार",
+    "summary": "नागपुर में सोमवार की रात जाँच के लिए रुकने का इशारा करने पर एक निजी बस ने सोनेगाँव ट्रैफिक विभाग के सहायक उप निरीक्षक सोमेश्वर कोल्हे को कुचल दिया। बस उन्हें 70 से 80 फीट तक घसीटती ले गई और उनकी मौत हो गई। चालक मौके से भाग गया, पुलिस उसकी तलाश कर रही है।"
+   },
+   "id": "nagpur-traffic-asi-someshwar-kolhe-run-over-bus-nakabandi-december-08",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nagpur-traffic-asi-someshwar-kolhe-run-over-bus-nakabandi-december-08.jpg",
+   "publishedAt": "2026-12-09T12:17:29+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Maharashtra",
+   "sub": "Police & Crime",
+   "trending": true
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tandoor-murder-convict-sushil-sharma-law-degree-marriage-december-08-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tandoor-murder-convict-sushil-sharma-law-degree-marriage-december-08-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "North West Delhi",
+   "en": {
+    "title": "23 years in jail, a law degree at 64: Tandoor murder convict Sushil Sharma set to practise law",
+    "summary": "Sushil Sharma, convicted in the 1995 tandoor murder case, has completed a law degree at 64 and hopes to practise law in Delhi, preferably in the Supreme Court. Released from Tihar jail in December 2018 after nearly 23 years in prison, he married an old acquaintance last month in a temple in Pitampura."
+   },
+   "featured": false,
+   "hi": {
+    "title": "23 साल जेल, 64 की उम्र में लॉ की डिग्री: तंदूर हत्याकांड के दोषी सुशील शर्मा अब वकालत करेंगे",
+    "summary": "1995 के तंदूर हत्याकांड में दोषी ठहराए गए सुशील शर्मा ने 64 साल की उम्र में कानून की डिग्री पूरी कर ली है और अब दिल्ली में वकालत करना चाहते हैं। दिसंबर 2018 में तिहाड़ से रिहा होने के बाद उन्होंने पिछले महीने पीतमपुरा में एक मंदिर में शादी भी की है।"
+   },
+   "id": "tandoor-murder-convict-sushil-sharma-law-degree-marriage-december-08",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tandoor-murder-convict-sushil-sharma-law-degree-marriage-december-08.jpg",
+   "publishedAt": "2026-12-09T12:17:29+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Delhi",
+   "sub": "Courts",
+   "trending": false
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mathura-gangster-act-10-crore-assets-nine-accused-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mathura-gangster-act-10-crore-assets-nine-accused-december-09-hi.mp3",
@@ -3279,50 +3325,6 @@
    "publishedAt": "2026-11-26T18:53:52+05:30",
    "source": "PrimeFeed Desk",
    "sub": "Cyber Crime",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jee-main-2027-15-84-lakh-forms-late-fee-last-day-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jee-main-2027-15-84-lakh-forms-late-fee-last-day-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Education",
-   "en": {
-    "title": "JEE Main 2027: record 15.84 lakh forms in, late-fee window closes tonight at 11:50 pm",
-    "summary": "JEE Main 2027 Session 1 has drawn a record 15,84,014 applications, with 14,06,780 candidates completing the fee payment, the National Testing Agency said. The late-fee window closes at 11:50 pm tonight, and the correction window opens on November 27."
-   },
-   "featured": false,
-   "hi": {
-    "title": "जेईई मेन 2027: 15.84 लाख आवेदन, लेट फीस वाली खिड़की आज रात 11:50 बजे बंद",
-    "summary": "जेईई मेन 2027 सेशन 1 के लिए 15,84,014 आवेदन आए हैं, जिनमें से 14,06,780 उम्मीदवारों ने फीस जमा कर दी है। राष्ट्रीय परीक्षा एजेंसी ने बताया कि लेट फीस वाली खिड़की आज रात 11:50 बजे बंद हो जाएगी, और फॉर्म में सुधार की खिड़की 27 नवंबर से खुलेगी।"
-   },
-   "id": "jee-main-2027-15-84-lakh-forms-late-fee-last-day-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jee-main-2027-15-84-lakh-forms-late-fee-last-day-november-26.jpg",
-   "publishedAt": "2026-11-26T18:53:52+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Govt Exams",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kerala-hc-summons-sndp-microfinance-probe-officer-reports-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kerala-hc-summons-sndp-microfinance-probe-officer-reports-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Kollam",
-   "en": {
-    "title": "Kerala High Court summons officer probing Rs 15.85 crore SNDP microfinance case over delay in filing reports",
-    "summary": "The Kerala High Court has directed the investigating officer in the Rs 15.85-crore SNDP microfinance fraud case to appear in person on Friday and explain why only 1 of the 8 final reports ordered by the court has been filed, a day after the first chargesheet was filed against SNDP Yogam general secretary Vellappally Natesan and others before the Kollam Vigilance Court."
-   },
-   "featured": false,
-   "hi": {
-    "title": "केरल हाई कोर्ट ने एसएनडीपी माइक्रोफाइनेंस मामले के जाँच अधिकारी को तलब किया, 7 रिपोर्ट में देरी पर जवाब माँगा",
-    "summary": "केरल हाई कोर्ट ने 15.85 करोड़ रुपये के एसएनडीपी माइक्रोफाइनेंस धोखाधड़ी मामले के जाँच अधिकारी को शुक्रवार को अदालत में पेश होकर यह बताने का निर्देश दिया है कि अदालत के आदेश के बावजूद 8 में से सिर्फ 1 अंतिम रिपोर्ट ही क्यों दाखिल की गई। इससे 1 दिन पहले कोल्लम विजिलेंस अदालत में एसएनडीपी योगम के महासचिव वेल्लापल्ली नटेसन और अन्य के खिलाफ पहला आरोपपत्र दाखिल हुआ था।"
-   },
-   "id": "kerala-hc-summons-sndp-microfinance-probe-officer-reports-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kerala-hc-summons-sndp-microfinance-probe-officer-reports-november-26.jpg",
-   "publishedAt": "2026-11-26T18:35:24+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Kerala",
-   "sub": "Courts",
    "trending": true
   }
  ]
