@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-09T09:28:02+05:30",
+ "updatedAt": "2026-12-09T09:36:38+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-first-rare-earth-magnet-facility-hyderabad-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-first-rare-earth-magnet-facility-hyderabad-december-14-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "en": {
+    "title": "India's first rare earth permanent magnet plant to begin production on December 14 in Hyderabad",
+    "summary": "Union Mines Minister G. Kishan Reddy has announced that India's first rare earth permanent magnet manufacturing facility, set up by Midwest Energy at Bolarum near Hyderabad, will begin production on December 14 — a first step towards cutting dependence on imports of the strategic material."
+   },
+   "featured": false,
+   "hi": {
+    "title": "भारत का पहला रेयर अर्थ परमानेंट मैग्नेट संयंत्र 14 दिसंबर से शुरू, आयात पर निर्भरता घटेगी",
+    "summary": "केंद्रीय खान मंत्री जी किशन रेड्डी ने घोषणा की है कि हैदराबाद के पास बोलारम में मिडवेस्ट एनर्जी की ओर से लगाया गया देश का पहला रेयर अर्थ परमानेंट मैग्नेट संयंत्र 14 दिसंबर से उत्पादन शुरू करेगा। इस रणनीतिक सामग्री के आयात पर निर्भरता घटाने की दिशा में यह पहला कदम है।"
+   },
+   "id": "india-first-rare-earth-magnet-facility-hyderabad-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-first-rare-earth-magnet-facility-hyderabad-december-14.jpg",
+   "publishedAt": "2026-12-09T09:35:44+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Economy",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/riyadh-danger-passed-indian-embassy-advisory-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/riyadh-danger-passed-indian-embassy-advisory-december-09-hi.mp3",
@@ -3307,29 +3328,6 @@
    "state": "Madhya Pradesh",
    "sub": "Police & Crime",
    "trending": false
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-bomb-threat-jalsa-mayor-office-metro-stations-26-11-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-bomb-threat-jalsa-mayor-office-metro-stations-26-11-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Mumbai",
-   "en": {
-    "title": "Mumbai on alert as threat email names Jalsa, Mayor's office and Metro stations on 26/11 anniversary",
-    "summary": "A threat email sent to Mumbai Mayor Ritu Tawde and BMC Commissioner Ashwini Bhide on Thursday, the 18th anniversary of the 26/11 attacks, named Amitabh Bachchan's Jalsa bungalow, the Mayor's office, Metro stations and Diljit Dosanjh's concert as targets, claiming explosives had been planted and warning of grenade attacks over the next 30 days. Police say the claims are unverified and an investigation is under way; a bomb squad inspected the BMC premises."
-   },
-   "featured": false,
-   "hi": {
-    "title": "26/11 की बरसी पर धमकी भरा ईमेल: जलसा, मेयर कार्यालय और मेट्रो स्टेशन निशाने पर, मुंबई अलर्ट पर",
-    "summary": "गुरुवार को 26/11 हमलों की 18वीं बरसी पर मुंबई की मेयर ऋतु तावड़े और बीएमसी आयुक्त अश्विनी भिडे को भेजे गए 1 धमकी भरे ईमेल में अमिताभ बच्चन के बंगले जलसा, मेयर कार्यालय, मेट्रो स्टेशनों और दिलजीत दोसांझ के कॉन्सर्ट को निशाना बनाने की बात कही गई। ईमेल में विस्फोटक लगाए जाने का दावा किया गया और अगले 30 दिनों में ग्रेनेड हमलों की धमकी दी गई। पुलिस के मुताबिक दावों की पुष्टि नहीं हुई है और जांच जारी है; बम निरोधक दस्ते ने बीएमसी परिसर की जांच की।"
-   },
-   "id": "mumbai-bomb-threat-jalsa-mayor-office-metro-stations-26-11-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mumbai-bomb-threat-jalsa-mayor-office-metro-stations-26-11-november-26.jpg",
-   "publishedAt": "2026-11-26T14:52:33+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Maharashtra",
-   "sub": "Police & Crime",
-   "trending": true
   }
  ]
 }
