@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T17:31:54+05:30",
+ "updatedAt": "2026-12-09T17:51:40+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gopalganj-sanitation-workers-strike-outsourcing-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gopalganj-sanitation-workers-strike-outsourcing-december-09-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "district": "Gopalganj",
+   "featured": false,
+   "id": "gopalganj-sanitation-workers-strike-outsourcing-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gopalganj-sanitation-workers-strike-outsourcing-december-09.jpg",
+   "publishedAt": "2026-12-09T17:50:12+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Bihar",
+   "sub": "Bihar",
+   "trending": false,
+   "hi": {
+    "title": "गोपालगंज में सफाई कर्मियों की हड़ताल, आउटसोर्सिंग के खिलाफ सड़कों पर उतरे कर्मचारी",
+    "summary": "बिहार के गोपालगंज नगर परिषद के सफाई कर्मचारियों ने बुधवार, 9 दिसंबर को शहर की सफाई का काम 1 एनजीओ को सौंपने के फैसले के खिलाफ हड़ताल कर दी। पूरे शहर में सफाई रुक गई और चौकों व गलियों में कूड़ा जमा हो गया, जबकि कर्मचारियों ने फैसला वापस लेने की माँग की।"
+   },
+   "en": {
+    "title": "Gopalganj sanitation workers go on strike against outsourcing; garbage piles up across town",
+    "summary": "Sanitation workers of Gopalganj Nagar Parishad in Bihar went on strike on Wednesday, 9 December, against outsourcing the town's cleaning work to an NGO. Cleaning stalled across the town and garbage piled up at chowks and in lanes, while the workers demanded the decision be withdrawn."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hiroshima-dental-clinic-shooting-two-dead-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hiroshima-dental-clinic-shooting-two-dead-december-09-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "hiroshima-dental-clinic-shooting-two-dead-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hiroshima-dental-clinic-shooting-two-dead-december-09.jpg",
+   "publishedAt": "2026-12-09T17:50:12+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Asia",
+   "trending": true,
+   "hi": {
+    "title": "हिरोशिमा के डेंटल क्लिनिक में गोलीबारी, 2 की मौत; पुलिस को हत्या के बाद आत्महत्या का शक",
+    "summary": "जापान के हिरोशिमा शहर में बुधवार सुबह 1 डेंटल क्लिनिक में गोलीबारी में 2 लोगों की मौत हो गई। पुलिस को शक है कि 1 व्यक्ति ने क्लिनिक के प्रमुख को गोली मारने के बाद खुद को भी गोली मार ली। मौके से 1 रिवॉल्वर बरामद हुई है।"
+   },
+   "en": {
+    "title": "Two dead in rare shooting at Hiroshima dental clinic; police suspect murder-suicide",
+    "summary": "Two men were found dead after a shooting at a dental clinic in the western Japanese city of Hiroshima on Wednesday morning. Police suspect one man shot the clinic's head before turning the gun on himself. A revolver was recovered from the scene."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/wayanad-hawala-5-crore-seized-three-held-bavali-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/wayanad-hawala-5-crore-seized-three-held-bavali-december-09-hi.mp3",
@@ -3271,50 +3315,6 @@
    "en": {
     "title": "Pankaj Advani becomes first Indian to win Crucible Cup, beats Tony Drago 6-0 in final",
     "summary": "Pankaj Advani became the first Indian to win the prestigious Crucible Cup, defeating Malta's Tony Drago 6-0 in the final at Reading in the United Kingdom. Advani dropped only 3 frames in the whole tournament, beating defending champion Neil Robertson and Joe Perry on the way, and India will host the next edition of the event in 2027."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kashi-tamil-sangamam-train-flagged-off-207-delegates-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kashi-tamil-sangamam-train-flagged-off-207-delegates-november-26-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "featured": false,
-   "id": "kashi-tamil-sangamam-train-flagged-off-207-delegates-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kashi-tamil-sangamam-train-flagged-off-207-delegates-november-26.jpg",
-   "publishedAt": "2026-11-27T02:33:31+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Festivals",
-   "trending": true,
-   "hi": {
-    "title": "काशी तमिल संगमम 5.0: 207 प्रतिनिधियों को लेकर विशेष ट्रेन चेन्नई से बनारस रवाना",
-    "summary": "तमिलनाडु के राज्यपाल राजेंद्र विश्वनाथ आर्लेकर ने चेन्नई एग्मोर से काशी तमिल संगमम के पाँचवें संस्करण के लिए प्रतिनिधियों के पहले दल को लेकर जा रही विशेष ट्रेन को हरी झंडी दिखाकर रवाना किया। कन्याकुमारी-बनारस विशेष ट्रेन में 207 प्रतिनिधि सवार हैं, जिनमें से 105 चेन्नई एग्मोर से चढ़े हैं। ट्रेन 27 नवंबर को बनारस पहुंचेगी। 28 नवंबर से 12 दिसंबर तक चलने वाले इस कार्यक्रम में तमिलनाडु के करीब 1,400 प्रतिभागी वाराणसी, प्रयागराज और अयोध्या आएंगे।"
-   },
-   "en": {
-    "title": "Kashi Tamil Sangamam 5.0: Special train with 207 delegates flagged off from Chennai, to reach Banaras today",
-    "summary": "Tamil Nadu Governor Rajendra Vishwanath Arlekar flagged off a special train from Chennai Egmore carrying the first contingent of 207 delegates for the 5th edition of Kashi Tamil Sangamam. The Kanniyakumari-Banaras special train will reach Banaras on November 27, ahead of the event's inauguration on November 28. The month-long programme will bring around 1,400 participants from Tamil Nadu to Varanasi, Prayagraj and Ayodhya."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/doloo-greenfield-airport-silchar-cachar-cabinet-approval-november-25-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/doloo-greenfield-airport-silchar-cachar-cabinet-approval-november-25-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "district": "Cachar",
-   "featured": false,
-   "id": "doloo-greenfield-airport-silchar-cachar-cabinet-approval-november-25",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/doloo-greenfield-airport-silchar-cachar-cabinet-approval-november-25.jpg",
-   "publishedAt": "2026-11-27T02:17:43+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Assam",
-   "sub": "Government & Policy",
-   "trending": true,
-   "hi": {
-    "title": "कैबिनेट ने असम के सिलचर में डोलू ग्रीनफील्ड हवाई अड्डे को 2,014 करोड़ रुपये की मंजूरी दी",
-    "summary": "केंद्रीय मंत्रिमंडल ने असम के सिलचर में डोलू में 2,014 करोड़ रुपये की लागत से नया ग्रीनफील्ड हवाई अड्डा बनाने को मंजूरी दे दी है। भारतीय विमानपत्तन प्राधिकरण इसे बनाएगा। हवाई अड्डे पर ए320 विमानों के लिए 2,705 मीटर लंबा रनवे, 12,351 वर्ग मीटर का टर्मिनल, व्यस्त समय में 800 यात्रियों की क्षमता और सालाना 1.01 मिलियन यात्रियों की क्षमता होगी।"
-   },
-   "en": {
-    "title": "Cabinet clears Rs 2,014 crore greenfield airport at Doloo in Silchar, Assam",
-    "summary": "The Union Cabinet has approved a Rs 2,014 crore greenfield airport at Doloo in Silchar, Assam, to be built by the Airports Authority of India. The airport will have a 2,705-metre runway for A320 aircraft, a 12,351 sq m terminal handling 800 passengers at peak hour, and an annual capacity of 1.01 million passengers."
    }
   }
  ]
