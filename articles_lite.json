@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T16:00:44+05:30",
+ "updatedAt": "2026-12-09T16:13:06+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sonai-rupai-sanctuary-fire-sonitpur-wildlife-feared-dead-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sonai-rupai-sanctuary-fire-sonitpur-wildlife-feared-dead-december-09-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "district": "Sonitpur",
+   "featured": false,
+   "id": "sonai-rupai-sanctuary-fire-sonitpur-wildlife-feared-dead-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sonai-rupai-sanctuary-fire-sonitpur-wildlife-feared-dead-december-09.jpg",
+   "publishedAt": "2026-12-09T16:11:18+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Assam",
+   "sub": "Others",
+   "trending": true,
+   "hi": {
+    "title": "सोनाई रूपाई अभयारण्य में आग, जंगल का बड़ा हिस्सा जला; वन्यजीवों के मारे जाने की आशंका",
+    "summary": "असम के सोनितपुर जिले के सोनाई रूपाई वन्यजीव अभयारण्य में मंगलवार शाम लगी आग से जंगल का बड़ा हिस्सा जल गया। बिना अनुमति पिकनिक की वजह से आग लगने की आशंका है, कई जानवरों और पक्षियों के मारे जाने का डर है।"
+   },
+   "en": {
+    "title": "Fire rips through Sonai Rupai sanctuary in Sonitpur; wildlife feared dead",
+    "summary": "A fire that broke out on Tuesday evening in Assam's Sonai Rupai Wildlife Sanctuary has burnt a large stretch of forest, with many animals and birds feared dead; an unauthorised picnic is suspected to have started it."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/china-executes-nanjing-official-yang-youlin-graft-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/china-executes-nanjing-official-yang-youlin-graft-december-09-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "china-executes-nanjing-official-yang-youlin-graft-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/china-executes-nanjing-official-yang-youlin-graft-december-09.jpg",
+   "publishedAt": "2026-12-09T16:11:18+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "China",
+   "trending": true,
+   "hi": {
+    "title": "चीन ने नानजिंग के पूर्व अधिकारी यांग यूलिन को भ्रष्टाचार मामले में फांसी दी",
+    "summary": "चीन ने नानजिंग के पूर्व वरिष्ठ अधिकारी यांग यूलिन को बुधवार को फांसी दे दी। जुलाई में उन्हें 2.2 अरब युआन से ज़्यादा के भ्रष्टाचार मामले में मौत की सजा सुनाई गई थी — भ्रष्टाचार में फांसी का दुर्लभ मामला।"
+   },
+   "en": {
+    "title": "China executes former Nanjing official Yang Youlin in rare graft death sentence",
+    "summary": "China has executed Yang Youlin, a former senior Nanjing official, after a death sentence in July in a corruption case involving more than 2.2 billion yuan — a rare execution over graft."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhubaneswar-fake-call-centre-raid-27-detained-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhubaneswar-fake-call-centre-raid-27-detained-december-09-hi.mp3",
@@ -3265,50 +3309,6 @@
    "en": {
     "title": "India women rout Japan 4-0, climb to historic World No. 4 in hockey rankings",
     "summary": "India beat Japan 4-0 in their final league match of the Women's Asian Champions Trophy 2026 in Bhopal on Wednesday, completing a perfect league campaign of 5 wins from 5 matches. The win lifted India to World No. 4 in the FIH rankings — the highest position the team has ever reached — a day after the 6-2 win over China had taken them to No. 5."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-minor-girl-suspicious-death-ghuru-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-minor-girl-suspicious-death-ghuru-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Bilaspur",
-   "featured": false,
-   "id": "bilaspur-minor-girl-suspicious-death-ghuru-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bilaspur-minor-girl-suspicious-death-ghuru-november-26.jpg",
-   "publishedAt": "2026-11-27T00:18:10+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Chhattisgarh",
-   "sub": "Police & Crime",
-   "trending": false,
-   "hi": {
-    "title": "बिलासपुर में 17 साल की किशोरी की संदिग्ध मौत, माँ ने परिचित युवक पर हत्या का आरोप लगाया",
-    "summary": "बिलासपुर जिले के सकरी क्षेत्र के घुरु गाँव में 17 साल की किशोरी आरुषी की बुधवार को संदिग्ध हालात में मौत हो गई। माँ मीना डहरिया का आरोप है कि मोहल्ले के युवक दुर्गेश सूर्यवंशी ने मैसेज भेजकर बेटी को बुलाया, उसके साथ मारपीट की और फिर अस्पताल में छोड़कर फरार हो गया। पुलिस ने शव का पोस्टमार्टम कराया है और रिपोर्ट के बाद कार्रवाई की बात कह रही है।"
-   },
-   "en": {
-    "title": "17-year-old girl dies under suspicious circumstances in Bilaspur; mother alleges murder by acquaintance",
-    "summary": "A 17-year-old girl died under suspicious circumstances in Ghuru village in Bilaspur's Sakri area on Wednesday. Her mother has alleged that an acquaintance, Durgesh Suryavanshi, called the girl over on a message, assaulted her and later left her at a hospital. Police have conducted a post-mortem and say further action will follow the report."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-uae-accelerate-next-gen-defence-co-development-jdcc-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-uae-accelerate-next-gen-defence-co-development-jdcc-november-26-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "featured": false,
-   "id": "india-uae-accelerate-next-gen-defence-co-development-jdcc-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-uae-accelerate-next-gen-defence-co-development-jdcc-november-26.jpg",
-   "publishedAt": "2026-11-27T00:18:10+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Defence",
-   "trending": true,
-   "hi": {
-    "title": "भारत और यूएई अगली पीढ़ी के रक्षा उपकरण साथ बनाएंगे, अबू धाबी में 14वीं रक्षा बैठक में सहमति",
-    "summary": "भारत और संयुक्त अरब अमीरात ने गुरुवार को अबू धाबी में हुई 14वीं संयुक्त रक्षा सहयोग समिति की बैठक में अगली पीढ़ी के रक्षा उपकरणों के सह-विकास और सह-उत्पादन में साझेदारी तेज़ करने पर सहमति जताई है। रक्षा सचिव राजेश कुमार सिंह और यूएई के रक्षा मंत्रालय में अवर सचिव लेफ्टिनेंट जनरल इब्राहिम नासिर एम. अल अलावी ने बैठक की सह-अध्यक्षता की।"
-   },
-   "en": {
-    "title": "India, UAE agree to fast-track joint development of next-generation defence equipment",
-    "summary": "India and the United Arab Emirates have agreed to accelerate co-development and co-production partnerships in next-generation defence equipment at the 14th meeting of the India-UAE Joint Defence Cooperation Committee in Abu Dhabi on Thursday. The meeting, co-chaired by Defence Secretary Rajesh Kumar Singh and UAE Under Secretary of Defence Lieutenant General Ibrahim Nasser M. Al Alawi, gave strategic direction to initiatives under the India-UAE Strategic Defence Partnership Framework signed in May 2026."
    }
   }
  ]
