@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-09T13:51:02+05:30",
+ "updatedAt": "2026-12-09T14:03:21+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gyaneshwari-yadav-three-national-records-doha-qualifier-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gyaneshwari-yadav-three-national-records-doha-qualifier-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": false,
+   "id": "gyaneshwari-yadav-three-national-records-doha-qualifier-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gyaneshwari-yadav-three-national-records-doha-qualifier-december-09.jpg",
+   "publishedAt": "2026-12-09T14:00:49+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Weightlifting",
+   "trending": true,
+   "hi": {
+    "title": "दोहा में ज्ञानेश्वरी यादव के 3 राष्ट्रीय रिकॉर्ड, 203 किग्रा उठाकर ग्रुप बी में पहला स्थान",
+    "summary": "छत्तीसगढ़ की ज्ञानेश्वरी यादव ने दोहा में आईडब्ल्यूएफ़ क्वालीफ़ायर 1 में महिलाओं की 53 किग्रा स्पर्धा में स्नैच, क्लीन एंड जर्क और कुल वज़न के 3 राष्ट्रीय रिकॉर्ड तोड़ दिए। 203 किग्रा के साथ वह ग्रुप बी में पहले स्थान पर रहीं, हालांकि कुल मिलाकर 5वें स्थान पर रहीं।"
+   },
+   "en": {
+    "title": "Gyaneshwari Yadav smashes 3 national records with 203 kg lift at Doha Olympic qualifier",
+    "summary": "Gyaneshwari Yadav set 3 national records in the women's 53 kg category at the IWF Qualifier I in Doha, lifting 91 kg in snatch and 112 kg in clean and jerk for a 203 kg total to top Group B. She finished 5th overall as world records fell in Group A."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sj-suryah-car-accident-chennai-woman-injured-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sj-suryah-car-accident-chennai-woman-injured-december-09-hi.mp3",
@@ -3302,27 +3323,6 @@
    "en": {
     "title": "Sand mafia member storms talathi office in Beed, attacks official with iron rod; revenue staff threaten stir",
     "summary": "A sand mafia member walked into the office of talathi Vilas Tapse at Aher Chincholi in Beed's Gevrai taluka on Thursday and attacked him with an iron rod after the official refused to return material seized from illegal sand mining in the Sindphana riverbed. Tapse is under treatment at Beed district hospital, a case is to be registered at Beed Rural police station, and the revenue employees' union has warned of an agitation if strict action is not taken."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/yeh-prem-mol-liya-advance-booking-5-44-crore-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/yeh-prem-mol-liya-advance-booking-5-44-crore-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Entertainment",
-   "featured": false,
-   "id": "yeh-prem-mol-liya-advance-booking-5-44-crore-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/yeh-prem-mol-liya-advance-booking-5-44-crore-november-26.jpg",
-   "publishedAt": "2026-11-26T21:38:51+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Bollywood",
-   "trending": true,
-   "hi": {
-    "title": "रिलीज़ से 1 दिन पहले 'ये प्रेम मोल लिया' की 5.44 करोड़ रुपये की एडवांस बुकिंग, दिल्ली-एनसीआर सबसे आगे",
-    "summary": "आयुष्मान खुराना और शारवरी की फिल्म 'ये प्रेम मोल लिया' ने रिलीज़ से पहले 5.44 करोड़ रुपये की एडवांस बुकिंग कर ली है। ट्रेड ट्रैकर सैकनिल्क के आंकड़ों के अनुसार करीब 1.95 लाख टिकट बिक चुके हैं और दिल्ली-एनसीआर सबसे मजबूत बाजार बनकर उभरा है। सूरज बड़जात्या के निर्देशन में बनी यह फिल्म 27 नवंबर को रिलीज़ हो रही है और इमरान हाशमी की फिल्म से इसकी सीधी टक्कर होगी।"
-   },
-   "en": {
-    "title": "Yeh Prem Mol Liya sells Rs 5.44 crore in advance bookings a day before release; Delhi NCR leads",
-    "summary": "Ayushmann Khurrana and Sharvari's Yeh Prem Mol Liya, directed by Sooraj Barjatya, has collected Rs 5.44 crore in advance bookings ahead of its release on November 27, trade tracker Sacnilk reported. Around 1.95 lakh tickets have been sold across 13,527 shows, with Delhi NCR emerging as the strongest market. The film opens against Emraan Hashmi's Gunmaaster G9, which has also crossed Rs 5 crore in advance sales."
    }
   }
  ]
