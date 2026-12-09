@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T06:09:33+05:30",
+ "updatedAt": "2026-12-09T06:18:19+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gulmarg-gondola-snag-200-tourists-stranded-december-08-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gulmarg-gondola-snag-200-tourists-stranded-december-08-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "en": {
+    "title": "Gulmarg gondola snag leaves around 200 tourists stranded mid-air, 1,195 evacuated down the mountain",
+    "summary": "A technical snag halted the Gulmarg Gondola in Jammu and Kashmir on Tuesday afternoon, leaving around 200 tourists suspended in 23 cabins and 1,195 more stranded at the Kongdoori station. An emergency recovery motor brought all the cabins down safely, and the stranded tourists were escorted downhill by police, Army, NDRF and SDRF teams."
+   },
+   "featured": false,
+   "hi": {
+    "title": "गुलमर्ग गोंडोला में तकनीकी खराबी: हवा में लटके 23 केबिनों में 200 पर्यटक, 1,195 को ट्रेकिंग रूट से निकाला गया",
+    "summary": "जम्मू-कश्मीर के गुलमर्ग में मंगलवार दोपहर गोंडोला सेवा में तकनीकी खराबी आ गई, जिससे 23 केबिनों में सवार लगभग 200 पर्यटक हवा में लटक गए और कोंगदूरी स्टेशन पर 1,195 पर्यटक फँस गए। आपातकालीन रिकवरी मोटर से सभी केबिन सुरक्षित नीचे लाए गए और फँसे पर्यटकों को पुलिस, सेना, एनडीआरएफ और एसडीआरएफ की टीमों ने नीचे उतारा।"
+   },
+   "id": "gulmarg-gondola-snag-200-tourists-stranded-december-08",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gulmarg-gondola-snag-200-tourists-stranded-december-08.jpg",
+   "publishedAt": "2026-12-09T06:17:12+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true,
+   "district": "Baramulla",
+   "state": "Jammu and Kashmir"
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hafiz-saeed-lakhvi-proclaimed-offenders-26-11-december-08-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hafiz-saeed-lakhvi-proclaimed-offenders-26-11-december-08-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "en": {
+    "title": "NIA court declares Hafiz Saeed, Lakhvi and 5 others proclaimed offenders in 26/11 conspiracy case",
+    "summary": "A special NIA court in Delhi has declared Lashkar-e-Taiba founder Hafiz Saeed, its operations commander Zaki-ur-Rehman Lakhvi and 5 others proclaimed offenders in the conspiracy case behind the 26/11 Mumbai terror attacks. The court ordered the proclamations to be published in newspapers in India and Pakistan and directed all 7 accused to appear before it by February 10."
+   },
+   "featured": false,
+   "hi": {
+    "title": "26/11 मामले में हाफ़िज़ सईद, लखवी समेत 7 आरोपी भगोड़े घोषित, भारत-पाक अख़बारों में छपेगा नोटिस",
+    "summary": "दिल्ली की विशेष एनआईए अदालत ने 26/11 मुंबई आतंकी हमलों की साज़िश के मामले में लश्कर-ए-तैयबा के संस्थापक हाफ़िज़ सईद, उसके संचालन प्रमुख ज़की-उर-रहमान लखवी और 5 अन्य आरोपियों को भगोड़ा घोषित कर दिया है। अदालत ने आदेश दिया है कि यह उद्घोषणा भारत और पाकिस्तान के अख़बारों में छपे और सभी 7 आरोपियों को 10 फ़रवरी तक अदालत में पेश होने का निर्देश दिया है।"
+   },
+   "id": "hafiz-saeed-lakhvi-proclaimed-offenders-26-11-december-08",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hafiz-saeed-lakhvi-proclaimed-offenders-26-11-december-08.jpg",
+   "publishedAt": "2026-12-09T06:17:12+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-outbreak-jagtial-telangana-two-deaths-december-08-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-outbreak-jagtial-telangana-two-deaths-december-08-hi.mp3",
@@ -3288,52 +3332,6 @@
    "trending": true,
    "district": "Tirupati",
    "state": "Andhra Pradesh"
-  },
-  {
-   "audioEn": null,
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-si-prabhasini-sahu-death-case-against-husband-in-laws-november-25-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "en": {
-    "title": "Ganjam woman SI death: case against husband and in-laws after father's harassment complaint",
-    "summary": "Police in Odisha's Ganjam district have registered a case against the husband and in-laws of woman sub-inspector Prabhasini Sahu, who was found dead in her quarters at Purushottampur police station on November 21. Her father has alleged she faced mental and financial harassment; the allegations are yet to be established."
-   },
-   "featured": false,
-   "hi": {
-    "title": "गंजम महिला सब-इंस्पेक्टर की मौत: पिता की शिकायत पर पति और सास-ससुर पर केस दर्ज",
-    "summary": "ओडिशा के गंजम जिले की पुलिस ने महिला सब-इंस्पेक्टर प्रभासिनी साहू के पति और सास-ससुर पर केस दर्ज किया है। प्रभासिनी 21 नवंबर को पुरुषोत्तमपुर थाने के क्वार्टर में मृत मिली थीं। उनके पिता ने मानसिक और आर्थिक प्रताड़ना का आरोप लगाया है; आरोपों की पुष्टि अभी जाँच से होनी है।"
-   },
-   "id": "ganjam-si-prabhasini-sahu-death-case-against-husband-in-laws-november-25",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ganjam-si-prabhasini-sahu-death-case-against-husband-in-laws-november-25.jpg",
-   "publishedAt": "2026-11-26T09:49:41+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Ganjam",
-   "state": "Odisha"
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamshedpur-tata-motors-standoff-ends-job-for-subodh-patro-son-november-25-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamshedpur-tata-motors-standoff-ends-job-for-subodh-patro-son-november-25-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "en": {
-    "title": "Tata Motors ends 4-day Jamshedpur standoff: job for deceased worker Subodh Patro's son, Rs 77 lakh benefits",
-    "summary": "The 4-day standoff at the Tata Motors plant in Jamshedpur ended late on Wednesday after the management agreed to give a permanent job to the son of deceased employee Subodh Patro, 59, and release all admissible financial benefits of around Rs 77 lakh to the family. Protesters had blocked all 7 gates of the plant, cancelling shifts for around 5,000 employees."
-   },
-   "featured": false,
-   "hi": {
-    "title": "जमशेदपुर: टाटा मोटर्स में 4 दिन का गतिरोध खत्म, मृत कर्मचारी सुबोध पात्रो के बेटे को नौकरी और 77 लाख रुपये के लाभ",
-    "summary": "जमशेदपुर के टाटा मोटर्स प्लांट में 4 दिन से चल रहा गतिरोध बुधवार देर शाम खत्म हो गया। प्रबंधन ने मृत कर्मचारी सुबोध पात्रो के बेटे को स्थायी नौकरी देने और परिवार को करीब 77 लाख रुपये के लाभ जारी करने पर सहमति जता दी है। प्रदर्शनकारियों ने प्लांट के सभी 7 गेट बंद कर दिए थे, जिससे करीब 5,000 कर्मचारियों की शिफ्ट रद्द हो गई थी।"
-   },
-   "id": "jamshedpur-tata-motors-standoff-ends-job-for-subodh-patro-son-november-25",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jamshedpur-tata-motors-standoff-ends-job-for-subodh-patro-son-november-25.jpg",
-   "publishedAt": "2026-11-26T09:34:47+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": true,
-   "district": "East Singhbhum",
-   "state": "Jharkhand"
   }
  ]
 }
