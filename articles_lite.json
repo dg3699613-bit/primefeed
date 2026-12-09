@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-09T09:36:38+05:30",
+ "updatedAt": "2026-12-09T09:48:34+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/samsung-to-buy-modexus-for-14-5-billion-in-largest-ever-deal-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/samsung-to-buy-modexus-for-14-5-billion-in-largest-ever-deal-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "en": {
+    "title": "Samsung to buy Modexus for $14.5 billion in its largest-ever acquisition",
+    "summary": "Samsung Electronics has agreed to buy US cooling-systems maker Modexus Solutions for about $14.5 billion in cash — its largest-ever acquisition — as it moves to supply cooling for the AI data centres being built around the world."
+   },
+   "featured": false,
+   "hi": {
+    "title": "सैमसंग का अब तक का सबसे बड़ा सौदा: मोडेक्सस को 14.5 अरब डॉलर में खरीदेगा",
+    "summary": "सैमसंग इलेक्ट्रॉनिक्स ने अमेरिकी कूलिंग सिस्टम निर्माता मोडेक्सस सॉल्यूशंस को करीब 14.5 अरब डॉलर नकद में खरीदने का समझौता किया है। यह कंपनी के इतिहास का सबसे बड़ा अधिग्रहण है, जिसका मकसद दुनिया भर में बन रहे एआई डेटा सेंटरों को कूलिंग देना है।"
+   },
+   "id": "samsung-to-buy-modexus-for-14-5-billion-in-largest-ever-deal",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/samsung-to-buy-modexus-for-14-5-billion-in-largest-ever-deal.jpg",
+   "publishedAt": "2026-12-09T09:47:20+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Economy",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-first-rare-earth-magnet-facility-hyderabad-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-first-rare-earth-magnet-facility-hyderabad-december-14-hi.mp3",
@@ -3305,29 +3326,6 @@
    "state": "Uttar Pradesh",
    "sub": "Elections",
    "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jabalpur-mother-daughter-found-dead-narmada-nagar-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jabalpur-mother-daughter-found-dead-narmada-nagar-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Jabalpur",
-   "en": {
-    "title": "Jabalpur: mother and 9-year-old daughter found dead at home; police recover note, probe family dispute",
-    "summary": "A 40-year-old woman, Anjana Kushwaha, and her 9-year-old daughter Muskan were found dead at their home in Narmada Nagar, Jabalpur, on Thursday. Police have registered a case of unnatural death; the 2 are believed to have died by suicide and a note has been recovered. The family alleges the husband harassed Anjana, a claim police say is unconfirmed."
-   },
-   "featured": false,
-   "hi": {
-    "title": "जबलपुर: मां और 9 साल की बेटी घर में मृत मिलीं; पुलिस को नोट मिला, पारिवारिक विवाद की जांच शुरू",
-    "summary": "जबलपुर के नर्मदा नगर में गुरुवार को 40 साल की अंजना कुशवाहा और उनकी 9 साल की बेटी मुस्कान घर में मृत मिलीं। पुलिस ने अप्राकृतिक मौत का मामला दर्ज किया है; शुरुआती जांच में दोनों की मौत आत्महत्या से हुई लगती है और घर से 1 नोट मिला है। परिजनों का आरोप है कि पति अंजना को प्रताड़ित करता था, जिसकी पुलिस के मुताबिक अभी पुष्टि नहीं हुई है।"
-   },
-   "id": "jabalpur-mother-daughter-found-dead-narmada-nagar-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jabalpur-mother-daughter-found-dead-narmada-nagar-november-26.jpg",
-   "publishedAt": "2026-11-26T14:52:33+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Madhya Pradesh",
-   "sub": "Police & Crime",
-   "trending": false
   }
  ]
 }
