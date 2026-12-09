@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-09T13:21:42+05:30",
+ "updatedAt": "2026-12-09T13:39:38+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-vehicle-scrapping-policy-2026-incentives-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-vehicle-scrapping-policy-2026-incentives-december-09-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "delhi-vehicle-scrapping-policy-2026-incentives-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-vehicle-scrapping-policy-2026-incentives-december-09.jpg",
+   "publishedAt": "2026-12-09T13:38:18+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Delhi",
+   "trending": true,
+   "hi": {
+    "title": "दिल्ली: पुरानी गाड़ी स्क्रैप कराने पर 10,000 रुपये तक, कैबिनेट ने नीति को मंज़ूरी दी",
+    "summary": "दिल्ली कैबिनेट ने वाहन स्क्रैपिंग नीति 2026 को मंज़ूरी दे दी है। बीएस-3 या उससे पुराने मानक वाली दिल्ली में पंजीकृत गाड़ियों को स्वेच्छा से स्क्रैप कराने पर दोपहिया के लिए 5,000, तिपहिया के लिए 7,500 और चार पहिया के लिए 10,000 रुपये मिलेंगे।"
+   },
+   "en": {
+    "title": "Delhi approves vehicle scrapping policy: Up to Rs 10,000 for junking old vehicles",
+    "summary": "The Delhi Cabinet has approved the Delhi Vehicle Scrapping Policy 2026. Owners who voluntarily scrap Delhi-registered BS-III or older vehicles will get Rs 5,000 for two-wheelers, Rs 7,500 for three-wheelers and Rs 10,000 for four-wheelers."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-korea-fires-unidentified-projectile-east-sea-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-korea-fires-unidentified-projectile-east-sea-december-09-hi.mp3",
+   "breaking": true,
+   "category": "World",
+   "featured": false,
+   "id": "north-korea-fires-unidentified-projectile-east-sea-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/north-korea-fires-unidentified-projectile-east-sea-december-09.jpg",
+   "publishedAt": "2026-12-09T13:38:18+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Asia",
+   "trending": true,
+   "hi": {
+    "title": "उत्तर कोरिया ने पूर्वी सागर की ओर दागा अज्ञात प्रक्षेपास्त्र, जापान में आपात अलर्ट",
+    "summary": "उत्तर कोरिया ने बुधवार को अपने पूर्वी तट से समुद्र की ओर एक अज्ञात प्रक्षेपास्त्र दागा। दक्षिण कोरिया की सेना प्रक्षेपास्त्र के प्रकार और उड़ान की दूरी का आकलन कर रही है, जबकि जापान के प्रधानमंत्री कार्यालय ने आपात अलर्ट जारी किया है।"
+   },
+   "en": {
+    "title": "North Korea fires unidentified projectile toward East Sea; Japan issues emergency alert",
+    "summary": "North Korea fired an unidentified projectile toward the East Sea from its east coast on Wednesday. South Korea's military is analysing the launch, and Japan's Prime Minister's Office has issued an emergency alert."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-arms-case-drone-pakistan-weapons-kajal-fazilka-arrested-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-arms-case-drone-pakistan-weapons-kajal-fazilka-arrested-december-09-hi.mp3",
@@ -3283,52 +3325,6 @@
    "en": {
     "title": "Reel turns fatal: Berhampur youth, 20, dies after slipping into swollen stream at Ganjam waterfall",
     "summary": "A 20-year-old medical aspirant from Berhampur died on Thursday after slipping into the swollen Magarma Nala stream near the Bankeswari temple in Ganjam district while filming a social media reel with a friend. Fire services personnel recovered his body from the water and doctors at the Digapahandi hospital declared him dead. Police have registered a case and sent the body to MKCG Medical College and Hospital in Berhampur for post-mortem."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/training-aircraft-forced-landing-golconda-hyderabad-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/training-aircraft-forced-landing-golconda-hyderabad-november-26-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "district": "Hyderabad",
-   "featured": false,
-   "id": "training-aircraft-forced-landing-golconda-hyderabad-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/training-aircraft-forced-landing-golconda-hyderabad-november-26.jpg",
-   "publishedAt": "2026-11-26T20:48:40+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Telangana",
-   "sub": "National",
-   "trending": true,
-   "hi": {
-    "title": "गोलकोंडा छावनी में प्रशिक्षण विमान पेड़ से टकराया; प्रशिक्षु पायलट गंभीर रूप से घायल",
-    "summary": "तेलंगाना राज्य विमानन अकादमी का 1 सेसना 152 प्रशिक्षण विमान गुरुवार को हैदराबाद में गोलकोंडा सेना छावनी के अंदर आपात लैंडिंग करते हुए 1 पेड़ पर जा गिरा, जिससे प्रशिक्षु पायलट के सिर में गंभीर चोट आई। प्रशिक्षक को मामूली चोटें आईं। पंजीकरण संख्या वीटी-वाईओयू वाले विमान में उड़ान के दौरान तकनीकी खराबी आ गई थी। सेना के जवानों ने घायल प्रशिक्षु को सैन्य अस्पताल पहुँचाया, जहाँ उसकी हालत स्थिर बताई जा रही है। गोलकोंडा पुलिस जाँच कर रही है और नागर विमानन महानिदेशालय से कारण की जाँच की उम्मीद है।"
-   },
-   "en": {
-    "title": "Training aircraft crashes into tree after forced landing at Golconda cantonment; trainee pilot seriously hurt",
-    "summary": "A Cessna 152 training aircraft of the Telangana State Aviation Academy made a forced landing inside the Golconda Army Cantonment in Hyderabad on Thursday and came to rest on a tree, leaving the trainee pilot with serious head injuries. The instructor sustained minor injuries. The aircraft, registration VT-YOU, had developed a technical snag mid-flight. Army personnel rushed the injured cadet to a military hospital, where his condition is said to be stable. Golconda police are investigating, and the Directorate General of Civil Aviation is expected to look into the cause."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surat-bullet-train-station-first-photos-diamond-design-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surat-bullet-train-station-first-photos-diamond-design-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "district": "Surat",
-   "featured": false,
-   "id": "surat-bullet-train-station-first-photos-diamond-design-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/surat-bullet-train-station-first-photos-diamond-design-november-26.jpg",
-   "publishedAt": "2026-11-26T20:48:40+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Gujarat",
-   "sub": "Auto",
-   "trending": false,
-   "hi": {
-    "title": "सूरत बुलेट ट्रेन स्टेशन ने पकड़ा आकार; रेलवे ने हीरे से प्रेरित टर्मिनल की पहली तस्वीरें साझा कीं",
-    "summary": "रेल मंत्रालय ने गुरुवार को बन रहे सूरत बुलेट ट्रेन स्टेशन की पहली तस्वीरें साझा कीं, जिनमें मुंबई-अहमदाबाद हाई स्पीड रेल कॉरिडोर पर बन रहे टर्मिनल के हीरे जैसी आकृति वाले अंदरूनी हिस्से की झलक दिख रही है। सूरत के बाहरी इलाके अंतरोली में बन रहा स्टेशन शहर के हीरा उद्योग के इर्द-गिर्द डिज़ाइन किया गया है, जिसमें रोशनदान, प्राकृतिक हवा और आधुनिक यात्री सुविधाएँ हैं। 508 किलोमीटर लंबा कॉरिडोर भारत की पहली बुलेट ट्रेन परियोजना है; 50 किलोमीटर लंबे सूरत-बिलीमोरा खंड में 20 नवंबर को ओवरहेड उपकरण चालू किए गए थे, मई 2027 में परीक्षण और अगस्त 2027 में पहली सेवा का लक्ष्य है।"
-   },
-   "en": {
-    "title": "Surat bullet train station takes shape: Railways shares first photos of diamond-inspired terminal",
-    "summary": "The Ministry of Railways on Thursday shared the first photographs of the upcoming Surat bullet train station, offering a glimpse of the diamond-facet interiors of the terminal on the Mumbai-Ahmedabad High-Speed Rail Corridor. The station, being built at Antroli on the outskirts of Surat, is designed around the city's diamond industry, with skylights, natural ventilation and modern passenger amenities. The 508-km corridor is India's first bullet train project; the 50-km Surat-Bilimora section had its overhead equipment energised on November 20, with trial runs expected in May 2027 and the first service targeted for August 2027."
    }
   }
  ]
