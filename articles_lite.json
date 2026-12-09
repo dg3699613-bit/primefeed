@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-09T20:29:59+05:30",
+ "updatedAt": "2026-12-09T20:41:32+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mon-police-bust-inter-state-vehicle-theft-racket-150-vehicles-seized-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mon-police-bust-inter-state-vehicle-theft-racket-150-vehicles-seized-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Mon",
+   "featured": false,
+   "id": "mon-police-bust-inter-state-vehicle-theft-racket-150-vehicles-seized-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mon-police-bust-inter-state-vehicle-theft-racket-150-vehicles-seized-december-09.jpg",
+   "publishedAt": "2026-12-09T20:39:08+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Nagaland",
+   "sub": "Police & Crime",
+   "trending": false,
+   "hi": {
+    "title": "मोन पुलिस ने अंतरराज्यीय वाहन चोरी गिरोह का भंडाफोड़ किया, 150 वाहन जब्त; 68 चोरी के निकले",
+    "summary": "नगालैंड के मोन जिले की पुलिस ने अंतरराज्यीय वाहन चोरी गिरोह का भंडाफोड़ करते हुए 150 से ज्यादा वाहन जब्त किए हैं, जिनमें से 68 चोरी के पाए गए हैं। 3 लोगों को गिरफ्तार किया गया है, जबकि 3 अन्य आरोपी असम की जेलों में बंद हैं।"
+   },
+   "en": {
+    "title": "Mon police bust inter-state vehicle theft racket, seize 150 vehicles; 68 confirmed stolen",
+    "summary": "Mon police in Nagaland have busted an alleged inter-state vehicle theft racket, seizing more than 150 vehicles, of which 68 have been confirmed as stolen. Three people have been arrested, and three more accused are lodged in jails in Assam."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/wayanad-brahmagiri-society-fraud-ex-mla-six-booked-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/wayanad-brahmagiri-society-fraud-ex-mla-six-booked-december-09-hi.mp3",
@@ -3284,29 +3307,6 @@
    "en": {
     "title": "Ladakh votes in first simultaneous polls to all eight hill development councils",
     "summary": "Polling was under way across Ladakh on Friday in the first-ever simultaneous elections to all eight autonomous hill development councils. Over 1.82 lakh voters are deciding the fate of 266 candidates, with turnout at 39.84% till noon."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rjd-show-cause-notices-three-mps-delimitation-cross-voting-december-04-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rjd-show-cause-notices-three-mps-delimitation-cross-voting-december-04-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "district": "",
-   "featured": false,
-   "id": "rjd-show-cause-notices-three-mps-delimitation-cross-voting-december-04",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rjd-show-cause-notices-three-mps-delimitation-cross-voting-december-04.jpg",
-   "publishedAt": "2026-12-04T14:33:48+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Bihar",
-   "sub": "Bihar",
-   "trending": false,
-   "hi": {
-    "title": "आरजेडी ने परिसीमन विधेयकों के पक्ष में वोट देने वाले तीन सांसदों को कारण बताओ नोटिस जारी किया",
-    "summary": "राष्ट्रीय जनता दल ने अपने तीन लोकसभा सांसदों — मीसा भारती, अभय कुमार सिन्हा और सुरेंद्र प्रसाद यादव — को कारण बताओ नोटिस जारी किया है। उन्होंने पार्टी के व्हिप के बावजूद परिसीमन विधेयकों के पक्ष में वोट दिया था। बक्सर सांसद सुधाकर सिंह अकेले ऐसे आरजेडी सांसद थे जिन्होंने विरोध में वोट दिया।"
-   },
-   "en": {
-    "title": "RJD issues show-cause notices to three MPs who backed delimitation Bills",
-    "summary": "The RJD has issued show-cause notices to three of its Lok Sabha MPs — Misa Bharti, Abhay Kumar Sinha and Surendra Prasad Yadav — for voting in favour of the delimitation Bills despite the party whip to oppose them. Buxar MP Sudhakar Singh was the only RJD lawmaker to vote against."
    }
   }
  ]
