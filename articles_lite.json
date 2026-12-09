@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T18:21:29+05:30",
+ "updatedAt": "2026-12-09T18:33:54+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karauli-hindaun-two-minors-shot-dead-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karauli-hindaun-two-minors-shot-dead-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Karauli",
+   "featured": false,
+   "id": "karauli-hindaun-two-minors-shot-dead-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/karauli-hindaun-two-minors-shot-dead-december-09.jpg",
+   "publishedAt": "2026-12-09T18:30:24+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Rajasthan",
+   "sub": "Police & Crime",
+   "trending": false,
+   "hi": {
+    "title": "करौली के हिंडौन में 2 नाबालिगों को सीने में गोली लगी, लड़की का शव पेड़ के नीचे और लड़के का अस्पताल में मिला",
+    "summary": "करौली जिले के हिंडौन सिटी में 16 साल की लड़की और 17 साल के लड़के की गोली लगने से मौत हो गई। लड़की का शव हाईवे के पास पेड़ के नीचे मिला, जबकि लड़के का शव कुछ लोगों ने जिला अस्पताल पहुँचाया था। पुलिस हर कोण से जाँच कर रही है।"
+   },
+   "en": {
+    "title": "Two minors found shot dead in Karauli's Hindaun; girl's body under a tree, boy's at hospital",
+    "summary": "A 16-year-old girl and a 17-year-old boy were found shot dead in Hindaun City in Rajasthan's Karauli district. The girl's body was found under a tree near a highway, while the boy's body had been dropped at the district hospital. Police are investigating all angles."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/orakzai-checkpost-attack-10-policemen-abducted-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/orakzai-checkpost-attack-10-policemen-abducted-december-09-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "orakzai-checkpost-attack-10-policemen-abducted-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/orakzai-checkpost-attack-10-policemen-abducted-december-09.jpg",
+   "publishedAt": "2026-12-09T18:30:24+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Pakistan",
+   "trending": true,
+   "hi": {
+    "title": "पाकिस्तान के ओरकज़ई में पुलिस चौकी पर 30 से ज़्यादा उग्रवादियों का हमला, 10 पुलिसकर्मियों का अपहरण",
+    "summary": "पाकिस्तान के खैबर पख्तूनख्वा प्रांत के ओरकज़ई जिले में 30 से ज़्यादा हथियारबंद उग्रवादियों ने 1 पुलिस चौकी पर हमला करके 10 पुलिसकर्मियों का अपहरण कर लिया। करीब 40 मिनट तक चली गोलीबारी के बाद उग्रवादी चौकी पर कब्ज़ा करके पुलिसकर्मियों को अपने साथ ले गए।"
+   },
+   "en": {
+    "title": "Over 30 militants storm police checkpost in Pakistan's Orakzai, abduct 10 policemen",
+    "summary": "More than 30 armed militants stormed a police checkpost in Pakistan's Orakzai district and abducted 10 policemen after a gunfight of nearly 40 minutes. The attackers seized the checkpost and took the policemen with them."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhangar-gang-rape-six-arrested-two-women-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhangar-gang-rape-six-arrested-two-women-december-09-hi.mp3",
@@ -3273,50 +3317,6 @@
    "en": {
     "title": "SBI Clerk Mains result 2026 out: 1,540 candidates selected for 1,538 Junior Associate posts",
     "summary": "The State Bank of India has declared the Mains result for its Clerk recruitment for Junior Associate posts, provisionally selecting 1,540 candidates against 1,538 backlog vacancies reserved for SC, ST and OBC candidates. The result, released on November 25, is available as a PDF list of roll numbers on sbi.bank.in. The Main Examination was held on October 29, 2026."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gukesh-sindarov-draw-game-3-60-moves-world-chess-championship-level-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gukesh-sindarov-draw-game-3-60-moves-world-chess-championship-level-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "gukesh-sindarov-draw-game-3-60-moves-world-chess-championship-level-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gukesh-sindarov-draw-game-3-60-moves-world-chess-championship-level-november-26.jpg",
-   "publishedAt": "2026-11-27T04:13:36+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Chess",
-   "trending": true,
-   "hi": {
-    "title": "गुकेश ने सिंदारोव को 60 चालों के बाद ड्रॉ पर रोका; विश्व शतरंज चैंपियनशिप में स्कोर 1.5-1.5",
-    "summary": "गत चैंपियन डी. गुकेश ने गुरुवार को जिनेवा में विश्व शतरंज चैंपियनशिप के तीसरे गेम में चैलेंजर जावोखिर सिंदारोव को 60 चालों और करीब 5 घंटे के खेल के बाद ड्रॉ पर रोक दिया। तीनों गेम ड्रॉ रहे हैं और स्कोर 1.5-1.5 से बराबर है। शुक्रवार को विश्राम दिवस है और चौथा गेम शनिवार को खेला जाएगा, जिसमें गुकेश सफेद मोहरों से खेलेंगे।"
-   },
-   "en": {
-    "title": "Gukesh holds Sindarov to a 60-move draw in Game 3; World Chess Championship level at 1.5-1.5",
-    "summary": "Defending champion D Gukesh held challenger Javokhir Sindarov to a draw in Game 3 of the World Chess Championship in Geneva on Thursday, after 60 moves and nearly 5 hours of play. With all 3 games drawn, the scores are level at 1.5-1.5. Friday is a rest day; Game 4 is on Saturday, with Gukesh playing White."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-park-minor-assault-repeat-offender-arrested-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-park-minor-assault-repeat-offender-arrested-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "North West Delhi",
-   "featured": false,
-   "id": "delhi-park-minor-assault-repeat-offender-arrested-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-park-minor-assault-repeat-offender-arrested-november-26.jpg",
-   "publishedAt": "2026-11-27T03:57:57+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Delhi",
-   "sub": "Police & Crime",
-   "trending": true,
-   "hi": {
-    "title": "उत्तर-पश्चिम दिल्ली के पार्क में 10 साल की बच्ची से दुष्कर्म का आरोप, आरोपी गिरफ्तार; 2018 के मामले में सजा काटकर कुछ महीने पहले ही छूटा था",
-    "summary": "उत्तर-पश्चिम दिल्ली के संगम पार्क इलाके के इस्माइल खान वाला बाग पार्क में 24 नवंबर को 10 साल की बच्ची से कथित तौर पर दुष्कर्म का मामला सामने आया है। बच्ची की चीख सुनकर आसपास के लोगों ने आरोपी को पकड़कर पुलिस के हवाले कर दिया। आरोपी राजेश कुमार शर्मा 2018 में नाबालिग से दुष्कर्म के मामले में दोषी ठहराया गया था और कुछ महीने पहले ही जेल से छूटा था। पॉक्सो कानून के तहत मामला दर्ज किया गया है।"
-   },
-   "en": {
-    "title": "Repeat offender held for assault on 10-year-old in northwest Delhi park, months after release from jail",
-    "summary": "A 10-year-old girl was allegedly sexually assaulted by a man inside a park in northwest Delhi on November 24, police said on Thursday. Locals heard the girl's cries, caught the accused and handed him over to the police. The accused, Rajesh Kumar Sharma, was convicted in a 2018 case involving the sexual assault of a minor and released from jail a few months ago. An FIR has been registered under the POCSO Act."
    }
   }
  ]
