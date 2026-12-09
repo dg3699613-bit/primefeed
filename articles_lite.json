@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-09T12:02:41+05:30",
+ "updatedAt": "2026-12-09T12:10:01+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mathura-gangster-act-10-crore-assets-nine-accused-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mathura-gangster-act-10-crore-assets-nine-accused-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Mathura",
+   "en": {
+    "title": "Mathura police attach properties worth nearly Rs 10 crore of 9 accused under Gangsters Act",
+    "summary": "Mathura police have attached properties worth nearly Rs 10 crore belonging to 9 accused persons under the Gangsters Act in Devseras, Mudseras and Nagla Akatiya villages of the Govardhan area, in a crackdown on assets allegedly built through organised crime."
+   },
+   "featured": false,
+   "hi": {
+    "title": "मथुरा में गैंगस्टर एक्ट के तहत 9 आरोपियों की करीब 10 करोड़ रुपये की संपत्ति कुर्क",
+    "summary": "मथुरा पुलिस ने गोवर्धन क्षेत्र के देवसेरस, मुडसेरस और नगला अकातिया गाँवों में गैंगस्टर एक्ट के तहत 9 आरोपियों की करीब 10 करोड़ रुपये की संपत्ति कुर्क कर ली है। पुलिस का कहना है कि यह संपत्ति संगठित अपराध से अर्जित की गई थी।"
+   },
+   "id": "mathura-gangster-act-10-crore-assets-nine-accused-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mathura-gangster-act-10-crore-assets-nine-accused-december-09.jpg",
+   "publishedAt": "2026-12-09T12:08:44+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Uttar Pradesh",
+   "sub": "Police & Crime",
+   "trending": false
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ev-sales-cross-10-percent-india-retail-first-time-december-08-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ev-sales-cross-10-percent-india-retail-first-time-december-08-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "en": {
+    "title": "1 in 10 vehicles sold in India now electric as EV share crosses 10% for first time",
+    "summary": "Electric vehicles have crossed 10 per cent of all vehicles sold in India for the first time, accounting for 10.4 per cent of total vehicle retail in January-November 2026, with sales up nearly 50 per cent to 32.1 lakh units, FADA data released on Tuesday shows."
+   },
+   "featured": false,
+   "hi": {
+    "title": "देश में पहली बार 10 में से 1 गाड़ी इलेक्ट्रिक: ईवी बिक्री 10.4% के पार, नवंबर में रिकॉर्ड 3.45 लाख यूनिट",
+    "summary": "फाडा की ओर से मंगलवार को जारी आँकड़ों के अनुसार देश में बिकने वाली कुल गाड़ियों में इलेक्ट्रिक वाहनों की हिस्सेदारी पहली बार 10 फीसदी के पार पहुँच गई है। जनवरी-नवंबर 2026 में यह हिस्सेदारी 10.4 फीसदी रही और ईवी की बिक्री करीब 50 फीसदी बढ़कर 32.1 लाख यूनिट हो गई।"
+   },
+   "id": "ev-sales-cross-10-percent-india-retail-first-time-december-08",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ev-sales-cross-10-percent-india-retail-first-time-december-08.jpg",
+   "publishedAt": "2026-12-09T12:08:44+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Auto",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-28000-police-recruitment-by-2027-december-08-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-28000-police-recruitment-by-2027-december-08-hi.mp3",
@@ -3279,50 +3323,6 @@
    "source": "PrimeFeed Desk",
    "state": "Kerala",
    "sub": "Courts",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sensex-nifty-second-day-rally-close-near-10-month-highs-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sensex-nifty-second-day-rally-close-near-10-month-highs-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "en": {
-    "title": "Sensex, Nifty stretch rally to second day, close at near 10-month highs on foreign inflows and IT buying",
-    "summary": "Benchmark indices Sensex and Nifty rose for a second straight session on Thursday, with the Sensex gaining 390.31 points to close at 84,328.59 and the Nifty up 65.25 points at 25,884.50, as sustained foreign fund inflows and heavy buying in IT stocks lifted the market to its highest levels in nearly 10 months."
-   },
-   "featured": false,
-   "hi": {
-    "title": "सेंसेक्स और निफ्टी दूसरे दिन भी चढ़े, विदेशी निवेश और आईटी शेयरों की खरीद से करीब 10 महीने के उच्च स्तर पर बंद",
-    "summary": "बेंचमार्क सूचकांक सेंसेक्स और निफ्टी गुरुवार को लगातार दूसरे सत्र में बढ़े। सेंसेक्स 390.31 अंक चढ़कर 84,328.59 पर और निफ्टी 65.25 अंक बढ़कर 25,884.50 पर बंद हुआ। विदेशी निवेशकों की लगातार खरीद और आईटी शेयरों में भारी खरीद से बाजार करीब 10 महीने के उच्चतम स्तर पर पहुंच गया।"
-   },
-   "id": "sensex-nifty-second-day-rally-close-near-10-month-highs-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sensex-nifty-second-day-rally-close-near-10-month-highs-november-26.jpg",
-   "publishedAt": "2026-11-26T18:35:24+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Share Market",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-attaches-61-vuenow-properties-39-crore-1917-crore-investor-fraud-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-attaches-61-vuenow-properties-39-crore-1917-crore-investor-fraud-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Jalandhar",
-   "en": {
-    "title": "ED attaches 61 Vuenow properties worth Rs 39 crore in Rs 1,917 crore investor fraud",
-    "summary": "The Enforcement Directorate's Jalandhar office has attached 61 properties worth Rs 39.29 crore in the Vuenow Group money-laundering probe, in which investors were allegedly cheated of Rs 1,917 crore through a data-centre investment scheme."
-   },
-   "featured": false,
-   "hi": {
-    "title": "1,917 करोड़ रुपये के निवेशक धोखाधड़ी मामले में ईडी ने वियूनो की 61 संपत्तियां कुर्क कीं",
-    "summary": "प्रवर्तन निदेशालय के जालंधर कार्यालय ने वियूनो ग्रुप से जुड़े मनी लॉन्ड्रिंग मामले में 39.29 करोड़ रुपये की 61 संपत्तियां कुर्क की हैं। निवेशकों से डेटा सेंटर निवेश योजना के नाम पर कथित तौर पर 1,917 करोड़ रुपये की ठगी हुई थी।"
-   },
-   "id": "ed-attaches-61-vuenow-properties-39-crore-1917-crore-investor-fraud-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ed-attaches-61-vuenow-properties-39-crore-1917-crore-investor-fraud-november-26.jpg",
-   "publishedAt": "2026-11-26T18:19:24+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Punjab",
-   "sub": "Scams & Fraud",
    "trending": true
   }
  ]
