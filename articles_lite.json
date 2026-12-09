@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-09T07:32:11+05:30",
+ "updatedAt": "2026-12-09T07:42:45+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mizoram-first-farm-monorail-mualpheng-saitual-december-07-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mizoram-first-farm-monorail-mualpheng-saitual-december-07-hi.mp3",
+   "breaking": false,
+   "category": "Agriculture",
+   "en": {
+    "title": "Mizoram's first farm monorail opens in Saitual's hills to carry ginger and tomatoes down to the road",
+    "summary": "Chief Minister Lalduhoma on Monday inaugurated Mizoram's first monorail transport system at Mualpheng in Saitual district, a 1.7 km pilot line built to carry farm produce from steep hill farms down to motorable roads. Built by the Mizoram Science, Technology and Innovation Council for Rs 1.17 crore, the system can carry 500 kg at a time and is meant to cut the cost and effort of hauling ginger, tomatoes and other produce grown in the hills."
+   },
+   "featured": false,
+   "hi": {
+    "title": "मिज़ोरम में पहली फार्म मोनोरेल शुरू — सैतुअल की पहाड़ियों से अदरक और टमाटर सड़क तक लाएगी 1.7 किलोमीटर की लाइन",
+    "summary": "मुख्यमंत्री लालदुहोमा ने सोमवार को सैतुअल जिले के मुआलफेंग में मिज़ोरम की पहली मोनोरेल परिवहन प्रणाली का उद्घाटन किया। 1.7 किलोमीटर लंबी यह पायलट लाइन पहाड़ी खेतों से कृषि उपज को सड़क तक लाने के लिए बनाई गई है। मिज़ोरम विज्ञान, प्रौद्योगिकी और नवाचार परिषद ने इसे 1.17 करोड़ रुपये में बनाया है; यह 1 बार में 500 किलोग्राम तक ढो सकती है और पहाड़ों में उगाए जाने वाले अदरक, टमाटर व अन्य फसलों को लाने की लागत और मेहनत घटाएगी।"
+   },
+   "id": "mizoram-first-farm-monorail-mualpheng-saitual-december-07",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mizoram-first-farm-monorail-mualpheng-saitual-december-07.jpg",
+   "publishedAt": "2026-12-09T07:41:16+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Farming",
+   "trending": true,
+   "district": "Saitual",
+   "state": "Mizoram"
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/odisha-balasore-hooch-tragedy-toll-42-rahul-gandhi-judicial-probe-december-08-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/odisha-balasore-hooch-tragedy-toll-42-rahul-gandhi-judicial-probe-december-08-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "en": {
+    "title": "Odisha hooch tragedy toll reaches 42 as Rahul Gandhi demands judicial probe and minister-level accountability",
+    "summary": "The toll in the spurious liquor tragedy in Odisha's Balasore district has risen to 42, with 76 patients still in hospital, as Leader of the Opposition Rahul Gandhi on Tuesday demanded a judicial inquiry, accountability reaching up to the minister concerned and fair compensation for every affected family. The state government has already suspended 7 excise officials and notified a 1-member judicial commission headed by retired Orissa High Court judge Justice Durga Prasanna Choudhury, which must report within 3 months."
+   },
+   "featured": false,
+   "hi": {
+    "title": "ओडिशा में ज़हरीली शराब से मौतों का आंकड़ा 42 हुआ, राहुल गांधी ने न्यायिक जाँच और मंत्री तक जवाबदेही की माँग की",
+    "summary": "ओडिशा के बालासोर जिले में ज़हरीली शराब की त्रासदी में मौतों का आंकड़ा 42 हो गया है और 76 मरीज़ अब भी अस्पताल में हैं। लोकसभा में विपक्ष के नेता राहुल गांधी ने मंगलवार को न्यायिक जाँच, संबंधित मंत्री तक जवाबदेही और हर पीड़ित परिवार को उचित मुआवज़ा देने की माँग की। राज्य सरकार पहले ही 7 आबकारी अधिकारियों को निलंबित कर चुकी है और सेवानिवृत्त उड़ीसा उच्च न्यायालय के न्यायाधीश न्यायमूर्ति दुर्गा प्रसन्ना चौधरी की अध्यक्षता में 1 सदस्यीय न्यायिक आयोग अधिसूचित कर दिया है, जिसे 3 महीने में रिपोर्ट देनी है।"
+   },
+   "id": "odisha-balasore-hooch-tragedy-toll-42-rahul-gandhi-judicial-probe-december-08",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/odisha-balasore-hooch-tragedy-toll-42-rahul-gandhi-judicial-probe-december-08.jpg",
+   "publishedAt": "2026-12-09T07:41:16+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Balasore",
+   "state": "Odisha"
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/akhilesh-yadav-ayodhya-ram-temple-visit-convoy-attack-december-08-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/akhilesh-yadav-ayodhya-ram-temple-visit-convoy-attack-december-08-hi.mp3",
@@ -3288,52 +3334,6 @@
    "trending": true,
    "district": "Kamrup Metro",
    "state": "Assam"
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kamarajar-port-second-container-terminal-4288-crore-cabinet-approval-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kamarajar-port-second-container-terminal-4288-crore-cabinet-approval-november-26-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "en": {
-    "title": "Cabinet clears Rs 4,288-crore second container terminal at Kamarajar Port, Chennai coast to get 2 million TEU capacity",
-    "summary": "The Union Cabinet on Wednesday cleared a Rs 4,288.26-crore second container terminal at Kamarajar Port near Chennai, to be built under the PPP model in 2 phases with a capacity of 2 million TEUs a year. Phase 1 is to be ready within 24 months of the award, with the concession running for 40 years."
-   },
-   "featured": false,
-   "hi": {
-    "title": "कामराजर बंदरगाह पर 4,288 करोड़ रुपये के दूसरे कंटेनर टर्मिनल को मंज़ूरी, चेन्नई तट पर बनेगी 20 लाख टीईयू क्षमता",
-    "summary": "केंद्रीय मंत्रिमंडल ने बुधवार को चेन्नई के पास कामराजर बंदरगाह में 4,288.26 करोड़ रुपये की लागत से दूसरा कंटेनर टर्मिनल बनाने को मंज़ूरी दी। 900 मीटर लंबा टर्मिनल 2 चरणों में बनेगा और इसकी सालाना क्षमता 20 लाख टीईयू होगी। पहला चरण रियायत मिलने के 24 महीने में पूरा होगा।"
-   },
-   "id": "kamarajar-port-second-container-terminal-4288-crore-cabinet-approval-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kamarajar-port-second-container-terminal-4288-crore-cabinet-approval-november-26.jpg",
-   "publishedAt": "2026-11-26T12:05:29+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Economy",
-   "trending": true,
-   "district": "Chennai",
-   "state": "Tamil Nadu"
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anantapur-lorry-rams-vehicle-4-killed-8-injured-tadipatri-november-26-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anantapur-lorry-rams-vehicle-4-killed-8-injured-tadipatri-november-26-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "en": {
-    "title": "4 killed, 8 injured as lorry rams wedding-return vehicle near Tadipatri in Anantapur",
-    "summary": "4 people were killed and 8 seriously injured in the early hours of Thursday when a lorry rammed into a vehicle returning to Tadipatri after a wedding in Hyderabad, near Rayalacheruvu in Anantapur district. 2 of the dead have been identified as Siddu and Lakshmi Prasad, both from Yadiki."
-   },
-   "featured": false,
-   "hi": {
-    "title": "अनंतपुर में लॉरी ने शादी से लौट रहे वाहन को टक्कर मारी, 4 की मौत, 8 घायल",
-    "summary": "गुरुवार तड़के अनंतपुर ज़िले में रायलाचेरुवु के पास लॉरी ने हैदराबाद में शादी से लौटकर ताडिपत्री जा रहे वाहन को टक्कर मार दी, जिसमें 4 लोगों की मौत हो गई और 8 गंभीर रूप से घायल हो गए। मृतकों में से 2 की पहचान यादिकी के सिद्धू और लक्ष्मी प्रसाद के रूप में हुई है।"
-   },
-   "id": "anantapur-lorry-rams-vehicle-4-killed-8-injured-tadipatri-november-26",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/anantapur-lorry-rams-vehicle-4-killed-8-injured-tadipatri-november-26.jpg",
-   "publishedAt": "2026-11-26T12:05:29+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "South India",
-   "trending": false,
-   "district": "Anantapur",
-   "state": "Andhra Pradesh"
   }
  ]
 }
