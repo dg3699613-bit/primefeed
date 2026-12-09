@@ -1,8 +1,8 @@
 {
   "app": "PrimeFeed",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T00:15:39.898381+00:00",
-  "articleCount": 1641,
+  "updatedAt": "2026-12-09T00:23:29.781991+00:00",
+  "articleCount": 1642,
   "articles": [
     {
       "id": "c774f486b0c4eed2f6c2fe33",
@@ -2432,6 +2432,70 @@
       "featured": false,
       "trending": true,
       "image": "https://th-i.thgim.com/public/incoming/c4vjzx/article71793043.ece/alternates/LANDSCAPE_1200/VSP09_Disabilities%202.JPG",
+      "imageCredit": "",
+      "audioEn": "",
+      "audioHi": ""
+    },
+    {
+      "id": "6cd4fa5a2111c71da92e140d",
+      "schemaTag": "v6_desk",
+      "title": "After Minister’s assurance, residents halt protest against merger of 18 villages with Tiruvannamalai Corporation",
+      "summary": "After residents made representations to Collector Vandhana Garg, they met Aadhav Arjuna at his office in Chennai, where he sought time till February to take a final decision on the merger",
+      "en": {
+        "title": "After Minister’s assurance, residents halt protest against merger of 18 villages with Tiruvannamalai Corporation",
+        "summary": "After residents made representations to Collector Vandhana Garg, they met Aadhav Arjuna at his office in Chennai, where he sought time till February to take a final decision on the merger",
+        "body": "Residents, mostly women, in 18 villages around Girivalam path near Arunachaleswarar Temple have temporarily stopped their protest against the merger of the villages with Tiruvannamalai Corporation, after the Minister for Public Works and Sports Development Aadhav Arjuna gave an assurance that a review of the decision will be done.\n\nResidents, who are mostly farmers, said that they have submitted a petition to Mr. Arjuna, who is also Minister In-charge of Tiruvannamalai district, against the merger of farming villages with the Corporation because it will deprive residents of getting work under the Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission-Gramin (VB-G RAM-G) that provides rural employment for 125 days. “We have been protesting against the merger since September 10. Many agricultural workers in affected villages depend on rural work under the scheme,” said K. Vinayakam, a resident.\n\nAfter residents made representations to Collector Vandhana Garg, they met Mr. Arjuna at his office in Chennai, where he sought time till February to take a final decision on the merger. “Based on assurance of the Minister, residents decided to temporarily halt the protest. We are hopeful that the State government will allow affected villages to be gram panchayats,” said H. Sugathi, a resident.\n\nEach affected village, on an average, has nine wards with around 5,000 residents. “The merger of villages with the Corporation has also resulted in increased taxes on basic amenities such as water supply, garbage removal, and houses. Despite an increase in taxes, civic amenities in affected villages around the town have not improved,” Arul Arumugam, a social activist and organiser, said.\n\nSome of the affected villages include Adi Annamalai, Endal, Nochimalai, Devanandal, Navalanpalayam, Chinnakangiyanur, Vegaikaal, Adaiyur, Savalpoondi, and Athiyandal around Girivalam path.\n\nSource: The Hindu"
+      },
+      "hi": {
+        "title": "After Minister’s assurance, residents halt protest against merger of 18 villages with Tiruvannamalai Corporation",
+        "summary": "After residents made representations to Collector Vandhana Garg, they met Aadhav Arjuna at his office in Chennai, where he sought time till February to take a final decision on the merger",
+        "body": "Residents, mostly women, in 18 villages around Girivalam path near Arunachaleswarar Temple have temporarily stopped their protest against the merger of the villages with Tiruvannamalai Corporation, after the Minister for Public Works and Sports Development Aadhav Arjuna gave an assurance that a review of the decision will be done.\n\nResidents, who are mostly farmers, said that they have submitted a petition to Mr. Arjuna, who is also Minister In-charge of Tiruvannamalai district, against the merger of farming villages with the Corporation because it will deprive residents of getting work under the Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission-Gramin (VB-G RAM-G) that provides rural employment for 125 days. “We have been protesting against the merger since September 10. Many agricultural workers in affected villages depend on rural work under the scheme,” said K. Vinayakam, a resident.\n\nAfter residents made representations to Collector Vandhana Garg, they met Mr. Arjuna at his office in Chennai, where he sought time till February to take a final decision on the merger. “Based on assurance of the Minister, residents decided to temporarily halt the protest. We are hopeful that the State government will allow affected villages to be gram panchayats,” said H. Sugathi, a resident.\n\nEach affected village, on an average, has nine wards with around 5,000 residents. “The merger of villages with the Corporation has also resulted in increased taxes on basic amenities such as water supply, garbage removal, and houses. Despite an increase in taxes, civic amenities in affected villages around the town have not improved,” Arul Arumugam, a social activist and organiser, said.\n\nSome of the affected villages include Adi Annamalai, Endal, Nochimalai, Devanandal, Navalanpalayam, Chinnakangiyanur, Vegaikaal, Adaiyur, Savalpoondi, and Athiyandal around Girivalam path.\n\nस्रोत: The Hindu"
+      },
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/after-ministers-assurance-residents-halt-protest-against-merger-of-18-villages-with-tiruvannamalai-corporation/article71791538.ece",
+      "originalUrl": "https://www.thehindu.com/news/national/tamil-nadu/after-ministers-assurance-residents-halt-protest-against-merger-of-18-villages-with-tiruvannamalai-corporation/article71791538.ece",
+      "sourceId": "the_hindu",
+      "publisherName": "The Hindu",
+      "sourceName": "PrimeFeed Desk",
+      "source": "PrimeFeed Desk",
+      "sourceType": "publisher",
+      "country": "India",
+      "state": "",
+      "district": "",
+      "sub": "National",
+      "language": "en",
+      "category": "India",
+      "publishedAt": "2026-12-08T18:31:21+00:00",
+      "collectedAt": "2026-12-09T00:23:25.298175+00:00",
+      "verificationStatus": "NEEDS_REVIEW",
+      "translationStatus": "TRANSLATION_FAILED",
+      "translationMethod": "deep_translator_google_failed",
+      "translationModel": "",
+      "holdReason": "translation_failed",
+      "holdReasons": [
+        "translation_failed",
+        "awaiting_verification",
+        "meaning_check_not_tested"
+      ],
+      "gateResults": {
+        "verification": "NOT_TESTED",
+        "dedupExactLink": "PASS",
+        "dedupStory": "NOT_TESTED",
+        "category": "NOT_TESTED",
+        "district": "NOT_TESTED",
+        "translation": "FAIL",
+        "meaningCheck": "NOT_TESTED",
+        "hold": "NOT_TESTED",
+        "attribution": "PASS",
+        "imageCredit": "NOT_TESTED"
+      },
+      "dedupKey": "6cd4fa5a2111c71da92e140d",
+      "canonicalUrl": "https://www.thehindu.com/news/national/tamil-nadu/after-ministers-assurance-residents-halt-protest-against-merger-of-18-villages-with-tiruvannamalai-corporation/article71791538.ece",
+      "rightsStatus": "LINK_AND_ATTRIBUTION_ONLY",
+      "isBreaking": false,
+      "breaking": false,
+      "featured": false,
+      "trending": true,
+      "image": "https://www.thehindu.com/theme/images/og-image.png",
       "imageCredit": "",
       "audioEn": "",
       "audioHi": ""
