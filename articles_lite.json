@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-10T07:52:00+05:30",
+ "updatedAt": "2026-12-10T08:15:26+05:30",
  "articles": [
+  {
+   "id": "who-wash-report-india-372327-deaths-unsafe-water-2023-december-09",
+   "category": "Health",
+   "sub": "Diseases",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-10T08:15:26+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/who-wash-report-india-372327-deaths-unsafe-water-2023-december-09.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/who-wash-report-india-372327-deaths-unsafe-water-2023-december-09-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/who-wash-report-india-372327-deaths-unsafe-water-2023-december-09-en.mp3",
+   "hi": {
+    "title": "असुरक्षित पानी से 2023 में भारत में 3.7 लाख मौतें, दुनिया में सबसे ज्यादा: डब्ल्यूएचओ रिपोर्ट",
+    "summary": "विश्व स्वास्थ्य संगठन की नई रिपोर्ट के अनुसार 2023 में असुरक्षित पेयजल, स्वच्छता और साफ-सफाई से भारत में करीब 3,72,327 मौतें हुईं — दुनियाभर के कुल आंकड़े का लगभग एक-तिहाई और किसी भी देश से ज्यादा। हालांकि 2000 के बाद से बेहतर पानी और स्वच्छता से करीब 25 लाख जानें बची भी हैं।"
+   },
+   "en": {
+    "title": "Unsafe water still killed 3.7 lakh Indians in 2023, the most in the world: WHO report",
+    "summary": "A new WHO report says unsafe drinking water, sanitation and hygiene caused an estimated 372,327 deaths in India in 2023 — nearly a third of the global toll and the highest of any country — even as better water and sanitation have saved an estimated 2.5 million lives in India since 2000."
+   }
+  },
   {
    "id": "rubio-india-us-trade-deal-very-close-no-g20-announcement-december-10",
    "category": "Business",
@@ -3262,27 +3283,6 @@
    "en": {
     "title": "Air India's first Airbus A350-1000 lands in Delhi — a first for Indian aviation",
     "summary": "Air India's first Airbus A350-1000, registered VT-JRP, landed at Delhi's Indira Gandhi International Airport on Wednesday after a non-stop, 8.5-hour delivery flight from Toulouse — the first aircraft of its type registered in India, and the seventh A350 in the airline's fleet."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jk-scraps-one-crore-endowment-fund-private-universities-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jk-scraps-one-crore-endowment-fund-private-universities-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Education",
-   "featured": false,
-   "id": "jk-scraps-one-crore-endowment-fund-private-universities-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jk-scraps-one-crore-endowment-fund-private-universities-december-09.jpg",
-   "publishedAt": "2026-12-09T11:23:38+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Admissions",
-   "trending": false,
-   "hi": {
-    "title": "जम्मू-कश्मीर में निजी विश्वविद्यालयों के लिए 1 करोड़ रुपये की एंडोमेंट फंड शर्त खत्म",
-    "summary": "जम्मू-कश्मीर सरकार ने केंद्र शासित प्रदेश में निजी विश्वविद्यालय स्थापित करने के लिए ज़रूरी 1 करोड़ रुपये की न्यूनतम एंडोमेंट फंड की शर्त खत्म कर दी है। निजी विश्वविद्यालय नियम, 2026 में संशोधन के बाद नए संस्थानों के लिए प्रवेश की बाधा कम होगी, जबकि बाकी सभी शर्तें पहले जैसी रहेंगी।"
-   },
-   "en": {
-    "title": "J&K scraps Rs 1 crore endowment fund rule for private universities",
-    "summary": "The Jammu and Kashmir government has done away with the Rs 1 crore minimum endowment fund that private universities needed to set up in the Union Territory, amending the Private University Rules, 2026 — a move that lowers the entry barrier for new institutions while leaving all other conditions in place."
    }
   }
  ]
