@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-10T10:59:50+05:30",
+ "updatedAt": "2026-12-10T11:25:20+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hailakandi-mla-milan-das-citizenship-probe-report-awaited-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hailakandi-mla-milan-das-citizenship-probe-report-awaited-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "hailakandi-mla-milan-das-citizenship-probe-report-awaited-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hailakandi-mla-milan-das-citizenship-probe-report-awaited-december-10.jpg",
+   "publishedAt": "2026-12-10T11:25:20+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Elections",
+   "trending": true,
+   "district": "Hailakandi",
+   "state": "Assam",
+   "hi": {
+    "title": "हैलाकांडी विधायक मिलन दास की नागरिकता पर सवाल, चुनाव अधिकारी से रिपोर्ट मांगी; 3 महीने बाद भी जवाब नहीं",
+    "summary": "असम के हैलाकांडी से भाजपा विधायक मिलन दास की नागरिकता पर सवाल उठे हैं। आरटीआई से मिली जानकारी में उनके पिता नृपेंद्र दास का नाम 1997 से पहले की किसी मतदाता सूची में नहीं मिला। संयुक्त मुख्य निर्वाचन अधिकारी ने 7 सितंबर को जांच कर रिपोर्ट मांगी थी, लेकिन 3 महीने बाद भी रिपोर्ट नहीं आई है।"
+   },
+   "en": {
+    "title": "Hailakandi MLA Milan Das's citizenship questioned as RTI shows father's name missing from voter rolls before 1997; probe report still awaited after 3 months",
+    "summary": "The citizenship of Hailakandi BJP MLA Milan Das has come under question after RTI information showed his father Nripendra Das's name missing from electoral rolls before 1997. The Joint Chief Electoral Officer sought a probe report on September 7, but 3 months on, it has still not been submitted."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/suryapet-municipal-workers-lay-siege-chairperson-residence-safety-kits-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/suryapet-municipal-workers-lay-siege-chairperson-residence-safety-kits-december-10-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "suryapet-municipal-workers-lay-siege-chairperson-residence-safety-kits-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/suryapet-municipal-workers-lay-siege-chairperson-residence-safety-kits-december-10.jpg",
+   "publishedAt": "2026-12-10T11:16:23+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": true,
+   "district": "Suryapet",
+   "state": "Telangana",
+   "hi": {
+    "title": "सूर्यापेट: सुरक्षा किट और वेतन वृद्धि की मांग पर नगरपालिका कर्मचारियों ने अध्यक्ष के आवास का घेराव किया; 3 साल से नहीं मिला सामान",
+    "summary": "तेलंगाना के सूर्यापेट में नगरपालिका कर्मचारियों ने गुरुवार को नगरपालिका अध्यक्ष एम. निवेदिता के आवास का घेराव किया। कर्मचारियों की मांग है कि उन्हें सुरक्षा किट दी जाए, वेतन बढ़ाया जाए और ईएसआई का लाभ मिले। कर्मचारियों का कहना है कि बीआरएस सरकार के समय मिलने वाला सामान 3 साल से बंद है।"
+   },
+   "en": {
+    "title": "Suryapet civic workers lay siege to chairperson's residence, say no safety kits for 3 years",
+    "summary": "Municipal workers in Suryapet, Telangana, laid siege to Municipal Chairperson M. Niveditha's residence on Thursday, demanding protective safety kits, a salary hike and ESI benefits. The workers say the supplies they received during the previous BRS government have stopped for 3 years."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kandhamal-daringbadi-double-murder-seven-arrested-brothers-bodies-recovered-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kandhamal-daringbadi-double-murder-seven-arrested-brothers-bodies-recovered-december-10-hi.mp3",
@@ -3243,50 +3289,6 @@
    "en": {
     "title": "Gyaneshwari Yadav smashes 3 national records with 203 kg lift at Doha Olympic qualifier",
     "summary": "Gyaneshwari Yadav set 3 national records in the women's 53 kg category at the IWF Qualifier I in Doha, lifting 91 kg in snatch and 112 kg in clean and jerk for a 203 kg total to top Group B. She finished 5th overall as world records fell in Group A."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sj-suryah-car-accident-chennai-woman-injured-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sj-suryah-car-accident-chennai-woman-injured-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Entertainment",
-   "district": "Chennai",
-   "featured": false,
-   "id": "sj-suryah-car-accident-chennai-woman-injured-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sj-suryah-car-accident-chennai-woman-injured-december-09.jpg",
-   "publishedAt": "2026-12-09T13:49:25+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Tamil Nadu",
-   "sub": "Celebrity",
-   "trending": true,
-   "hi": {
-    "title": "चेन्नई के कासीमेडु में एस.जे. सूर्या की कार से 60 साल की महिला घायल, हालत स्थिर, पुलिस जाँच में जुटी",
-    "summary": "अभिनेता एस.जे. सूर्या की कार बुधवार सुबह चेन्नई के कासीमेडु इलाके में एक दोपहिया वाहन से टकरा गई। पीछे बैठीं 60 साल की वासुकी के सिर में चोट लगी है, उनकी हालत स्थिर है और पुलिस ने मामला दर्ज कर लिया है।"
-   },
-   "en": {
-    "title": "SJ Suryah's car hits 60-year-old woman in Chennai's Kasimedu; she is stable, police probe on",
-    "summary": "Actor S.J. Suryah's car collided with a two-wheeler in Chennai's Kasimedu area on Wednesday morning, injuring 60-year-old Vasuki, who was riding pillion. She suffered a head injury and is stable in hospital; police have registered a case."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-women-south-africa-women-test-toss-playing-xi-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-women-south-africa-women-test-toss-playing-xi-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "india-women-south-africa-women-test-toss-playing-xi-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-women-south-africa-women-test-toss-playing-xi-december-09.jpg",
-   "publishedAt": "2026-12-09T13:49:25+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cricket",
-   "trending": true,
-   "hi": {
-    "title": "गकेबरहा टेस्ट में दक्षिण अफ्रीका ने टॉस जीतकर बल्लेबाज़ी चुनी, मंधाना की कप्तानी और कलिता के पदार्पण के साथ मैच शुरू",
-    "summary": "दक्षिण अफ्रीका ने गकेबरहा में इकलौते महिला टेस्ट में टॉस जीतकर पहले बल्लेबाज़ी चुनी, जहाँ स्मृति मंधाना भारत की पूर्णकालिक टेस्ट कप्तान के रूप में पहला मैच खेल रही हैं। भारत के लिए जिंतिमणि कलिता का पदार्पण हुआ, जबकि दक्षिण अफ्रीका ने 6 खिलाड़ियों को टेस्ट कैप दी।"
-   },
-   "en": {
-    "title": "South Africa win toss, bat first in Gqeberha Test as Mandhana begins captaincy, Kalita debuts",
-    "summary": "South Africa won the toss and chose to bat in the one-off women's Test at Gqeberha, where Smriti Mandhana begins her first Test as India's full-time captain. Jintimani Kalita debuts for India, while South Africa hand Test caps to 6 players."
    }
   }
  ]
