@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T20:57:15+05:30",
+ "updatedAt": "2026-12-10T21:05:39+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/birbhum-stf-raid-stone-traders-rs-224-crore-cash-nalhati-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/birbhum-stf-raid-stone-traders-rs-224-crore-cash-nalhati-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "birbhum-stf-raid-stone-traders-rs-224-crore-cash-nalhati-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/birbhum-stf-raid-stone-traders-rs-224-crore-cash-nalhati-december-10.jpg",
+   "publishedAt": "2026-12-10T21:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Birbhum",
+   "state": "West Bengal",
+   "hi": {
+    "title": "बीरभूम में पत्थर कारोबारियों के घरों से 2.24 करोड़ रुपये नकद मिले, एसटीएफ की छापेमारी",
+    "summary": "पश्चिम बंगाल के बीरभूम जिले के नलहाटी में एसटीएफ ने गुरुवार को 4 पत्थर कारोबारियों के घरों पर छापा मारा और अब तक 2.24 करोड़ रुपये नकद बरामद किए। शंकु घोष के घर से करीब 85 लाख और उल्लास घोष के घर से 78 लाख 30 हज़ार रुपये मिले। पुलिस नकदी के स्रोत और अवैध खदानों के आरोपों की जांच कर रही है।"
+   },
+   "en": {
+    "title": "Birbhum STF raid: Rs 2.24 crore cash found at stone traders homes in Nalhati",
+    "summary": "The West Bengal Police STF raided the homes of 4 stone traders in Nalhati in Birbhum district on Thursday and recovered Rs 2.24 crore in cash so far. About Rs 85 lakh was found at Shanku Ghosh's house and Rs 78.30 lakh at Ullas Ghosh's house. Police are probing the source of the cash and allegations of illegal quarrying."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/harmanpreet-kaur-maiden-test-century-india-388-6-south-africa-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/harmanpreet-kaur-maiden-test-century-india-388-6-south-africa-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": true,
+   "id": "harmanpreet-kaur-maiden-test-century-india-388-6-south-africa-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/harmanpreet-kaur-maiden-test-century-india-388-6-south-africa-december-10.jpg",
+   "publishedAt": "2026-12-10T21:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cricket",
+   "trending": true,
+   "hi": {
+    "title": "हरमनप्रीत कौर का पहला टेस्ट शतक, भारत 388/6 पर दक्षिण अफ्रीका से 112 रन आगे",
+    "summary": "ग्केबरहा में दक्षिण अफ्रीका के खिलाफ एकमात्र महिला टेस्ट के दूसरे दिन हरमनप्रीत कौर ने अपना पहला टेस्ट शतक जड़ा और 122 रन पर नाबाद रहीं। रिचा घोष के 88 रन की मदद से भारत ने दिन का खेल खत्म होने तक 388/6 रन बना लिए और पहली पारी में 112 रन की बढ़त ले ली।"
+   },
+   "en": {
+    "title": "Harmanpreet Kaur hits maiden Test century as India reach 388/6, lead South Africa by 112",
+    "summary": "Harmanpreet Kaur scored her maiden Test century and stayed unbeaten on 122 on day two of the one-off women's Test against South Africa in Gqeberha. With Richa Ghosh making 88, India closed on 388/6 and took a first-innings lead of 112 runs."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagaon-sbi-atm-guard-gun-falls-two-injured-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagaon-sbi-atm-guard-gun-falls-two-injured-december-10-hi.mp3",
@@ -343,7 +387,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/keralam-assembly-first-state-reject-delimitation-132nd-amendment-december-10-hi.mp3",
    "breaking": false,
    "category": "Politics",
-   "featured": true,
+   "featured": false,
    "id": "keralam-assembly-first-state-reject-delimitation-132nd-amendment-december-10",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/keralam-assembly-first-state-reject-delimitation-132nd-amendment-december-10.jpg",
    "publishedAt": "2026-12-10T19:55:00+05:30",
@@ -3267,48 +3311,6 @@
    "en": {
     "title": "3 killed as pickup overturns after tyre burst on Bijapur highway; 30 were on way to tribal protest",
     "summary": "A pickup van overturned after a tyre burst near the Kodepal culvert on the Bijapur-Bhopalpatnam stretch of National Highway 63, killing 3 people and injuring 6. Around 30 people in the vehicle were on their way to a tribal community protest against the Delimitation Bill."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/australia-294-6-clayton-debut-century-cummins-booed-perth-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/australia-294-6-clayton-debut-century-cummins-booed-perth-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "australia-294-6-clayton-debut-century-cummins-booed-perth-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/australia-294-6-clayton-debut-century-cummins-booed-perth-december-09.jpg",
-   "publishedAt": "2026-12-10T04:11:42+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cricket",
-   "trending": true,
-   "hi": {
-    "title": "डेब्यू पर जैक क्लेटन का नाबाद 109, ऑस्ट्रेलिया पहले दिन 6 विकेट पर 294; कमिंस की हूटिंग",
-    "summary": "पर्थ में पहले टेस्ट के पहले दिन डेब्यू कर रहे जैक क्लेटन ने नाबाद 109 रन बनाए और ऑस्ट्रेलिया 6 विकेट पर 294 रन तक पहुंच गया। कप्तान पैट कमिंस 34 रन पर नाबाद रहे, जिनकी मैदान पर उतरते ही दर्शकों के एक हिस्से ने हूटिंग की।"
-   },
-   "en": {
-    "title": "Debutant Jack Clayton's unbeaten 109 takes Australia to 294 for 6 on day one in Perth; Cummins booed",
-    "summary": "Debutant Jack Clayton made an unbeaten 109 as Australia reached 294 for 6 on the opening day of the first Test against New Zealand in Perth. Captain Pat Cummins was 34 not out after being booed by a section of the crowd on his way to the crease."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amarinder-singh-returns-punjab-congress-bhawan-bjp-akali-wont-cross-20-seats-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amarinder-singh-returns-punjab-congress-bhawan-bjp-akali-wont-cross-20-seats-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "amarinder-singh-returns-punjab-congress-bhawan-bjp-akali-wont-cross-20-seats-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amarinder-singh-returns-punjab-congress-bhawan-bjp-akali-wont-cross-20-seats-december-09.jpg",
-   "publishedAt": "2026-12-10T03:52:24+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Congress",
-   "trending": true,
-   "hi": {
-    "title": "कांग्रेस भवन में अमरिंदर सिंह की वापसी, बोले — बीजेपी-अकाली गठबंधन 20 सीटें भी पार नहीं कर पाएगा; 2027 चुनाव नहीं लड़ूँगा",
-    "summary": "पूर्व मुख्यमंत्री कैप्टन अमरिंदर सिंह बुधवार को 5 साल बाद चंडीगढ़ के कांग्रेस भवन पहुंचे, जहाँ कार्यकर्ताओं ने ढोल-नगाड़ों और फूलों से उनका स्वागत किया। उन्होंने नेताओं से गुटबाजी भुलाकर एकजुट होने को कहा और दावा किया कि 2027 के विधानसभा चुनाव में बीजेपी-अकाली गठबंधन 20 सीटें भी नहीं जीत पाएगा।"
-   },
-   "en": {
-    "title": "Amarinder Singh returns to Punjab Congress Bhawan, predicts BJP-Akali Dal won't cross 20 seats; won't contest 2027 polls",
-    "summary": "Former chief minister Captain Amarinder Singh returned to the Punjab Congress Bhawan in Chandigarh on Wednesday, five years after quitting the party, and was welcomed by workers with drums and flower petals. He urged leaders to bury their differences and predicted the BJP-Akali Dal alliance would not win even 20 seats in the 2027 Assembly elections."
    }
   }
  ]
