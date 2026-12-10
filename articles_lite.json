@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T12:36:06+05:30",
+ "updatedAt": "2026-12-10T12:49:58+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-professor-wife-killed-kasaragod-truck-crash-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-professor-wife-killed-kasaragod-truck-crash-december-10-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "hyderabad-professor-wife-killed-kasaragod-truck-crash-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hyderabad-professor-wife-killed-kasaragod-truck-crash-december-10.jpg",
+   "publishedAt": "2026-12-10T12:48:15+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": true,
+   "district": "Kasaragod",
+   "state": "Kerala",
+   "hi": {
+    "title": "कासरगोड हाईवे पर रात 2:45 बजे ट्रक से टकराई इनोवा, हैदराबाद के प्रोफेसर और पत्नी की मौत",
+    "summary": "केरल के कासरगोड जिले में गुरुवार तड़के करीब 2:45 बजे एक इनोवा कार ट्रक से टकरा गई। हादसे में हैदराबाद के प्रोफेसर श्रीहरि सदुवाले (70) और उनकी पत्नी नंदू बाई (55) की मौत हो गई, जबकि उनकी 10 साल की पोती और उसकी माँ घायल हो गईं। परिवार तिरुवनंतपुरम के श्री पद्मनाभस्वामी मंदिर के दर्शन के बाद लौट रहा था।"
+   },
+   "en": {
+    "title": "Hyderabad professor and wife killed as Innova rams truck on Kasaragod highway at 2:45 am",
+    "summary": "A Hyderabad professor and his wife were killed when their Innova rammed into a truck on National Highway 66 in Kerala's Kasaragod district in the early hours of Thursday. Their 10-year-old granddaughter and her mother were injured. The family was returning after visiting the Sree Padmanabhaswamy Temple in Thiruvananthapuram."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/punjab-half-day-mourning-bhullar-cbi-probe-demand-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/punjab-half-day-mourning-bhullar-cbi-probe-demand-december-10-hi.mp3",
+   "breaking": true,
+   "category": "Politics",
+   "featured": true,
+   "id": "punjab-half-day-mourning-bhullar-cbi-probe-demand-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/punjab-half-day-mourning-bhullar-cbi-probe-demand-december-10.jpg",
+   "publishedAt": "2026-12-10T12:48:15+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Regional Parties",
+   "trending": true,
+   "hi": {
+    "title": "भुल्लर की मौत पर पंजाब में आधे दिन का शोक, भाजपा ने सीबीआई जांच मांगी, परिवार ने हत्या का आरोप लगाया",
+    "summary": "जेल में बंद आप विधायक ललित सिंह भुल्लर की मौत के बाद पंजाब सरकार ने गुरुवार को आधे दिन का शोक घोषित किया है, सरकारी दफ्तर और स्कूल दोपहर बाद बंद रहेंगे। भाजपा ने दोनों मौतों की सीबीआई जांच मांगी है, जबकि भुल्लर के परिवार ने यातना देकर हत्या का आरोप लगाया है।"
+   },
+   "en": {
+    "title": "Punjab declares half-day mourning for Bhullar as BJP demands CBI probe and family alleges murder",
+    "summary": "The Punjab government has declared half-day mourning on Thursday after jailed AAP MLA Laljit Singh Bhullar died in Amritsar Central Jail, with government offices and schools shutting for the second half of the day. The BJP has demanded a CBI probe into the deaths of Bhullar and warehousing official Gagandeep Singh Randhawa, while Bhullar's family has alleged he was tortured and killed."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chitradurga-300-crore-11-storey-super-speciality-hospital-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chitradurga-300-crore-11-storey-super-speciality-hospital-december-10-hi.mp3",
@@ -272,7 +316,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/laljit-singh-bhullar-dies-by-suicide-amritsar-jail-december-10-hi.mp3",
    "breaking": true,
    "category": "Politics",
-   "featured": true,
+   "featured": false,
    "id": "laljit-singh-bhullar-dies-by-suicide-amritsar-jail-december-10",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/laljit-singh-bhullar-dies-by-suicide-amritsar-jail-december-10.jpg",
    "publishedAt": "2026-12-10T10:30:11+05:30",
@@ -3249,50 +3293,6 @@
    "en": {
     "title": "Man charged in UK over alleged spying on Foreign Office staff for Iran; Iranian ambassador summoned",
     "summary": "Siavash Rastinifard, 45, a dual British-Iranian national, has been charged under the National Security Act over alleged surveillance of Foreign Office staff for Iran. Britain has summoned the Iranian ambassador."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vietnam-us-trade-deal-talks-completed-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vietnam-us-trade-deal-talks-completed-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "featured": false,
-   "id": "vietnam-us-trade-deal-talks-completed-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vietnam-us-trade-deal-talks-completed-december-09.jpg",
-   "publishedAt": "2026-12-09T15:22:53+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Economy",
-   "trending": true,
-   "hi": {
-    "title": "वियतनाम-अमेरिका व्यापार समझौते पर बातचीत पूरी, जल्द होगा ऐलान; 20% शुल्क बरकरार रहने का खाका",
-    "summary": "वियतनाम के प्रधानमंत्री ले मिन्ह हंग ने हनोई में कहा कि अमेरिका के साथ पारस्परिक व्यापार समझौते पर बातचीत पूरी हो गई है। खाके के तहत अमेरिकी सामानों पर 20% शुल्क बरकरार रहेगा, जबकि कुछ उत्पादों पर शून्य शुल्क मिलेगा।"
-   },
-   "en": {
-    "title": "Vietnam says trade deal talks with US are complete, announcement coming soon",
-    "summary": "Vietnam's Prime Minister Le Minh Hung said negotiations on a reciprocal trade agreement with the United States are complete, with the results to be announced soon. Under the framework, the US would keep a 20 per cent tariff on Vietnamese goods, with zero tariffs for some products."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jagatsinghpur-fake-doctor-clinic-sealed-sanjay-sahu-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jagatsinghpur-fake-doctor-clinic-sealed-sanjay-sahu-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Jagatsinghpur",
-   "featured": false,
-   "id": "jagatsinghpur-fake-doctor-clinic-sealed-sanjay-sahu-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jagatsinghpur-fake-doctor-clinic-sealed-sanjay-sahu-december-09.jpg",
-   "publishedAt": "2026-12-09T15:04:39+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Odisha",
-   "sub": "Scams & Fraud",
-   "trending": false,
-   "hi": {
-    "title": "कलेक्टर की छापेमारी में कुजंग में फर्जी डॉक्टर पकड़ा गया, क्लिनिक और 2 जांच केंद्र सील",
-    "summary": "जगतसिंहपुर के कुजंग में जिलाधिकारी की छापेमारी में बिना योग्यता के इलाज कर रहा 62 साल का फर्जी डॉक्टर पकड़ा गया। उसका क्लिनिक और 2 अवैध जांच केंद्र सील कर दिए गए, आरोपी को गिरफ्तार कर लिया गया है।"
-   },
-   "en": {
-    "title": "Fake doctor caught treating patients in Jagatsinghpur raid; clinic and 2 diagnostic centres sealed",
-    "summary": "A 62-year-old man posing as a doctor was caught treating patients during a surprise raid by the Jagatsinghpur collector in Kujang. His clinic and 2 unauthorised diagnostic centres were sealed, and the accused has been arrested."
    }
   }
  ]
