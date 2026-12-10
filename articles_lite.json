@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-10T06:04:01+05:30",
+ "updatedAt": "2026-12-10T06:12:26+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajnandgaon-society-seed-150-acres-paddy-damaged-farmers-compensation-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajnandgaon-society-seed-150-acres-paddy-damaged-farmers-compensation-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Agriculture",
+   "featured": false,
+   "id": "rajnandgaon-society-seed-150-acres-paddy-damaged-farmers-compensation-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajnandgaon-society-seed-150-acres-paddy-damaged-farmers-compensation-december-09.jpg",
+   "publishedAt": "2026-12-10T06:11:12+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Crops",
+   "trending": true,
+   "district": "Rajnandgaon",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "राजनांदगांव में सोसायटी के बीज से 150 एकड़ धान बर्बाद, 71 किसान मुआवजे की माँग लेकर कलेक्टर के पास पहुँचे",
+    "summary": "राजनांदगांव के डोंगरगांव में सोसायटी से मिले धान के बीज से 71 किसानों की 150 एकड़ फसल 70 से 80 प्रतिशत तक बर्बाद हो गई। किसानों ने कलेक्टर को ज्ञापन सौंपकर सर्वे, बीज की जाँच और पूरे नुकसान का मुआवजा माँगा है।"
+   },
+   "en": {
+    "title": "Society seed fails in Rajnandgaon: 150 acres of paddy damaged, 71 farmers seek compensation",
+    "summary": "Paddy seed supplied by a cooperative society has damaged 70 to 80 percent of the crop on 150 acres belonging to 71 farmers in Rajnandgaon's Dongargarh area. The farmers have submitted a memorandum to the collector demanding a survey, a seed-quality probe and full compensation."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ghaziabad-iphone-dispute-sister-boyfriend-held-murder-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ghaziabad-iphone-dispute-sister-boyfriend-held-murder-december-09-hi.mp3",
@@ -3260,27 +3283,6 @@
    "en": {
     "title": "SpiceJet gets time to reorganise as government sets up special cell for stranded flyers",
     "summary": "Civil Aviation Minister Ram Mohan Naidu said on Tuesday that the government has given SpiceJet time to reorganise its operations amid a severe cash crunch that has kept its flights grounded for 4 days. The ministry will set up a special cell for passengers hit by cancellations and refunds, as the airline — down to 6 operational aircraft — hopes to resume flights on December 11."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kerala-private-universities-knowledge-valley-bill-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kerala-private-universities-knowledge-valley-bill-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Education",
-   "featured": false,
-   "id": "kerala-private-universities-knowledge-valley-bill-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kerala-private-universities-knowledge-valley-bill-december-09.jpg",
-   "publishedAt": "2026-12-09T10:17:34+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Admissions",
-   "trending": true,
-   "hi": {
-    "title": "केरल में अब निजी और विदेशी विश्वविद्यालय खुलेंगे, विधानसभा ने ऐतिहासिक विधेयक पारित किया",
-    "summary": "केरलम विधानसभा ने मंगलवार को निजी विश्वविद्यालय और नॉलेज वैली विधेयक, 2026 पारित कर दिया, जिससे राज्य में निजी और विदेशी विश्वविद्यालयों के परिसर खुलने का रास्ता साफ हो गया है। निजी विश्वविद्यालयों में केरलम के छात्रों के लिए 45 प्रतिशत सीटें आरक्षित रहेंगी, और नॉलेज वैली क्षेत्रों में परिसरों के साथ शोध केंद्र और ज्ञान उद्योग भी होंगे।"
-   },
-   "en": {
-    "title": "Kerala opens its doors to private and foreign universities as Assembly passes landmark bill",
-    "summary": "The Keralam Assembly on Tuesday passed the Private Universities and Knowledge Valley Bill, 2026, clearing the way for private and foreign universities to open campuses in the state. Private universities must reserve 45 per cent of seats for students from Keralam, and dedicated Knowledge Valley zones will host campuses alongside research centres and knowledge industries."
    }
   }
  ]
