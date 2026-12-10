@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T13:11:01+05:30",
+ "updatedAt": "2026-12-10T13:21:57+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bengaluru-fog-36-flights-delayed-kempegowda-airport-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bengaluru-fog-36-flights-delayed-kempegowda-airport-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "bengaluru-fog-36-flights-delayed-kempegowda-airport-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bengaluru-fog-36-flights-delayed-kempegowda-airport-december-10.jpg",
+   "publishedAt": "2026-12-10T13:20:22+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "IMD Alerts",
+   "trending": true,
+   "district": "Bengaluru Rural",
+   "state": "Karnataka",
+   "hi": {
+    "title": "बेंगलुरु में घने कोहरे से केम्पेगौड़ा एयरपोर्ट पर 36 उड़ानें लेट, विजिबिलिटी 100 मीटर रह गई",
+    "summary": "बेंगलुरु के केम्पेगौड़ा अंतरराष्ट्रीय एयरपोर्ट पर गुरुवार की सुबह घने कोहरे से 36 उड़ानें देरी से चलीं, जिनमें 28 प्रस्थान करने वाली और 8 आने वाली उड़ानें शामिल थीं। सुबह के समय विजिबिलिटी घटकर करीब 100 मीटर रह गई थी, और एयरपोर्ट पर न्यूनतम तापमान 12.4 डिग्री सेल्सियस दर्ज किया गया।"
+   },
+   "en": {
+    "title": "Dense fog delays 36 flights at Bengaluru's Kempegowda airport as visibility drops to 100 metres",
+    "summary": "Dense fog delayed 36 flights at Bengaluru's Kempegowda International Airport on Thursday morning — 28 departures and 8 arrivals — as visibility dropped to around 100 metres. The airport recorded a minimum temperature of 12.4 degrees Celsius, and airlines issued advisories asking passengers to check flight status."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cwc-meeting-delhi-kharge-delimitation-850-seats-china-legislature-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cwc-meeting-delhi-kharge-delimitation-850-seats-china-legislature-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "cwc-meeting-delhi-kharge-delimitation-850-seats-china-legislature-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cwc-meeting-delhi-kharge-delimitation-850-seats-china-legislature-december-10.jpg",
+   "publishedAt": "2026-12-10T13:20:22+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Congress",
+   "trending": true,
+   "hi": {
+    "title": "CWC बैठक में खरगे का हमला: परिसीमन से विपक्ष को कमजोर कर रही सरकार, 850 सीटों वाली लोकसभा 'चीनी विधायिका' जैसी होगी",
+    "summary": "दिल्ली में कांग्रेस कार्य समिति की बैठक में अध्यक्ष मल्लिकार्जुन खरगे ने केंद्र सरकार पर परिसीमन की प्रक्रिया का इस्तेमाल विपक्ष को कमजोर करने के लिए करने का आरोप लगाया। उन्होंने कहा कि लोकसभा की सीटें बढ़ाकर 850 करना उसे चीन की विधायिका जैसा बना देगा, और 2029 के चुनाव के लिए 850 उम्मीदवारों की तैयारी अभी से शुरू करने को कहा।"
+   },
+   "en": {
+    "title": "At CWC meet, Kharge says delimitation is being used to weaken Opposition; 850-seat Lok Sabha would resemble 'Chinese legislature'",
+    "summary": "At the Congress Working Committee meeting in Delhi, party president Mallikarjun Kharge accused the central government of using the delimitation process to weaken the Opposition, saying an 850-seat Lok Sabha would resemble the Chinese legislature. He asked the party to start preparing 850 candidates for the 2029 Lok Sabha elections."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/churu-wire-theft-gang-police-action-two-held-three-policemen-injured-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/churu-wire-theft-gang-police-action-two-held-three-policemen-injured-december-10-hi.mp3",
@@ -3253,50 +3297,6 @@
    "en": {
     "title": "Fake call centre busted in Bhubaneswar; 27 detained, 60 laptops seized",
     "summary": "Commissionerate Police, working with West Bengal Police, raided a suspected cyber fraud call centre in Bhubaneswar's Bapuji Nagar on Tuesday night, detaining 27 people and seizing around 60 laptops and mobile phones."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cabinet-approves-sagarmala-2-0-rs-8872-crore-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cabinet-approves-sagarmala-2-0-rs-8872-crore-december-09-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "featured": false,
-   "id": "cabinet-approves-sagarmala-2-0-rs-8872-crore-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cabinet-approves-sagarmala-2-0-rs-8872-crore-december-09.jpg",
-   "publishedAt": "2026-12-09T15:59:03+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Government & Policy",
-   "trending": true,
-   "hi": {
-    "title": "कैबिनेट ने सागरमाला 2.0 को मंजूरी दी, बंदरगाहों के लिए 8,872.85 करोड़ रुपये",
-    "summary": "केंद्रीय कैबिनेट ने सागरमाला कार्यक्रम के दूसरे चरण को मंजूरी दी है। 10 साल में बंदरगाहों के आधुनिकीकरण, नई क्षमता और तटीय इलाकों की कनेक्टिविटी पर 8,872.85 करोड़ रुपये खर्च होंगे।"
-   },
-   "en": {
-    "title": "Cabinet clears Sagarmala 2.0 with Rs 8,872.85 crore for ports over 10 years",
-    "summary": "The Union Cabinet has approved the second phase of the Sagarmala programme, with a budgetary outlay of Rs 8,872.85 crore spread over 10 years to modernise ports, build new capacity and improve connectivity to coastal communities."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guruvayur-adani-gas-facility-stop-memo-thrissur-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guruvayur-adani-gas-facility-stop-memo-thrissur-december-09-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "district": "Thrissur",
-   "featured": false,
-   "id": "guruvayur-adani-gas-facility-stop-memo-thrissur-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/guruvayur-adani-gas-facility-stop-memo-thrissur-december-09.jpg",
-   "publishedAt": "2026-12-09T15:46:08+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Kerala",
-   "sub": "South India",
-   "trending": true,
-   "hi": {
-    "title": "गुरुवायर विस्फोट के बाद त्रिशूर के अडानी गैस संयंत्र पर रोक, बिना लाइसेंस चल रहा था प्लांट",
-    "summary": "केरल के कारखाना और बॉयलर विभाग ने त्रिशूर में इंडियनऑयल-अडानी गैस के संयंत्र को 3 दिन के लिए बंद करने का आदेश दिया है — वह बिना फैक्टरी लाइसेंस के चल रहा था और रिसाव पकड़ने वाली व्यवस्था खराब थी। गुरुवायर विस्फोट में 3 लोगों की मौत हुई थी।"
-   },
-   "en": {
-    "title": "Adani gas facility in Thrissur ordered shut after Guruvayur blast; plant was running without licence",
-    "summary": "Kerala's Factories and Boilers Department has ordered an IndianOil-Adani Gas facility in Thrissur to shut for 3 days after finding it ran without a factory licence and with a faulty leak-detection system, days after a gas explosion in Guruvayur killed 3 people."
    }
   }
  ]
