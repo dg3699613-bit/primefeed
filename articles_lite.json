@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-11T04:48:31+05:30",
+ "updatedAt": "2026-12-11T04:56:49+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-us-energy-security-partnership-launched-critical-minerals-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-us-energy-security-partnership-launched-critical-minerals-december-10-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "india-us-energy-security-partnership-launched-critical-minerals-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-us-energy-security-partnership-launched-critical-minerals-december-10.jpg",
+   "publishedAt": "2026-12-11T05:05:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Government & Policy",
+   "trending": true,
+   "hi": {
+    "title": "भारत-अमेरिका ऊर्जा सुरक्षा साझेदारी शुरू, तेल-गैस से परमाणु ऊर्जा और महत्वपूर्ण खनिजों तक सहयोग बढ़ेगा",
+    "summary": "भारत और अमेरिका ने ऊर्जा सुरक्षा साझेदारी औपचारिक रूप से शुरू कर दी है। तेल और गैस, बिजली, उभरते ईंधन और तकनीक के साथ महत्वपूर्ण खनिज नया स्तंभ होगा, और दोनों देश 3 समझौतों पर भी काम कर रहे हैं।"
+   },
+   "en": {
+    "title": "India and US launch Energy Security Partnership, critical minerals added as new pillar",
+    "summary": "India and the United States have formally launched their Energy Security Partnership, covering oil and gas, power, emerging fuels and technologies, with critical minerals as a new pillar and three MoUs under discussion."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-malaria-cases-down-77-percent-52-3-percent-south-east-asia-who-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-malaria-cases-down-77-percent-52-3-percent-south-east-asia-who-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Health",
+   "featured": false,
+   "id": "india-malaria-cases-down-77-percent-52-3-percent-south-east-asia-who-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-malaria-cases-down-77-percent-52-3-percent-south-east-asia-who-december-10.jpg",
+   "publishedAt": "2026-12-11T05:05:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Diseases",
+   "trending": true,
+   "hi": {
+    "title": "मलेरिया के मामले 77% घटे, फिर भी दक्षिण-पूर्व एशिया के आधे से ज्यादा मामले भारत में, डब्ल्यूएचओ रिपोर्ट",
+    "summary": "विश्व मलेरिया रिपोर्ट 2026 के मुताबिक भारत में 2015 से 2025 के बीच मलेरिया की दर 77% और मृत्यु दर करीब 80% घटी, लेकिन क्षेत्र के पुष्ट मामलों में भारत का हिस्सा अब भी 52.3% है, जो सबसे ज्यादा है।"
+   },
+   "en": {
+    "title": "Malaria cases down 77 percent in India, yet country still has 52.3 percent of South-East Asia burden: WHO",
+    "summary": "India cut malaria incidence by 77 percent and the mortality rate by nearly 80 percent between 2015 and 2025, but still accounted for 52.3 percent of confirmed cases in the WHO South-East Asia Region, the World Malaria Report 2026 says."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/darjeeling-suvendu-adhikari-permanent-solution-gta-360-crore-december-9-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/darjeeling-suvendu-adhikari-permanent-solution-gta-360-crore-december-9-hi.mp3",
@@ -3281,50 +3323,6 @@
    "en": {
     "title": "'No truth to it': Rajinikanth dismisses rumours of being considered for President's post",
     "summary": "Superstar Rajinikanth on Thursday said reports that his name is being considered for the post of President of India are false, and that there is no possibility of it becoming true in the future either. Social media had linked him to the 2027 presidential election over the past week."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supaul-kosi-mahasetu-auto-crash-four-women-killed-seven-injured-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supaul-kosi-mahasetu-auto-crash-four-women-killed-seven-injured-december-10-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "supaul-kosi-mahasetu-auto-crash-four-women-killed-seven-injured-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/supaul-kosi-mahasetu-auto-crash-four-women-killed-seven-injured-december-10.jpg",
-   "publishedAt": "2026-12-10T16:05:20+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Bihar",
-   "trending": false,
-   "district": "Supaul",
-   "state": "Bihar",
-   "hi": {
-    "title": "शादी से लौट रहे ऑटो का कोसी महासेतु पर भीषण हादसा, 4 महिलाओं की मौत, 7 घायल",
-    "summary": "बिहार के सुपौल जिले में बुधवार देर रात कोसी महासेतु पर शादी समारोह से लौट रहे 11 लोगों के ऑटो की भारी वाहन से टक्कर हो गई। नारायणपुर गांव की 4 महिलाओं की मौत हो गई और 7 लोग घायल हैं, जिनमें कुछ को बेहतर इलाज के लिए रेफर किया गया है।"
-   },
-   "en": {
-    "title": "Four women returning from wedding killed as auto crashes on Kosi Mahasetu in Supaul, 7 injured",
-    "summary": "Four women from Narayanpur village were killed and seven people injured when an auto-rickshaw carrying 11 people back from a wedding crashed into a heavy vehicle on the Kosi Mahasetu in Bihar's Supaul district late on Wednesday night. Some of the injured have been referred for better treatment."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-attaches-rs-1414-crore-assets-sudhir-valia-yes-bank-case-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-attaches-rs-1414-crore-assets-sudhir-valia-yes-bank-case-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "ed-attaches-rs-1414-crore-assets-sudhir-valia-yes-bank-case-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ed-attaches-rs-1414-crore-assets-sudhir-valia-yes-bank-case-december-10.jpg",
-   "publishedAt": "2026-12-10T16:05:20+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Scams & Fraud",
-   "trending": true,
-   "hi": {
-    "title": "यस बैंक मामले में ईडी की बड़ी कार्रवाई, सुधीर वालिया से जुड़ी 1,414 करोड़ रुपये की संपत्ति कुर्क",
-    "summary": "प्रवर्तन निदेशालय ने यस बैंक धनशोधन मामले में उद्योगपति सुधीर वालिया और सुरक्षा एआरसी से जुड़ी 1,413.94 करोड़ रुपये की संपत्ति और वित्तीय परिसंपत्तियां अस्थायी रूप से कुर्क कर ली हैं। एजेंसी का आरोप है कि यस बैंक ने खुद सुरक्षा एआरसी के नकद योगदान का अप्रत्यक्ष रूप से इंतजाम किया था।"
-   },
-   "en": {
-    "title": "ED attaches Rs 1,414 crore assets linked to Sudhir Valia in Yes Bank money laundering case",
-    "summary": "The Enforcement Directorate has provisionally attached properties and financial assets worth Rs 1,413.94 crore linked to businessman Sudhir Valia and Suraksha ARC in the Yes Bank money laundering case. The agency alleges Yes Bank itself indirectly funded Suraksha ARC's mandatory cash contribution."
    }
   }
  ]
