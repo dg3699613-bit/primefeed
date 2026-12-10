@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T13:21:57+05:30",
+ "updatedAt": "2026-12-10T13:41:03+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/telangana-nipah-outbreak-seven-deaths-jagtial-karimnagar-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/telangana-nipah-outbreak-seven-deaths-jagtial-karimnagar-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Health",
+   "featured": true,
+   "id": "telangana-nipah-outbreak-seven-deaths-jagtial-karimnagar-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/telangana-nipah-outbreak-seven-deaths-jagtial-karimnagar-december-10.jpg",
+   "publishedAt": "2026-12-10T13:36:55+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Diseases",
+   "trending": true,
+   "hi": {
+    "title": "तेलंगाना में निपाह का कहर: 7 मौतें, 692 लोग निगरानी में — जगतियाल और करीमनगर में अलर्ट",
+    "summary": "तेलंगाना में निपाह वायरस के प्रकोप से जुड़ी मौतों की संख्या 7 हो गई है, जिनमें 5 की पुष्टि हो चुकी है। जगतियाल और करीमनगर जिलों में 692 लोग निगरानी में हैं। मुख्यमंत्री ने समीक्षा कर रोकथाम के कड़े निर्देश दिए हैं।"
+   },
+   "en": {
+    "title": "Telangana Nipah outbreak: 7 deaths, 692 under watch as virus reaches second district",
+    "summary": "Deaths linked to the Nipah outbreak in Telangana have risen to 7, with 5 confirmed. A total of 692 people are under surveillance in Jagtial and Karimnagar districts, and the Chief Minister has ordered containment measures to be intensified."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhamtari-two-child-marriages-stopped-wcd-team-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhamtari-two-child-marriages-stopped-wcd-team-december-10-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "dhamtari-two-child-marriages-stopped-wcd-team-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dhamtari-two-child-marriages-stopped-wcd-team-december-10.jpg",
+   "publishedAt": "2026-12-10T13:36:55+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Dhamtari",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "धमतरी में प्रशासन ने समय रहते रुकवाए 2 बाल विवाह, एक जगह मंडप सजने वाला था",
+    "summary": "छत्तीसगढ़ के धमतरी जिले में महिला एवं बाल विकास विभाग की टीम ने समय रहते 2 बाल विवाह रुकवा दिए। भखारा क्षेत्र के सौरा बांधा गाँव में एक नाबालिग लड़के की शादी की तैयारी चल रही थी, जबकि कुरूद क्षेत्र के मुरा गाँव में एक नाबालिग लड़की की सगाई हो चुकी थी।"
+   },
+   "en": {
+    "title": "Dhamtari administration stops two child marriages in time, one just as the mandap was going up",
+    "summary": "A team of the Women and Child Development department in Chhattisgarh's Dhamtari district stopped two child marriages in time. In Saura Bandha village, a minor boy's wedding preparations were under way, while in Mura village a minor girl's engagement had already taken place."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bengaluru-fog-36-flights-delayed-kempegowda-airport-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bengaluru-fog-36-flights-delayed-kempegowda-airport-december-10-hi.mp3",
@@ -161,7 +205,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/punjab-half-day-mourning-bhullar-cbi-probe-demand-december-10-hi.mp3",
    "breaking": true,
    "category": "Politics",
-   "featured": true,
+   "featured": false,
    "id": "punjab-half-day-mourning-bhullar-cbi-probe-demand-december-10",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/punjab-half-day-mourning-bhullar-cbi-probe-demand-december-10.jpg",
    "publishedAt": "2026-12-10T12:48:15+05:30",
@@ -3253,50 +3297,6 @@
    "en": {
     "title": "Fire rips through Sonai Rupai sanctuary in Sonitpur; wildlife feared dead",
     "summary": "A fire that broke out on Tuesday evening in Assam's Sonai Rupai Wildlife Sanctuary has burnt a large stretch of forest, with many animals and birds feared dead; an unauthorised picnic is suspected to have started it."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/china-executes-nanjing-official-yang-youlin-graft-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/china-executes-nanjing-official-yang-youlin-graft-december-09-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "china-executes-nanjing-official-yang-youlin-graft-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/china-executes-nanjing-official-yang-youlin-graft-december-09.jpg",
-   "publishedAt": "2026-12-09T16:11:18+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "China",
-   "trending": true,
-   "hi": {
-    "title": "चीन ने नानजिंग के पूर्व अधिकारी यांग यूलिन को भ्रष्टाचार मामले में फांसी दी",
-    "summary": "चीन ने नानजिंग के पूर्व वरिष्ठ अधिकारी यांग यूलिन को बुधवार को फांसी दे दी। जुलाई में उन्हें 2.2 अरब युआन से ज़्यादा के भ्रष्टाचार मामले में मौत की सजा सुनाई गई थी — भ्रष्टाचार में फांसी का दुर्लभ मामला।"
-   },
-   "en": {
-    "title": "China executes former Nanjing official Yang Youlin in rare graft death sentence",
-    "summary": "China has executed Yang Youlin, a former senior Nanjing official, after a death sentence in July in a corruption case involving more than 2.2 billion yuan — a rare execution over graft."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhubaneswar-fake-call-centre-raid-27-detained-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhubaneswar-fake-call-centre-raid-27-detained-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Khordha",
-   "featured": false,
-   "id": "bhubaneswar-fake-call-centre-raid-27-detained-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhubaneswar-fake-call-centre-raid-27-detained-december-09.jpg",
-   "publishedAt": "2026-12-09T15:59:03+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Odisha",
-   "sub": "Cyber Crime",
-   "trending": true,
-   "hi": {
-    "title": "भुवनेश्वर में फर्जी कॉल सेंटर पर छापा, 27 हिरासत में; 60 लैपटॉप जब्त",
-    "summary": "कमिश्नरेट पुलिस ने पश्चिम बंगाल पुलिस के साथ मिलकर मंगलवार रात भुवनेश्वर के बापूजी नगर में चल रहे संदिग्ध साइबर ठगी कॉल सेंटर पर छापा मारा। 27 लोग हिरासत में लिए गए, करीब 60 लैपटॉप और मोबाइल जब्त हुए।"
-   },
-   "en": {
-    "title": "Fake call centre busted in Bhubaneswar; 27 detained, 60 laptops seized",
-    "summary": "Commissionerate Police, working with West Bengal Police, raided a suspected cyber fraud call centre in Bhubaneswar's Bapuji Nagar on Tuesday night, detaining 27 people and seizing around 60 laptops and mobile phones."
    }
   }
  ]
