@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T03:57:33+05:30",
+ "updatedAt": "2026-12-11T04:06:34+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khelo-india-youth-games-open-hyderabad-5914-athletes-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khelo-india-youth-games-open-hyderabad-5914-athletes-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": false,
+   "id": "khelo-india-youth-games-open-hyderabad-5914-athletes-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/khelo-india-youth-games-open-hyderabad-5914-athletes-december-11.jpg",
+   "publishedAt": "2026-12-11T04:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true,
+   "district": "Hyderabad",
+   "state": "Telangana",
+   "hi": {
+    "title": "हैदराबाद में आज से खेलो इंडिया यूथ गेम्स, 5914 खिलाड़ी 29 खेलों में उतरेंगे",
+    "summary": "खेलो इंडिया यूथ गेम्स का 8वां संस्करण शुक्रवार को हैदराबाद के लाल बहादुर शास्त्री स्टेडियम से शुरू होगा। तेलंगाना पहली बार मेजबानी कर रहा है और 22 दिसंबर तक चलने वाले खेलों में करीब 6000 युवा खिलाड़ी हिस्सा लेंगे।"
+   },
+   "en": {
+    "title": "Khelo India Youth Games open in Hyderabad today, 5,914 athletes in 29 sports",
+    "summary": "The 8th edition of the Khelo India Youth Games begins on Friday at Lal Bahadur Shastri Stadium in Hyderabad. Telangana is hosting for the first time, with nearly 6,000 young athletes competing till December 22."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-top-world-archery-para-series-dubai-16-medals-8-gold-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-top-world-archery-para-series-dubai-16-medals-8-gold-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": false,
+   "id": "india-top-world-archery-para-series-dubai-16-medals-8-gold-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-top-world-archery-para-series-dubai-16-medals-8-gold-december-10.jpg",
+   "publishedAt": "2026-12-11T04:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true,
+   "hi": {
+    "title": "दुबई में भारत पदक तालिका में शीर्ष पर, 8 स्वर्ण समेत कुल 16 पदक",
+    "summary": "9वीं विश्व तीरंदाजी पैरा सीरीज में भावना और विजय सुंडी ने 3-3 स्वर्ण पदक जीते। शीतल देवी ने भी स्वर्ण जीता, जबकि कजाकिस्तान दूसरे और फ्रांस तीसरे स्थान पर रहा।"
+   },
+   "en": {
+    "title": "India top World Archery Para Series in Dubai with 16 medals, including 8 gold",
+    "summary": "Bhawna and Vijay Sundi clinched three gold medals each at the 9th World Archery Para Series. Sheetal Devi also won gold, while Kazakhstan finished second and France third in the standings."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pilibhit-200-vultures-sharda-bank-three-species-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pilibhit-200-vultures-sharda-bank-three-species-december-10-hi.mp3",
@@ -3281,50 +3325,6 @@
    "en": {
     "title": "SpiceJet extends flight cancellations till December 17 as cash crunch deepens",
     "summary": "SpiceJet has extended the cancellation of all scheduled flights till December 17, a week past the December 11 restart it had planned, as it waits for funds to resume operations amid a DGCA maintenance probe and a BSE trading suspension."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mohan-bhagwat-dhanbad-india-rise-humanity-service-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mohan-bhagwat-dhanbad-india-rise-humanity-service-december-10-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "featured": false,
-   "id": "mohan-bhagwat-dhanbad-india-rise-humanity-service-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mohan-bhagwat-dhanbad-india-rise-humanity-service-december-10.jpg",
-   "publishedAt": "2026-12-10T15:25:58+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "National",
-   "trending": true,
-   "district": "Dhanbad",
-   "state": "Jharkhand",
-   "hi": {
-    "title": "भारत का उत्थान मानवता से हो, प्रभुत्व से नहीं: आईआईटी धनबाद में बोले आरएसएस प्रमुख मोहन भागवत",
-    "summary": "आरएसएस प्रमुख मोहन भागवत ने आईआईटी-आईएसएम धनबाद में छात्रों से कहा कि दूसरों का शोषण करके कोई देश विश्व नेतृत्व का दावा नहीं कर सकता; 2047 तक विकसित राष्ट्र बनने के लिए भारत को प्रभुत्व नहीं, मानवता, संयम और निस्वार्थ सेवा का रास्ता अपनाना होगा।"
-   },
-   "en": {
-    "title": "India's rise must be guided by humanity, not domination, RSS chief Bhagwat tells IIT Dhanbad",
-    "summary": "RSS chief Mohan Bhagwat told students at IIT-ISM Dhanbad that no nation can claim world leadership by exploiting others, and that India's rise to a developed nation by 2047 must rest on humanity, restraint and selfless service rather than domination."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-assembly-tables-paschimbanga-rename-resolution-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-assembly-tables-paschimbanga-rename-resolution-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "west-bengal-assembly-tables-paschimbanga-rename-resolution-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/west-bengal-assembly-tables-paschimbanga-rename-resolution-december-10.jpg",
-   "publishedAt": "2026-12-10T15:25:58+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Parliament",
-   "trending": true,
-   "hi": {
-    "title": "पश्चिम बंगाल विधानसभा में 'पश्चिमबंगा' नाम का प्रस्ताव पेश, सभी भाषाओं में एक ही नाम की माँग",
-    "summary": "पश्चिम बंगाल सरकार ने गुरुवार को विधानसभा में राज्य का नाम सभी भाषाओं में 'पश्चिमबंगा' करने का प्रस्ताव पेश किया, जो अंग्रेज़ी के 'वेस्ट बंगाल' और हिंदी के 'पश्चिमी बंगाल' की जगह लेगा। अकेले विधानसभा का प्रस्ताव संविधानिक नाम नहीं बदल सकता — इसके लिए संसद की ज़रूरत होगी।"
-   },
-   "en": {
-    "title": "West Bengal Assembly tables resolution to rename state 'Paschimbanga' in all languages",
-    "summary": "The West Bengal government on Thursday tabled a resolution in the Assembly to rename the state 'Paschimbanga' in every language, replacing 'West Bengal' in English and 'Pashchimi Bangal' in Hindi. The resolution alone cannot change the constitutional name — that needs Parliament."
    }
   }
  ]
