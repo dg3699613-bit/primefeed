@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-10T06:12:26+05:30",
+ "updatedAt": "2026-12-10T06:29:20+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-house-passes-stopgap-funding-bill-344-74-shutdown-senate-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-house-passes-stopgap-funding-bill-344-74-shutdown-senate-december-09-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "us-house-passes-stopgap-funding-bill-344-74-shutdown-senate-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/us-house-passes-stopgap-funding-bill-344-74-shutdown-senate-december-09.jpg",
+   "publishedAt": "2026-12-10T06:26:18+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "USA",
+   "trending": true,
+   "hi": {
+    "title": "अमेरिका में शटडाउन का खतरा अभी टला नहीं: सदन ने 344-74 से अस्थायी फंडिंग बिल पास किया, अब सीनेट की बारी",
+    "summary": "अमेरिकी प्रतिनिधि सभा ने बुधवार को 344-74 के भारी बहुमत से अस्थायी फंडिंग बिल पास कर दिया, जिससे ज़्यादातर सरकारी कामकाज 19 मार्च 2027 तक चलता रहेगा। लेकिन शुक्रवार आधी रात की समय-सीमा से पहले सीनेट को भी कोई बिल पास करना है — और वहाँ अपना बड़ा पैकेज अटका हुआ है।"
+   },
+   "en": {
+    "title": "US House passes stopgap funding bill 344-74, but shutdown threat remains as Senate weighs its own package",
+    "summary": "The US House of Representatives on Wednesday passed a stopgap funding bill by 344 votes to 74, keeping most of the federal government funded through March 19, 2027. The shutdown threat is not over — the Senate must still pass a bill before funding runs out at midnight on Friday, and its own bigger package is stalled."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-begins-historic-first-czech-visit-four-nation-tour-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-begins-historic-first-czech-visit-four-nation-tour-december-10-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "pm-modi-begins-historic-first-czech-visit-four-nation-tour-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pm-modi-begins-historic-first-czech-visit-four-nation-tour-december-10.jpg",
+   "publishedAt": "2026-12-10T06:26:18+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "National",
+   "trending": true,
+   "hi": {
+    "title": "प्रधानमंत्री मोदी की ऐतिहासिक चेक यात्रा आज से, 1993 के बाद पहली बार कोई भारतीय पीएम प्राग पहुँचेगा",
+    "summary": "प्रधानमंत्री नरेंद्र मोदी आज प्राग पहुँच रहे हैं — 1993 में चेक गणराज्य के स्वतंत्र देश बनने के बाद किसी भारतीय प्रधानमंत्री की यह पहली यात्रा है। दो दिन की यात्रा में रक्षा सह-उत्पादन, 4.03 अरब डॉलर का व्यापार और तकनीक पर बात होगी; इसके बाद वे कनाडा, अमेरिका और बेल्जियम जाएँगे।"
+   },
+   "en": {
+    "title": "PM Modi begins historic first Czech visit today, opening four-nation tour to Canada, US and Belgium",
+    "summary": "Prime Minister Narendra Modi arrives in Prague today on a two-day visit to the Czech Republic — the first by an Indian prime minister since the country became independent in 1993. Defence co-production, trade worth $4.03 billion and technology top the agenda, before he moves on to Canada, the United States and Belgium."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajnandgaon-society-seed-150-acres-paddy-damaged-farmers-compensation-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajnandgaon-society-seed-150-acres-paddy-damaged-farmers-compensation-december-09-hi.mp3",
@@ -3241,48 +3283,6 @@
    "en": {
     "title": "Apple's App Store, Music and TV go down for hours — second major outage in three weeks",
     "summary": "Apple's App Store, Apple Music, Apple TV, iTunes Store and Podcasts went down on Wednesday morning, with users reporting failed downloads, broken streams and connection errors. Apple confirmed the outage on its System Status page, and most consumer services were back within about 90 minutes — but developer systems stayed disrupted longer."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-panchayat-recruitment-psc-revival-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-panchayat-recruitment-psc-revival-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Rozgar",
-   "featured": false,
-   "id": "west-bengal-panchayat-recruitment-psc-revival-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/west-bengal-panchayat-recruitment-psc-revival-december-09.jpg",
-   "publishedAt": "2026-12-09T10:29:34+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Sarkari Naukri",
-   "trending": true,
-   "hi": {
-    "title": "12 साल बाद बंगाल में पंचायत भर्ती फिर से शुरू होगी, पीएससी परीक्षा से भरे जाएंगे पद",
-    "summary": "पश्चिम बंगाल में 12 साल के अंतराल के बाद त्रिस्तरीय पंचायत व्यवस्था में नियमित भर्ती फिर से शुरू होगी, और लोक सेवा आयोग सीधी भर्ती के गैर-संविदा पदों के लिए परीक्षा आयोजित करेगा। पंचायत मंत्री दिलीप घोष बुधवार को विधानसभा में पश्चिम बंगाल पंचायत (तीसरा संशोधन) विधेयक, 2026 पेश करेंगे। विभाग में स्वीकृत पदों के लगभग 40 प्रतिशत पद खाली हैं।"
-   },
-   "en": {
-    "title": "After 12 years, Bengal to restart panchayat recruitment through PSC exams as bill reaches Assembly",
-    "summary": "West Bengal will revive regular recruitment across its three-tier panchayat system after a 12-year gap, with the Public Service Commission conducting exams for direct recruitment to non-contractual posts. Panchayat Minister Dilip Ghosh will introduce the West Bengal Panchayat (Third Amendment) Bill, 2026, in the Assembly on Wednesday; nearly 40 per cent of sanctioned posts in the department lie vacant."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/spicejet-given-time-to-reorganise-cash-crunch-naidu-december-08-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/spicejet-given-time-to-reorganise-cash-crunch-naidu-december-08-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "featured": false,
-   "id": "spicejet-given-time-to-reorganise-cash-crunch-naidu-december-08",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/spicejet-given-time-to-reorganise-cash-crunch-naidu-december-08.jpg",
-   "publishedAt": "2026-12-09T10:29:34+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Economy",
-   "trending": true,
-   "hi": {
-    "title": "स्पाइसजेट को सुधरने का वक्त मिला, फंसे यात्रियों के लिए सरकार बनाएगी स्पेशल सेल",
-    "summary": "नागरिक उड्डयन मंत्री राम मोहन नायडू ने मंगलवार को कहा कि सरकार ने स्पाइसजेट को गंभीर नकदी संकट के बीच अपने संचालन को फिर से व्यवस्थित करने का वक्त दिया है, जिसके चलते एयरलाइन की उड़ानें 4 दिन से ठप हैं। मंत्रालय रद्द उड़ानों और रिफंड से प्रभावित यात्रियों के लिए स्पेशल सेल बनाएगा, जबकि सिर्फ 6 विमानों वाली एयरलाइन 11 दिसंबर से उड़ानें फिर से शुरू करने की उम्मीद कर रही है।"
-   },
-   "en": {
-    "title": "SpiceJet gets time to reorganise as government sets up special cell for stranded flyers",
-    "summary": "Civil Aviation Minister Ram Mohan Naidu said on Tuesday that the government has given SpiceJet time to reorganise its operations amid a severe cash crunch that has kept its flights grounded for 4 days. The ministry will set up a special cell for passengers hit by cancellations and refunds, as the airline — down to 6 operational aircraft — hopes to resume flights on December 11."
    }
   }
  ]
