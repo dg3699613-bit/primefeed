@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-10T19:46:41+05:30",
+ "updatedAt": "2026-12-10T19:56:04+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/malkangiri-itda-two-officials-caught-rs-55000-bribe-vigilance-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/malkangiri-itda-two-officials-caught-rs-55000-bribe-vigilance-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "malkangiri-itda-two-officials-caught-rs-55000-bribe-vigilance-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/malkangiri-itda-two-officials-caught-rs-55000-bribe-vigilance-december-10.jpg",
+   "publishedAt": "2026-12-10T20:05:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Malkangiri",
+   "state": "Odisha",
+   "hi": {
+    "title": "मलकानगिरि में 55,000 रुपये रिश्वत लेते पकड़े गए आईटीडीए के 2 कर्मचारी, विजिलेंस ने दबोचा",
+    "summary": "ओडिशा विजिलेंस ने गुरुवार को मलकानगिरि के एकीकृत आदिवासी विकास अभिकरण यानी आईटीडीए कार्यालय के 2 कर्मचारियों को कथित तौर पर 55,000 रुपये रिश्वत लेते हुए रंगे हाथों पकड़ा। आरोपी मुख्य लिपिक टुकुना पढिआरी पर 25,000 रुपये और रोकड़िया प्रदीप कुमार मिश्र पर 30,000 रुपये लेने का आरोप है। यह रकम माल्यबंत महोत्सव 2025 में बने कोया आदिवासी गांव के करीब 4.5 लाख रुपये के बिल को पास कराने के बदले मांगी गई थी।"
+   },
+   "en": {
+    "title": "Two ITDA officials caught taking Rs 55,000 bribe in Malkangiri, Vigilance lays trap",
+    "summary": "Odisha Vigilance on Thursday caught two employees of the Integrated Tribal Development Agency (ITDA) office in Malkangiri allegedly accepting a bribe of Rs 55,000. Head clerk Tukuna Padhiari allegedly took Rs 25,000 and cashier Pradeep Kumar Mishra Rs 30,000. The money was allegedly demanded to clear a bill of about Rs 4.5 lakh for a Koya tribal village built during the Malyabant Mahotsav 2025."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-families-claim-bodies-four-tangkhul-civilians-28-days-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-families-claim-bodies-four-tangkhul-civilians-28-days-december-10-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "manipur-families-claim-bodies-four-tangkhul-civilians-28-days-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/manipur-families-claim-bodies-four-tangkhul-civilians-28-days-december-10.jpg",
+   "publishedAt": "2026-12-10T20:05:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true,
+   "district": "Imphal West",
+   "state": "Manipur",
+   "hi": {
+    "title": "28 दिन बाद परिवारों ने लिए 4 तांगखुल नागरिकों के शव, मणिपुर में गतिरोध खत्म",
+    "summary": "मणिपुर में 13 नवंबर को इम्फाल-उखरुल राजमार्ग पर हुए घात लगाकर हमले में मारे गए 4 तांगखुल नागा नागरिकों के शव गुरुवार को 28 दिन बाद परिवारों को सौंप दिए गए। परिवार न्याय की मांग पर अड़े थे और शव जेएनआईएमएस के मुर्दाघर में रखे थे। 7 दिसंबर को गृह मंत्री के साथ बैठक में सरकार ने जांच एनआईए को सौंपने, राजमार्ग पर सुरक्षा बढ़ाने और हर परिवार को सरकारी नौकरी समेत कई आश्वासन दिए, जिसके बाद गतिरोध टूटा।"
+   },
+   "en": {
+    "title": "After 28 days, families claim bodies of 4 Tangkhul civilians in Manipur, deadlock ends",
+    "summary": "The bodies of 4 Tangkhul Naga civilians killed in an ambush on the Imphal-Ukhrul highway on November 13 were handed over to their families on Thursday after 28 days. The families had refused to claim the bodies from the JNIMS mortuary while demanding justice. The deadlock broke after a December 7 meeting with the Home Minister, at which the government assured an NIA probe, stronger highway security and a government job for each bereaved family."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/visakhapatnam-bay-tech-city-ap-cabinet-msme-licence-three-days-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/visakhapatnam-bay-tech-city-ap-cabinet-msme-licence-three-days-december-10-hi.mp3",
@@ -3259,48 +3305,6 @@
    "en": {
     "title": "UK blames Iran for July cyberattack on industrial devices that disrupted a British company",
     "summary": "Britain has publicly blamed Iranian state actors for a July cyberattack on industrial devices around the world that disrupted a British company. Security Minister Dan Jarvis made the attribution at the launch of the National Cyber Action Plan, announcing £2.5 billion for offensive cyber capabilities over 4 years."
-   }
-  },
-  {
-   "id": "princess-diana-revenge-dress-record-7-2-million-december-09",
-   "category": "Entertainment",
-   "sub": "Celebrity",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-10T02:14:58+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/princess-diana-revenge-dress-record-7-2-million-december-09.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/princess-diana-revenge-dress-record-7-2-million-december-09-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/princess-diana-revenge-dress-record-7-2-million-december-09-en.mp3",
-   "hi": {
-    "title": "डायना की 'रिवेंज ड्रेस' 7.2 मिलियन डॉलर में बिकी — फैशन की सबसे महँगी नीलामी",
-    "summary": "राजकुमारी डायना की 'रिवेंज ड्रेस' न्यूयॉर्क में सोथबी की नीलामी में 7.2 मिलियन डॉलर से कुछ कम में बिकी है — फैशन की किसी भी पोशाक के लिए विश्व रिकॉर्ड। 1994 में चार्ल्स के बेवफ़ाई मानने वाली रात में पहनी गई क्रिस्टीना स्टैम्बोलियन की काली पोशाक के लिए 5.8 मिलियन डॉलर की बोली लगी, जो ऊपरी अनुमान से 24 गुना ज़्यादा है।"
-   },
-   "en": {
-    "title": "Diana's 'revenge dress' sells for a record $7.2 million at Sotheby's New York auction",
-    "summary": "Princess Diana's 'revenge dress' has sold at Sotheby's in New York for just under $7.2 million — a world record for any fashion garment. The black Christina Stambolian dress, worn on the night in 1994 when Charles admitted adultery, fetched a $5.8 million bid, 24 times its pre-sale high estimate."
-   }
-  },
-  {
-   "id": "nipah-alert-widened-to-nalgonda-yadadri-bhuvanagiri-suryapet-districts",
-   "category": "Health",
-   "sub": "Diseases",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-10T01:55:07+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nipah-alert-widened-to-nalgonda-yadadri-bhuvanagiri-suryapet-districts.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-alert-widened-to-nalgonda-yadadri-bhuvanagiri-suryapet-districts-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-alert-widened-to-nalgonda-yadadri-bhuvanagiri-suryapet-districts-en.mp3",
-   "hi": {
-    "title": "निपाह अलर्ट तेलंगाना के 3 और जिलों तक बढ़ा; सीएम ने कलेक्टरों को हाई अलर्ट पर रहने को कहा",
-    "summary": "तेलंगाना ने निपाह को लेकर निगरानी 3 और जिलों — नलगोंडा, यादाद्री-भुवनगिरि और सूर्यापेट — तक बढ़ा दी है, जहाँ ताज़ा ताड़ का रस और ताड़ी पीने का चलन ज़्यादा है। मुख्यमंत्री ए. रेवंत रेड्डी ने बुधवार को स्वास्थ्य अधिकारियों और केंद्रीय प्रतिक्रिया दल के साथ समीक्षा बैठक में कलेक्टरों को हाई अलर्ट पर रहने और संपर्कों का पता लगाने, जाँच और आइसोलेशन तेज़ करने का निर्देश दिया।"
-   },
-   "en": {
-    "title": "Nipah alert widened to 3 more Telangana districts as CM orders collectors to stay on high alert",
-    "summary": "Telangana has widened preventive surveillance for Nipah to Nalgonda, Yadadri-Bhuvanagiri and Suryapet, where fresh palm juice and toddy consumption is high. Chief Minister A. Revanth Reddy, reviewing the outbreak with health officials and the central response team, ordered collectors to stay on high alert and step up contact tracing, testing and quarantine."
    }
   }
  ]
