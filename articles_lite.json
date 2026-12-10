@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T19:36:15+05:30",
+ "updatedAt": "2026-12-10T19:46:41+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/visakhapatnam-bay-tech-city-ap-cabinet-msme-licence-three-days-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/visakhapatnam-bay-tech-city-ap-cabinet-msme-licence-three-days-december-10-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "visakhapatnam-bay-tech-city-ap-cabinet-msme-licence-three-days-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/visakhapatnam-bay-tech-city-ap-cabinet-msme-licence-three-days-december-10.jpg",
+   "publishedAt": "2026-12-10T19:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": true,
+   "district": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "hi": {
+    "title": "विशाखापत्तनम में 57 वर्ग किमी की बे टेक सिटी को मंज़ूरी, एमएसएमई को 3 दिन में लाइसेंस मिलेगा",
+    "summary": "आंध्र प्रदेश कैबिनेट ने गुरुवार को विशाखापत्तनम में कैलासगिरि से भीमुनीपट्टनम तक 57 वर्ग किमी क्षेत्र में बे टेक सिटी बनाने को मंज़ूरी दी। कैबिनेट ने एमएसएमई राइट टू बिज़नेस अध्यादेश-2026 को भी हरी झंडी दी, जिसके तहत सूक्ष्म, लघु और मध्यम उद्यमों को स्व-प्रमाणन और तीसरे पक्ष के सत्यापन के आधार पर 3 कार्यदिवस में एकल व्यापक लाइसेंस मिलेगा। बैठक में कुल 22 एजेंडा मदों को मंज़ूरी मिली।"
+   },
+   "en": {
+    "title": "AP Cabinet approves 57 sq km Bay Tech City in Visakhapatnam, MSME licences in 3 days",
+    "summary": "The Andhra Pradesh Cabinet on Thursday approved the establishment of Bay Tech City over 57 sq km between Kailasagiri and Bheemunipatnam in Visakhapatnam. It also cleared the MSMEs Right to Business Ordinance-2026, under which micro, small and medium enterprises will get a single comprehensive licence within 3 working days on self-certification and third-party verification. In all, the Cabinet approved 22 agenda items."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/keralam-assembly-first-state-reject-delimitation-132nd-amendment-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/keralam-assembly-first-state-reject-delimitation-132nd-amendment-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": true,
+   "id": "keralam-assembly-first-state-reject-delimitation-132nd-amendment-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/keralam-assembly-first-state-reject-delimitation-132nd-amendment-december-10.jpg",
+   "publishedAt": "2026-12-10T19:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Regional Parties",
+   "trending": true,
+   "hi": {
+    "title": "परिसीमन विधेयक ठुकराने वाला पहला राज्य बना केरलम, यूडीएफ और एलडीएफ साथ आए",
+    "summary": "केरलम विधानसभा गुरुवार को परिसीमन से जुड़े संविधान (132वां संशोधन) विधेयक, 2026 के अनुसमर्थन को ठुकराने वाली देश की पहली राज्य विधानसभा बन गई। कांग्रेस के नेतृत्व वाले सत्ताधारी यूडीएफ और विपक्षी एलडीएफ ने मिलकर प्रस्ताव को ध्वनि मत से गिरा दिया, जबकि 3 भाजपा विधायकों ने विधेयक का समर्थन किया। संशोधन को राष्ट्रपति की मंज़ूरी के लिए कम से कम 14 राज्य विधानसभाओं का अनुसमर्थन चाहिए और 10 दिसंबर तक 10 राज्य इसे मंज़ूरी दे चुके हैं।"
+   },
+   "en": {
+    "title": "Keralam becomes first state to reject delimitation Bill, UDF and LDF join hands",
+    "summary": "The Keralam Legislative Assembly on Thursday became the first state Assembly in the country to reject ratification of the delimitation-linked Constitution (132nd Amendment) Bill, 2026. The Congress-led ruling UDF and the opposition LDF together defeated the resolution by voice vote, while the 3 BJP legislators supported the Bill. The amendment needs ratification by at least 14 state legislatures before it can go to the President, and 10 states had ratified it as of December 10."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/belagavi-karnataka-assembly-mahajan-commission-final-resolution-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/belagavi-karnataka-assembly-mahajan-commission-final-resolution-december-10-hi.mp3",
@@ -1462,7 +1506,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/telangana-nipah-outbreak-seven-deaths-jagtial-karimnagar-december-10-hi.mp3",
    "breaking": false,
    "category": "Health",
-   "featured": true,
+   "featured": false,
    "id": "telangana-nipah-outbreak-seven-deaths-jagtial-karimnagar-december-10",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/telangana-nipah-outbreak-seven-deaths-jagtial-karimnagar-december-10.jpg",
    "publishedAt": "2026-12-10T13:36:55+05:30",
@@ -3257,48 +3301,6 @@
    "en": {
     "title": "Nipah alert widened to 3 more Telangana districts as CM orders collectors to stay on high alert",
     "summary": "Telangana has widened preventive surveillance for Nipah to Nalgonda, Yadadri-Bhuvanagiri and Suryapet, where fresh palm juice and toddy consumption is high. Chief Minister A. Revanth Reddy, reviewing the outbreak with health officials and the central response team, ordered collectors to stay on high alert and step up contact tracing, testing and quarantine."
-   }
-  },
-  {
-   "id": "us-defence-bill-seeks-deeper-intelligence-ties-with-india-vietnam",
-   "category": "World",
-   "sub": "USA",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-10T01:55:07+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/us-defence-bill-seeks-deeper-intelligence-ties-with-india-vietnam.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-defence-bill-seeks-deeper-intelligence-ties-with-india-vietnam-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-defence-bill-seeks-deeper-intelligence-ties-with-india-vietnam-en.mp3",
-   "hi": {
-    "title": "अमेरिका ने 1.15 लाख करोड़ डॉलर का रक्षा विधेयक पेश किया; भारत-वियतनाम से खुफिया सहयोग बढ़ाने का प्रस्ताव",
-    "summary": "अमेरिका की हाउस आर्म्ड सर्विसेज़ कमेटी ने 2027 के लिए 4,110 पन्नों का राष्ट्रीय रक्षा प्राधिकरण अधिनियम पेश किया है, जिसमें 1.15 लाख करोड़ डॉलर के रक्षा खर्च की मंज़ूरी माँगी गई है। धारा 6611 में राष्ट्रीय खुफिया निदेशक को फ़ाइव-आईज़ गठबंधन के साथ मिलकर भारत और वियतनाम के साथ खुफिया सहयोग बढ़ाने का निर्देश है, और विधेयक में ड्रोन युद्ध के लिए नई कमान व गोल्डन डोम मिसाइल कवच का भी प्रस्ताव है।"
-   },
-   "en": {
-    "title": "US unveils $1.15 trillion defence bill pushing deeper intelligence ties with India, Vietnam",
-    "summary": "The US House Armed Services Committee has unveiled a 4,110-page National Defence Authorisation Act for 2027 seeking $1.15 trillion in defence spending. Section 6611 directs the Director of National Intelligence to deepen intelligence cooperation with India and Vietnam, working with the Five-Eyes alliance, and the bill also proposes a new drone-warfare command and backs the Golden Dome missile shield."
-   }
-  },
-  {
-   "id": "adb-raises-india-fy27-growth-forecast-7-1-percent-december-09",
-   "category": "Business",
-   "sub": "Economy",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-10T01:39:08+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/adb-raises-india-fy27-growth-forecast-7-1-percent-december-09.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/adb-raises-india-fy27-growth-forecast-7-1-percent-december-09-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/adb-raises-india-fy27-growth-forecast-7-1-percent-december-09-en.mp3",
-   "hi": {
-    "title": "एडीबी ने भारत की 2026-27 वृद्धि का अनुमान बढ़ाकर 7.1 प्रतिशत किया; महंगाई बढ़ने की चेतावनी",
-    "summary": "एशियाई विकास बैंक ने 2026-27 के लिए भारत की वृद्धि का अनुमान सितंबर के 7 प्रतिशत से बढ़ाकर 7.1 प्रतिशत कर दिया है। मज़बूत घरेलू माँग और निर्यात को वजह बताया गया है। 2027-28 का अनुमान 7.1 प्रतिशत पर बरकरार है, जबकि इस साल महंगाई का अनुमान बढ़ाकर 5.2 प्रतिशत कर दिया गया है।"
-   },
-   "en": {
-    "title": "ADB raises India's FY27 growth forecast to 7.1% on strong demand and exports; flags higher inflation",
-    "summary": "The Asian Development Bank has raised India's growth forecast for 2026-27 to 7.1% from 7% projected in September, citing stronger domestic demand and robust exports. The 2027-28 forecast stays at 7.1%, while the inflation forecast for this year has been raised to 5.2%."
    }
   }
  ]
