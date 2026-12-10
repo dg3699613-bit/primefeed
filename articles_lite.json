@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-11T03:27:44+05:30",
+ "updatedAt": "2026-12-11T03:37:27+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nashik-80-engineers-threaten-quit-kumbh-field-duty-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nashik-80-engineers-threaten-quit-kumbh-field-duty-december-10-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "nashik-80-engineers-threaten-quit-kumbh-field-duty-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nashik-80-engineers-threaten-quit-kumbh-field-duty-december-10.jpg",
+   "publishedAt": "2026-12-11T03:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Maharashtra",
+   "trending": false,
+   "district": "Nashik",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "कुंभ की फील्ड ड्यूटी से हटाओ, वरना नौकरी छोड़ देंगे: नाशिक मनपा के करीब 80 इंजीनियरों की चेतावनी",
+    "summary": "नाशिक महानगरपालिका के इंजीनियरों ने महापौर और आयुक्त को ज्ञापन देकर सिंहस्थ कुंभ मेले के कामों की मैदानी निगरानी से मुक्त करने की मांग की है। उनका कहना है कि सड़क हादसों में बिना जांच उन पर आपराधिक मामले दर्ज किए जा रहे हैं।"
+   },
+   "en": {
+    "title": "Relieve us from Kumbh field duty or we will quit, around 80 Nashik civic engineers warn",
+    "summary": "Engineers of the Nashik Municipal Corporation have given a memorandum to the mayor and commissioner seeking relief from field supervision of Simhastha Kumbh Mela works, saying criminal cases are being filed against them over road accidents without any inquiry."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/neha-bora-fir-40-detained-sir-delimitation-protest-delhi-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/neha-bora-fir-40-detained-sir-delimitation-protest-delhi-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "neha-bora-fir-40-detained-sir-delimitation-protest-delhi-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/neha-bora-fir-40-detained-sir-delimitation-protest-delhi-december-10.jpg",
+   "publishedAt": "2026-12-11T03:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Elections",
+   "trending": true,
+   "district": "New Delhi",
+   "state": "Delhi",
+   "hi": {
+    "title": "दिल्ली में एसआईआर-परिसीमन विरोध पर 40 से ज्यादा हिरासत में, आइसा अध्यक्ष नेहा बोरा पर एफआईआर",
+    "summary": "मानवाधिकार दिवस पर मंडी हाउस के पास परिसीमन विधेयक और मतदाता सूची के विशेष गहन पुनरीक्षण के खिलाफ मार्च कर रहे प्रदर्शनकारियों को पुलिस ने रोका और हिरासत में लिया। नेहा बोरा समेत प्रदर्शनकारियों पर एफआईआर दर्ज हुई है।"
+   },
+   "en": {
+    "title": "Over 40 detained at Delhi SIR and delimitation protest, FIR against AISA president Neha Bora",
+    "summary": "Police stopped and detained protesters marching near Mandi House on Human Rights Day against the Delimitation Bill and the Special Intensive Revision of electoral rolls. An FIR has been registered against Neha Bora and other protesters."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khargone-pickup-overturns-labourers-bullock-cart-30-injured-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khargone-pickup-overturns-labourers-bullock-cart-30-injured-december-10-hi.mp3",
@@ -3279,50 +3325,6 @@
    "en": {
     "title": "North Korea fires ballistic missiles for second straight day",
     "summary": "North Korea fired multiple short-range ballistic missiles toward the East Sea on Thursday, staging weapons tests for a second day in a row. It marks the North's twentieth round of missile launches this year; South Korea, the United States and Japan held phone talks in response."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rahul-gandhi-mathura-rally-congress-up-poll-campaign-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rahul-gandhi-mathura-rally-congress-up-poll-campaign-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "rahul-gandhi-mathura-rally-congress-up-poll-campaign-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rahul-gandhi-mathura-rally-congress-up-poll-campaign-december-11.jpg",
-   "publishedAt": "2026-12-10T14:55:08+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Elections",
-   "trending": true,
-   "district": "Mathura",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "राहुल गांधी कल मथुरा से शुरू करेंगे कांग्रेस का यूपी चुनाव अभियान",
-    "summary": "कांग्रेस 2027 के उत्तर प्रदेश विधानसभा चुनाव का अभियान 11 दिसंबर को मथुरा से शुरू करेगी। लोकसभा में नेता प्रतिपक्ष राहुल गांधी रैली को संबोधित करेंगे, जबकि समाजवादी पार्टी से सीट बँटवारे पर बातचीत गंभीरता से चल रही है।"
-   },
-   "en": {
-    "title": "Rahul Gandhi to launch Congress's UP poll campaign with Mathura rally on December 11",
-    "summary": "The Congress will launch its campaign for the 2027 Uttar Pradesh Assembly elections with a Rahul Gandhi rally in Mathura on December 11, even as seat-sharing talks with the Samajwadi Party continue seriously."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ramayana-bookmyshow-record-beats-dhurandhar-2-lifetime-tickets-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ramayana-bookmyshow-record-beats-dhurandhar-2-lifetime-tickets-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Entertainment",
-   "featured": false,
-   "id": "ramayana-bookmyshow-record-beats-dhurandhar-2-lifetime-tickets-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ramayana-bookmyshow-record-beats-dhurandhar-2-lifetime-tickets-december-10.jpg",
-   "publishedAt": "2026-12-10T14:55:08+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Bollywood",
-   "trending": true,
-   "hi": {
-    "title": "रामायण ने धुरंधर 2 को पीछे छोड़ा: बुकमायशो पर बॉलीवुड की सबसे ज़्यादा टिकट बेचने वाली फिल्म बनी",
-    "summary": "रामायण ने बुकमायशो पर टिकट बिक्री में धुरंधर 2 को पीछे छोड़ दिया है। पाँचवें बुधवार तक उसके 1,84,17,710 टिकट बुक हो चुके हैं, जो बॉलीवुड की किसी फिल्म के लिए अब तक का सबसे बड़ा आँकड़ा है; भारतीय फिल्मों में वह सिर्फ पुष्पा 2 से पीछे है।"
-   },
-   "en": {
-    "title": "Ramayana overtakes Dhurandhar 2 to become Bollywood's highest-selling film ever on BookMyShow",
-    "summary": "Ramayana has overtaken Dhurandhar 2 in lifetime ticket sales on BookMyShow, with 1,84,17,710 bookings by the end of its fifth Wednesday — the highest for any Bollywood film on the platform, and second among Indian films behind only Pushpa 2."
    }
   }
  ]
