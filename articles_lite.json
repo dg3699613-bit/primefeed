@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T14:10:13+05:30",
+ "updatedAt": "2026-12-10T14:28:32+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/burari-road-rage-saroj-killed-wagon-r-driver-rahul-held-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/burari-road-rage-saroj-killed-wagon-r-driver-rahul-held-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "burari-road-rage-saroj-killed-wagon-r-driver-rahul-held-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/burari-road-rage-saroj-killed-wagon-r-driver-rahul-held-december-10.jpg",
+   "publishedAt": "2026-12-10T14:25:59+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "North Delhi",
+   "state": "Delhi",
+   "hi": {
+    "title": "बुरारी रिंग रोड पर रोड रेज: टक्कर के बाद झगड़े में 60 वर्षीय सरोज की मौत, वैगन आर चालक राहुल पर गाड़ी चढ़ाने का आरोप",
+    "summary": "बुरारी में 9 और 10 दिसंबर की दरमियानी रात स्विफ्ट और वैगन आर की टक्कर के बाद हुए झगड़े में 60 वर्षीय सरोज की मौत हो गई। पुलिस के मुताबिक वैगन आर के चालक राहुल ने कथित तौर पर सरोज को गाड़ी से टक्कर मार दी। राहुल को पकड़ लिया गया है, गाड़ी जब्त कर ली गई है और बीएनएस की धारा 105 के तहत मामला दर्ज किया जा रहा है।"
+   },
+   "en": {
+    "title": "Burari road rage: 60-year-old Saroj dies after Wagon R driver allegedly runs her over following car collision; accused Rahul held",
+    "summary": "A 60-year-old woman, Saroj, died in an alleged road-rage incident on Burari Ring Road in the intervening night of December 9 and 10, after a collision between a Swift and a Wagon R led to an argument. Police say the Wagon R driver, Rahul, allegedly hit her with his vehicle. He has been apprehended, the car seized, and a case is being registered under Section 105 of the BNS."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cyclone-kaani-very-severe-maldives-first-cyclone-150-years-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cyclone-kaani-very-severe-maldives-first-cyclone-150-years-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "cyclone-kaani-very-severe-maldives-first-cyclone-150-years-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cyclone-kaani-very-severe-maldives-first-cyclone-150-years-december-10.jpg",
+   "publishedAt": "2026-12-10T14:25:59+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cyclone",
+   "trending": true,
+   "hi": {
+    "title": "चक्रवात कानी बेहद गंभीर हुआ: मालदीव में 1878 के बाद पहली बार तूफान का सीधा सामना, स्कूल बंद, 11 दिसंबर को 130 किलोमीटर प्रति घंटा की हवाओं के साथ टकराएगा",
+    "summary": "चक्रवात कानी अब बेहद गंभीर चक्रवाती तूफान बनने की ओर बढ़ रहा है और 11 दिसंबर की सुबह से दोपहर के बीच मालदीव को 110 से 120 किलोमीटर प्रति घंटा की हवाओं के साथ पार करेगा। मालदीव में स्कूल बंद कर दिए गए हैं और सरकारी कर्मचारियों को घर से काम करने को कहा गया है। भारत में भारी बारिश का कोई खतरा नहीं है, लेकिन दक्षिण तमिलनाडु, दक्षिण केरल और लक्षद्वीप के तटों पर तेज हवाएँ और उफान वाला समुद्र रहेगा।"
+   },
+   "en": {
+    "title": "Cyclone Kaani turns very severe: Maldives braces for first direct cyclone hit since 1878, schools shut ahead of December 11 landfall",
+    "summary": "Cyclone Kaani is strengthening into a very severe cyclonic storm and will cross the Maldives between the morning and noon of December 11 with winds of 110 to 120 kmph, gusting to 130 kmph. The Maldives has shut schools and asked civil servants to work from home. No heavy rain is expected over India, but squally winds and rough seas are forecast along the south Tamil Nadu, south Kerala and Lakshadweep coasts."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-alert-srikakulam-control-room-vizianagaram-isolation-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-alert-srikakulam-control-room-vizianagaram-isolation-december-10-hi.mp3",
@@ -3253,50 +3297,6 @@
    "en": {
     "title": "Five killed in Guna as speeding truck rams auto-rickshaw; 4 women returning from temple among the dead",
     "summary": "Five people, including 4 women returning from a temple and the auto-rickshaw's 20-year-old driver, were killed in Madhya Pradesh's Guna district on Tuesday afternoon when a speeding truck collided head-on with their auto-rickshaw. Police have seized the truck; its driver fled the spot."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/telangana-global-summit-575-lakh-crore-investment-proposals-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/telangana-global-summit-575-lakh-crore-investment-proposals-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "featured": false,
-   "id": "telangana-global-summit-575-lakh-crore-investment-proposals-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/telangana-global-summit-575-lakh-crore-investment-proposals-december-09.jpg",
-   "publishedAt": "2026-12-09T16:47:04+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Economy",
-   "trending": true,
-   "hi": {
-    "title": "तेलंगाना ग्लोबल समिट में 2 दिन में 5.75 लाख करोड़ रुपये के निवेश प्रस्ताव; डेटा सेंटर सबसे आगे",
-    "summary": "हैदराबाद में चल रहे इन्वेस्ट तेलंगाना ग्लोबल समिट 2026 के पहले 2 दिनों में 53 कंपनियों से 5.75 लाख करोड़ रुपये के निवेश प्रस्ताव और समझौते मिले हैं। डेटा सेंटर सबसे आगे रहे, जिनमें अदाणी कॉनेक्स ने 1,01,844 करोड़ रुपये का प्रस्ताव दिया है। हॉलीवुड की वीएफएक्स कंपनियाँ इंडस्ट्रियल लाइट एंड मैजिक और वेटा एफएक्स भी हैदराबाद में स्टूडियो खोलेंगी।"
-   },
-   "en": {
-    "title": "Telangana gets Rs 5.75 lakh crore investment proposals in 2 days at Global Summit; data centres lead the haul",
-    "summary": "Telangana has received investment proposals and agreements worth Rs 5.75 lakh crore from 53 companies in the first 2 days of the Invest Telangana Global Summit 2026 in Hyderabad, led by data centres, with AdaniConneX proposing Rs 1,01,844 crore. Hollywood visual-effects giants Industrial Light & Magic and Weta FX have also agreed to set up studios in the city."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/coimbatore-pregnant-woman-staged-accident-murder-three-arrested-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/coimbatore-pregnant-woman-staged-accident-murder-three-arrested-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Coimbatore",
-   "featured": false,
-   "id": "coimbatore-pregnant-woman-staged-accident-murder-three-arrested-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/coimbatore-pregnant-woman-staged-accident-murder-three-arrested-december-09.jpg",
-   "publishedAt": "2026-12-09T16:39:42+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Tamil Nadu",
-   "sub": "Police & Crime",
-   "trending": true,
-   "hi": {
-    "title": "कोयंबटूर में 'हादसा' निकला हत्या: गर्भवती महिला की साज़िश से हत्या; महिला कांस्टेबल समेत 3 गिरफ्तार",
-    "summary": "कोयंबटूर पुलिस का कहना है कि 5 दिसंबर को उक्कड़म फ्लाईओवर पर मोटरसाइकिल से गिरकर गर्भवती वकील तबस्सुम बानू, 30 साल, की मौत हादसा नहीं, बल्कि साज़िश से की गई हत्या थी। उनके पति ने, जिन्होंने 2 दिन बाद आत्महत्या कर ली थी, महिला कांस्टेबल और 2 एंबुलेंस चालकों के साथ मिलकर कथित तौर पर यह साज़िश रची थी; 3 को गिरफ्तार किया गया है।"
-   },
-   "en": {
-    "title": "Coimbatore 'accident' was murder, police say: pregnant woman killed in staged crash; woman constable, 2 ambulance drivers arrested",
-    "summary": "Police in Coimbatore say the death of pregnant lawyer Tabassum Banu, 30, in a 5 December fall from a motorcycle on the Ukkadam flyover was a murder staged as an accident. Her husband, who died by suicide 2 days later, allegedly plotted it with a woman constable and 2 ambulance drivers, all 3 of whom have been arrested."
    }
   }
  ]
