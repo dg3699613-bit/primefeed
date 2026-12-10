@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-10T23:55:47+05:30",
+ "updatedAt": "2026-12-11T00:06:52+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chatra-newborn-allegedly-sold-rs-4-lakh-nursing-home-bill-6-arrested-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chatra-newborn-allegedly-sold-rs-4-lakh-nursing-home-bill-6-arrested-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "chatra-newborn-allegedly-sold-rs-4-lakh-nursing-home-bill-6-arrested-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chatra-newborn-allegedly-sold-rs-4-lakh-nursing-home-bill-6-arrested-december-10.jpg",
+   "publishedAt": "2026-12-11T00:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Chatra",
+   "state": "Jharkhand",
+   "hi": {
+    "title": "चतरा में 1.05 लाख का बिल न चुका पाए माता-पिता, नर्सिंग होम पर 15 दिन के नवजात को 4 लाख में बेचने का आरोप, 6 गिरफ्तार",
+    "summary": "झारखंड के चतरा में एक निजी नर्सिंग होम पर आरोप है कि माता-पिता के 1.05 लाख रुपये का बिल न चुका पाने पर 15 दिन के नवजात को करीब 4 लाख रुपये में बेच दिया गया। पुलिस ने बच्चे को सुरक्षित बरामद कर 6 आरोपियों को गिरफ्तार किया है, संचालक फरार है।"
+   },
+   "en": {
+    "title": "Chatra nursing home allegedly sold 15-day-old newborn for Rs 4 lakh over unpaid Rs 1.05 lakh bill, 6 arrested",
+    "summary": "A private nursing home in Jharkhand's Chatra district allegedly sold a 15-day-old newborn for around Rs 4 lakh after the parents could not pay a bill of Rs 1.05 lakh. Police rescued the baby safely and arrested six accused, while the nursing home operator is absconding."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tirumala-vaikunta-dwara-darshan-33-lakh-registrations-1-59-lakh-selected-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tirumala-vaikunta-dwara-darshan-33-lakh-registrations-1-59-lakh-selected-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Dharm-Astrology",
+   "featured": false,
+   "id": "tirumala-vaikunta-dwara-darshan-33-lakh-registrations-1-59-lakh-selected-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tirumala-vaikunta-dwara-darshan-33-lakh-registrations-1-59-lakh-selected-december-10.jpg",
+   "publishedAt": "2026-12-11T00:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Mandir & Teerth",
+   "trending": false,
+   "district": "Tirupati",
+   "state": "Andhra Pradesh",
+   "hi": {
+    "title": "तिरुमला वैकुंठ द्वार दर्शन के लिए 33 लाख पंजीकरण, पहले 2 दिन के लिए 1.59 लाख श्रद्धालु चुने गए",
+    "summary": "तिरुमला में 20 से 29 दिसंबर तक होने वाले वैकुंठ द्वार दर्शन के लिए 33 लाख श्रद्धालुओं ने पंजीकरण कराया है, जो पिछले साल के 23 लाख से काफी ज्यादा है। 20 और 21 दिसंबर के स्लॉट दर्शन के लिए 1.59 लाख श्रद्धालु लकी ड्रॉ से चुने गए हैं।"
+   },
+   "en": {
+    "title": "33 lakh register for Tirumala Vaikunta Dwara Darshan, 1.59 lakh selected for first two days",
+    "summary": "As many as 33 lakh devotees have registered for the Vaikunta Dwara Darshan at Tirumala from December 20 to 29, well above last year's 23 lakh. A total of 1.59 lakh devotees have been selected through a lucky dip for slot-based darshan on December 20 and 21."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nawada-warisaliganj-armed-robbery-rs-50-lakh-jewellery-woman-held-hostage-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nawada-warisaliganj-armed-robbery-rs-50-lakh-jewellery-woman-held-hostage-december-10-hi.mp3",
@@ -3285,52 +3331,6 @@
    "en": {
     "title": "Kiphire's IBAPWO Wins First Royal Enfield Himalayan Conservation Award 2026",
     "summary": "The International Border Area People's Welfare Organisation (IBAPWO), a grassroots organisation based in Nagaland's Kiphire district, has won the inaugural Royal Enfield Himalayan Conservation Award 2026 for community conservation. The award was presented on December 7 at Travancore Palace in New Delhi."
-   }
-  },
-  {
-   "id": "farmer-and-wife-found-dead-in-gadag-mallasamudra-after-amavasya-night-december-09",
-   "category": "State & Local",
-   "sub": "South India",
-   "source": "PrimeFeed Desk",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Gadag",
-   "state": "Karnataka",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/farmer-and-wife-found-dead-in-gadag-mallasamudra-after-amavasya-night-december-09.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/farmer-and-wife-found-dead-in-gadag-mallasamudra-after-amavasya-night-december-09-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/farmer-and-wife-found-dead-in-gadag-mallasamudra-after-amavasya-night-december-09-en.mp3",
-   "publishedAt": "2026-12-10T09:53:08+05:30",
-   "hi": {
-    "title": "गदग के मल्लसमुद्र में अमावस्या की रात परिवार संग भोजन के बाद दंपति मृत मिले, पुलिस को हत्या-आत्महत्या का संदेह",
-    "summary": "कार्तिक अमावस्या की रात परिवार के साथ हुग्गी का भोजन करने वाले किसान दंपति सुबह गदग तालुका के मल्लसमुद्र गाँव में मृत पाए गए। पुलिस को संदेह है कि पति ने पत्नी की हत्या कर खुद भी जान दी, लेकिन असली कारण और वजह जाँच के बाद ही साफ होगी।"
-   },
-   "en": {
-    "title": "Farmer and Wife Found Dead in Gadag's Mallasamudra After Amavasya Night Family Meal",
-    "summary": "A farmer couple who had shared a festive huggi meal with their family on Kartik Amavasya night were found dead by morning in Mallasamudra village of Gadag taluk. Police suspect the husband killed his wife before taking his own life, but say the exact cause and motive will be known only after the investigation."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolar-kgf-two-women-arrested-87-grams-gold-jewellery-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolar-kgf-two-women-arrested-87-grams-gold-jewellery-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Kolar",
-   "featured": false,
-   "id": "kolar-kgf-two-women-arrested-87-grams-gold-jewellery-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kolar-kgf-two-women-arrested-87-grams-gold-jewellery-december-10.jpg",
-   "source": "PrimeFeed Desk",
-   "state": "Karnataka",
-   "sub": "Police & Crime",
-   "trending": true,
-   "publishedAt": "2026-12-10T09:49:58+05:30",
-   "hi": {
-    "title": "केजीएफ़: रॉबर्टसनपेट में 2 महिलाएँ गिरफ़्तार, 87.13 ग्राम सोने के आभूषण ज़ब्त",
-    "summary": "कोलार गोल्ड फ़ील्ड्स की रॉबर्टसनपेट पुलिस ने लोगों का ध्यान भटकाकर सोने के आभूषण चुराने के आरोप में तमिलनाडु के कृष्णागिरि ज़िले की 2 महिलाओं को गिरफ़्तार किया है। पुलिस ने आरोपियों से 87.13 ग्राम सोने के आभूषण ज़ब्त किए हैं और दोनों को न्यायिक हिरासत में भेज दिया गया है।"
-   },
-   "en": {
-    "title": "KGF: Two women arrested at Robertsonpet, 87.13 grams of gold jewellery seized",
-    "summary": "Robertsonpet police in Kolar Gold Fields have arrested two women from Tamil Nadu's Krishnagiri district for allegedly stealing gold jewellery by diverting people's attention. Police seized 87.13 grams of gold jewellery from the accused and sent them to judicial custody."
    }
   }
  ]
