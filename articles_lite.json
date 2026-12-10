@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T04:56:49+05:30",
+ "updatedAt": "2026-12-11T05:06:50+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-parties-urge-election-commission-single-phase-poll-displaced-voters-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-parties-urge-election-commission-single-phase-poll-displaced-voters-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "manipur-parties-urge-election-commission-single-phase-poll-displaced-voters-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/manipur-parties-urge-election-commission-single-phase-poll-displaced-voters-december-10.jpg",
+   "publishedAt": "2026-12-11T05:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Elections",
+   "trending": true,
+   "hi": {
+    "title": "मणिपुर में समय पर चुनाव कराने की मांग, कुछ दलों ने एक चरण में मतदान और विस्थापितों के वोट की व्यवस्था मांगी",
+    "summary": "चुनाव आयोग की पूरी बेंच ने इंफाल में 9 मान्यता प्राप्त दलों से मुलाकात की। सभी दलों ने समय पर चुनाव की अपील की, कुछ ने एक चरण में मतदान मांगा और ज्यादातर ने विस्थापित लोगों के मतदान की पक्की व्यवस्था पर जोर दिया।"
+   },
+   "en": {
+    "title": "Manipur parties press Election Commission for timely polls, some seek single phase and voting for displaced",
+    "summary": "The full Election Commission bench met nine recognised parties in Imphal. All appealed for elections on time, some sought single-phase polling, and most pressed for effective arrangements so displaced people can vote."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakshadweep-new-violet-blue-coral-species-blastomussa-angularis-bangaram-december-9-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakshadweep-new-violet-blue-coral-species-blastomussa-angularis-bangaram-december-9-hi.mp3",
+   "breaking": false,
+   "category": "Science",
+   "featured": false,
+   "id": "lakshadweep-new-violet-blue-coral-species-blastomussa-angularis-bangaram-december-9",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lakshadweep-new-violet-blue-coral-species-blastomussa-angularis-bangaram-december-9.jpg",
+   "publishedAt": "2026-12-11T05:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Environment",
+   "trending": false,
+   "district": "Lakshadweep",
+   "state": "Lakshadweep",
+   "hi": {
+    "title": "लक्षद्वीप के समुद्र में मिली बैंगनी-नीली मूंगे की नई प्रजाति, बंगाराम द्वीप के पास 35 मीटर गहराई में दर्ज",
+    "summary": "भारतीय प्राणी सर्वेक्षण के वैज्ञानिकों ने लक्षद्वीप से मूंगे की नई प्रजाति ब्लास्टोमुसा एंगुलारिस का औपचारिक वर्णन किया है। यह इस द्वीपसमूह में इस वंश का पहला रिकॉर्ड है।"
+   },
+   "en": {
+    "title": "New violet-blue coral species found off Bangaram Island, first Blastomussa record for Lakshadweep",
+    "summary": "Zoological Survey of India scientists have formally described a new coral, Blastomussa angularis, from Lakshadweep. It is the first record of the genus in the archipelago."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-us-energy-security-partnership-launched-critical-minerals-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-us-energy-security-partnership-launched-critical-minerals-december-10-hi.mp3",
@@ -3281,48 +3325,6 @@
    "en": {
     "title": "ChatGPT down worldwide, users cannot load chats; OpenAI says fix is being deployed",
     "summary": "OpenAI's ChatGPT went down for users around the world on Thursday, with conversations, Projects and file downloads failing to load on the web. The company says it has identified the cause and is deploying a fix, but has given no timeline for full recovery."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-assembly-passes-paschimbanga-rename-resolution-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-assembly-passes-paschimbanga-rename-resolution-december-10-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "west-bengal-assembly-passes-paschimbanga-rename-resolution-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/west-bengal-assembly-passes-paschimbanga-rename-resolution-december-10.jpg",
-   "publishedAt": "2026-12-10T16:14:55+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "West Bengal",
-   "trending": true,
-   "hi": {
-    "title": "पश्चिम बंगाल विधानसभा ने नाम बदलकर 'पश्चिमबंग' करने का प्रस्ताव पास किया, अब केंद्र और संसद की मंजूरी बाकी",
-    "summary": "पश्चिम बंगाल विधानसभा ने गुरुवार को ध्वनि मत से राज्य का नाम सभी भाषाओं में 'पश्चिमबंग' करने का प्रस्ताव पास कर दिया। मुख्यमंत्री सुवेंदु अधिकारी ने समर्थन करने वाले दलों का आभार जताया, लेकिन नाम तभी बदलेगा जब केंद्र और संसद से संवैधानिक प्रक्रिया पूरी होगी।"
-   },
-   "en": {
-    "title": "West Bengal Assembly passes resolution to rename state 'Paschimbanga', Centre and Parliament approval still needed",
-    "summary": "The West Bengal Assembly on Thursday passed by voice vote a resolution to rename the state 'Paschimbanga' in all languages. Chief Minister Suvendu Adhikari thanked the parties that backed it, but the name will change only after the Centre and Parliament complete the constitutional process."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajinikanth-dismisses-president-post-rumours-no-truth-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajinikanth-dismisses-president-post-rumours-no-truth-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Entertainment",
-   "featured": false,
-   "id": "rajinikanth-dismisses-president-post-rumours-no-truth-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajinikanth-dismisses-president-post-rumours-no-truth-december-10.jpg",
-   "publishedAt": "2026-12-10T16:14:55+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Celebrity",
-   "trending": true,
-   "hi": {
-    "title": "'इसमें कोई सच्चाई नहीं': रजनीकांत ने राष्ट्रपति पद की अटकलों को खारिज किया",
-    "summary": "सुपरस्टार रजनीकांत ने गुरुवार को साफ कहा कि राष्ट्रपति पद के लिए उनके नाम पर विचार होने की खबरें झूठी हैं और भविष्य में भी ऐसा होने की कोई संभावना नहीं है। पिछले एक हफ्ते से सोशल मीडिया पर उन्हें 2027 के राष्ट्रपति चुनाव का उम्मीदवार बताया जा रहा था।"
-   },
-   "en": {
-    "title": "'No truth to it': Rajinikanth dismisses rumours of being considered for President's post",
-    "summary": "Superstar Rajinikanth on Thursday said reports that his name is being considered for the post of President of India are false, and that there is no possibility of it becoming true in the future either. Social media had linked him to the 2027 presidential election over the past week."
    }
   }
  ]
