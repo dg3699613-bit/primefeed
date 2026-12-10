@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T02:35:56+05:30",
+ "updatedAt": "2026-12-11T02:48:09+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-tripura-satchand-car-hits-culvert-catches-fire-two-seriously-injured-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-tripura-satchand-car-hits-culvert-catches-fire-two-seriously-injured-december-10-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "south-tripura-satchand-car-hits-culvert-catches-fire-two-seriously-injured-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/south-tripura-satchand-car-hits-culvert-catches-fire-two-seriously-injured-december-10.jpg",
+   "publishedAt": "2026-12-11T02:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "South Tripura",
+   "state": "Tripura",
+   "hi": {
+    "title": "दक्षिण त्रिपुरा के सच्चंद में पुलिया से टकराकर कार में लगी आग, 2 लोग गंभीर रूप से घायल",
+    "summary": "सबरूम की ओर जा रही हुंडई कार सच्चंद ब्लॉक इलाके में सड़क किनारे की पुलिया से जा टकराई और टक्कर के तुरंत बाद उसमें आग लग गई। उदयपुर के खिलपाड़ा निवासी मोहम्मद सामी और सलगढ़ निवासी काज़ी सुमिया अख्तर गंभीर रूप से घायल हो गए, दोनों का मनु बाज़ार सामुदायिक स्वास्थ्य केंद्र में इलाज चल रहा है।"
+   },
+   "en": {
+    "title": "Two seriously injured as car hits culvert, catches fire in South Tripura Satchand",
+    "summary": "A Hyundai car travelling towards Sabroom rammed into a roadside culvert in the Satchand Block area and caught fire soon after the collision. Mohammad Sami of Khilpara in Udaipur and Kazi Sumia Akhtar of Salgarh were seriously injured and are being treated at Manu Bazar Community Health Centre."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/fourteen-states-ratify-132nd-amendment-women-reservation-delimitation-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/fourteen-states-ratify-132nd-amendment-women-reservation-delimitation-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": true,
+   "id": "fourteen-states-ratify-132nd-amendment-women-reservation-delimitation-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/fourteen-states-ratify-132nd-amendment-women-reservation-delimitation-december-10.jpg",
+   "publishedAt": "2026-12-11T02:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Parliament",
+   "trending": true,
+   "hi": {
+    "title": "महिला आरक्षण-परिसीमन विधेयक को 14 राज्यों की मंज़ूरी, राष्ट्रपति की स्वीकृति का रास्ता साफ",
+    "summary": "संविधान (132वां संशोधन) विधेयक गुरुवार को 14 राज्य विधानसभाओं के अनुसमर्थन का आंकड़ा छू गया। ओडिशा, पश्चिम बंगाल, उत्तराखंड और गुजरात गुरुवार को अनुसमर्थन करने वाले आखिरी 4 राज्य रहे, जबकि केरलम ने उसी दिन इसे ठुकरा दिया। सूत्रों के मुताबिक राष्ट्रपति की स्वीकृति 16 दिसंबर तक मिलने की संभावना है।"
+   },
+   "en": {
+    "title": "14 states ratify 132nd Amendment on women reservation, delimitation; President assent next",
+    "summary": "The Constitution (132nd Amendment) Bill reached the 14-state ratification mark on Thursday, with Odisha, West Bengal, Uttarakhand and Gujarat providing the last four approvals. Keralam rejected the Bill the same day. Presidential assent is likely by December 16, according to sources."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bijnor-two-brothers-killed-motorcycle-hits-parked-tractor-trolley-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bijnor-two-brothers-killed-motorcycle-hits-parked-tractor-trolley-december-10-hi.mp3",
@@ -249,7 +293,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sindarov-dethrones-gukesh-world-chess-champion-7-5-5-5-december-10-hi.mp3",
    "breaking": false,
    "category": "Cricket & Sports",
-   "featured": true,
+   "featured": false,
    "id": "sindarov-dethrones-gukesh-world-chess-champion-7-5-5-5-december-10",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sindarov-dethrones-gukesh-world-chess-champion-7-5-5-5-december-10.jpg",
    "publishedAt": "2026-12-11T01:55:00+05:30",
@@ -3283,50 +3327,6 @@
    "en": {
     "title": "Delhi bans all construction and demolition work till January 20 as AQI stays 'poor' at 217",
     "summary": "Delhi has imposed a complete ban on construction and demolition work, including indoor work, from December 10 to January 20 as air quality stayed 'poor' with AQI at 217. Vehicles carrying construction material cannot enter the city, and GRAP Stage II curbs also remain in force."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khan-sir-seriously-injured-bhojpur-road-accident-airlift-delhi-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khan-sir-seriously-injured-bhojpur-road-accident-airlift-delhi-december-10-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "khan-sir-seriously-injured-bhojpur-road-accident-airlift-delhi-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/khan-sir-seriously-injured-bhojpur-road-accident-airlift-delhi-december-10.jpg",
-   "publishedAt": "2026-12-10T13:54:01+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Bihar",
-   "trending": true,
-   "district": "Bhojpur",
-   "state": "Bihar",
-   "hi": {
-    "title": "आरा में खान सर का भीषण सड़क हादसा, आंख और सिर में गंभीर चोटें; एयर एंबुलेंस से दिल्ली ले जाने की तैयारी",
-    "summary": "बिहार के चर्चित शिक्षक खान सर गुरुवार तड़के आरा के सकड्डी टोल प्लाजा के पास सड़क हादसे में गंभीर रूप से घायल हो गए। उनकी फॉर्च्यूनर बुरी तरह क्षतिग्रस्त हो गई और ड्राइवर को भी चोटें आई हैं। प्राथमिक उपचार के बाद उन्हें पटना रेफर किया गया है, परिवार एयर एंबुलेंस से दिल्ली ले जाने की तैयारी कर रहा है।"
-   },
-   "en": {
-    "title": "Khan Sir seriously injured in Bihar road crash; airlift to Delhi being arranged",
-    "summary": "Popular educator Khan Sir was seriously injured in a road accident near the Sakaddi toll plaza in Arrah early on Thursday. His Fortuner was badly damaged and his driver was also injured. After first aid at the ESIC Hospital in Bihta, he has been referred to Patna, and his family is arranging an air ambulance to Delhi."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bjp-names-election-in-charges-five-states-2027-polls-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bjp-names-election-in-charges-five-states-2027-polls-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "bjp-names-election-in-charges-five-states-2027-polls-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bjp-names-election-in-charges-five-states-2027-polls-december-10.jpg",
-   "publishedAt": "2026-12-10T13:54:01+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Elections",
-   "trending": false,
-   "hi": {
-    "title": "2027 विधानसभा चुनाव: बीजेपी ने 5 राज्यों के चुनाव प्रभारी घोषित किए, यूपी की कमान भूपेंद्र यादव को",
-    "summary": "बीजेपी ने 2027 विधानसभा चुनावों से पहले 5 राज्यों के चुनाव प्रभारी घोषित कर दिए। उत्तर प्रदेश की कमान भूपेंद्र यादव को और पंजाब की सी आर पाटिल को सौंपी गई है; गोवा, मणिपुर और उत्तराखंड के प्रभारी भी तय हो गए हैं।"
-   },
-   "en": {
-    "title": "BJP names election in-charges for five states ahead of 2027 polls; Bhupender Yadav gets Uttar Pradesh",
-    "summary": "The BJP has named election in-charges for five states ahead of the 2027 Assembly elections. Bhupender Yadav will handle Uttar Pradesh and C R Patil Punjab, with in-charges also named for Goa, Manipur and Uttarakhand."
    }
   }
  ]
