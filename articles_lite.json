@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-10T07:29:36+05:30",
+ "updatedAt": "2026-12-10T07:52:00+05:30",
  "articles": [
+  {
+   "id": "rubio-india-us-trade-deal-very-close-no-g20-announcement-december-10",
+   "category": "Business",
+   "sub": "Economy",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-10T07:52:00+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rubio-india-us-trade-deal-very-close-no-g20-announcement-december-10.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rubio-india-us-trade-deal-very-close-no-g20-announcement-december-10-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rubio-india-us-trade-deal-very-close-no-g20-announcement-december-10-en.mp3",
+   "hi": {
+    "title": "रुबियो: भारत-अमेरिका व्यापार समझौता 'बहुत करीब', लेकिन मियामी जी20 में कोई घोषणा नहीं",
+    "summary": "अमेरिका के विदेश मंत्री मार्को रुबियो ने बुधवार को कहा कि भारत और अमेरिका व्यापार समझौते के बहुत करीब हैं, लेकिन मियामी में होने वाले जी20 शिखर सम्मेलन में इसकी घोषणा नहीं होगी। बाकी अड़चनें कुछ और हफ्तों में दूर हो सकती हैं, इस पर उन्हें भरोसा है।"
+   },
+   "en": {
+    "title": "Rubio: India-US trade deal 'very close', but no announcement at Miami G20",
+    "summary": "US Secretary of State Marco Rubio said on Wednesday that India and the US are very close to a trade deal, but there will be no announcement at the G20 summit in Miami next week. The remaining hurdles need a few more weeks of attention, he said."
+   }
+  },
+  {
+   "id": "mp-congress-no-confidence-motion-mohan-yadav-debate-december-10",
+   "category": "Politics",
+   "sub": "Congress",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-10T07:52:00+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mp-congress-no-confidence-motion-mohan-yadav-debate-december-10.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mp-congress-no-confidence-motion-mohan-yadav-debate-december-10-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mp-congress-no-confidence-motion-mohan-yadav-debate-december-10-en.mp3",
+   "hi": {
+    "title": "कांग्रेस ने मोहन यादव सरकार के खिलाफ अविश्वास प्रस्ताव लाया; आज होगी बहस",
+    "summary": "कांग्रेस ने बुधवार को मध्य प्रदेश विधानसभा में मोहन यादव सरकार के खिलाफ अविश्वास प्रस्ताव लाया, जिसे अध्यक्ष ने स्वीकार कर लिया है। 53 आरोपों वाले आरोप-पत्र पर गुरुवार दोपहर बहस होगी। संख्या के लिहाज़ से सरकार को कोई खतरा नहीं है।"
+   },
+   "en": {
+    "title": "Congress moves no-confidence motion against Mohan Yadav government in MP; debate today",
+    "summary": "The Congress moved a no-confidence motion against the Mohan Yadav government in the Madhya Pradesh Assembly on Wednesday, and the Speaker has admitted it. The debate on the 53-allegation chargesheet will be held on Thursday afternoon; the numbers favour the government."
+   }
+  },
   {
    "id": "nellie-morigaon-15-arrested-imam-mastermind-prohibitory-orders-december-10",
    "category": "Crime & Law",
@@ -3241,50 +3283,6 @@
    "en": {
     "title": "J&K scraps Rs 1 crore endowment fund rule for private universities",
     "summary": "The Jammu and Kashmir government has done away with the Rs 1 crore minimum endowment fund that private universities needed to set up in the Union Territory, amending the Private University Rules, 2026 — a move that lowers the entry barrier for new institutions while leaving all other conditions in place."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kaziranga-picnic-season-quiet-after-rongajan-crash-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kaziranga-picnic-season-quiet-after-rongajan-crash-december-09-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "district": "Karbi Anglong",
-   "featured": false,
-   "id": "kaziranga-picnic-season-quiet-after-rongajan-crash-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kaziranga-picnic-season-quiet-after-rongajan-crash-december-09.jpg",
-   "publishedAt": "2026-12-09T11:10:20+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Assam",
-   "sub": "Others",
-   "trending": true,
-   "hi": {
-    "title": "रोंगाजान हादसे के बाद काजीरंगा में पिकनिक का मौसम सूना, सख्त नियमों से पर्यटक दूर",
-    "summary": "असम के कार्बी आंगलोंग जिले के लोकप्रिय पिकनिक स्थल हातिपाथोर में इस सर्दी असामान्य सन्नाटा है — काजीरंगा के पास रोंगाजान हादसे और परिवहन विभाग के सख्त नए सुरक्षा नियमों के बाद पिकनिक समूह अपने कार्यक्रम रद्द कर रहे हैं और स्थानीय कारोबार मुश्किल में है। नियमों के तहत पुलिस को 5 दिन पहले सूचना, सुबह 6 बजे से रात 8 बजे तक की यात्रा और 2 घंटे की दूरी सीमा तय की गई है।"
-   },
-   "en": {
-    "title": "Kaziranga's picnic season falls quiet after Rongajan crash, as strict new rules keep visitors away",
-    "summary": "Hatipathor, a popular picnic spot in Assam's Karbi Anglong district, is seeing an unusually quiet winter season after the Rongajan crash near Kaziranga and the Transport Department's strict new safety rules — 5-day advance police notice, a 6 am to 8 pm travel window and a 2-hour destination limit — left picnic groups cancelling their plans and local businesses struggling."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/frank-miller-comic-book-legend-dies-69-december-08-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/frank-miller-comic-book-legend-dies-69-december-08-hi.mp3",
-   "breaking": false,
-   "category": "Entertainment",
-   "featured": false,
-   "id": "frank-miller-comic-book-legend-dies-69-december-08",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/frank-miller-comic-book-legend-dies-69-december-08.jpg",
-   "publishedAt": "2026-12-09T11:10:20+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Celebrity",
-   "trending": true,
-   "hi": {
-    "title": "'द डार्क नाइट रिटर्न्स', 'सिन सिटी' और '300' के रचयिता फ्रैंक मिलर का 69 की उम्र में निधन",
-    "summary": "अमेरिकी कॉमिक-बुक लेखक और कलाकार फ्रैंक मिलर का न्यूयॉर्क में 69 की उम्र में निधन हो गया है। मिलर ने 'द डार्क नाइट रिटर्न्स' में बैटमैन को एक अंधेरे, उम्रदराज़ सतर्कता-योद्धा के रूप में नए सिरे से गढ़ा था और 'सिन सिटी' व '300' की रचना की थी। उनके भाई स्टीव मिलर ने मंगलवार को जारी एक बयान में बताया कि उनका निधन रविवार, 6 दिसंबर को एथेरोस्क्लेरोटिक हृदय रोग से हुआ।"
-   },
-   "en": {
-    "title": "Frank Miller, the comic-book titan behind 'The Dark Knight Returns', 'Sin City' and '300', dies at 69",
-    "summary": "Frank Miller, the American comic-book writer and artist who remade Batman as a dark, ageing vigilante in 'The Dark Knight Returns' and created 'Sin City' and '300', has died in New York at 69. He died on Sunday, December 6, of atherosclerotic cardiovascular disease, his brother Steve Miller said in a statement on Tuesday."
    }
   }
  ]
