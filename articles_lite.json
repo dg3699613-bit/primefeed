@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-11T04:37:10+05:30",
+ "updatedAt": "2026-12-11T04:48:31+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/darjeeling-suvendu-adhikari-permanent-solution-gta-360-crore-december-9-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/darjeeling-suvendu-adhikari-permanent-solution-gta-360-crore-december-9-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "darjeeling-suvendu-adhikari-permanent-solution-gta-360-crore-december-9",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/darjeeling-suvendu-adhikari-permanent-solution-gta-360-crore-december-9.jpg",
+   "publishedAt": "2026-12-11T04:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "West Bengal",
+   "trending": false,
+   "district": "Darjeeling",
+   "state": "West Bengal",
+   "hi": {
+    "title": "दार्जिलिंग में मुख्यमंत्री शुभेंदु अधिकारी का वादा, पहाड़ मुद्दे का स्थायी समाधान होगा, जीटीए को 360 करोड़",
+    "summary": "मुख्यमंत्री बनने के बाद पहली बार दार्जिलिंग पहुंचे शुभेंदु अधिकारी ने पहाड़ के मुद्दे के स्थायी समाधान का वादा किया। गोरखालैंड क्षेत्रीय प्रशासन का आवंटन 120 करोड़ रुपये से बढ़ाकर 360 करोड़ रुपये कर दिया गया है।"
+   },
+   "en": {
+    "title": "In Darjeeling, Suvendu Adhikari promises permanent solution to hill issue, GTA fund raised to Rs 360 crore",
+    "summary": "On his first visit to Darjeeling after becoming chief minister, Suvendu Adhikari promised a permanent solution to the hill issue and raised the Gorkhaland Territorial Administration allocation from Rs 120 crore to Rs 360 crore."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madurai-supreme-court-uroos-flag-hoisting-inside-dargah-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madurai-supreme-court-uroos-flag-hoisting-inside-dargah-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "madurai-supreme-court-uroos-flag-hoisting-inside-dargah-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/madurai-supreme-court-uroos-flag-hoisting-inside-dargah-december-10.jpg",
+   "publishedAt": "2026-12-11T04:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": true,
+   "district": "Madurai",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "मदुरै दरगाह में उर्स की इजाजत, लेकिन विवादित पेड़ के पास झंडा नहीं, सुप्रीम कोर्ट का आदेश",
+    "summary": "सुप्रीम कोर्ट ने तिरुपरनकुंद्रम पहाड़ी स्थित सिकंदर बादुशा दरगाह में सालाना उर्स और संदनकूडु की इजाजत दी है। झंडा विवादित स्थान पर नहीं, दरगाह परिसर के अंदर सीआरपीएफ की निगरानी में ही फहराया जा सकेगा।"
+   },
+   "en": {
+    "title": "Supreme Court allows Uroos at Madurai dargah, but flag only inside premises under CRPF watch",
+    "summary": "The Supreme Court has allowed the annual Uroos and Sandhanakoodu festivals at the Sikandar Badhusha Dargah in Madurai, but barred hoisting the ceremonial flag at the disputed tree outside the shrine."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mokokchung-district-hospital-third-als-ambulance-nhpc-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mokokchung-district-hospital-third-als-ambulance-nhpc-december-10-hi.mp3",
@@ -3279,50 +3325,6 @@
    "en": {
     "title": "ED attaches Rs 1,414 crore assets linked to Sudhir Valia in Yes Bank money laundering case",
     "summary": "The Enforcement Directorate has provisionally attached properties and financial assets worth Rs 1,413.94 crore linked to businessman Sudhir Valia and Suraksha ARC in the Yes Bank money laundering case. The agency alleges Yes Bank itself indirectly funded Suraksha ARC's mandatory cash contribution."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hardoi-tent-house-labourer-murdered-two-detained-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hardoi-tent-house-labourer-murdered-two-detained-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "hardoi-tent-house-labourer-murdered-two-detained-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hardoi-tent-house-labourer-murdered-two-detained-december-10.jpg",
-   "publishedAt": "2026-12-10T15:54:29+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Hardoi",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "हरदोई में टेंट हाउस के मजदूर की हत्या, संचालक समेत 2 लोग हिरासत में",
-    "summary": "उत्तर प्रदेश के हरदोई में कोतवाली शहर क्षेत्र के धियर महोलिया में एक टेंट हाउस में काम करने वाले मजदूर इंद्र प्रताप उर्फ बड़क्के की हत्या कर दी गई। बुधवार देर शाम उसका शव टेंट हाउस के गोदाम के पास मिला; पुलिस ने संदेह के आधार पर टेंट हाउस संचालक समेत 2 लोगों को हिरासत में लेकर पूछताछ शुरू कर दी है।"
-   },
-   "en": {
-    "title": "Labourer murdered at tent house in Hardoi, two detained including owner",
-    "summary": "A labourer, Indra Pratap alias Badakke, who worked at a tent house in Dhir Maholiya under the City police station area of Hardoi in Uttar Pradesh, was found murdered on Wednesday evening. Police have detained two people, including the tent house owner, on suspicion and are questioning them."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vinesh-phogat-wfi-six-month-suspension-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vinesh-phogat-wfi-six-month-suspension-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "vinesh-phogat-wfi-six-month-suspension-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vinesh-phogat-wfi-six-month-suspension-december-10.jpg",
-   "publishedAt": "2026-12-10T15:54:29+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Wrestling",
-   "trending": true,
-   "hi": {
-    "title": "विनेश फोगाट पर 6 महीने का प्रतिबंध, कुश्ती महासंघ की आम सभा ने मुहर लगाई",
-    "summary": "भारतीय कुश्ती महासंघ की वार्षिक आम सभा ने अनुशासन समिति के फैसले पर मुहर लगाते हुए 2 बार की विश्व चैंपियनशिप कांस्य पदक विजेता विनेश फोगाट को 6 महीने के लिए निलंबित कर दिया है। हालांकि दिल्ली उच्च न्यायालय की समय-सीमा बीतने के बाद लिया गया यह फैसला 20 जनवरी 2027 की सुनवाई तक प्रभाव में आने पर सवालों के घेरे में है।"
-   },
-   "en": {
-    "title": "Vinesh Phogat suspended for six months as WFI general body ratifies ban",
-    "summary": "The Wrestling Federation of India's annual general meeting has ratified a disciplinary committee decision to suspend two-time World Championships bronze medallist Vinesh Phogat for six months. The decision, taken after a Delhi High Court deadline, may remain on hold until a hearing on January 20, 2027."
    }
   }
  ]
