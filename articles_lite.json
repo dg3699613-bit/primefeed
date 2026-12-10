@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-10T10:09:13+05:30",
+ "updatedAt": "2026-12-10T10:11:07+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mukesh-sah-28-found-dead-hanging-from-tractor-nirmali-supaul-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mukesh-sah-28-found-dead-hanging-from-tractor-nirmali-supaul-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Supaul",
+   "en": {
+    "summary": "The body of 28-year-old tractor driver Mukesh Kumar Sah was found hanging from his tractor in Majhari panchayat under the Nirmali police station area of Bihar's Supaul district on Wednesday. His family has suspected murder, while police say the death is under investigation and no cause has been stated.",
+    "title": "Mukesh Sah, 28, found dead hanging from tractor in Supaul's Nirmali; police investigating"
+   },
+   "featured": false,
+   "hi": {
+    "summary": "बिहार के सुपौल जिले के निर्मली थाना क्षेत्र की मझारी पंचायत में बुधवार को 28 वर्षीय ट्रैक्टर चालक मुकेश कुमार साह का शव उनके ट्रैक्टर से लटका मिला। परिजनों ने हत्या की आशंका जताई है, जबकि पुलिस का कहना है कि मौत की जांच की जा रही है और अभी कारण स्पष्ट नहीं किया गया है।",
+    "title": "सुपौल के निर्मली में ट्रैक्टर से लटका मिला 28 वर्षीय मुकेश साह का शव, मौत की जांच में जुटी पुलिस"
+   },
+   "id": "mukesh-sah-28-found-dead-hanging-from-tractor-nirmali-supaul-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mukesh-sah-28-found-dead-hanging-from-tractor-nirmali-supaul-december-09.jpg",
+   "source": "PrimeFeed Desk",
+   "state": "Bihar",
+   "sub": "Police & Crime",
+   "trending": true,
+   "publishedAt": "2026-12-10T10:11:07+05:30"
+  },
   {
    "id": "rajendra-gode-medical-college-amravati-fined-25-lakh-3-students-denied-admission-december-10",
    "category": "Education",
@@ -3262,29 +3285,6 @@
    "source": "PrimeFeed Desk",
    "state": "Telangana",
    "sub": "Diseases",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thirupparankundram-dargah-sc-reserves-order-urs-flag-hoisting-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thirupparankundram-dargah-sc-reserves-order-urs-flag-hoisting-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Madurai",
-   "en": {
-    "summary": "The Supreme Court on Wednesday reserved its order on the Sikkandar Badusah Dargah committee's plea over the Urs festival and flag-hoisting at Thirupparankundram Hill, saying it will rule at 10.30 am on Thursday. The Bench made it clear the Urs will be permitted — the only dispute is where the flag is hoisted.",
-    "title": "Thirupparankundram dargah: Supreme Court says Urs will be allowed, only flag-hoisting in dispute; order tomorrow at 10.30 am"
-   },
-   "featured": false,
-   "hi": {
-    "summary": "सुप्रीम कोर्ट ने बुधवार को तिरुप्परंकुंद्रम पहाड़ी पर सिकंदर बादुशा दरगाह कमेटी की उर्स और ध्वजारोहण को लेकर दायर याचिका पर आदेश सुरक्षित रख लिया और कहा कि गुरुवार सुबह 10:30 बजे आदेश सुनाया जाएगा। बेंच ने साफ कहा कि उर्स की इजाज़त दी जाएगी — विवाद सिर्फ इस बात पर है कि झंडा कहाँ फहराया जाए।",
-    "title": "तिरुप्परंकुंद्रम दरगाह: उर्स की इजाज़त, सिर्फ ध्वजारोहण पर पेंच — सुप्रीम कोर्ट कल 10:30 बजे सुनाएगा आदेश"
-   },
-   "id": "thirupparankundram-dargah-sc-reserves-order-urs-flag-hoisting-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/thirupparankundram-dargah-sc-reserves-order-urs-flag-hoisting-december-09.jpg",
-   "publishedAt": "2026-12-09T13:12:05+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Tamil Nadu",
-   "sub": "Courts",
    "trending": true
   }
  ]
