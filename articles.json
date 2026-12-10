@@ -1,6 +1,54 @@
 {
  "articles": [
   {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bengaluru-fog-36-flights-delayed-kempegowda-airport-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bengaluru-fog-36-flights-delayed-kempegowda-airport-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "en": {
+    "body": "Bengaluru: Dense fog brought flight operations at Bengaluru's Kempegowda International Airport to a crawl on Thursday morning. Delays that began at 6:25 am soon spread to 36 flights — 28 departures and 8 arrivals — as visibility on the airfield dropped to around 100 metres.\n\nAirport officials told The Hindu that the delays started at 6:25 am, with about 30 flights affected in the first count. A later update put the number at 36. The delays had a cascading effect on later departures, though officials said the backlog was gradually clearing.\n\nThe fog came with temperatures below normal for the city. The minimum recorded at the airport at 8:30 am was 12.4 degrees Celsius, while the older HAL airport recorded 14.1 degrees. The India Meteorological Department has forecast fog and mist during the early morning hours in Bengaluru and the neighbourhood.\n\nIndiGo and Akasa Air issued travel advisories for passengers. IndiGo asked travellers to check their flight status before heading to the airport. The fog at the airport is known as radiation fog, common between November and February from 3 am to 8:30 am, when it regularly disrupts flight operations.\n\nThe Ministry of Civil Aviation has also reviewed preparations for the coming winter fog season, which runs from December 15, 2026, to February 15, 2027.\n\nPhoto: The Hindu",
+    "summary": "Dense fog delayed 36 flights at Bengaluru's Kempegowda International Airport on Thursday morning — 28 departures and 8 arrivals — as visibility dropped to around 100 metres. The airport recorded a minimum temperature of 12.4 degrees Celsius, and airlines issued advisories asking passengers to check flight status.",
+    "title": "Dense fog delays 36 flights at Bengaluru's Kempegowda airport as visibility drops to 100 metres"
+   },
+   "featured": false,
+   "hi": {
+    "body": "बेंगलुरु: गुरुवार की सुबह घने कोहरे ने बेंगलुरु के केम्पेगौड़ा अंतरराष्ट्रीय एयरपोर्ट पर उड़ानों की रफ्तार थाम दी। सुबह 6:25 बजे से शुरू हुई देरी ने देखते ही देखते 36 उड़ानों को अपनी चपेट में ले लिया, जिनमें 28 प्रस्थान करने वाली और 8 आने वाली उड़ानें शामिल थीं। कोहरे के कारण सुबह के समय विजिबिलिटी घटकर करीब 100 मीटर रह गई थी।\n\nएयरपोर्ट अधिकारियों ने द हिंदू को बताया कि देरी सुबह 6:25 बजे शुरू हुई और शुरुआती जानकारी में करीब 30 उड़ानों के प्रभावित होने की बात सामने आई थी। बाद के अपडेट में यह संख्या बढ़कर 36 हो गई। देरी का असर आगे की उड़ानों पर भी पड़ा, हालांकि अधिकारियों का कहना है कि बैकलॉग धीरे-धीरे खत्म हो रहा है।\n\nकोहरे के साथ शहर में तापमान भी सामान्य से नीचे चला गया। एयरपोर्ट पर सुबह 8:30 बजे न्यूनतम तापमान 12.4 डिग्री सेल्सियस दर्ज किया गया, जबकि एचएएल एयरपोर्ट पर यह 14.1 डिग्री सेल्सियस रहा। मौसम विभाग ने बेंगलुरु और आसपास के इलाकों में सुबह के समय कोहरे और धुंध की संभावना जताई है।\n\nइंडिगो और अकासा एयर ने यात्रियों के लिए एडवाइजरी जारी की है। इंडिगो ने यात्रियों से अपनी उड़ान की स्थिति जांचकर ही एयरपोर्ट के लिए निकलने को कहा है। केम्पेगौड़ा एयरपोर्ट पर नवंबर से फरवरी के बीच सुबह 3 बजे से 8:30 बजे तक इस तरह का रेडिएशन फॉग आम है, जिससे उड़ान संचालन प्रभावित होता है।\n\nनागरिक उड्डयन मंत्रालय ने आगामी सर्दियों के कोहरा सीज़न की तैयारियों की समीक्षा भी की है, जो 15 दिसंबर 2026 से 15 फरवरी 2027 तक चलेगा।\n\nफ़ोटो साभार: द हिंदू",
+    "summary": "बेंगलुरु के केम्पेगौड़ा अंतरराष्ट्रीय एयरपोर्ट पर गुरुवार की सुबह घने कोहरे से 36 उड़ानें देरी से चलीं, जिनमें 28 प्रस्थान करने वाली और 8 आने वाली उड़ानें शामिल थीं। सुबह के समय विजिबिलिटी घटकर करीब 100 मीटर रह गई थी, और एयरपोर्ट पर न्यूनतम तापमान 12.4 डिग्री सेल्सियस दर्ज किया गया।",
+    "title": "बेंगलुरु में घने कोहरे से केम्पेगौड़ा एयरपोर्ट पर 36 उड़ानें लेट, विजिबिलिटी 100 मीटर रह गई"
+   },
+   "id": "bengaluru-fog-36-flights-delayed-kempegowda-airport-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bengaluru-fog-36-flights-delayed-kempegowda-airport-december-10.jpg",
+   "publishedAt": "2026-12-10T13:20:22+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "IMD Alerts",
+   "trending": true,
+   "district": "Bengaluru Rural",
+   "state": "Karnataka"
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cwc-meeting-delhi-kharge-delimitation-850-seats-china-legislature-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cwc-meeting-delhi-kharge-delimitation-850-seats-china-legislature-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "en": {
+    "body": "New Delhi: Congress president Mallikarjun Kharge on Thursday accused the central government of using the delimitation process to weaken the Opposition, telling the Congress Working Committee (CWC) that expanding the Lok Sabha to 850 seats would make it resemble the Chinese legislature.\n\nThe meeting at the party's Indira Bhawan headquarters in New Delhi was attended by Congress Parliamentary Party chairperson Sonia Gandhi, Leader of Opposition in the Lok Sabha Rahul Gandhi, general secretaries Priyanka Gandhi Vadra, Jairam Ramesh and K. C. Venugopal, and other senior leaders. Chief ministers of Congress-ruled states also attended.\n\nKharge said the meeting discussed the fallout of the passage of the delimitation-linked bills, cross-voting by opposition MPs and the future of the INDIA bloc. He alleged that the government made no effort to build consensus before introducing the three bills. He noted that the bills had failed on April 17, 2026, for want of a two-thirds majority, and alleged that the government had spent the past eight months securing the numbers.\n\nHe said seats for Scheduled Castes and Scheduled Tribes would be allocated on the basis of 2011 population figures, even though their share of the population has risen from 25 per cent to 31 per cent. Kharge demanded that the allocation be based on the 2027 census, the results of which are due in a few months.\n\nKharge also alleged that preparations were under way to set up a 'rubber-stamp' Delimitation Commission, in which the Home Minister would dictate the terms and the Commission would merely affix its signature. He pointed out that earlier delimitation exercises had taken between three and six years, while the government wants to redraw 850 Lok Sabha seats and more than 6,000 Assembly seats within two years.\n\nThe Lok Sabha passed the Constitution (132nd Amendment) Bill on December 1 by 363 votes to 166, and the Rajya Sabha cleared the three bills on Thursday. Kharge said the Congress must start preparing 850 candidates in advance for the 2029 Lok Sabha elections and treat the coming elections in Uttar Pradesh, Uttarakhand, Punjab, Goa and Manipur as a 'test of fire'.\n\nPhoto: PTI",
+    "summary": "At the Congress Working Committee meeting in Delhi, party president Mallikarjun Kharge accused the central government of using the delimitation process to weaken the Opposition, saying an 850-seat Lok Sabha would resemble the Chinese legislature. He asked the party to start preparing 850 candidates for the 2029 Lok Sabha elections.",
+    "title": "At CWC meet, Kharge says delimitation is being used to weaken Opposition; 850-seat Lok Sabha would resemble 'Chinese legislature'"
+   },
+   "featured": false,
+   "hi": {
+    "body": "नई दिल्ली: कांग्रेस कार्य समिति की गुरुवार को दिल्ली में हुई अहम बैठक में पार्टी अध्यक्ष मल्लिकार्जुन खरगे ने केंद्र सरकार पर परिसीमन की प्रक्रिया का इस्तेमाल विपक्ष को कमजोर करने के लिए करने का आरोप लगाया। इंदिरा भवन में हुई बैठक में उन्होंने कहा कि लोकसभा की सीटें बढ़ाकर 850 करना उसे चीन की विधायिका जैसा बना देगा।\n\nबैठक में कांग्रेस संसदीय दल की अध्यक्ष सोनिया गांधी, लोकसभा में नेता प्रतिपक्ष राहुल गांधी, महासचिव प्रियंका गांधी वाड्रा, जयराम रमेश और के. सी. वेणुगोपाल समेत वरिष्ठ नेता मौजूद रहे। कांग्रेस शासित राज्यों के मुख्यमंत्री भी बैठक में शामिल हुए।\n\nखरगे ने कहा कि बैठक में परिसीमन विधेयक के पारित होने के बाद की स्थिति, विपक्षी सांसदों की क्रॉस वोटिंग और इंडिया गठबंधन के भविष्य पर चर्चा हुई। उन्होंने आरोप लगाया कि सरकार ने तीनों विधेयकों को लाने से पहले आम सहमति बनाने की कोई कोशिश नहीं की। उन्होंने कहा कि 17 अप्रैल 2026 को दो-तिहाई बहुमत न मिलने से ये विधेयक गिर गए थे, लेकिन सरकार ने पिछले 8 महीनों में बहुमत जुटाने के कई कदम उठाए।\n\nउन्होंने कहा कि अनुसूचित जाति और जनजाति के लिए सीटों का निर्धारण 2011 की जनगणना के आंकड़ों के आधार पर किया जाएगा, जबकि उनकी आबादी का हिस्सा 25 प्रतिशत से बढ़कर 31 प्रतिशत हो चुका है। खरगे ने मांग की कि सीटों का बंटवारा 2027 की जनगणना के आधार पर हो, जिसके नतीजे कुछ ही महीनों में आने वाले हैं।\n\nखरगे ने यह भी कहा कि परिसीमन आयोग को 'रबर स्टैंप' बनाने की तैयारी है, जिसमें गृह मंत्री शर्तें तय करेंगे और आयोग सिर्फ हस्ताक्षर करेगा। उन्होंने कहा कि पहले की परिसीमन प्रक्रियाओं में 3 से 6 साल लगते थे, जबकि सरकार 850 लोकसभा और 6,000 से ज़्यादा विधानसभा सीटों का परिसीमन 2 साल में पूरा करना चाहती है।\n\nलोकसभा ने 1 दिसंबर को संविधान (132वाँ संशोधन) विधेयक को 363 के मुकाबले 166 मतों से पारित किया था, और राज्यसभा ने गुरुवार को तीनों विधेयकों को मंज़ूरी दे दी। खरगे ने कहा कि कांग्रेस को 2029 के लोकसभा चुनाव के लिए 850 उम्मीदवारों की तैयारी अभी से शुरू करनी होगी और उत्तर प्रदेश, उत्तराखंड, पंजाब, गोवा और मणिपुर के आगामी चुनावों को 'अग्निपरीक्षा' की तरह लेना होगा।\n\nफ़ोटो साभार: पीटीआई",
+    "summary": "दिल्ली में कांग्रेस कार्य समिति की बैठक में अध्यक्ष मल्लिकार्जुन खरगे ने केंद्र सरकार पर परिसीमन की प्रक्रिया का इस्तेमाल विपक्ष को कमजोर करने के लिए करने का आरोप लगाया। उन्होंने कहा कि लोकसभा की सीटें बढ़ाकर 850 करना उसे चीन की विधायिका जैसा बना देगा, और 2029 के चुनाव के लिए 850 उम्मीदवारों की तैयारी अभी से शुरू करने को कहा।",
+    "title": "CWC बैठक में खरगे का हमला: परिसीमन से विपक्ष को कमजोर कर रही सरकार, 850 सीटों वाली लोकसभा 'चीनी विधायिका' जैसी होगी"
+   },
+   "id": "cwc-meeting-delhi-kharge-delimitation-850-seats-china-legislature-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cwc-meeting-delhi-kharge-delimitation-850-seats-china-legislature-december-10.jpg",
+   "publishedAt": "2026-12-10T13:20:22+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Congress",
+   "trending": true
+  },
+  {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/churu-wire-theft-gang-police-action-two-held-three-policemen-injured-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/churu-wire-theft-gang-police-action-two-held-three-policemen-injured-december-10-hi.mp3",
    "breaking": false,
@@ -94671,5 +94719,5 @@
    "trending": false
   }
  ],
- "updatedAt": "2026-12-10T13:11:01+05:30"
+ "updatedAt": "2026-12-10T13:21:57+05:30"
 }
