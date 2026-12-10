@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mukesh-sah-28-found-dead-hanging-from-tractor-nirmali-supaul-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mukesh-sah-28-found-dead-hanging-from-tractor-nirmali-supaul-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Supaul",
+   "en": {
+    "body": "Supaul: The body of a 28-year-old man was found hanging from a tractor in the Nirmali police station area of Bihar's Supaul district on Wednesday, December 9. The deceased was identified as Mukesh Kumar Sah, a resident of Ward 7 of Majhari panchayat and the son of Ram Sah.\n\nMukesh was a tractor driver and also owned the tractor. He had gone to plough a field, and his body was later found hanging from the same tractor. The discovery caused a stir in the area, and local residents gathered at the spot.\n\nHis family has expressed suspicion of murder in connection with the death. Police have not stated a cause so far, and the death has been described neither as suicide nor as murder. The case is under investigation, and the cause of death is expected to become clear only as the inquiry progresses.\n\nMukesh's death has cast a pall of gloom over his family and the village.\n\nPhoto: Pexels / Kat Wilcox",
+    "summary": "The body of 28-year-old tractor driver Mukesh Kumar Sah was found hanging from his tractor in Majhari panchayat under the Nirmali police station area of Bihar's Supaul district on Wednesday. His family has suspected murder, while police say the death is under investigation and no cause has been stated.",
+    "title": "Mukesh Sah, 28, found dead hanging from tractor in Supaul's Nirmali; police investigating"
+   },
+   "featured": false,
+   "hi": {
+    "body": "सुपौल: जिले के निर्मली थाना क्षेत्र में बुधवार, 9 दिसंबर को 28 वर्षीय युवक का शव ट्रैक्टर से लटका मिला। मृतक की पहचान मझारी पंचायत के वार्ड संख्या 7 निवासी राम साह के पुत्र मुकेश कुमार साह के रूप में हुई है। शव मिलने के बाद इलाके में सनसनी फैल गई और मौके पर स्थानीय लोगों की भीड़ जुट गई।\n\nमुकेश कुमार साह ट्रैक्टर चालक थे और ट्रैक्टर के मालिक भी थे। जानकारी के मुताबिक वह खेत जोतने के लिए गए थे। बाद में उनका शव उसी ट्रैक्टर से लटका हुआ मिला।\n\nपरिजनों ने मुकेश की मौत को लेकर हत्या की आशंका जताई है। वहीं पुलिस मौत की जांच में जुटी है। पुलिस ने अभी मौत का कारण स्पष्ट नहीं किया है और इसे न तो आत्महत्या बताया है और न ही हत्या। जांच आगे बढ़ने के बाद ही मौत की असली वजह सामने आने की बात कही जा रही है।\n\nमुकेश की मौत से परिवार में मातम पसरा है और पूरे गाँव में शोक का माहौल है।\n\nफ़ोटो साभार: Pexels / Kat Wilcox",
+    "summary": "बिहार के सुपौल जिले के निर्मली थाना क्षेत्र की मझारी पंचायत में बुधवार को 28 वर्षीय ट्रैक्टर चालक मुकेश कुमार साह का शव उनके ट्रैक्टर से लटका मिला। परिजनों ने हत्या की आशंका जताई है, जबकि पुलिस का कहना है कि मौत की जांच की जा रही है और अभी कारण स्पष्ट नहीं किया गया है।",
+    "title": "सुपौल के निर्मली में ट्रैक्टर से लटका मिला 28 वर्षीय मुकेश साह का शव, मौत की जांच में जुटी पुलिस"
+   },
+   "id": "mukesh-sah-28-found-dead-hanging-from-tractor-nirmali-supaul-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mukesh-sah-28-found-dead-hanging-from-tractor-nirmali-supaul-december-09.jpg",
+   "source": "PrimeFeed Desk",
+   "state": "Bihar",
+   "sub": "Police & Crime",
+   "trending": true,
+   "publishedAt": "2026-12-10T10:11:07+05:30"
+  },
+  {
    "id": "rajendra-gode-medical-college-amravati-fined-25-lakh-3-students-denied-admission-december-10",
    "category": "Education",
    "sub": "Admissions",
@@ -94162,5 +94187,5 @@
    "trending": false
   }
  ],
- "updatedAt": "2026-12-10T10:09:13+05:30"
+ "updatedAt": "2026-12-10T10:11:07+05:30"
 }
