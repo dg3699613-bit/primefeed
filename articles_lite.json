@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-10T09:49:58+05:30",
+ "updatedAt": "2026-12-10T09:53:08+05:30",
  "articles": [
+  {
+   "id": "farmer-and-wife-found-dead-in-gadag-mallasamudra-after-amavasya-night-december-09",
+   "category": "State & Local",
+   "sub": "South India",
+   "source": "PrimeFeed Desk",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Gadag",
+   "state": "Karnataka",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/farmer-and-wife-found-dead-in-gadag-mallasamudra-after-amavasya-night-december-09.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/farmer-and-wife-found-dead-in-gadag-mallasamudra-after-amavasya-night-december-09-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/farmer-and-wife-found-dead-in-gadag-mallasamudra-after-amavasya-night-december-09-en.mp3",
+   "hi": {
+    "title": "गदग के मल्लसमुद्र में अमावस्या की रात परिवार संग भोजन के बाद दंपति मृत मिले, पुलिस को हत्या-आत्महत्या का संदेह",
+    "summary": "कार्तिक अमावस्या की रात परिवार के साथ हुग्गी का भोजन करने वाले किसान दंपति सुबह गदग तालुका के मल्लसमुद्र गाँव में मृत पाए गए। पुलिस को संदेह है कि पति ने पत्नी की हत्या कर खुद भी जान दी, लेकिन असली कारण और वजह जाँच के बाद ही साफ होगी।"
+   },
+   "en": {
+    "title": "Farmer and Wife Found Dead in Gadag's Mallasamudra After Amavasya Night Family Meal",
+    "summary": "A farmer couple who had shared a festive huggi meal with their family on Kartik Amavasya night were found dead by morning in Mallasamudra village of Gadag taluk. Police suspect the husband killed his wife before taking his own life, but say the exact cause and motive will be known only after the investigation."
+   },
+   "publishedAt": "2026-12-10T09:53:08+05:30"
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolar-kgf-two-women-arrested-87-grams-gold-jewellery-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolar-kgf-two-women-arrested-87-grams-gold-jewellery-december-10-hi.mp3",
@@ -3258,29 +3281,6 @@
    "source": "PrimeFeed Desk",
    "state": "Assam",
    "sub": "Others",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmedabad-crime-branch-mephedrone-factory-gurugram-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmedabad-crime-branch-mephedrone-factory-gurugram-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Gurugram",
-   "en": {
-    "summary": "The Ahmedabad Crime Branch and Gurugram police have busted a mephedrone factory in a farmhouse in Gurugram's Sohna area, arresting three Nigerian nationals. Around 10 kg of finished mephedrone, 500 gm of ganja and 50-60 kg of raw material were seized from a unit that had allegedly been running for about a year.",
-    "title": "Mephedrone factory busted in Gurugram's Sohna: 10 kg MD seized, three Nigerian nationals arrested"
-   },
-   "featured": false,
-   "hi": {
-    "summary": "अहमदाबाद क्राइम ब्रांच और गुरुग्राम पुलिस ने गुरुग्राम के सोहना इलाके में एक फार्महाउस में चल रही मेफेड्रोन फैक्ट्री का भंडाफोड़ किया है। 3 नाइजीरियाई नागरिक गिरफ्तार हुए हैं। करीब 10 किलो तैयार मेफेड्रोन, 500 ग्राम गांजा और 50-60 किलो कच्चा माल जब्त हुआ है। यह इकाई करीब 1 साल से चल रही थी।",
-    "title": "गुरुग्राम के सोहना में एमडी ड्रग फैक्ट्री का भंडाफोड़, 10 किलो मेफेड्रोन जब्त; 3 नाइजीरियाई गिरफ्तार"
-   },
-   "id": "ahmedabad-crime-branch-mephedrone-factory-gurugram-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ahmedabad-crime-branch-mephedrone-factory-gurugram-december-09.jpg",
-   "publishedAt": "2026-12-09T12:36:37+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Haryana",
-   "sub": "Police & Crime",
    "trending": true
   }
  ]
