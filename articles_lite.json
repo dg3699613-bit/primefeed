@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T01:15:38+05:30",
+ "updatedAt": "2026-12-11T01:26:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/devanahalli-foxconn-bus-pedestrian-killed-mob-sets-bus-fire-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/devanahalli-foxconn-bus-pedestrian-killed-mob-sets-bus-fire-december-10-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "devanahalli-foxconn-bus-pedestrian-killed-mob-sets-bus-fire-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/devanahalli-foxconn-bus-pedestrian-killed-mob-sets-bus-fire-december-10.jpg",
+   "publishedAt": "2026-12-11T01:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": false,
+   "district": "Bengaluru Rural",
+   "state": "Karnataka",
+   "hi": {
+    "title": "देवनहल्ली में फॉक्सकॉन बस की टक्कर से 70 वर्षीय बुज़ुर्ग की मौत, गुस्साई भीड़ ने बस फूंकी",
+    "summary": "बेंगलुरु रूरल ज़िले के देवनहल्ली में बुधवार रात कंपनी की बस की कथित टक्कर से 70 वर्षीय नारायणप्पा की मौत हो गई और एक अन्य पैदल यात्री घायल हो गया। हादसे के बाद 100 से ज़्यादा लोग मौके पर जमा हो गए और बस में आग लगा दी। स्थानीय लोगों ने इलाके में कंपनी बसों की तेज़ रफ़्तार पर नाराज़गी जताई।"
+   },
+   "en": {
+    "title": "70-year-old pedestrian killed by Foxconn bus in Devanahalli, mob sets bus on fire",
+    "summary": "A 70-year-old man, Narayanappa, was killed and another pedestrian injured after a company bus allegedly hit them in Devanahalli in Bengaluru Rural district on Wednesday night. More than 100 people then gathered at the spot and set the bus ablaze, as residents complained about rash driving by company buses in the locality."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-czech-republic-strategic-partnership-triple-trade-five-years-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-czech-republic-strategic-partnership-triple-trade-five-years-december-10-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": true,
+   "id": "india-czech-republic-strategic-partnership-triple-trade-five-years-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-czech-republic-strategic-partnership-triple-trade-five-years-december-10.jpg",
+   "publishedAt": "2026-12-11T01:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "National",
+   "trending": true,
+   "hi": {
+    "title": "भारत-चेक गणराज्य के रिश्ते रणनीतिक साझेदारी बने, 5 साल में व्यापार 3 गुना करने का लक्ष्य",
+    "summary": "प्राग में प्रधानमंत्री नरेंद्र मोदी और चेक प्रधानमंत्री आंद्रेज बाबिश की वार्ता के बाद भारत और चेक गणराज्य ने अपने द्विपक्षीय संबंधों को रणनीतिक साझेदारी के स्तर तक उठा दिया। दोनों देशों ने 5 साल में सालाना द्विपक्षीय व्यापार को मौजूदा 4 अरब डॉलर से ज़्यादा के स्तर से 3 गुना करने का लक्ष्य रखा और नवाचार व प्रतिभा आवाजाही पर संयुक्त कार्ययोजना शुरू की।"
+   },
+   "en": {
+    "title": "India, Czech Republic elevate ties to strategic partnership, target triple trade in 5 years",
+    "summary": "India and the Czech Republic on Thursday elevated their bilateral ties to a strategic partnership after talks between Prime Minister Narendra Modi and Czech Prime Minister Andrej Babis in Prague. The two sides set a target to triple annual bilateral trade, now over $4 billion, in 5 years and launched a joint action plan on innovation and talent mobility."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maharajganj-nepali-woman-arrested-sonauli-indian-passport-aadhaar-pan-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maharajganj-nepali-woman-arrested-sonauli-indian-passport-aadhaar-pan-december-10-hi.mp3",
@@ -923,7 +967,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-arrives-prague-first-indian-pm-czech-republic-guard-honour-december-10-hi.mp3",
    "breaking": false,
    "category": "India",
-   "featured": true,
+   "featured": false,
    "id": "pm-modi-arrives-prague-first-indian-pm-czech-republic-guard-honour-december-10",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pm-modi-arrives-prague-first-indian-pm-czech-republic-guard-honour-december-10.jpg",
    "publishedAt": "2026-12-10T22:05:00+05:30",
@@ -3285,50 +3329,6 @@
    "en": {
     "title": "Ganga treaty lapses tomorrow: India unlikely to renew it on old terms",
     "summary": "The 30-year Ganga Water Treaty with Bangladesh expires on 11 December. New Delhi says it cannot simply be renewed on the 1996 terms and wants a fresh deal that reflects three decades of change in water needs, river flows and climate."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vandalur-tiger-spotted-day-6-kumki-elephants-schools-shut-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vandalur-tiger-spotted-day-6-kumki-elephants-schools-shut-december-10-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "vandalur-tiger-spotted-day-6-kumki-elephants-schools-shut-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vandalur-tiger-spotted-day-6-kumki-elephants-schools-shut-december-10.jpg",
-   "publishedAt": "2026-12-10T11:53:20+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "South India",
-   "trending": true,
-   "district": "Chengalpattu",
-   "state": "Tamil Nadu",
-   "hi": {
-    "title": "वंडालूर बाघ छठे दिन फिर दिखा, कुमकी हाथी तलाश में उतरे; चेंगलपट्टू में स्कूल बंद",
-    "summary": "वंडालूर बचाव केंद्र से भागा 12 साल का बाघ टी37 गुरुवार सुबह जंगल में कैमरा ट्रैप में फिर दिखा। तलाश छठे दिन में पहुँच गई है और मुदुमलाई से लाए गए 2 कुमकी हाथी घने जंगल में उसकी खोज में उतर गए हैं। एहतियात के तौर पर वंडालूर तालुक के सभी स्कूल-कॉलेज गुरुवार को बंद रखे गए।"
-   },
-   "en": {
-    "title": "Vandalur tiger spotted again on day 6 as kumki elephants join hunt; schools shut in Chengalpattu",
-    "summary": "The tiger that escaped from the Vandalur rescue centre was caught on a camera trap inside the forest in the early hours of Thursday, as the search entered its sixth day. Two kumki elephants from Mudumalai have joined the hunt, and schools and colleges in Vandalur taluk have been shut as a precaution."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/spicejet-dgca-probe-six-aircraft-new-bookings-halt-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/spicejet-dgca-probe-six-aircraft-new-bookings-halt-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "featured": false,
-   "id": "spicejet-dgca-probe-six-aircraft-new-bookings-halt-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/spicejet-dgca-probe-six-aircraft-new-bookings-halt-december-10.jpg",
-   "publishedAt": "2026-12-10T11:53:20+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Aviation",
-   "trending": true,
-   "hi": {
-    "title": "डीजीसीए ने स्पाइसजेट के 6 विमानों की जाँच शुरू की, नई बुकिंग रोकने को कहा",
-    "summary": "भारत के विमानन नियामक ने स्पाइसजेट के 6 चालू विमानों के रखरखाव की जाँच शुरू कर दी है और एयरलाइन से नई बुकिंग लेना बंद करने को कहा है। बीएसई ने एयरलाइन के शेयरों में कारोबार भी रोक दिया है। एयरलाइन 6 दिन की रोक के बाद 11 दिसंबर से उड़ानें फिर शुरू करने वाली थी।"
-   },
-   "en": {
-    "title": "DGCA probes SpiceJet's six aircraft, tells airline to stop taking new bookings",
-    "summary": "India's aviation regulator has opened a probe into the maintenance of SpiceJet's 6 operational aircraft and asked the airline to stop taking new bookings, days before it was to restart scheduled flights after a 6-day suspension. Trading in the airline's shares has also been suspended by the BSE."
    }
   }
  ]
