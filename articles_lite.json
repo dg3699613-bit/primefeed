@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T04:26:26+05:30",
+ "updatedAt": "2026-12-11T04:37:10+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mokokchung-district-hospital-third-als-ambulance-nhpc-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mokokchung-district-hospital-third-als-ambulance-nhpc-december-10-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "mokokchung-district-hospital-third-als-ambulance-nhpc-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mokokchung-district-hospital-third-als-ambulance-nhpc-december-10.jpg",
+   "publishedAt": "2026-12-11T04:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Mokokchung",
+   "state": "Nagaland",
+   "hi": {
+    "title": "मोकोकचुंग जिला अस्पताल को इस साल तीसरी एएलएस एंबुलेंस मिली, एनएचपीसी ने सौंपी",
+    "summary": "नागालैंड के मोकोकचुंग जिला अस्पताल को एनएचपीसी की सीएसआर योजना से नई एडवांस्ड लाइफ सपोर्ट एंबुलेंस मिली है। अस्पताल के पास अब सीएसआर से मिली 3 एएलएस एंबुलेंस हो गई हैं।"
+   },
+   "en": {
+    "title": "Mokokchung district hospital gets third ALS ambulance this year as NHPC hands over new vehicle",
+    "summary": "Dr Imkongliba Memorial District Hospital in Mokokchung has received a new Advanced Life Support ambulance from NHPC under its CSR initiative, its third such ambulance under CSR in 2026."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/haryana-stf-17-fugitives-brought-back-abroad-765-arrests-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/haryana-stf-17-fugitives-brought-back-abroad-765-arrests-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "haryana-stf-17-fugitives-brought-back-abroad-765-arrests-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/haryana-stf-17-fugitives-brought-back-abroad-765-arrests-december-10.jpg",
+   "publishedAt": "2026-12-11T04:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "hi": {
+    "title": "हरियाणा एसटीएफ विदेश से 17 भगोड़े वापस लाई, 2026 में 765 आरोपी गिरफ्तार",
+    "summary": "हरियाणा पुलिस के मुताबिक एसटीएफ ने 2026 में विदेश से 17 अपराधियों को निर्वासन या प्रत्यर्पण के जरिए भारत वापस लाया है। साल भर में 765 आरोपी गिरफ्तार किए गए, जिनमें 382 गैंग सदस्य शामिल हैं।"
+   },
+   "en": {
+    "title": "Haryana STF brings back 17 fugitives from abroad in 2026, arrests 765 accused",
+    "summary": "Haryana Police says its Special Task Force brought 17 criminals back to India through deportation or extradition in 2026 and arrested 765 accused during the year, including 382 gang members."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/etawah-unordered-meesho-parcel-blood-stained-kurta-teacher-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/etawah-unordered-meesho-parcel-blood-stained-kurta-teacher-december-10-hi.mp3",
@@ -3279,50 +3323,6 @@
    "en": {
     "title": "Vinesh Phogat suspended for six months as WFI general body ratifies ban",
     "summary": "The Wrestling Federation of India's annual general meeting has ratified a disciplinary committee decision to suspend two-time World Championships bronze medallist Vinesh Phogat for six months. The decision, taken after a Delhi High Court deadline, may remain on hold until a hearing on January 20, 2027."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kandhamal-maoist-dump-12-rifles-ubgl-recovered-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kandhamal-maoist-dump-12-rifles-ubgl-recovered-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "kandhamal-maoist-dump-12-rifles-ubgl-recovered-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kandhamal-maoist-dump-12-rifles-ubgl-recovered-december-10.jpg",
-   "publishedAt": "2026-12-10T15:47:41+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Kandhamal",
-   "state": "Odisha",
-   "hi": {
-    "title": "कंधमाल में माओवादी ठिकाने से 12 राइफलें और यूबीजीएल बरामद, एसपी बोले — जिला अब माओवाद-मुक्त",
-    "summary": "ओडिशा के कंधमाल जिले में सुरक्षा बलों ने ब्रह्मणीगांव थाना क्षेत्र के घरबैरहा जंगल में छिपाए गए माओवादी डंप से 12 राइफलें और 1 अंडर-बैरल ग्रेनेड लॉन्चर समेत 13 हथियार बरामद किए हैं। आत्मसमर्पण कर चुके माओवादियों से पूछताछ में मिले सुराग पर बुधवार को यह कार्रवाई हुई; आईईडी, डेटोनेटर, वॉकी-टॉकी और माओवादी साहित्य भी मिला है।"
-   },
-   "en": {
-    "title": "Maoist dump busted in Kandhamal: 12 rifles and a UBGL recovered, SP says district now Maoist-free",
-    "summary": "Security forces have recovered 13 weapons, including 12 rifles and an under-barrel grenade launcher, from a concealed Maoist dump in the Gharabairha forest under Brahmanigaon police station in Odisha's Kandhamal district. The Wednesday operation followed leads from interrogating surrendered Maoists; IEDs, detonators, walkie-talkies and Maoist literature were also seized."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/i4c-cybercrime-network-49-arrested-fake-apps-eight-states-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/i4c-cybercrime-network-49-arrested-fake-apps-eight-states-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "i4c-cybercrime-network-49-arrested-fake-apps-eight-states-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/i4c-cybercrime-network-49-arrested-fake-apps-eight-states-december-10.jpg",
-   "publishedAt": "2026-12-10T15:47:41+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cyber Crime",
-   "trending": true,
-   "hi": {
-    "title": "फर्जी सरकारी ऐप बनाकर बैंक खाते साफ करने वाला नेटवर्क ध्वस्त, 8 राज्यों में छापों में 49 गिरफ्तार",
-    "summary": "गृह मंत्रालय के अधीन भारतीय साइबर अपराध समन्वय केंद्र (आई4सी) ने राज्य पुलिस के साथ मिलकर 8 राज्यों के 38 ठिकानों पर छापे मारकर 49 लोगों को गिरफ्तार किया है। गृह मंत्री अमित शाह के मुताबिक यह नेटवर्क सरकारी सेवाओं और योजनाओं के नाम पर फर्जी एंड्रॉइड ऐप बनाकर लोगों को डाउनलोड करवाता था और फिर उनके बैंक खातों से पैसे निकाल लेता था।"
-   },
-   "en": {
-    "title": "Fake government apps drained bank accounts: 49 arrested as I4C raids 38 locations across 8 states",
-    "summary": "The Indian Cyber Crime Coordination Centre (I4C), working with state police, raided 38 locations across 8 states and arrested 49 people, busting a network that used fake Android apps posing as government services and schemes to access victims' bank accounts and siphon off funds, Home Minister Amit Shah said on Thursday."
    }
   }
  ]
