@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T20:05:37+05:30",
+ "updatedAt": "2026-12-10T20:16:48+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/wayanad-muttil-tree-felling-court-rejects-12-pleas-roji-augustine-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/wayanad-muttil-tree-felling-court-rejects-12-pleas-roji-augustine-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "wayanad-muttil-tree-felling-court-rejects-12-pleas-roji-augustine-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/wayanad-muttil-tree-felling-court-rejects-12-pleas-roji-augustine-december-10.jpg",
+   "publishedAt": "2026-12-10T20:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": false,
+   "district": "Wayanad",
+   "state": "Kerala",
+   "hi": {
+    "title": "मुट्टिल पेड़ कटाई मामला: वायनाड अदालत ने रोझी ऑगस्टीन की 12 याचिकाएं खारिज कीं",
+    "summary": "केरल के वायनाड जिला एवं सत्र न्यायालय ने गुरुवार को मुट्टिल पेड़ कटाई मामले के आरोपी रोझी ऑगस्टीन की 12 याचिकाएं खारिज कर दीं। इन याचिकाओं में दक्षिण वायनाड के वन अधिकारी द्वारा जब्त किए गए पेड़ों की जब्ती को चुनौती दी गई थी। अदालत ने कहा कि कुछ मामलों में याचिका दायर करने में 1,263 दिन तक की देरी हुई, और अब वन विभाग जब्ती की कार्रवाई आगे बढ़ा सकेगा।"
+   },
+   "en": {
+    "title": "Muttil tree-felling case: Wayanad court rejects Roji Augustine's 12 pleas against confiscation",
+    "summary": "The Wayanad District and Sessions Court on Thursday dismissed 12 petitions filed by Roji Augustine, an accused in the Muttil tree-felling case, challenging the confiscation of trees seized by the South Wayanad forest officer. The court noted delays of up to 1,263 days in filing some of the petitions, and the Forest Department can now proceed with the confiscation."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mayawati-readmits-ashok-siddharth-bsp-four-months-after-expulsion-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mayawati-readmits-ashok-siddharth-bsp-four-months-after-expulsion-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "mayawati-readmits-ashok-siddharth-bsp-four-months-after-expulsion-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mayawati-readmits-ashok-siddharth-bsp-four-months-after-expulsion-december-10.jpg",
+   "publishedAt": "2026-12-10T20:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Regional Parties",
+   "trending": true,
+   "hi": {
+    "title": "मायावती ने अशोक सिद्धार्थ को बीएसपी में वापस लिया, 4 महीने पहले किया था निष्कासित",
+    "summary": "बहुजन समाज पार्टी की राष्ट्रीय अध्यक्ष मायावती ने गुरुवार को पूर्व राज्यसभा सदस्य अशोक सिद्धार्थ को पार्टी में वापस ले लिया। सिद्धार्थ मायावती के भतीजे और बीएसपी के राष्ट्रीय संयोजक आकाश आनंद के ससुर हैं और उन्हें 2 अगस्त को पार्टी से निष्कासित किया गया था, जिसके बाद उन्होंने 10 सितंबर को राजनीति से संन्यास की घोषणा कर दी थी। यह वापसी 2027 के उत्तर प्रदेश विधानसभा चुनाव की तैयारियों के बीच हुई है।"
+   },
+   "en": {
+    "title": "Mayawati readmits Ashok Siddharth to BSP four months after expelling him",
+    "summary": "BSP national president Mayawati on Thursday inducted former Rajya Sabha member Ashok Siddharth back into the party. Siddharth, the father-in-law of her nephew and BSP national convenor Akash Anand, was expelled on August 2 and had announced his retirement from politics on September 10. His return comes as the party prepares for the 2027 Uttar Pradesh assembly elections."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/janjgir-champa-23-year-old-woman-found-dead-home-boyfriend-detained-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/janjgir-champa-23-year-old-woman-found-dead-home-boyfriend-detained-december-10-hi.mp3",
@@ -3261,52 +3305,6 @@
    "en": {
     "title": "Gonda's Ramsar wetland Parvati Arga gets Rs 22.99 crore for conservation",
     "summary": "The Centre and the Uttar Pradesh government have approved Rs 22.99 crore for the conservation and management of the Parvati Arga wetland, a Ramsar site in Gonda district. Gonda MP Kirti Vardhan Singh shared the news on social media on Wednesday evening, calling the wetland an integral part of the district's natural heritage."
-   }
-  },
-  {
-   "id": "kupwara-police-attach-6-marla-land-pok-accused-basharat-khan-uapa-december-09",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-10T02:57:57+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Kupwara",
-   "state": "Jammu and Kashmir",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kupwara-police-attach-6-marla-land-pok-accused-basharat-khan-uapa-december-09.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kupwara-police-attach-6-marla-land-pok-accused-basharat-khan-uapa-december-09-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kupwara-police-attach-6-marla-land-pok-accused-basharat-khan-uapa-december-09-en.mp3",
-   "hi": {
-    "title": "कुपवाड़ा में यूएपीए मामले के आरोपी की पीएचसी केरन के पास 6 मरला जमीन कुर्क",
-    "summary": "कुपवाड़ा पुलिस ने गैरकानूनी गतिविधियाँ (रोकथाम) अधिनियम के तहत दर्ज आतंकी मामले में पीएचसी केरन के पास स्थित आरोपी बशरत खान की 6 मरला जमीन कुर्क कर ली है। बशरत खान केरन का रहने वाला है और इस समय पाकिस्तान के कब्जे वाले कश्मीर में रह रहा है। कुर्की कुपवाड़ा के सत्र न्यायाधीश के आदेश पर की गई।"
-   },
-   "en": {
-    "title": "Kupwara Police attach 6 marlas of land of PoK-based accused in UAPA case",
-    "summary": "Kupwara Police have attached 6 marlas of land near PHC Keran belonging to Basharat Khan, a Keran native presently living in Pakistan-occupied Kashmir, in a terror-related case under the Unlawful Activities (Prevention) Act. The attachment was carried out on the orders of the Court of Sessions Judge, Kupwara."
-   }
-  },
-  {
-   "id": "bahraich-encounter-rs-25000-reward-history-sheeter-rizwan-arrested-december-09",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-10T02:38:43+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Bahraich",
-   "state": "Uttar Pradesh",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bahraich-encounter-rs-25000-reward-history-sheeter-rizwan-arrested-december-09.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bahraich-encounter-rs-25000-reward-history-sheeter-rizwan-arrested-december-09-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bahraich-encounter-rs-25000-reward-history-sheeter-rizwan-arrested-december-09-en.mp3",
-   "hi": {
-    "title": "बहराइच में मुठभेड़ के बाद 25,000 रुपये के इनामी हिस्ट्रीशीटर को गोली लगी, गिरफ्तार",
-    "summary": "बहराइच के हरदी थाना क्षेत्र में मंगलवार की देर रात मुठभेड़ के बाद पुलिस ने 25,000 रुपये के इनामी हिस्ट्रीशीटर रिज़वान को गिरफ्तार कर लिया। पुलिस के मुताबिक, उसने पुलिस दल पर गोली चलाई थी, जिसके जवाब में उसके दाएँ पैर में गोली लगी। मौके से 1 देसी पिस्तौल बरामद हुई है।"
-   },
-   "en": {
-    "title": "₹25,000-reward history-sheeter held after encounter in Bahraich, shot in the leg",
-    "summary": "Police in Bahraich arrested Rizwan, a history-sheeter carrying a ₹25,000 reward and 24 criminal cases, after an encounter late on Tuesday night in the Hardi police station area. He was shot in the right leg after allegedly opening fire at a police team, and a country-made pistol was recovered from the spot."
    }
   }
  ]
