@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T21:49:44+05:30",
+ "updatedAt": "2026-12-10T22:05:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/baloda-bazar-cm-sai-sonakhan-veer-narayan-singh-tribute-solar-21-villages-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/baloda-bazar-cm-sai-sonakhan-veer-narayan-singh-tribute-solar-21-villages-december-10-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "en": {
+    "summary": "Chhattisgarh Chief Minister Vishnu Deo Sai reached Sonakhan, the birthplace of the state's first martyr Veer Narayan Singh, on his martyrdom day on Thursday, offered floral tributes at his statue and honoured his descendants. He announced mini solar grids for 21 villages of the Barnawapara area and several road and development works, including a 5.8 km road from Rawan to Chandradai.",
+    "title": "CM Sai pays tribute to Veer Narayan Singh at Sonakhan, announces solar power for 21 Barnawapara villages"
+   },
+   "featured": false,
+   "hi": {
+    "summary": "छत्तीसगढ़ के पहले शहीद वीर नारायण सिंह के बलिदान दिवस पर मुख्यमंत्री विष्णुदेव साय गुरुवार को उनकी जन्मभूमि सोनाखान पहुंचे, प्रतिमा पर श्रद्धासुमन अर्पित किए और वंशजों को सम्मानित किया। उन्होंने बारनवापारा के 21 गांवों में मिनी सोलर ग्रिड, रवान से चांदरदाई तक 5.8 किलोमीटर सड़क समेत कई विकास कार्यों की घोषणा की।",
+    "title": "सोनाखान में वीर नारायण सिंह को श्रद्धांजलि, सीएम साय ने बारनवापारा के 21 गांवों में सोलर बिजली का किया ऐलान"
+   },
+   "id": "baloda-bazar-cm-sai-sonakhan-veer-narayan-singh-tribute-solar-21-villages-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/baloda-bazar-cm-sai-sonakhan-veer-narayan-singh-tribute-solar-21-villages-december-10.jpg",
+   "publishedAt": "2026-12-10T22:05:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Baloda Bazar",
+   "state": "Chhattisgarh"
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-arrives-prague-first-indian-pm-czech-republic-guard-honour-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-arrives-prague-first-indian-pm-czech-republic-guard-honour-december-10-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "en": {
+    "summary": "Prime Minister Narendra Modi arrived in Prague, the capital of the Czech Republic, on Thursday, becoming the first Indian prime minister to visit the country. He was received at the airport by Deputy Prime Minister and Foreign Minister Petr Macinka and accorded a guard of honour. Modi will hold talks with Prime Minister Andrej Babis and call on President Petr Pavel.",
+    "title": "PM Modi arrives in Prague, first Indian prime minister to visit Czech Republic, accorded guard of honour"
+   },
+   "featured": true,
+   "hi": {
+    "summary": "प्रधानमंत्री नरेंद्र मोदी गुरुवार को चेक गणराज्य की राजधानी प्राग पहुंचे। वह चेक गणराज्य का दौरा करने वाले पहले भारतीय प्रधानमंत्री हैं। एयरपोर्ट पर उप प्रधानमंत्री और विदेश मंत्री पेट्र मैसिंका ने उनका स्वागत किया और उन्हें गार्ड ऑफ ऑनर दिया गया। मोदी प्रधानमंत्री आंद्रेज बाबिश से बातचीत करेंगे और राष्ट्रपति पेट्र पावेल से मुलाकात करेंगे।",
+    "title": "प्राग पहुंचे पीएम मोदी, चेक गणराज्य जाने वाले पहले भारतीय प्रधानमंत्री, एयरपोर्ट पर मिला गार्ड ऑफ ऑनर"
+   },
+   "id": "pm-modi-arrives-prague-first-indian-pm-czech-republic-guard-honour-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pm-modi-arrives-prague-first-indian-pm-czech-republic-guard-honour-december-10.jpg",
+   "publishedAt": "2026-12-10T22:05:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "National",
+   "trending": true
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sambalpur-codeine-cough-syrup-accused-injured-police-firing-hirakud-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sambalpur-codeine-cough-syrup-accused-injured-police-firing-hirakud-december-10-hi.mp3",
@@ -213,7 +257,7 @@
     "summary": "Harmanpreet Kaur scored her maiden Test century and stayed unbeaten on 122 on day two of the one-off women's Test against South Africa in Gqeberha. With Richa Ghosh making 88, India closed on 388/6 and took a first-innings lead of 112 runs.",
     "title": "Harmanpreet Kaur hits maiden Test century as India reach 388/6, lead South Africa by 112"
    },
-   "featured": true,
+   "featured": false,
    "hi": {
     "summary": "ग्केबरहा में दक्षिण अफ्रीका के खिलाफ एकमात्र महिला टेस्ट के दूसरे दिन हरमनप्रीत कौर ने अपना पहला टेस्ट शतक जड़ा और 122 रन पर नाबाद रहीं। रिचा घोष के 88 रन की मदद से भारत ने दिन का खेल खत्म होने तक 388/6 रन बना लिए और पहली पारी में 112 रन की बढ़त ले ली।",
     "title": "हरमनप्रीत कौर का पहला टेस्ट शतक, भारत 388/6 पर दक्षिण अफ्रीका से 112 रन आगे"
@@ -3273,48 +3317,6 @@
    "publishedAt": "2026-12-10T06:01:24+05:30",
    "source": "PrimeFeed Desk",
    "sub": "USA",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/colombia-president-targeted-drone-attack-pasto-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/colombia-president-targeted-drone-attack-pasto-december-09-hi.mp3",
-   "breaking": true,
-   "category": "World",
-   "en": {
-    "summary": "Colombian President Abelardo De La Espriella said a drone attack in the southwestern city of Pasto on Wednesday appeared to be directed at him, after the drone missed his helicopter and crashed a few blocks away, killing one woman and critically wounding another person.",
-    "title": "Colombia president says drone attack that killed one woman was aimed at his helicopter"
-   },
-   "featured": false,
-   "hi": {
-    "summary": "कोलंबिया के राष्ट्रपति अबेलार्दो दे ला एस्प्रिएला ने कहा है कि दक्षिण-पश्चिमी शहर पास्तो में एक ड्रोन हमले में उनका हेलीकॉप्टर निशाना था। ड्रोन चूक गया और कुछ ब्लॉक दूर गिरा, जिसमें 1 महिला की मौत हो गई और 1 अन्य व्यक्ति गंभीर रूप से घायल हो गया।",
-    "title": "कोलंबिया के राष्ट्रपति पर ड्रोन हमले का दावा, हेलीकॉप्टर चूका, 1 महिला की मौत"
-   },
-   "id": "colombia-president-targeted-drone-attack-pasto-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/colombia-president-targeted-drone-attack-pasto-december-09.jpg",
-   "publishedAt": "2026-12-10T05:44:13+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": true
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/irctc-rolls-back-compulsory-meals-39-vande-bharat-trains-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/irctc-rolls-back-compulsory-meals-39-vande-bharat-trains-december-09-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "en": {
-    "summary": "The Indian Railway Catering and Tourism Corporation has rolled back its decision to make onboard meals compulsory on 39 Vande Bharat trains, saying passengers will continue to be able to opt out of catering while booking tickets.",
-    "title": "IRCTC rolls back compulsory meals on 39 Vande Bharat trains, opt-out stays"
-   },
-   "featured": false,
-   "hi": {
-    "summary": "भारतीय रेलवे खानपान निगम ने वंदे भारत की 39 ट्रेनों में भोजन शुल्क अनिवार्य करने का फैसला वापस ले लिया है। यात्रियों के विरोध के बाद निगम ने 9 दिसंबर को कहा कि टिकट बुक करते समय भोजन का विकल्प छोड़ने की सुविधा जारी रहेगी।",
-    "title": "वंदे भारत की 39 ट्रेनों में अनिवार्य भोजन शुल्क वापस, यात्री चाहें तो खाना छोड़ सकेंगे"
-   },
-   "id": "irctc-rolls-back-compulsory-meals-39-vande-bharat-trains-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/irctc-rolls-back-compulsory-meals-39-vande-bharat-trains-december-09.jpg",
-   "publishedAt": "2026-12-10T05:44:13+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Railways",
    "trending": true
   }
  ]
