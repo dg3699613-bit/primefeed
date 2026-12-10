@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-10T10:16:18+05:30",
+ "updatedAt": "2026-12-10T10:30:11+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/laljit-singh-bhullar-dies-by-suicide-amritsar-jail-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/laljit-singh-bhullar-dies-by-suicide-amritsar-jail-december-10-hi.mp3",
+   "breaking": true,
+   "category": "Politics",
+   "featured": true,
+   "id": "laljit-singh-bhullar-dies-by-suicide-amritsar-jail-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/laljit-singh-bhullar-dies-by-suicide-amritsar-jail-december-10.jpg",
+   "publishedAt": "2026-12-10T10:30:11+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Regional Parties",
+   "trending": true,
+   "district": "Amritsar",
+   "state": "Punjab",
+   "hi": {
+    "title": "अमृतसर सेंट्रल जेल में आम आदमी पार्टी विधायक और पूर्व मंत्री ललजीत सिंह भुल्लर की मौत, आत्महत्या की आशंका",
+    "summary": "पंजाब के पूर्व कैबिनेट मंत्री और पट्टी से आम आदमी पार्टी के विधायक ललजीत सिंह भुल्लर की गुरुवार सुबह अमृतसर सेंट्रल जेल में मौत हो गई। शुरुआती जानकारी के मुताबिक उन्होंने आत्महत्या की है। वह पंजाब राज्य भंडारण निगम के अधिकारी गगनदीप सिंह रंधावा की आत्महत्या के मामले में न्यायिक हिरासत में थे। पुलिस कमिश्नर ने घटना की पुष्टि की है और न्यायिक जांच के आदेश दिए गए हैं।"
+   },
+   "en": {
+    "title": "Former Punjab minister Laljit Singh Bhullar dies by suicide in Amritsar Central Jail",
+    "summary": "Former Punjab cabinet minister and AAP MLA from Patti Laljit Singh Bhullar died in Amritsar Central Jail on Thursday morning, with preliminary reports indicating suicide. He was in judicial custody in the alleged abetment-to-suicide case of Punjab State Warehousing Corporation official Gagandeep Singh Randhawa. The police commissioner has confirmed the death and a judicial inquiry has been ordered."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sheohar-sand-truck-crushes-house-five-dead-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sheohar-sand-truck-crushes-house-five-dead-december-10-hi.mp3",
@@ -733,7 +756,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/colombia-president-targeted-drone-attack-pasto-december-09-hi.mp3",
    "breaking": true,
    "category": "World",
-   "featured": true,
+   "featured": false,
    "id": "colombia-president-targeted-drone-attack-pasto-december-09",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/colombia-president-targeted-drone-attack-pasto-december-09.jpg",
    "publishedAt": "2026-12-10T05:44:13+05:30",
@@ -3262,29 +3285,6 @@
    "en": {
     "title": "North Korea fires unidentified projectile toward East Sea; Japan issues emergency alert",
     "summary": "North Korea fired an unidentified projectile toward the East Sea from its east coast on Wednesday. South Korea's military is analysing the launch, and Japan's Prime Minister's Office has issued an emergency alert."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-arms-case-drone-pakistan-weapons-kajal-fazilka-arrested-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-arms-case-drone-pakistan-weapons-kajal-fazilka-arrested-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Fazilka",
-   "featured": false,
-   "id": "mumbai-arms-case-drone-pakistan-weapons-kajal-fazilka-arrested-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mumbai-arms-case-drone-pakistan-weapons-kajal-fazilka-arrested-december-09.jpg",
-   "publishedAt": "2026-12-09T13:20:34+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Punjab",
-   "sub": "Police & Crime",
-   "trending": true,
-   "hi": {
-    "title": "मुंबई हथियार कांड: पाकिस्तान से ड्रोन से आए थे हथियार, फ़ाज़िल्का से मास्टरमाइंड काजल गिरफ्तार",
-    "summary": "मुंबई क्राइम ब्रांच ने हथियार तस्करी नेटवर्क की मुख्य सप्लायर काजल को पंजाब के फ़ाज़िल्का से गिरफ्तार किया है। जाँच में सामने आया है कि हथियार पाकिस्तान से ड्रोन के ज़रिए पंजाब सीमा पर गिराए जाते थे और अभिनेत्री अंजलि वर्मा को खेप पहुँचाने के बदले 30 लाख रुपये मिलने थे।"
-   },
-   "en": {
-    "title": "Mumbai arms case: Weapons came by drone from Pakistan, kingpin Kajal arrested in Fazilka",
-    "summary": "The Mumbai Crime Branch has arrested Kajal from Fazilka in Punjab, described as the main supplier of an arms smuggling network. The investigation has revealed that the weapons were dropped by drone from Pakistan at the Punjab border, and actor Anjali Verma was to be paid Rs 30 lakh for delivering the consignment."
    }
   }
  ]
