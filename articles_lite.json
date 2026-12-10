@@ -1,12 +1,54 @@
 {
- "updatedAt": "2026-12-10T05:26:23+05:30",
+ "updatedAt": "2026-12-10T05:46:11+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/colombia-president-targeted-drone-attack-pasto-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/colombia-president-targeted-drone-attack-pasto-december-09-hi.mp3",
+   "breaking": true,
+   "category": "World",
+   "featured": true,
+   "id": "colombia-president-targeted-drone-attack-pasto-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/colombia-president-targeted-drone-attack-pasto-december-09.jpg",
+   "publishedAt": "2026-12-10T05:44:13+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true,
+   "hi": {
+    "title": "कोलंबिया के राष्ट्रपति पर ड्रोन हमले का दावा, हेलीकॉप्टर चूका, 1 महिला की मौत",
+    "summary": "कोलंबिया के राष्ट्रपति अबेलार्दो दे ला एस्प्रिएला ने कहा है कि दक्षिण-पश्चिमी शहर पास्तो में एक ड्रोन हमले में उनका हेलीकॉप्टर निशाना था। ड्रोन चूक गया और कुछ ब्लॉक दूर गिरा, जिसमें 1 महिला की मौत हो गई और 1 अन्य व्यक्ति गंभीर रूप से घायल हो गया।"
+   },
+   "en": {
+    "title": "Colombia president says drone attack that killed one woman was aimed at his helicopter",
+    "summary": "Colombian President Abelardo De La Espriella said a drone attack in the southwestern city of Pasto on Wednesday appeared to be directed at him, after the drone missed his helicopter and crashed a few blocks away, killing one woman and critically wounding another person."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/irctc-rolls-back-compulsory-meals-39-vande-bharat-trains-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/irctc-rolls-back-compulsory-meals-39-vande-bharat-trains-december-09-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "irctc-rolls-back-compulsory-meals-39-vande-bharat-trains-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/irctc-rolls-back-compulsory-meals-39-vande-bharat-trains-december-09.jpg",
+   "publishedAt": "2026-12-10T05:44:13+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Railways",
+   "trending": true,
+   "hi": {
+    "title": "वंदे भारत की 39 ट्रेनों में अनिवार्य भोजन शुल्क वापस, यात्री चाहें तो खाना छोड़ सकेंगे",
+    "summary": "भारतीय रेलवे खानपान निगम ने वंदे भारत की 39 ट्रेनों में भोजन शुल्क अनिवार्य करने का फैसला वापस ले लिया है। यात्रियों के विरोध के बाद निगम ने 9 दिसंबर को कहा कि टिकट बुक करते समय भोजन का विकल्प छोड़ने की सुविधा जारी रहेगी।"
+   },
+   "en": {
+    "title": "IRCTC rolls back compulsory meals on 39 Vande Bharat trains, opt-out stays",
+    "summary": "The Indian Railway Catering and Tourism Corporation has rolled back its decision to make onboard meals compulsory on 39 Vande Bharat trains, saying passengers will continue to be able to opt out of catering while booking tickets."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nvidia-files-delayed-10-q-huang-1-dollar-salary-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nvidia-files-delayed-10-q-huang-1-dollar-salary-december-09-hi.mp3",
    "breaking": false,
    "category": "Business",
-   "featured": true,
+   "featured": false,
    "id": "nvidia-files-delayed-10-q-huang-1-dollar-salary-december-09",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nvidia-files-delayed-10-q-huang-1-dollar-salary-december-09.jpg",
    "publishedAt": "2026-12-10T05:23:43+05:30",
@@ -3239,52 +3281,6 @@
    "en": {
     "title": "Sialsuk wins Mizoram's Most Tourist Friendly Destination award, CM announces Rs 60 lakh grant",
     "summary": "Sialsuk village in Aizawl district has won the Most Tourist Friendly Destination Award 2026 at the Mizoram Tourism Awards. Chief Minister Lalduhoma, who attended the celebration at Sialsuk on Tuesday, announced a Rs 60 lakh grant to improve and beautify the village's YMA Hall, and said the Lengpui-Aizawl-Thenzawl tourism circuit being developed as a Global Model Circuit would pass through the village."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dri-seizes-2-32-crore-smuggled-gold-barabanki-two-arrested-december-08-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dri-seizes-2-32-crore-smuggled-gold-barabanki-two-arrested-december-08-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Barabanki",
-   "featured": false,
-   "id": "dri-seizes-2-32-crore-smuggled-gold-barabanki-two-arrested-december-08",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dri-seizes-2-32-crore-smuggled-gold-barabanki-two-arrested-december-08.jpg",
-   "publishedAt": "2026-12-09T10:07:28+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Uttar Pradesh",
-   "sub": "Police & Crime",
-   "trending": true,
-   "hi": {
-    "title": "बाराबंकी में डीआरआई ने 2.32 करोड़ रुपये का तस्करी का सोना जब्त किया, 2 गिरफ्तार",
-    "summary": "राजस्व खुफिया निदेशालय ने उत्तर प्रदेश के बाराबंकी जिले में करीब 2.32 करोड़ रुपये का 1.834 किलोग्राम विदेशी मूल का सोना जब्त किया है और 2 लोगों को गिरफ्तार किया है। अधिकारियों ने सोमवार को लखनऊ-बहराइच मार्ग पर शाहबपुर टोल प्लाजा पर उनकी कार रोकी और पतलून की अंदरूनी जेब से सोने की 13 छड़ें और 11 कटे हुए टुकड़े बरामद किए।"
-   },
-   "en": {
-    "title": "DRI seizes 1.834 kg smuggled gold worth Rs 2.32 crore in Barabanki, 2 arrested",
-    "summary": "The Directorate of Revenue Intelligence has seized 1.834 kg of foreign-origin gold worth about Rs 2.32 crore in Uttar Pradesh's Barabanki district and arrested two persons. Officers intercepted the men's car at Shahabpur Toll Plaza on the Lucknow-Bahraich road on Monday and found 13 gold bars and 11 cut pieces hidden in the inner pocket of a pair of trousers."
-   }
-  },
-  {
-   "id": "majithia-32000-page-chargesheet-mohali-drug-case-december-08",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "district": "Mohali",
-   "state": "Punjab",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-09T09:56:53+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/majithia-32000-page-chargesheet-mohali-drug-case-december-08.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/majithia-32000-page-chargesheet-mohali-drug-case-december-08-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/majithia-32000-page-chargesheet-mohali-drug-case-december-08-en.mp3",
-   "hi": {
-    "title": "मोहाली कोर्ट में मजीठिया के खिलाफ 32,000 पन्नों की चार्जशीट, 2021 के ड्रग्स मामले में एसआईटी ने दाखिल किया आरोपपत्र",
-    "summary": "पंजाब पुलिस की एसआईटी ने मंगलवार को मोहाली कोर्ट में शिरोमणि अकाली दल के नेता और पूर्व मंत्री बिक्रम सिंह मजीठिया के खिलाफ 32,000 पन्नों की चार्जशीट दाखिल की। 2021 के एनडीपीएस मामले में मजीठिया पर एक दशक तक ड्रग्स तस्करी का नेटवर्क चलाने का आरोप है; चार्जशीट के दस्तावेज़ 4 सीलबंद ट्रंकों में अदालत लाए गए।"
-   },
-   "en": {
-    "title": "32,000-page chargesheet against Majithia in Mohali court in 2021 drugs case",
-    "summary": "A Punjab Police SIT on Tuesday filed a 32,000-page chargesheet against SAD leader and former minister Bikram Singh Majithia in a Mohali court in the 2021 NDPS case. The documents were brought in four sealed trunks, and the SIT alleges Majithia ran a drug-trafficking network for a decade while a minister."
    }
   }
  ]
