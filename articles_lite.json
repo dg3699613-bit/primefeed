@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T15:55:16+05:30",
+ "updatedAt": "2026-12-10T16:06:43+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supaul-kosi-mahasetu-auto-crash-four-women-killed-seven-injured-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supaul-kosi-mahasetu-auto-crash-four-women-killed-seven-injured-december-10-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "supaul-kosi-mahasetu-auto-crash-four-women-killed-seven-injured-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/supaul-kosi-mahasetu-auto-crash-four-women-killed-seven-injured-december-10.jpg",
+   "publishedAt": "2026-12-10T16:05:20+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Bihar",
+   "trending": false,
+   "district": "Supaul",
+   "state": "Bihar",
+   "hi": {
+    "title": "शादी से लौट रहे ऑटो का कोसी महासेतु पर भीषण हादसा, 4 महिलाओं की मौत, 7 घायल",
+    "summary": "बिहार के सुपौल जिले में बुधवार देर रात कोसी महासेतु पर शादी समारोह से लौट रहे 11 लोगों के ऑटो की भारी वाहन से टक्कर हो गई। नारायणपुर गांव की 4 महिलाओं की मौत हो गई और 7 लोग घायल हैं, जिनमें कुछ को बेहतर इलाज के लिए रेफर किया गया है।"
+   },
+   "en": {
+    "title": "Four women returning from wedding killed as auto crashes on Kosi Mahasetu in Supaul, 7 injured",
+    "summary": "Four women from Narayanpur village were killed and seven people injured when an auto-rickshaw carrying 11 people back from a wedding crashed into a heavy vehicle on the Kosi Mahasetu in Bihar's Supaul district late on Wednesday night. Some of the injured have been referred for better treatment."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-attaches-rs-1414-crore-assets-sudhir-valia-yes-bank-case-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-attaches-rs-1414-crore-assets-sudhir-valia-yes-bank-case-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "ed-attaches-rs-1414-crore-assets-sudhir-valia-yes-bank-case-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ed-attaches-rs-1414-crore-assets-sudhir-valia-yes-bank-case-december-10.jpg",
+   "publishedAt": "2026-12-10T16:05:20+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Scams & Fraud",
+   "trending": true,
+   "hi": {
+    "title": "यस बैंक मामले में ईडी की बड़ी कार्रवाई, सुधीर वालिया से जुड़ी 1,414 करोड़ रुपये की संपत्ति कुर्क",
+    "summary": "प्रवर्तन निदेशालय ने यस बैंक धनशोधन मामले में उद्योगपति सुधीर वालिया और सुरक्षा एआरसी से जुड़ी 1,413.94 करोड़ रुपये की संपत्ति और वित्तीय परिसंपत्तियां अस्थायी रूप से कुर्क कर ली हैं। एजेंसी का आरोप है कि यस बैंक ने खुद सुरक्षा एआरसी के नकद योगदान का अप्रत्यक्ष रूप से इंतजाम किया था।"
+   },
+   "en": {
+    "title": "ED attaches Rs 1,414 crore assets linked to Sudhir Valia in Yes Bank money laundering case",
+    "summary": "The Enforcement Directorate has provisionally attached properties and financial assets worth Rs 1,413.94 crore linked to businessman Sudhir Valia and Suraksha ARC in the Yes Bank money laundering case. The agency alleges Yes Bank itself indirectly funded Suraksha ARC's mandatory cash contribution."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hardoi-tent-house-labourer-murdered-two-detained-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hardoi-tent-house-labourer-murdered-two-detained-december-10-hi.mp3",
@@ -3251,52 +3295,6 @@
    "en": {
     "title": "Karnataka tables Bill to repeal BJP-era anti-conversion law, and a second Bill to regulate use of public property",
     "summary": "The Karnataka government on Wednesday tabled a Bill in the Assembly in Belagavi to repeal the 2022 anti-conversion law enacted under the previous BJP government. A second Bill to regulate the use of government premises and public property by private organisations was tabled alongside."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madhapur-robbery-delivery-boy-photo-four-arrested-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madhapur-robbery-delivery-boy-photo-four-arrested-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Hyderabad",
-   "featured": false,
-   "id": "madhapur-robbery-delivery-boy-photo-four-arrested-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/madhapur-robbery-delivery-boy-photo-four-arrested-december-09.jpg",
-   "publishedAt": "2026-12-09T18:43:44+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Telangana",
-   "sub": "Police & Crime",
-   "trending": true,
-   "hi": {
-    "title": "माधापुर लूट: डिलीवरी बॉय की 1 फोटो से खुला राज, 52.8 लाख की लूट में 4 आरोपी गिरफ्तार",
-    "summary": "हैदराबाद के माधापुर में 3 दिसंबर को हुई 52.8 लाख रुपये की लूट सुलझ गई है। पुलिस ने 4 आरोपियों को गिरफ्तार करके 29.7 लाख रुपये बरामद किए हैं, और मामले को सुलझाने में 1 डिलीवरी बॉय की ली गई फोटो ने अहम भूमिका निभाई।"
-   },
-   "en": {
-    "title": "Madhapur robbery cracked by a delivery boy's photo: 4 arrested in ₹52.8 lakh loot",
-    "summary": "Police in Hyderabad have cracked the ₹52.8 lakh daylight robbery in Madhapur, arresting four persons and recovering ₹29.7 lakh. A photograph taken by a delivery executive who chased the fleeing auto-rickshaw proved to be the key lead."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karauli-hindaun-two-minors-shot-dead-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karauli-hindaun-two-minors-shot-dead-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "district": "Karauli",
-   "featured": false,
-   "id": "karauli-hindaun-two-minors-shot-dead-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/karauli-hindaun-two-minors-shot-dead-december-09.jpg",
-   "publishedAt": "2026-12-09T18:30:24+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Rajasthan",
-   "sub": "Police & Crime",
-   "trending": false,
-   "hi": {
-    "title": "करौली के हिंडौन में 2 नाबालिगों को सीने में गोली लगी, लड़की का शव पेड़ के नीचे और लड़के का अस्पताल में मिला",
-    "summary": "करौली जिले के हिंडौन सिटी में 16 साल की लड़की और 17 साल के लड़के की गोली लगने से मौत हो गई। लड़की का शव हाईवे के पास पेड़ के नीचे मिला, जबकि लड़के का शव कुछ लोगों ने जिला अस्पताल पहुँचाया था। पुलिस हर कोण से जाँच कर रही है।"
-   },
-   "en": {
-    "title": "Two minors found shot dead in Karauli's Hindaun; girl's body under a tree, boy's at hospital",
-    "summary": "A 16-year-old girl and a 17-year-old boy were found shot dead in Hindaun City in Rajasthan's Karauli district. The girl's body was found under a tree near a highway, while the boy's body had been dropped at the district hospital. Police are investigating all angles."
    }
   }
  ]
