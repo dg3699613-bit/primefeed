@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T03:37:27+05:30",
+ "updatedAt": "2026-12-11T03:46:25+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pune-hottest-december-day-137-years-35-1-degrees-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pune-hottest-december-day-137-years-35-1-degrees-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "pune-hottest-december-day-137-years-35-1-degrees-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pune-hottest-december-day-137-years-35-1-degrees-december-10.jpg",
+   "publishedAt": "2026-12-11T03:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Heatwave",
+   "trending": true,
+   "district": "Pune",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "पुणे में दिसंबर की सबसे गर्म दोपहर: 137 साल का रिकॉर्ड टूटा, पारा 35.1 डिग्री",
+    "summary": "शिवाजीनगर वेधशाला में गुरुवार को अधिकतम तापमान 35.1 डिग्री सेल्सियस दर्ज हुआ, जो दिसंबर के महीने में अब तक का सबसे ऊंचा आंकड़ा है। इससे पहले का रिकॉर्ड 23 दिसंबर 1896 को दर्ज 35 डिग्री का था।"
+   },
+   "en": {
+    "title": "Pune records hottest December day in 137 years as mercury touches 35.1 degrees",
+    "summary": "The Shivajinagar observatory recorded a maximum temperature of 35.1 degrees Celsius on Thursday, the highest ever for December in the city. The previous record was 35 degrees, set on December 23, 1896."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rbi-ai-guidance-banks-human-assistance-non-ai-channels-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rbi-ai-guidance-banks-human-assistance-non-ai-channels-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Technology",
+   "featured": false,
+   "id": "rbi-ai-guidance-banks-human-assistance-non-ai-channels-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rbi-ai-guidance-banks-human-assistance-non-ai-channels-december-10.jpg",
+   "publishedAt": "2026-12-11T03:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "AI",
+   "trending": true,
+   "hi": {
+    "title": "बैंक का एआई जवाब न दे तो इंसान से बात का हक: आरबीआई की नई गाइडेंस, गैर-एआई विकल्प भी जरूरी",
+    "summary": "भारतीय रिजर्व बैंक ने वित्तीय क्षेत्र में एआई के जिम्मेदार इस्तेमाल पर गाइडेंस जारी की है। ग्राहक को साफ बताना होगा कि वह एआई सिस्टम से बात कर रहा है, एआई से प्रभावित फैसलों की वजह समझानी होगी और मानवीय सहायता का विकल्प रखना होगा।"
+   },
+   "en": {
+    "title": "RBI tells banks to offer human help and non-AI channels alongside AI services",
+    "summary": "The Reserve Bank has issued guidance on responsible adoption of artificial intelligence in the financial sector. Customers must be told when they are interacting with AI, given explanations for AI-influenced decisions, and kept a route to human assistance."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nashik-80-engineers-threaten-quit-kumbh-field-duty-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nashik-80-engineers-threaten-quit-kumbh-field-duty-december-10-hi.mp3",
@@ -3281,50 +3325,6 @@
    "en": {
     "title": "West Bengal Assembly tables resolution to rename state 'Paschimbanga' in all languages",
     "summary": "The West Bengal government on Thursday tabled a resolution in the Assembly to rename the state 'Paschimbanga' in every language, replacing 'West Bengal' in English and 'Pashchimi Bangal' in Hindi. The resolution alone cannot change the constitutional name — that needs Parliament."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pratapgarh-illegal-conversion-racket-busted-five-arrested-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pratapgarh-illegal-conversion-racket-busted-five-arrested-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "pratapgarh-illegal-conversion-racket-busted-five-arrested-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pratapgarh-illegal-conversion-racket-busted-five-arrested-december-10.jpg",
-   "publishedAt": "2026-12-10T15:11:43+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Pratapgarh",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "प्रतापगढ़ में अवैध धर्मांतरण गिरोह का पर्दाफाश, सरगना समेत 5 गिरफ्तार",
-    "summary": "प्रतापगढ़ की कोतवाली नगर पुलिस ने कथित अवैध धर्मांतरण कराने वाले अंतरराज्यीय गिरोह का पर्दाफाश कर सरगना समेत 5 आरोपियों को गिरफ्तार किया है। गिरोह उत्तर प्रदेश के कई जिलों के अलावा महाराष्ट्र, दिल्ली, झारखंड और कर्नाटक तक फैला होने की जानकारी मिली है।"
-   },
-   "en": {
-    "title": "Pratapgarh police bust alleged inter-state conversion racket, arrest 5 including kingpin",
-    "summary": "Police in Uttar Pradesh's Pratapgarh have busted an alleged inter-state illegal religious conversion racket, arresting 5 people including its alleged kingpin. The network is believed to have spread across several Uttar Pradesh districts and into Maharashtra, Delhi, Jharkhand and Karnataka."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-korea-fires-ballistic-missiles-second-straight-day-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-korea-fires-ballistic-missiles-second-straight-day-december-10-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "north-korea-fires-ballistic-missiles-second-straight-day-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/north-korea-fires-ballistic-missiles-second-straight-day-december-10.jpg",
-   "publishedAt": "2026-12-10T15:11:43+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Asia",
-   "trending": true,
-   "hi": {
-    "title": "उत्तर कोरिया ने लगातार दूसरे दिन बैलिस्टिक मिसाइलें दागीं",
-    "summary": "उत्तर कोरिया ने गुरुवार को लगातार दूसरे दिन पूर्वी सागर की ओर कई कम दूरी की बैलिस्टिक मिसाइलें दागीं। यह इस साल उत्तर कोरिया का 20वाँ मिसाइल परीक्षण दौर है; दक्षिण कोरिया, अमेरिका और जापान ने फोन पर बातचीत कर जानकारी साझा की।"
-   },
-   "en": {
-    "title": "North Korea fires ballistic missiles for second straight day",
-    "summary": "North Korea fired multiple short-range ballistic missiles toward the East Sea on Thursday, staging weapons tests for a second day in a row. It marks the North's twentieth round of missile launches this year; South Korea, the United States and Japan held phone talks in response."
    }
   }
  ]
