@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T04:06:34+05:30",
+ "updatedAt": "2026-12-11T04:16:55+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kakinada-18-fishermen-held-odisha-pawan-kalyan-release-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kakinada-18-fishermen-held-odisha-pawan-kalyan-release-december-10-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "kakinada-18-fishermen-held-odisha-pawan-kalyan-release-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kakinada-18-fishermen-held-odisha-pawan-kalyan-release-december-10.jpg",
+   "publishedAt": "2026-12-11T04:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": false,
+   "district": "Kakinada",
+   "state": "Andhra Pradesh",
+   "hi": {
+    "title": "ओडिशा में पकड़े गए काकीनाडा के 18 मछुआरे, पवन कल्याण ने रिहाई के निर्देश दिए",
+    "summary": "काकीनाडा जिले के दुम्मुलपेटा के 18 मछुआरे ओडिशा अधिकारियों की हिरासत में हैं। प्रारंभिक जानकारी के मुताबिक वे संरक्षित समुद्री क्षेत्र की सीमा जाने बिना ओडिशा के पानी में चले गए थे।"
+   },
+   "en": {
+    "title": "18 Kakinada fishermen held in Odisha, Pawan Kalyan orders steps for their release",
+    "summary": "The 18 fishermen from Dummulapeta in Kakinada district are in the custody of Odisha authorities. Preliminary information suggests they strayed into Odisha waters unaware of the boundaries of protected marine areas."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-korea-parliament-impeaches-chief-justice-jo-hee-de-first-time-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-korea-parliament-impeaches-chief-justice-jo-hee-de-first-time-december-10-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "south-korea-parliament-impeaches-chief-justice-jo-hee-de-first-time-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/south-korea-parliament-impeaches-chief-justice-jo-hee-de-first-time-december-10.jpg",
+   "publishedAt": "2026-12-11T04:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Asia",
+   "trending": true,
+   "hi": {
+    "title": "दक्षिण कोरिया में पहली बार मुख्य न्यायाधीश पर महाभियोग, संसद में 169 वोट पक्ष में पड़े",
+    "summary": "दक्षिण कोरिया की संसद ने सुप्रीम कोर्ट के मुख्य न्यायाधीश जो ही-दे पर महाभियोग का प्रस्ताव पारित कर दिया है। आधुनिक इतिहास में यह पहला मौका है, अब मामला संवैधानिक अदालत में जाएगा।"
+   },
+   "en": {
+    "title": "South Korea parliament impeaches Chief Justice Jo Hee-de, first in modern history",
+    "summary": "South Korea’s parliament has voted to impeach Supreme Court Chief Justice Jo Hee-de, the first such impeachment in the country’s modern history. The case now goes to the Constitutional Court."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khelo-india-youth-games-open-hyderabad-5914-athletes-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khelo-india-youth-games-open-hyderabad-5914-athletes-december-11-hi.mp3",
@@ -3281,50 +3325,6 @@
    "en": {
     "title": "Thirupparankundram dargah can hold Uroos, but flag must be hoisted inside premises under CRPF watch: Supreme Court",
     "summary": "The Supreme Court has allowed the Sikandar Badusha Dargah atop Thirupparankundram hill in Madurai to hold its annual Sandhanakoodu and Uroos festivals, but barred hoisting the ceremonial flag at the disputed spot near a tree. The flag will be raised inside the dargah premises under CRPF supervision, and animal sacrifice and carrying meat on the hill are prohibited."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-police-reshuffle-inspector-15-personnel-transferred-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-police-reshuffle-inspector-15-personnel-transferred-december-10-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "gonda-police-reshuffle-inspector-15-personnel-transferred-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gonda-police-reshuffle-inspector-15-personnel-transferred-december-10.jpg",
-   "publishedAt": "2026-12-10T15:37:48+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Uttar Pradesh",
-   "trending": true,
-   "district": "Gonda",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "गोंडा पुलिस में बड़ा फेरबदल: 1 निरीक्षक और 15 उपनिरीक्षकों का तबादला, देखें किसे कहाँ मिली तैनाती",
-    "summary": "गोंडा के पुलिस अधीक्षक अभिषेक झा ने जिले में बड़ा फेरबदल करते हुए 1 निरीक्षक और 15 उपनिरीक्षकों का तबादला कर दिया है। ज़्यादातर अधिकारियों को पुलिस लाइन से निकालकर थानों और चौकियों में नई जिम्मेदारी दी गई है; तबादले तत्काल प्रभाव से लागू होंगे।"
-   },
-   "en": {
-    "title": "Gonda police reshuffle: 1 inspector and 15 sub-inspectors transferred, SP Abhishek Jha orders new postings",
-    "summary": "Gonda SP Abhishek Jha has transferred 1 inspector and 15 sub-inspectors in a major reshuffle, moving most officers from the police lines to stations and outposts across the district. The transfers take effect immediately."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/spicejet-extends-flight-cancellations-december-17-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/spicejet-extends-flight-cancellations-december-17-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "featured": false,
-   "id": "spicejet-extends-flight-cancellations-december-17-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/spicejet-extends-flight-cancellations-december-17-december-10.jpg",
-   "publishedAt": "2026-12-10T15:37:48+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Aviation",
-   "trending": true,
-   "hi": {
-    "title": "स्पाइसजेट की उड़ानें 17 दिसंबर तक बंद रहेंगी, पैसे का इंतज़ार जारी; मंत्री बोले — एयरलाइन को फिर से खड़ा करना है",
-    "summary": "स्पाइसजेट ने अपनी सभी नियमित उड़ानों के रद्द रहने की अवधि 17 दिसंबर तक बढ़ा दी है। एयरलाइन 11 दिसंबर से उड़ानें शुरू करने वाली थी, लेकिन पैसे का इंतज़ार अब भी जारी है; डीजीसीए की जाँच और बीएसई में शेयरों का कारोबार बंद होना भी जारी है।"
-   },
-   "en": {
-    "title": "SpiceJet extends flight cancellations till December 17 as cash crunch deepens",
-    "summary": "SpiceJet has extended the cancellation of all scheduled flights till December 17, a week past the December 11 restart it had planned, as it waits for funds to resume operations amid a DGCA maintenance probe and a BSE trading suspension."
    }
   }
  ]
