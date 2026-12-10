@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T18:56:21+05:30",
+ "updatedAt": "2026-12-10T19:05:44+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bidar-cid-team-inspects-wedding-hall-deepak-patil-murder-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bidar-cid-team-inspects-wedding-hall-deepak-patil-murder-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "bidar-cid-team-inspects-wedding-hall-deepak-patil-murder-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bidar-cid-team-inspects-wedding-hall-deepak-patil-murder-december-10.jpg",
+   "publishedAt": "2026-12-10T19:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Bidar",
+   "state": "Karnataka",
+   "hi": {
+    "title": "बीदर में दीपक पाटील हत्याकांड: सीआईडी टीम ने शादी के मंडप और चेकपोस्ट का किया निरीक्षण, विधायक की अग्रिम जमानत पर कल फैसला",
+    "summary": "कर्नाटक के बीदर जिले के औराद में आरटीआई कार्यकर्ता दीपक पाटील की हत्या की जांच सीआईडी ने तेज़ कर दी है। गुरुवार को सीआईडी टीम ने उस कल्याण मंडप का निरीक्षण किया, जहां 2 दिसंबर को शादी के स्वागत समारोह में गोली चली थी, और महाराष्ट्र सीमा से लगे नागमारपल्ली चेकपोस्ट भी गई। मामले में 4 आरोपी सीआईडी हिरासत में हैं, जबकि आरोपी विधायक प्रभु चौहान की अग्रिम जमानत याचिका पर शुक्रवार को फैसला आएगा।"
+   },
+   "en": {
+    "title": "Bidar Deepak Patil murder: CID team inspects wedding hall and checkpost, MLA anticipatory bail order on Friday",
+    "summary": "The CID has stepped up its probe into the murder of RTI activist Deepak Patil in Aurad in Karnataka's Bidar district. On Thursday, the CID team inspected the Kalyana Mantapa where the shooting took place during a marriage reception on December 2, and also visited the Nagamarapalli checkpost near the Maharashtra border. Four accused are in CID custody, while the anticipatory bail plea of accused MLA Prabhu Chouhan will be decided on Friday."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maharashtra-assembly-passes-paper-leak-bill-10-years-jail-10-crore-fine-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maharashtra-assembly-passes-paper-leak-bill-10-years-jail-10-crore-fine-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Education",
+   "featured": false,
+   "id": "maharashtra-assembly-passes-paper-leak-bill-10-years-jail-10-crore-fine-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/maharashtra-assembly-passes-paper-leak-bill-10-years-jail-10-crore-fine-december-10.jpg",
+   "publishedAt": "2026-12-10T19:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Govt Exams",
+   "trending": true,
+   "hi": {
+    "title": "महाराष्ट्र में पेपर लीक पर अब 10 साल तक की जेल और 10 करोड़ का जुर्माना, विधानसभा ने सर्वसम्मति से पास किया विधेयक",
+    "summary": "महाराष्ट्र विधानसभा ने गुरुवार को प्रतियोगी परीक्षाओं में पेपर लीक और गड़बड़ी पर सजा बढ़ाने वाला विधेयक सर्वसम्मति से पास कर दिया। संगठित पेपर लीक में अब 7 से 10 साल की जेल, 10 करोड़ रुपये का जुर्माना और संपत्ति जब्ती का प्रावधान होगा। जांच 2 महीने और मुकदमा चार्जशीट के 3 महीने के भीतर पूरा करना होगा। मुख्यमंत्री देवेंद्र फडणवीस ने कहा कि एमपीएससी आने वाले दिनों में 16,717 सरकारी पद भरेगी।"
+   },
+   "en": {
+    "title": "Maharashtra Assembly passes paper leak bill: up to 10 years jail and Rs 10 crore fine for organised leaks",
+    "summary": "The Maharashtra Legislative Assembly on Thursday unanimously passed a bill to enhance punishment for paper leaks and malpractice in competitive examinations. Organised paper leaks will now attract 7 to 10 years in jail, a fine of Rs 10 crore and property attachment. Investigation must be completed within 2 months and trial within 3 months of the charge sheet. Chief Minister Devendra Fadnavis said the MPSC will fill 16,717 government posts in the coming days."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/siwan-pickup-barricade-fog-two-teenagers-die-pidia-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/siwan-pickup-barricade-fog-two-teenagers-die-pidia-december-10-hi.mp3",
@@ -3257,48 +3301,6 @@
    "en": {
     "title": "CBI arrests SBI deputy manager in Guwahati after overnight operation in alleged corruption case",
     "summary": "The CBI has arrested SBI Deputy Manager Basudev Chatterjee in Guwahati in an alleged corruption case after an overnight operation at his residence. The operation began at around 9 pm on December 7 and ended with his arrest at around 4:30 am on December 8. A court has remanded him to CBI custody; he will be produced again on December 11."
-   }
-  },
-  {
-   "id": "three-northeast-states-ratify-132nd-amendment-december-09",
-   "category": "Politics",
-   "sub": "Parliament",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-10T00:30:59+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/three-northeast-states-ratify-132nd-amendment-december-09.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/three-northeast-states-ratify-132nd-amendment-december-09-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/three-northeast-states-ratify-132nd-amendment-december-09-en.mp3",
-   "hi": {
-    "title": "132वें संशोधन को 3 और राज्यों की मंज़ूरी, कुल 9 राज्य; राष्ट्रपति की सहमति के लिए अब 5 और चाहिए",
-    "summary": "मेघालय, अरुणाचल प्रदेश और मिज़ोरम ने बुधवार को संविधान (132वाँ संशोधन) विधेयक, 2026 को मंज़ूरी दे दी। महिला आरक्षण और परिसीमन से जुड़े इस संशोधन को अब 9 राज्यों का समर्थन मिल चुका है; राष्ट्रपति की सहमति के लिए 14 राज्यों की मंज़ूरी ज़रूरी है।"
-   },
-   "en": {
-    "title": "3 more states ratify 132nd Amendment, taking the count to 9; 5 more needed before Presidential assent",
-    "summary": "Meghalaya, Arunachal Pradesh and Mizoram ratified the Constitution (132nd Amendment) Bill, 2026, on Wednesday. The amendment, which links 33 per cent women's reservation to delimitation, now has the backing of 9 states; ratification by 14 states is needed before it goes to the President for assent."
-   }
-  },
-  {
-   "id": "eetha-day-6-box-office-48-crore-maatrubhumi-28-crore-december-09",
-   "category": "Entertainment",
-   "sub": "Bollywood",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-10T00:17:14+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/eetha-day-6-box-office-48-crore-maatrubhumi-28-crore-december-09.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/eetha-day-6-box-office-48-crore-maatrubhumi-28-crore-december-09-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/eetha-day-6-box-office-48-crore-maatrubhumi-28-crore-december-09-en.mp3",
-   "hi": {
-    "title": "‘ईथा’ ने 6ठे दिन कमाए 6 करोड़, कुल 48 करोड़; सलमान की ‘मातृभूमि’ 28.25 करोड़ पर अटकी",
-    "summary": "श्रद्धा कपूर की 'ईथा' ने बुधवार को 6ठे दिन 6 करोड़ रुपये कमाए, जिससे भारत में इसका कुल नेट 48 करोड़ रुपये और दुनियाभर का ग्रॉस 64.96 करोड़ रुपये हो गया। उसी दिन रिलीज़ हुई सलमान खान की 'मातृभूमि: मे वॉर रेस्ट इन पीस' 6ठे दिन 1.75 करोड़ रुपये ही कमा सकी और भारत में 28.25 करोड़ रुपये नेट पर है, जबकि दुनियाभर में इसका ग्रॉस 44 करोड़ रुपये है।"
-   },
-   "en": {
-    "title": "Eetha adds Rs 6 crore on Day 6, total hits Rs 48 crore; Salman Khan's Maatrubhumi stuck at Rs 28.25 crore",
-    "summary": "Shraddha Kapoor's Eetha collected about Rs 6 crore net in India on Wednesday, its sixth day, taking its India net total to Rs 48 crore and its worldwide gross to Rs 64.96 crore. Salman Khan's Maatrubhumi: May War Rest in Peace managed Rs 1.75 crore on Day 6 and stands at Rs 28.25 crore net in India, with a worldwide gross of Rs 44 crore."
    }
   }
  ]
