@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-11T02:55:39+05:30",
+ "updatedAt": "2026-12-11T03:08:24+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tata-sons-rbi-ipo-180-days-shareholder-approval-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tata-sons-rbi-ipo-180-days-shareholder-approval-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "featured": false,
+   "id": "tata-sons-rbi-ipo-180-days-shareholder-approval-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tata-sons-rbi-ipo-180-days-shareholder-approval-december-10.jpg",
+   "publishedAt": "2026-12-11T03:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Share Market",
+   "trending": true,
+   "hi": {
+    "title": "टाटा संस ने आरबीआई को लिखा पत्र, शेयरधारकों की मंजूरी के 180 दिन में आईपीओ का वादा",
+    "summary": "टाटा संस ने भारतीय रिजर्व बैंक को बता दिया है कि शेयरधारकों की मंजूरी मिलते ही 180 दिन के अंदर वह शेयर बाजार में सूचीबद्ध हो जाएगी। लेकिन मंजूरी का रास्ता आसान नहीं है, क्योंकि टाटा ट्रस्ट इसके खिलाफ हैं और मामला बॉम्बे हाई कोर्ट में है।"
+   },
+   "en": {
+    "title": "Tata Sons tells RBI it will list within 180 days of shareholder approval",
+    "summary": "Tata Sons has written to the Reserve Bank of India committing to complete its stock market listing within 180 days of shareholder approval. The approval itself remains the hard part, with Tata Trusts opposed and a case pending in the Bombay High Court."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gadi-eisenkot-israel-prime-minister-netanyahu-ousted-58-50-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gadi-eisenkot-israel-prime-minister-netanyahu-ousted-58-50-december-10-hi.mp3",
@@ -3304,29 +3325,6 @@
    "en": {
     "title": "Cyclone Kaani turns very severe: Maldives braces for first direct cyclone hit since 1878, schools shut ahead of December 11 landfall",
     "summary": "Cyclone Kaani is strengthening into a very severe cyclonic storm and will cross the Maldives between the morning and noon of December 11 with winds of 110 to 120 kmph, gusting to 130 kmph. The Maldives has shut schools and asked civil servants to work from home. No heavy rain is expected over India, but squally winds and rough seas are forecast along the south Tamil Nadu, south Kerala and Lakshadweep coasts."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-alert-srikakulam-control-room-vizianagaram-isolation-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-alert-srikakulam-control-room-vizianagaram-isolation-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Health",
-   "featured": false,
-   "id": "nipah-alert-srikakulam-control-room-vizianagaram-isolation-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nipah-alert-srikakulam-control-room-vizianagaram-isolation-december-10.jpg",
-   "publishedAt": "2026-12-10T14:08:48+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Diseases",
-   "trending": true,
-   "district": "Srikakulam",
-   "state": "Andhra Pradesh",
-   "hi": {
-    "title": "आंध्र प्रदेश में निपाह अलर्ट: श्रीकाकुलम में कंट्रोल रूम खुला, विजयनगरम में आइसोलेशन सेंटर तैयार",
-    "summary": "आंध्र प्रदेश में निपाह अलर्ट: श्रीकाकुलम में लक्षण वाले लोगों के लिए विशेष कंट्रोल रूम (9246636172) खोला गया है और विजयनगरम में आइसोलेशन सेंटर तैयार हो रहे हैं। दोनों जिलों में अब तक कोई मामला नहीं मिला है; राज्य 180 आइसोलेशन बेड और 10 सदस्यीय विशेषज्ञ समिति के साथ तैयार है।"
-   },
-   "en": {
-    "title": "Nipah alert in Andhra Pradesh: Srikakulam opens control room, Vizianagaram readies isolation centres",
-    "summary": "Nipah alert has reached Andhra Pradesh: Srikakulam has opened a dedicated control room (9246636172) for people with symptoms, and Vizianagaram is readying isolation centres. No case has been reported in either district so far; the state is readying 180 isolation beds and a 10-member expert committee."
    }
   }
  ]
