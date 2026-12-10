@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-10T10:30:11+05:30",
+ "updatedAt": "2026-12-10T10:45:01+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-women-bowl-out-south-africa-276-satghare-four-wickets-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-women-bowl-out-south-africa-276-satghare-four-wickets-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": false,
+   "id": "india-women-bowl-out-south-africa-276-satghare-four-wickets-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-women-bowl-out-south-africa-276-satghare-four-wickets-december-09.jpg",
+   "publishedAt": "2026-12-10T10:45:01+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cricket",
+   "trending": true,
+   "hi": {
+    "title": "सातघरे के 4 विकेट से दक्षिण अफ्रीका 276 पर ऑल आउट, पहले दिन भारत का पलड़ा भारी",
+    "summary": "गकेबरहा में इकलौते महिला टेस्ट के पहले दिन सायली सातघरे ने 4 विकेट लेकर दक्षिण अफ्रीका को 276 रन पर समेट दिया। मारिज़ान कैप के 60 और सुने लूस के 51 रन के बावजूद मेज़बान टीम 197/4 से लड़खड़ा गई। भारत की पहली पारी गुरुवार दोपहर 1:30 बजे शुरू होगी।"
+   },
+   "en": {
+    "title": "Satghare's four-wicket haul bowls South Africa out for 276 on Day 1",
+    "summary": "Sayali Satghare took 4 wickets as India bowled South Africa out for 276 on Day 1 of the one-off women's Test at Gqeberha. Despite Marizanne Kapp's 60 and Sune Luus's 51, the hosts collapsed from 197/4. India's first innings begins on Thursday at 1:30 pm IST."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/laljit-singh-bhullar-dies-by-suicide-amritsar-jail-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/laljit-singh-bhullar-dies-by-suicide-amritsar-jail-december-10-hi.mp3",
@@ -3264,27 +3285,6 @@
    "en": {
     "title": "Delhi approves vehicle scrapping policy: Up to Rs 10,000 for junking old vehicles",
     "summary": "The Delhi Cabinet has approved the Delhi Vehicle Scrapping Policy 2026. Owners who voluntarily scrap Delhi-registered BS-III or older vehicles will get Rs 5,000 for two-wheelers, Rs 7,500 for three-wheelers and Rs 10,000 for four-wheelers."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-korea-fires-unidentified-projectile-east-sea-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-korea-fires-unidentified-projectile-east-sea-december-09-hi.mp3",
-   "breaking": true,
-   "category": "World",
-   "featured": false,
-   "id": "north-korea-fires-unidentified-projectile-east-sea-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/north-korea-fires-unidentified-projectile-east-sea-december-09.jpg",
-   "publishedAt": "2026-12-09T13:38:18+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Asia",
-   "trending": true,
-   "hi": {
-    "title": "उत्तर कोरिया ने पूर्वी सागर की ओर दागा अज्ञात प्रक्षेपास्त्र, जापान में आपात अलर्ट",
-    "summary": "उत्तर कोरिया ने बुधवार को अपने पूर्वी तट से समुद्र की ओर एक अज्ञात प्रक्षेपास्त्र दागा। दक्षिण कोरिया की सेना प्रक्षेपास्त्र के प्रकार और उड़ान की दूरी का आकलन कर रही है, जबकि जापान के प्रधानमंत्री कार्यालय ने आपात अलर्ट जारी किया है।"
-   },
-   "en": {
-    "title": "North Korea fires unidentified projectile toward East Sea; Japan issues emergency alert",
-    "summary": "North Korea fired an unidentified projectile toward the East Sea from its east coast on Wednesday. South Korea's military is analysing the launch, and Japan's Prime Minister's Office has issued an emergency alert."
    }
   }
  ]
