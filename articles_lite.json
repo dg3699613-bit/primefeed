@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T05:46:11+05:30",
+ "updatedAt": "2026-12-10T06:04:01+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ghaziabad-iphone-dispute-sister-boyfriend-held-murder-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ghaziabad-iphone-dispute-sister-boyfriend-held-murder-december-09-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "ghaziabad-iphone-dispute-sister-boyfriend-held-murder-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ghaziabad-iphone-dispute-sister-boyfriend-held-murder-december-09.jpg",
+   "publishedAt": "2026-12-10T06:01:24+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Ghaziabad",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "गाज़ियाबाद में iPhone विवाद के बाद युवती की हत्या, छोटी बहन और बॉयफ्रेंड गिरफ़्तार",
+    "summary": "गाज़ियाबाद के मुरादनगर में 21 साल की मीनाक्षी कश्यप की हत्या के आरोप में उसकी छोटी बहन पूजा (19) और उसके बॉयफ्रेंड संकी (22) को गिरफ़्तार किया गया है। पुलिस के अनुसार विवाद एक iPhone 13 Pro को लेकर था, जिसे मीनाक्षी ने छिपा लिया था।"
+   },
+   "en": {
+    "title": "Ghaziabad iPhone row ends in murder: sister, boyfriend arrested after woman's burnt body found",
+    "summary": "Police in Ghaziabad have arrested a 19-year-old woman and her boyfriend for the alleged murder of her elder sister, 21-year-old Meenakshi Kashyap, after her half-burnt body was found near Muradnagar. Police say the killing followed a dispute over an iPhone 13 Pro."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-senate-fails-advance-funding-bill-shutdown-deadline-december-09-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-senate-fails-advance-funding-bill-shutdown-deadline-december-09-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "us-senate-fails-advance-funding-bill-shutdown-deadline-december-09",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/us-senate-fails-advance-funding-bill-shutdown-deadline-december-09.jpg",
+   "publishedAt": "2026-12-10T06:01:24+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "USA",
+   "trending": true,
+   "hi": {
+    "title": "अमेरिकी सीनेट में साल के अंत का फंडिंग बिल अटका, 11 दिसंबर को शटडाउन का खतरा",
+    "summary": "अमेरिका की सीनेट बुधवार को साल के अंत का बड़ा फंडिंग बिल आगे नहीं बढ़ा सकी, जिससे 11 दिसंबर की रात फेडरल सरकार के आंशिक बंद का खतरा बढ़ गया है। हाउस ने उसी दिन अपना अलग प्रस्ताव 344-74 मतों से पास कर दिया था।"
+   },
+   "en": {
+    "title": "US Senate fails to advance year-end funding bill as shutdown deadline nears",
+    "summary": "The Republican-led US Senate failed on Wednesday to advance a year-end funding package, raising the risk of a partial federal shutdown when current funding runs out at the end of Friday, December 11. The House passed its own narrower stopgap earlier the same day."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/colombia-president-targeted-drone-attack-pasto-december-09-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/colombia-president-targeted-drone-attack-pasto-december-09-hi.mp3",
@@ -3237,50 +3281,6 @@
    "en": {
     "title": "Kerala opens its doors to private and foreign universities as Assembly passes landmark bill",
     "summary": "The Keralam Assembly on Tuesday passed the Private Universities and Knowledge Valley Bill, 2026, clearing the way for private and foreign universities to open campuses in the state. Private universities must reserve 45 per cent of seats for students from Keralam, and dedicated Knowledge Valley zones will host campuses alongside research centres and knowledge industries."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-korea-chief-justice-cho-hee-dae-impeachment-motion-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-korea-chief-justice-cho-hee-dae-impeachment-motion-december-09-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "south-korea-chief-justice-cho-hee-dae-impeachment-motion-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/south-korea-chief-justice-cho-hee-dae-impeachment-motion-december-09.jpg",
-   "publishedAt": "2026-12-09T10:17:34+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Asia",
-   "trending": true,
-   "hi": {
-    "title": "दक्षिण कोरिया में सत्तारूढ़ दल ने मुख्य न्यायाधीश के खिलाफ महाभियोग प्रस्ताव दाखिल किया",
-    "summary": "दक्षिण कोरिया की सत्तारूढ़ डेमोक्रेटिक पार्टी और 4 छोटे दलों ने बुधवार को सुप्रीम कोर्ट के मुख्य न्यायाधीश चो ही-दे के खिलाफ महाभियोग प्रस्ताव दाखिल किया। देश के इतिहास में किसी मुख्य न्यायाधीश के खिलाफ यह दूसरा ऐसा प्रस्ताव है, और पहला जो सुनवाई तक पहुँच सकता है। 72 घंटे के भीतर मतदान होना जरूरी है, और सत्तारूढ़ दल के पास इसे अपने दम पर पारित कराने के लिए पर्याप्त सीटें हैं।"
-   },
-   "en": {
-    "title": "South Korea's ruling party files impeachment motion against chief justice in a historic first",
-    "summary": "South Korea's ruling Democratic Party and four smaller parties on Wednesday filed a motion to impeach Supreme Court Chief Justice Cho Hee-dae, only the second such motion against a chief justice in the country's history, and the first that could reach trial. A vote must be held within 72 hours, and the ruling party holds enough seats to pass it alone."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sialsuk-most-tourist-friendly-destination-award-december-08-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sialsuk-most-tourist-friendly-destination-award-december-08-hi.mp3",
-   "breaking": false,
-   "category": "Lifestyle",
-   "district": "Aizawl",
-   "featured": false,
-   "id": "sialsuk-most-tourist-friendly-destination-award-december-08",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sialsuk-most-tourist-friendly-destination-award-december-08.jpg",
-   "publishedAt": "2026-12-09T10:07:28+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Mizoram",
-   "sub": "Travel",
-   "trending": true,
-   "hi": {
-    "title": "सियालसुक को मिजोरम का मोस्ट टूरिस्ट फ्रेंडली डेस्टिनेशन अवॉर्ड, सीएम ने 60 लाख रुपये के अनुदान की घोषणा की",
-    "summary": "आइजोल जिले के सियालसुक गाँव को मिजोरम टूरिज्म अवॉर्ड्स में मोस्ट टूरिस्ट फ्रेंडली डेस्टिनेशन अवॉर्ड 2026 मिला है। मंगलवार को सियालसुक में हुए सम्मान समारोह में शामिल हुए मुख्यमंत्री लालदुहोमा ने गाँव के वाईएमए हॉल के सुधार और सौंदर्यीकरण के लिए 60 लाख रुपये के अनुदान की घोषणा की और कहा कि ग्लोबल मॉडल सर्किट के रूप में विकसित हो रहा लेंगपुई-आइजोल-थेनजॉल पर्यटन सर्किट सियालसुक से होकर गुजरेगा।"
-   },
-   "en": {
-    "title": "Sialsuk wins Mizoram's Most Tourist Friendly Destination award, CM announces Rs 60 lakh grant",
-    "summary": "Sialsuk village in Aizawl district has won the Most Tourist Friendly Destination Award 2026 at the Mizoram Tourism Awards. Chief Minister Lalduhoma, who attended the celebration at Sialsuk on Tuesday, announced a Rs 60 lakh grant to improve and beautify the village's YMA Hall, and said the Lengpui-Aizawl-Thenzawl tourism circuit being developed as a Global Model Circuit would pass through the village."
    }
   }
  ]
