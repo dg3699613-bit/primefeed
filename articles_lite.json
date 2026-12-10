@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-10T15:43:26+05:30",
+ "updatedAt": "2026-12-10T15:48:22+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kandhamal-maoist-dump-12-rifles-ubgl-recovered-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kandhamal-maoist-dump-12-rifles-ubgl-recovered-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "kandhamal-maoist-dump-12-rifles-ubgl-recovered-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kandhamal-maoist-dump-12-rifles-ubgl-recovered-december-10.jpg",
+   "publishedAt": "2026-12-10T15:47:41+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Kandhamal",
+   "state": "Odisha",
+   "hi": {
+    "title": "कंधमाल में माओवादी ठिकाने से 12 राइफलें और यूबीजीएल बरामद, एसपी बोले — जिला अब माओवाद-मुक्त",
+    "summary": "ओडिशा के कंधमाल जिले में सुरक्षा बलों ने ब्रह्मणीगांव थाना क्षेत्र के घरबैरहा जंगल में छिपाए गए माओवादी डंप से 12 राइफलें और 1 अंडर-बैरल ग्रेनेड लॉन्चर समेत 13 हथियार बरामद किए हैं। आत्मसमर्पण कर चुके माओवादियों से पूछताछ में मिले सुराग पर बुधवार को यह कार्रवाई हुई; आईईडी, डेटोनेटर, वॉकी-टॉकी और माओवादी साहित्य भी मिला है।"
+   },
+   "en": {
+    "title": "Maoist dump busted in Kandhamal: 12 rifles and a UBGL recovered, SP says district now Maoist-free",
+    "summary": "Security forces have recovered 13 weapons, including 12 rifles and an under-barrel grenade launcher, from a concealed Maoist dump in the Gharabairha forest under Brahmanigaon police station in Odisha's Kandhamal district. The Wednesday operation followed leads from interrogating surrendered Maoists; IEDs, detonators, walkie-talkies and Maoist literature were also seized."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/i4c-cybercrime-network-49-arrested-fake-apps-eight-states-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/i4c-cybercrime-network-49-arrested-fake-apps-eight-states-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "i4c-cybercrime-network-49-arrested-fake-apps-eight-states-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/i4c-cybercrime-network-49-arrested-fake-apps-eight-states-december-10.jpg",
+   "publishedAt": "2026-12-10T15:47:41+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cyber Crime",
+   "trending": true,
+   "hi": {
+    "title": "फर्जी सरकारी ऐप बनाकर बैंक खाते साफ करने वाला नेटवर्क ध्वस्त, 8 राज्यों में छापों में 49 गिरफ्तार",
+    "summary": "गृह मंत्रालय के अधीन भारतीय साइबर अपराध समन्वय केंद्र (आई4सी) ने राज्य पुलिस के साथ मिलकर 8 राज्यों के 38 ठिकानों पर छापे मारकर 49 लोगों को गिरफ्तार किया है। गृह मंत्री अमित शाह के मुताबिक यह नेटवर्क सरकारी सेवाओं और योजनाओं के नाम पर फर्जी एंड्रॉइड ऐप बनाकर लोगों को डाउनलोड करवाता था और फिर उनके बैंक खातों से पैसे निकाल लेता था।"
+   },
+   "en": {
+    "title": "Fake government apps drained bank accounts: 49 arrested as I4C raids 38 locations across 8 states",
+    "summary": "The Indian Cyber Crime Coordination Centre (I4C), working with state police, raided 38 locations across 8 states and arrested 49 people, busting a network that used fake Android apps posing as government services and schemes to access victims' bank accounts and siphon off funds, Home Minister Amit Shah said on Thursday."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sulur-girl-murder-karthi-death-sentence-mohan-life-term-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sulur-girl-murder-karthi-death-sentence-mohan-life-term-december-10-hi.mp3",
@@ -3253,50 +3297,6 @@
    "en": {
     "title": "Six arrested for allegedly gang-raping two women near Kolkata; second survivor rescued during raid",
     "summary": "Six men have been arrested in West Bengal's Bhangar area for allegedly gang-raping two women in separate incidents. Police raiding the field on the first survivor's complaint found the group allegedly assaulting a second woman there and rescued her."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-cm-revanth-reddy-emergency-review-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nipah-cm-revanth-reddy-emergency-review-december-09-hi.mp3",
-   "breaking": false,
-   "category": "Health",
-   "featured": false,
-   "id": "nipah-cm-revanth-reddy-emergency-review-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nipah-cm-revanth-reddy-emergency-review-december-09.jpg",
-   "publishedAt": "2026-12-09T18:19:36+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Diseases",
-   "trending": true,
-   "hi": {
-    "title": "निपाह पर सीएम रेवंत रेड्डी की आपात समीक्षा, केंद्र से लगातार संपर्क; दिशानिर्देश जारी होंगे",
-    "summary": "तेलंगाना के मुख्यमंत्री ए. रेवंत रेड्डी ने बुधवार को निपाह वायरस की स्थिति पर आपात समीक्षा बैठक की। उन्होंने कहा कि सरकार केंद्रीय स्वास्थ्य मंत्री जेपी नड्डा के संपर्क में है और जल्द दिशानिर्देश जारी करेगी।"
-   },
-   "en": {
-    "title": "Revanth Reddy holds emergency review on Nipah, says in touch with Centre; guidelines soon",
-    "summary": "Telangana Chief Minister A. Revanth Reddy on Wednesday held an emergency review meeting on the Nipah virus situation, saying the state is in constant touch with Union Health Minister JP Nadda and will issue guidelines soon."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/biswanath-mg-hector-e-rickshaw-crash-three-killed-december-09-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/biswanath-mg-hector-e-rickshaw-crash-three-killed-december-09-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "district": "Biswanath",
-   "featured": false,
-   "id": "biswanath-mg-hector-e-rickshaw-crash-three-killed-december-09",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/biswanath-mg-hector-e-rickshaw-crash-three-killed-december-09.jpg",
-   "publishedAt": "2026-12-09T18:06:50+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Assam",
-   "sub": "Others",
-   "trending": true,
-   "hi": {
-    "title": "बिस्वनाथ में एमजी हेक्टर ने ई-रिक्शा को टक्कर मारी, 3 की मौत, 4 घायल",
-    "summary": "असम के बिस्वनाथ जिले में मंगलवार देर रात राष्ट्रीय राजमार्ग 15 पर 1 एमजी हेक्टर कार ने पीछे से ई-रिक्शा को टक्कर मार दी। हादसे में 3 युवकों की मौत हो गई, जबकि 4 लोग गंभीर रूप से घायल हैं। कार में सवार लोग मौके से भाग गए।"
-   },
-   "en": {
-    "title": "Three killed, four injured as MG Hector rams e-rickshaw in Assam's Biswanath",
-    "summary": "Three young men were killed and four others critically injured when an MG Hector rammed into an e-rickshaw from behind on National Highway 15 in Assam's Biswanath district late on Tuesday night. The car's occupants allegedly fled the scene."
    }
   }
  ]
