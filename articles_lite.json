@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-11T02:48:09+05:30",
+ "updatedAt": "2026-12-11T02:55:39+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gadi-eisenkot-israel-prime-minister-netanyahu-ousted-58-50-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gadi-eisenkot-israel-prime-minister-netanyahu-ousted-58-50-december-10-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "gadi-eisenkot-israel-prime-minister-netanyahu-ousted-58-50-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gadi-eisenkot-israel-prime-minister-netanyahu-ousted-58-50-december-10.jpg",
+   "publishedAt": "2026-12-11T03:05:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Middle East",
+   "trending": true,
+   "hi": {
+    "title": "नेतन्याहू का दौर खत्म, गाडी आइज़ेनकोट बने इज़राइल के नए प्रधानमंत्री",
+    "summary": "इज़राइल की संसद नेसेट में गाडी आइज़ेनकोट की सरकार ने 58 के मुकाबले 50 मतों से विश्वास मत जीत लिया। इसके तुरंत बाद आइज़ेनकोट और उनके मंत्रिमंडल ने शपथ ली। 19 साल सत्ता में रहे बेंजामिन नेतन्याहू अब विपक्ष में बैठेंगे।"
+   },
+   "en": {
+    "title": "Netanyahu ousted as Gadi Eisenkot becomes Israel prime minister after 58-50 vote",
+    "summary": "Gadi Eisenkot won a Knesset confidence vote by 58 votes to 50 and was sworn in with his Cabinet immediately afterwards. Benjamin Netanyahu, who held power for 19 years in total, now moves to the opposition benches."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-tripura-satchand-car-hits-culvert-catches-fire-two-seriously-injured-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-tripura-satchand-car-hits-culvert-catches-fire-two-seriously-injured-december-10-hi.mp3",
@@ -3306,27 +3327,6 @@
    "en": {
     "title": "Nipah alert in Andhra Pradesh: Srikakulam opens control room, Vizianagaram readies isolation centres",
     "summary": "Nipah alert has reached Andhra Pradesh: Srikakulam has opened a dedicated control room (9246636172) for people with symptoms, and Vizianagaram is readying isolation centres. No case has been reported in either district so far; the state is readying 180 isolation beds and a 10-member expert committee."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-complete-construction-demolition-ban-january-20-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-complete-construction-demolition-ban-january-20-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Weather",
-   "featured": false,
-   "id": "delhi-complete-construction-demolition-ban-january-20-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-complete-construction-demolition-ban-january-20-december-10.jpg",
-   "publishedAt": "2026-12-10T14:08:48+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "IMD Alerts",
-   "trending": false,
-   "hi": {
-    "title": "दिल्ली में 20 जनवरी तक सभी निर्माण और ध्वस्तीकरण कार्य पर पूरी रोक, एक्यूआई 217 के साथ हवा 'खराब'",
-    "summary": "दिल्ली में 10 दिसंबर से 20 जनवरी तक इनडोर काम समेत सभी निर्माण और ध्वस्तीकरण कार्य पर पूरी रोक लगा दी गई है, क्योंकि हवा 'खराब' श्रेणी में है और एक्यूआई 217 है। निर्माण सामग्री ले जाने वाले वाहन शहर में नहीं आ सकेंगे और ग्रैप के दूसरे चरण की पाबंदियाँ भी लागू हैं।"
-   },
-   "en": {
-    "title": "Delhi bans all construction and demolition work till January 20 as AQI stays 'poor' at 217",
-    "summary": "Delhi has imposed a complete ban on construction and demolition work, including indoor work, from December 10 to January 20 as air quality stayed 'poor' with AQI at 217. Vehicles carrying construction material cannot enter the city, and GRAP Stage II curbs also remain in force."
    }
   }
  ]
