@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-11T06:26:35+05:30",
+ "updatedAt": "2026-12-11T06:41:06+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-three-bar-associations-elections-12665-advocates-vote-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-three-bar-associations-elections-12665-advocates-vote-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "jaipur-three-bar-associations-elections-12665-advocates-vote-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jaipur-three-bar-associations-elections-12665-advocates-vote-december-11.jpg",
+   "publishedAt": "2026-12-11T06:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": false,
+   "district": "Jaipur",
+   "state": "Rajasthan",
+   "hi": {
+    "title": "जयपुर में आज 3 बार एसोसिएशनों के चुनाव, 12,665 अधिवक्ता डालेंगे वोट",
+    "summary": "राजस्थान हाईकोर्ट बार संघ, दी बार एसोसिएशन जयपुर और जिला अधिवक्ता बार एसोसिएशन के चुनाव में शुक्रवार को मतदान हो रहा है। अध्यक्ष पद के लिए कुल 16 और महासचिव पद के लिए 21 प्रत्याशी मैदान में हैं।"
+   },
+   "en": {
+    "title": "Jaipur votes today in 3 bar association elections, 12,665 advocates to cast ballots",
+    "summary": "Polling is being held on Friday for the Rajasthan High Court Bar Association, The Bar Association Jaipur and the District Advocates Bar Association, with 16 candidates for president and 21 for general secretary across the three bodies."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/taj-mahal-marble-slab-1816-sells-101850-pounds-london-auction-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/taj-mahal-marble-slab-1816-sells-101850-pounds-london-auction-december-10-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "taj-mahal-marble-slab-1816-sells-101850-pounds-london-auction-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/taj-mahal-marble-slab-1816-sells-101850-pounds-london-auction-december-10.jpg",
+   "publishedAt": "2026-12-11T06:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "National",
+   "trending": true,
+   "district": "Agra",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "1816 में ताजमहल से ले जाई गई संगमरमर की पट्टी लंदन में 1.23 करोड़ रुपये में बिकी",
+    "summary": "ईस्ट इंडिया कंपनी के अधिकारी कर्नल पाउनॉल फिप्स द्वारा 1816 में आगरा से ले जाई गई ताजमहल की जड़ाऊ संगमरमर पट्टी लंदन की नीलामी में अनुमान से कई गुना अधिक दाम पर बिकी। इसकी वापसी की मांग भी उठ रही है।"
+   },
+   "en": {
+    "title": "Taj Mahal marble slab taken in 1816 sells for 101,850 pounds at London auction",
+    "summary": "The pietra dura marble slab collected from Agra in 1816 by East India Company officer Colonel Pownoll Phipps sold far above its estimate at a London auction, triggering calls in India for its return."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amit-shah-bihar-visit-vaishali-buddhist-conference-darbhanga-sugar-mills-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amit-shah-bihar-visit-vaishali-buddhist-conference-darbhanga-sugar-mills-december-11-hi.mp3",
@@ -3281,52 +3327,6 @@
    "en": {
     "title": "Karnataka on Nipah alert: 10 quarantine beds in every district hospital, train and bus passenger screening planned",
     "summary": "Karnataka Health Minister U T Khader told the Assembly that no Nipah case has been reported in the state so far, but 10 quarantine beds have been reserved in every district hospital as Telangana battles the outbreak. Screening of train and bus passengers entering the state is also being prepared."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khordha-land-fraud-three-revenue-officials-suspended-fake-death-certificate-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khordha-land-fraud-three-revenue-officials-suspended-fake-death-certificate-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "khordha-land-fraud-three-revenue-officials-suspended-fake-death-certificate-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/khordha-land-fraud-three-revenue-officials-suspended-fake-death-certificate-december-10.jpg",
-   "publishedAt": "2026-12-10T17:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Scams & Fraud",
-   "trending": true,
-   "district": "Khordha",
-   "state": "Odisha",
-   "hi": {
-    "title": "जिंदा आदमी को मृत दिखाकर जमीन बेची, ओडिशा में 3 राजस्व अधिकारी निलंबित, 4 और पर कार्रवाई के निर्देश",
-    "summary": "तमिलनाडु के 67 वर्षीय एम राजू को फर्जी मृत्यु प्रमाण पत्र से मृत घोषित कर भुवनेश्वर की उनकी जमीन बेच दी गई थी। वेंटिलेटर पर स्ट्रेचर से दफ्तर पहुंचकर खुद को जिंदा साबित करने के बाद अब ओडिशा सरकार ने खोरधा के 3 राजस्व अधिकारियों को निलंबित कर दिया है।"
-   },
-   "en": {
-    "title": "Declared dead on paper, his land sold: Odisha suspends 3 revenue officials, orders action against 4 more",
-    "summary": "M Raju, 67, of Tamil Nadu was declared dead through a forged death certificate and his Bhubaneswar plot was sold. After he reached the sub-registrar office on a stretcher with ventilator support to prove he was alive, Odisha has suspended 3 Khordha revenue officials."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lawrence-bishnoi-interim-bail-rejected-father-funeral-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lawrence-bishnoi-interim-bail-rejected-father-funeral-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "lawrence-bishnoi-interim-bail-rejected-father-funeral-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lawrence-bishnoi-interim-bail-rejected-father-funeral-december-10.jpg",
-   "publishedAt": "2026-12-10T17:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "district": "Ahmedabad",
-   "state": "Gujarat",
-   "hi": {
-    "title": "लॉरेंस बिश्नोई को पिता के अंतिम संस्कार के लिए भी राहत नहीं, अहमदाबाद की विशेष एनआईए कोर्ट ने जमानत अर्जी खारिज की",
-    "summary": "साबरमती सेंट्रल जेल में बंद लॉरेंस बिश्नोई ने पिता के अंतिम संस्कार में शामिल होने के लिए 15 दिन की अंतरिम जमानत मांगी थी। अहमदाबाद की विशेष एनआईए कोर्ट ने गंभीर मामलों और सुरक्षा कारणों का हवाला देते हुए अर्जी खारिज कर दी।"
-   },
-   "en": {
-    "title": "No relief for Lawrence Bishnoi to attend father's funeral: Ahmedabad special NIA court rejects interim bail plea",
-    "summary": "Lawrence Bishnoi, lodged in Sabarmati Central Jail, had sought 15-day interim bail to attend his father's funeral. The special NIA court in Ahmedabad rejected the plea citing the serious cases against him and security concerns."
    }
   }
  ]
