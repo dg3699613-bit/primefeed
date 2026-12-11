@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T05:09:23+05:30",
+ "updatedAt": "2026-12-12T05:17:02+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amethi-rs-176-crore-district-jail-ready-990-inmates-new-year-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amethi-rs-176-crore-district-jail-ready-990-inmates-new-year-december-11-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "amethi-rs-176-crore-district-jail-ready-990-inmates-new-year-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amethi-rs-176-crore-district-jail-ready-990-inmates-new-year-december-11.jpg",
+   "publishedAt": "2026-12-12T05:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Uttar Pradesh",
+   "trending": false,
+   "district": "Amethi",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "अमेठी में 176.12 करोड़ की नई जिला जेल तैयार, 990 बंदी रह सकेंगे, नए साल में शुरू होगा संचालन",
+    "summary": "गौरीगंज के सकरावां गांव में बनी अमेठी की आधुनिक जिला जेल का निर्माण पूरा हो गया है। अब जिले के बंदियों को सुलतानपुर या रायबरेली नहीं भेजना पड़ेगा।"
+   },
+   "en": {
+    "title": "Amethi's Rs 176.12 crore district jail ready for 990 inmates, to open in new year",
+    "summary": "The modern district jail at Sakrawan village in Gauriganj is complete. Amethi inmates will no longer have to be lodged in Sultanpur or Raebareli."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/zaporizhzhia-russian-strikes-two-buses-25-killed-16-injured-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/zaporizhzhia-russian-strikes-two-buses-25-killed-16-injured-december-11-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "zaporizhzhia-russian-strikes-two-buses-25-killed-16-injured-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/zaporizhzhia-russian-strikes-two-buses-25-killed-16-injured-december-11.jpg",
+   "publishedAt": "2026-12-12T05:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Europe",
+   "trending": true,
+   "hi": {
+    "title": "ज़ापोरिज़िया में 2 बसों पर रूसी हमले, 25 लोगों की मौत, 16 घायल, आज शोक दिवस",
+    "summary": "यूक्रेन के ज़ापोरिज़िया शहर में शुक्रवार को एक नगर बस और एक मिनीबस पर हुए हमलों में 25 लोग मारे गए। राष्ट्रपति ज़ेलेंस्की ने हमले को जानबूझकर किया गया बताया है।"
+   },
+   "en": {
+    "title": "Russian strikes on 2 buses in Zaporizhzhia kill 25, injure 16; day of mourning today",
+    "summary": "A municipal bus and a minibus were hit in the southern Ukrainian city on Friday. President Zelensky called the strike deliberate and absolutely insane."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/akhilesh-yadav-alleges-bogus-voting-conspiracy-deleted-names-restored-up-voter-list-80-lakh-duplicate-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/akhilesh-yadav-alleges-bogus-voting-conspiracy-deleted-names-restored-up-voter-list-80-lakh-duplicate-december-11-hi.mp3",
@@ -3295,50 +3339,6 @@
    "en": {
     "title": "Sensex rallies 765 points to 84,605, Nifty ends at 25,921 as crude oil slides",
     "summary": "Benchmark indices recovered sharply from a weak open on Friday as a 5 percent pullback in crude oil prices lifted auto, banking and realty shares, though IT, media and metal stocks stayed under pressure."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uttarkashi-avalanche-gangotri-highway-closed-jaspur-purali-yellow-alert-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uttarkashi-avalanche-gangotri-highway-closed-jaspur-purali-yellow-alert-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Weather",
-   "featured": false,
-   "id": "uttarkashi-avalanche-gangotri-highway-closed-jaspur-purali-yellow-alert-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/uttarkashi-avalanche-gangotri-highway-closed-jaspur-purali-yellow-alert-december-11.jpg",
-   "publishedAt": "2026-12-11T16:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "IMD Alerts",
-   "trending": false,
-   "district": "Uttarkashi",
-   "state": "Uttarakhand",
-   "hi": {
-    "title": "उत्तरकाशी में हिमस्खलन से गंगोत्री हाईवे बंद, उत्तराखंड के लिए 5 दिन का येलो अलर्ट",
-    "summary": "जसपुर गांव के पास आए हिमस्खलन की बर्फ और मलबे से शुक्रवार को जसपुर-पुराली सड़क बंद हो गई। ऊंची पहाड़ियों पर भारी बर्फबारी जारी है और हरशिल व भटवाड़ी में स्कूलों की छुट्टी कर दी गई है।"
-   },
-   "en": {
-    "title": "Avalanche shuts Gangotri highway in Uttarkashi as IMD issues 5-day yellow alert for Uttarakhand",
-    "summary": "Snow and debris from an avalanche near Jaspur village blocked the Jaspur-Purali road on Friday, while heavy snowfall continued across Uttarakhand's high hills and schools in Harshil and Bhatwari were shut for the day."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nigeria-data-breach-modi-passport-world-leaders-six-countries-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nigeria-data-breach-modi-passport-world-leaders-six-countries-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "nigeria-data-breach-modi-passport-world-leaders-six-countries-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nigeria-data-breach-modi-passport-world-leaders-six-countries-december-11.jpg",
-   "publishedAt": "2026-12-11T16:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cyber Crime",
-   "trending": true,
-   "hi": {
-    "title": "6 देशों के सिस्टम से लाखों रिकॉर्ड लीक, पीएम मोदी के पासपोर्ट का डेटा भी शामिल, नाइजीरिया ने हमले की पुष्टि की",
-    "summary": "नाइजीरिया ने अपने आव्रजन सिस्टम पर 2025 में हुए साइबर हमले की पुष्टि की है। एक सुरक्षा शोधकर्ता का कहना है कि 6 देशों के सीमा सिस्टम की खामियों से प्रधानमंत्री नरेंद्र मोदी समेत दुनिया के कई नेताओं के पासपोर्ट और वीजा रिकॉर्ड तक पहुंच संभव थी।"
-   },
-   "en": {
-    "title": "PM Modi's passport among records exposed as Nigeria confirms massive data breach across 6 countries",
-    "summary": "Nigeria has confirmed a 2025 cyberattack on its immigration system after a security researcher said passport and visa records of millions, including Prime Minister Narendra Modi and other world leaders, were accessible through flaws in six countries' border systems."
    }
   }
  ]
