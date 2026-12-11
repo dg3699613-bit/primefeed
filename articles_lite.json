@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T09:16:58+05:30",
+ "updatedAt": "2026-12-11T09:26:19+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kalahandi-17-elephants-rescued-muddy-pond-calf-dies-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kalahandi-17-elephants-rescued-muddy-pond-calf-dies-december-10-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "kalahandi-17-elephants-rescued-muddy-pond-calf-dies-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kalahandi-17-elephants-rescued-muddy-pond-calf-dies-december-10.jpg",
+   "publishedAt": "2026-12-11T09:40:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true,
+   "district": "Kalahandi",
+   "state": "Odisha",
+   "hi": {
+    "title": "कालाहांडी: कीचड़ भरे तालाब से 17 हाथी बाहर निकाले गए, 1 महीने के बच्चे की मौत",
+    "summary": "गुरुवार को बिस्वनाथपुर रेंज में 34 हाथियों के झुंड के 18 हाथी तालाब में फंस गए थे। वन विभाग ने 2 खुदाई मशीनों से रास्ता बनाकर शाम तक 17 हाथियों को बाहर निकाल लिया, लेकिन 1 महीने का बच्चा डूब गया।"
+   },
+   "en": {
+    "title": "Kalahandi: 17 elephants pulled out of muddy pond after hours-long rescue, 1-month-old calf dies",
+    "summary": "Eighteen elephants of a 34-member herd were trapped in a pond in Biswanathpur range on Thursday. Forest staff cut ramps with two excavators and got 17 out by evening, but a one-month-old calf drowned."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sensex-nifty-open-lower-december-11-global-ai-selloff-fed-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sensex-nifty-open-lower-december-11-global-ai-selloff-fed-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "featured": false,
+   "id": "sensex-nifty-open-lower-december-11-global-ai-selloff-fed",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sensex-nifty-open-lower-december-11-global-ai-selloff-fed.jpg",
+   "publishedAt": "2026-12-11T09:40:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Share Market",
+   "trending": true,
+   "hi": {
+    "title": "सेंसेक्स खुलते ही 350 अंक से ज़्यादा गिरा, निफ्टी 25,600 के नीचे, दुनिया भर में एआई शेयरों की बिकवाली का असर",
+    "summary": "शुक्रवार को भारतीय बाज़ार कमज़ोर वैश्विक संकेतों के साथ नीचे खुला, अमेरिका में एआई शेयरों में भारी गिरावट आई थी। निफ्टी 25,590.35 पर और सेंसेक्स 83,547.40 पर खुला, शुरुआती कारोबार में सभी सेक्टर के सूचकांक लाल निशान में रहे।"
+   },
+   "en": {
+    "title": "Sensex slips over 350 points at open, Nifty below 25,600 as global AI selloff hits markets",
+    "summary": "Indian indices opened lower on Friday tracking weak global cues after an AI stock meltdown in the US. The Nifty opened at 25,590.35 and the Sensex at 83,547.40, with all sectoral indices in the red in early trade."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bulandshahr-sahil-sonu-encounter-young-woman-murder-accused-injured-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bulandshahr-sahil-sonu-encounter-young-woman-murder-accused-injured-december-10-hi.mp3",
@@ -3289,50 +3333,6 @@
    "en": {
     "title": "Mayawati readmits Ashok Siddharth to BSP four months after expelling him",
     "summary": "BSP national president Mayawati on Thursday inducted former Rajya Sabha member Ashok Siddharth back into the party. Siddharth, the father-in-law of her nephew and BSP national convenor Akash Anand, was expelled on August 2 and had announced his retirement from politics on September 10. His return comes as the party prepares for the 2027 Uttar Pradesh assembly elections."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/janjgir-champa-23-year-old-woman-found-dead-home-boyfriend-detained-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/janjgir-champa-23-year-old-woman-found-dead-home-boyfriend-detained-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "janjgir-champa-23-year-old-woman-found-dead-home-boyfriend-detained-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/janjgir-champa-23-year-old-woman-found-dead-home-boyfriend-detained-december-10.jpg",
-   "publishedAt": "2026-12-10T20:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Janjgir-Champa",
-   "state": "Chhattisgarh",
-   "hi": {
-    "title": "जांजगीर-चांपा में घर में मृत मिली 23 साल की युवती, कथित बॉयफ्रेंड हिरासत में",
-    "summary": "छत्तीसगढ़ के जांजगीर-चांपा जिले के खोखरा में 23 साल की कृति नंद कपूर गुरुवार को अपने घर में गंभीर हालत में मिलीं और जिला अस्पताल में डॉक्टरों ने उन्हें मृत घोषित कर दिया। पुलिस के मुताबिक उनके सिर पर गंभीर चोट के निशान हैं और प्रथम दृष्टया मामला हत्या का प्रतीत होता है। मौके पर मौजूद कथित बॉयफ्रेंड को हिरासत में लेकर पूछताछ की जा रही है, हालांकि पुलिस ने अभी किसी की संलिप्तता की पुष्टि नहीं की है।"
-   },
-   "en": {
-    "title": "23-year-old woman found dead at home in Janjgir-Champa, boyfriend detained for questioning",
-    "summary": "Kriti Nand Kapoor, 23, was found in a critical condition at her home in Khokhra in Chhattisgarh's Janjgir-Champa district on Thursday and was declared dead at the district hospital. Police said she had serious head injuries and the case prima facie appears to be murder. Her alleged boyfriend, who was present at the spot, has been detained for questioning, though police have not confirmed anyone's involvement so far."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/odisha-rp-koche-appointed-full-time-dgp-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/odisha-rp-koche-appointed-full-time-dgp-december-10-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "odisha-rp-koche-appointed-full-time-dgp-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/odisha-rp-koche-appointed-full-time-dgp-december-10.jpg",
-   "publishedAt": "2026-12-10T20:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": true,
-   "hi": {
-    "title": "ओडिशा को मिला पूर्णकालिक पुलिस महानिदेशक, आरपी कोचे को सौंपी गई कमान",
-    "summary": "ओडिशा सरकार ने गुरुवार को वरिष्ठ आईपीएस अधिकारी रावसाहेब पुंजाबराव कोचे यानी आरपी कोचे को राज्य का नया पुलिस महानिदेशक यानी डीजीपी नियुक्त कर दिया। 1993 बैच के अधिकारी कोचे अभी खुफिया निदेशक के पद पर हैं और वह कार्यवाहक डीजीपी सुधांशु सारंगी से कार्यभार संभालेंगे। इस नियुक्ति के साथ अगस्त में पूर्व डीजीपी वाईबी खुरानिया के सेवानिवृत्त होने के बाद से चला आ रहा अंतरिम व्यवस्था का दौर खत्म हो गया है।"
-   },
-   "en": {
-    "title": "Odisha gets full-time police chief as RP Koche appointed DGP",
-    "summary": "The Odisha government on Thursday appointed senior IPS officer Raosaheb Punjabrao Koche, known as RP Koche, as the state's new Director General of Police. The 1993-batch officer, currently Director of Intelligence, will take charge from interim DGP Sudhanshu Sarangi. The appointment ends the interim arrangement that had continued since former full-time DGP YB Khurania retired in August."
    }
   }
  ]
