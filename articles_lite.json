@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-12T02:57:20+05:30",
+ "updatedAt": "2026-12-12T03:06:53+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/namakkal-70-year-old-woman-arrested-rs-5-crore-half-price-fraud-25-people-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/namakkal-70-year-old-woman-arrested-rs-5-crore-half-price-fraud-25-people-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "namakkal-70-year-old-woman-arrested-rs-5-crore-half-price-fraud-25-people-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/namakkal-70-year-old-woman-arrested-rs-5-crore-half-price-fraud-25-people-december-11.jpg",
+   "publishedAt": "2026-12-12T03:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Scams & Fraud",
+   "trending": false,
+   "district": "Namakkal",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "नामक्कल: आधी कीमत का लालच देकर 5 करोड़ रुपये की कथित ठगी, 70 साल की महिला गिरफ्तार, 25 लोग ठगे गए",
+    "summary": "पुलिस के मुताबिक आरोपी ने ट्रस्ट के नाम पर सोना, वाहन और मकान के प्लॉट आधी कीमत पर दिलाने का वादा कर लोगों से 1 लाख रुपये और उससे अधिक लिए, फिर 5 जनवरी को गायब हो गई।"
+   },
+   "en": {
+    "title": "Namakkal: 70-year-old woman arrested over alleged Rs 5 crore half-price fraud, 25 people duped",
+    "summary": "Police said the accused promised gold, vehicles and house plots at half price through a trust, collected Rs 1 lakh and more from people, then vanished on January 5."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/adilabad-govt-teacher-two-arrested-rs-220-crore-land-encroachment-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/adilabad-govt-teacher-two-arrested-rs-220-crore-land-encroachment-december-11-hi.mp3",
@@ -3322,29 +3345,6 @@
    "en": {
     "title": "Tata Motors trucks and buses to cost up to 2% more from January 1, fourth hike this fiscal",
     "summary": "The company has cited rising commodity prices and other input costs. The increase will vary by model and variant, and the revised price list has not been disclosed yet."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dungarpur-chemical-tanker-overturns-fire-nh-48-amjhra-two-feared-burnt-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dungarpur-chemical-tanker-overturns-fire-nh-48-amjhra-two-feared-burnt-december-11-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "dungarpur-chemical-tanker-overturns-fire-nh-48-amjhra-two-feared-burnt-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dungarpur-chemical-tanker-overturns-fire-nh-48-amjhra-two-feared-burnt-december-11.jpg",
-   "publishedAt": "2026-12-11T14:20:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Rajasthan",
-   "trending": true,
-   "district": "Dungarpur",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "डूंगरपुर में NH-48 पर केमिकल टैंकर पलटा, भीषण आग में चालक समेत 2 के जिंदा जलने की आशंका",
-    "summary": "आमझरा गांव के पास मोड़ पर टैंकर पलटते ही आग भड़क उठी। हाईवे पर एक तरफ का यातायात बाधित हो गया और बिछीवाड़ा थाना पुलिस ने फायर ब्रिगेड को सूचना दी।"
-   },
-   "en": {
-    "title": "Chemical tanker overturns and catches fire on NH-48 in Dungarpur, driver among 2 feared burnt alive",
-    "summary": "The tanker overturned at a turn near Amjhra village and burst into flames. Traffic on one side of the highway was blocked and Bichhiwara police alerted the fire brigade."
    }
   }
  ]
