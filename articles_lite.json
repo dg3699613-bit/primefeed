@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T10:05:49+05:30",
+ "updatedAt": "2026-12-11T10:15:53+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jhajjar-retired-naik-csd-canteen-rs-84545-consumer-commission-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jhajjar-retired-naik-csd-canteen-rs-84545-consumer-commission-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "jhajjar-retired-naik-csd-canteen-rs-84545-consumer-commission-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jhajjar-retired-naik-csd-canteen-rs-84545-consumer-commission-december-11.jpg",
+   "publishedAt": "2026-12-11T10:20:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": false,
+   "district": "Jhajjar",
+   "state": "Haryana",
+   "hi": {
+    "title": "झज्जर: कार के 7.09 लाख रुपये 7 महीने दबाए रखे, सेवानिवृत्त नायक को सीएसडी कैंटीन देगी 84,545 रुपये",
+    "summary": "झज्जर जिला उपभोक्ता आयोग ने हिसार सीएसडी कैंटीन को आदेश दिया है कि वह सेवानिवृत्त नायक रणधीर सिंह को 59,545 रुपये के बैंक नुकसान की भरपाई 9% ब्याज के साथ करे और मानसिक पीड़ा व मुकदमे के खर्च के 25,000 रुपये अलग से दे।"
+   },
+   "en": {
+    "title": "Jhajjar: CSD canteen held retired Naik's Rs 7.09 lakh for 7 months, ordered to pay Rs 84,545",
+    "summary": "The Jhajjar district consumer commission has ordered the Hisar CSD canteen to reimburse retired Naik Randhir Singh's Rs 59,545 bank loss with 9% interest, plus Rs 25,000 for mental agony and litigation costs."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rahul-gandhi-tata-sons-forced-listing-coerced-transfer-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rahul-gandhi-tata-sons-forced-listing-coerced-transfer-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "rahul-gandhi-tata-sons-forced-listing-coerced-transfer-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rahul-gandhi-tata-sons-forced-listing-coerced-transfer-december-11.jpg",
+   "publishedAt": "2026-12-11T10:20:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Congress",
+   "trending": true,
+   "hi": {
+    "title": "राहुल गांधी का उद्योग जगत को चेतावनी भरा संदेश: टाटा संस की जबरन लिस्टिंग नियंत्रण का जबरन हस्तांतरण, अगली बारी आपकी",
+    "summary": "लोकसभा में नेता प्रतिपक्ष राहुल गांधी ने टाटा संस की प्रस्तावित लिस्टिंग को भारत की सबसे भरोसेमंद कंपनी के नियंत्रण का जबरन हस्तांतरण बताया और चुप बैठे उद्योग जगत से कहा कि अगली बारी उनकी हो सकती है।"
+   },
+   "en": {
+    "title": "Rahul Gandhi warns India Inc over Tata Sons listing: forced listing is a coerced transfer of control, you are next",
+    "summary": "Leader of Opposition Rahul Gandhi called the proposed Tata Sons listing a coerced transfer of control of India's most trusted company and warned silent business leaders that they could be next."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ramban-boulder-hits-tempo-one-killed-seven-injured-two-accidents-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ramban-boulder-hits-tempo-one-killed-seven-injured-two-accidents-december-11-hi.mp3",
@@ -3287,52 +3331,6 @@
    "en": {
     "title": "Nagaon ATM guard's gun falls and fires, 2 injured",
     "summary": "Two people were injured in Assam's Nagaon town on Thursday evening when a security guard's gun fell and went off at an SBI ATM during a cash deposit. Biswanath Bora, a newly appointed Public Relations Department employee, and Tapobrata Baruah, a Nagaon Polytechnic student, were hit and taken to a private hospital. Police are investigating the incident."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/udaipur-old-city-30-day-one-way-trial-traffic-board-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/udaipur-old-city-30-day-one-way-trial-traffic-board-december-10-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "udaipur-old-city-30-day-one-way-trial-traffic-board-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/udaipur-old-city-30-day-one-way-trial-traffic-board-december-10.jpg",
-   "publishedAt": "2026-12-10T21:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Udaipur",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "उदयपुर ओल्ड सिटी में 30 दिन का वन-वे ट्रायल, सुबह 8 से रात 11 बजे तक रहेगी व्यवस्था",
-    "summary": "उदयपुर यातायात नियंत्रण बोर्ड की पहली बैठक में पुराने शहर में 30 दिन के ट्रायल के तौर पर वन-वे व्यवस्था लागू करने का फैसला हुआ। यह व्यवस्था सुबह 8 बजे से रात 11 बजे तक रहेगी और आदेश जारी होते ही लागू हो जाएगी। शिक्षा भवन के पास खड़ी बसें रामपुरा चौराहे की ओर शिफ्ट की जाएंगी।"
-   },
-   "en": {
-    "title": "Udaipur Old City to get 30-day one-way traffic trial, 8 am to 11 pm",
-    "summary": "The first meeting of the Udaipur Traffic Control Board on Thursday decided to introduce a one-way system in the Old City on a 30-day trial. It will run from 8 am to 11 pm and take effect as soon as the order is issued. Buses parked near Shiksha Bhawan will be shifted towards Rampura crossing."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hamirpur-wife-murder-accused-husband-five-day-police-remand-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hamirpur-wife-murder-accused-husband-five-day-police-remand-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "hamirpur-wife-murder-accused-husband-five-day-police-remand-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hamirpur-wife-murder-accused-husband-five-day-police-remand-december-10.jpg",
-   "publishedAt": "2026-12-10T20:55:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Hamirpur",
-   "state": "Himachal Pradesh",
-   "hi": {
-    "title": "हमीरपुर में पत्नी की हत्या का आरोपी पति 5 दिन के पुलिस रिमांड पर",
-    "summary": "हिमाचल प्रदेश के हमीरपुर जिले में 58 वर्षीय अमृति देवी की हत्या के मामले में आरोपी पति प्रकाश चंद को गुरुवार को अदालत ने 5 दिन के पुलिस रिमांड पर भेज दिया। सदर थाना क्षेत्र के कराड़ा गांव में मंगलवार रात घरेलू विवाद के बाद महिला के सिर पर डंडे से वार किए गए थे। मृतका की बेटी की शिकायत पर पुलिस ने आरोपी को गिरफ्तार किया था।"
-   },
-   "en": {
-    "title": "Hamirpur wife-murder accused husband sent to five-day police remand",
-    "summary": "A court on Thursday sent Prakash Chand, accused of murdering his 58-year-old wife Amriti Devi in Himachal Pradesh's Hamirpur district, to five days of police remand. The woman was allegedly hit on the head with a stick after a domestic dispute on Tuesday night in Karada village under Sadar police station. Police had arrested the accused on the complaint of the deceased woman's daughter."
    }
   }
  ]
