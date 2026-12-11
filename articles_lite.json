@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T21:17:01+05:30",
+ "updatedAt": "2026-12-11T21:27:04+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/navi-mumbai-turbhe-rs-20-crore-gold-robbery-10-arrested-12-kg-recovered-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/navi-mumbai-turbhe-rs-20-crore-gold-robbery-10-arrested-12-kg-recovered-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "navi-mumbai-turbhe-rs-20-crore-gold-robbery-10-arrested-12-kg-recovered-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/navi-mumbai-turbhe-rs-20-crore-gold-robbery-10-arrested-12-kg-recovered-december-11.jpg",
+   "publishedAt": "2026-12-11T21:30:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Thane",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "1 साल की साज़िश, 12 दिन का पीछा: नवी मुंबई में 20 करोड़ रुपये की सोना लूट में 10 आरोपी गिरफ़्तार, 12 किलो से ज़्यादा सोना बरामद",
+    "summary": "तुर्भे में 26 नवंबर की रात 16.4 किलो सोना लूटने के मामले में नवी मुंबई क्राइम ब्रांच ने राजस्थान और मध्य प्रदेश में 12 दिन चले अभियान के बाद 10 आरोपियों को गिरफ़्तार किया है। पुलिस ने 14.71 करोड़ रुपये कीमत का 12.067 किलो सोना बरामद किया है, बाकी 4.33 किलो की तलाश जारी है।"
+   },
+   "en": {
+    "title": "A year-long plot, a 12-day chase: 10 arrested in Navi Mumbai's Rs 20 crore gold robbery, over 12 kg recovered",
+    "summary": "The Navi Mumbai Crime Branch has arrested 10 accused in the November 26 Turbhe robbery of 16.4 kg of gold after a 12-day operation across Rajasthan and Madhya Pradesh, recovering 12.067 kg of gold worth Rs 14.71 crore. The remaining 4.33 kg is still being traced."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-bank-retirees-pension-revision-rbi-formula-58-banks-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-bank-retirees-pension-revision-rbi-formula-58-banks-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "supreme-court-bank-retirees-pension-revision-rbi-formula-58-banks-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/supreme-court-bank-retirees-pension-revision-rbi-formula-58-banks-december-11.jpg",
+   "publishedAt": "2026-12-11T21:30:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": true,
+   "hi": {
+    "title": "58 बैंकों के सेवानिवृत्त कर्मचारियों को बड़ी राहत: सुप्रीम कोर्ट ने आरबीआई फ़ॉर्मूले पर पेंशन बढ़ाने का आदेश दिया, 3 महीने में पूरा करना होगा काम",
+    "summary": "सुप्रीम कोर्ट ने कहा है कि 1993 में भारतीय बैंक संघ के सदस्य रहे बैंकों को अपने पात्र सेवानिवृत्त कर्मचारियों की पेंशन आरबीआई पेंशनभोगियों वाले फ़ॉर्मूले पर बढ़ानी होगी। संशोधित पेंशन और बकाया 1 मार्च 2019 से मिलेगा और यह पूरी प्रक्रिया 3 महीने में पूरी करनी होगी।"
+   },
+   "en": {
+    "title": "Big relief for retirees of 58 banks: Supreme Court orders pension revision on RBI formula, 3 months to complete the exercise",
+    "summary": "The Supreme Court has directed banks that were members of the Indian Banks' Association in 1993 to revise the pensions of eligible retired employees on the lines of the formula applicable to RBI pensioners, with revised pension and arrears from March 1, 2019, and the exercise to be completed within three months."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/muzaffarpur-touch-the-car-challenge-10-contestants-left-rs-16-lakh-car-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/muzaffarpur-touch-the-car-challenge-10-contestants-left-rs-16-lakh-car-december-11-hi.mp3",
@@ -3301,52 +3345,6 @@
    "en": {
     "title": "CBI catches 2 CGST superintendents in Jammu taking Rs 5.50 lakh bribe, both arrested",
     "summary": "The demand was first put at Rs 5.75 lakh to settle a firm's pending GST matter. On the complaint, the CBI laid a trap and caught both accused while accepting the money."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/up-assembly-winter-session-begins-today-delimitation-ratification-vote-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/up-assembly-winter-session-begins-today-delimitation-ratification-vote-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "up-assembly-winter-session-begins-today-delimitation-ratification-vote-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/up-assembly-winter-session-begins-today-delimitation-ratification-vote-december-12.jpg",
-   "publishedAt": "2026-12-11T08:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Regional Parties",
-   "trending": true,
-   "district": "Lucknow",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "यूपी विधानसभा का शीतकालीन सत्र आज से, कल परिसीमन और महिला आरक्षण संशोधन पर होगा मतदान",
-    "summary": "18वीं विधानसभा का यह अंतिम सत्र 18 दिसंबर तक चलेगा, लेकिन बैठकें सिर्फ 4 दिन होंगी। पहले दिन दिवंगत सदस्यों को श्रद्धांजलि के बाद सदन शनिवार तक स्थगित रहेगा।"
-   },
-   "en": {
-    "title": "UP Assembly winter session begins today, delimitation ratification vote on December 12",
-    "summary": "The final session of the 18th Assembly runs till December 18 but will sit for only 4 days. After tributes to deceased members on day one, the House will adjourn till Saturday."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vandalur-escaped-tiger-hit-tranquiliser-dart-flees-bushes-search-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vandalur-escaped-tiger-hit-tranquiliser-dart-flees-bushes-search-december-11-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "vandalur-escaped-tiger-hit-tranquiliser-dart-flees-bushes-search-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vandalur-escaped-tiger-hit-tranquiliser-dart-flees-bushes-search-december-11.jpg",
-   "publishedAt": "2026-12-11T08:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "South India",
-   "trending": true,
-   "district": "Chengalpattu",
-   "state": "Tamil Nadu",
-   "hi": {
-    "title": "वंडालूर का भागा बाघ बेहोशी के डार्ट के बाद झाड़ियों में गायब, कुमकी हाथियों के साथ तलाश तेज़",
-    "summary": "चेन्नई के पास वंडालूर चिड़ियाघर के बचाव केंद्र से 5 दिसंबर को भागे 12 साल के बाघ को शुक्रवार को बेहोशी का डार्ट लगा, लेकिन वह झाड़ियों में भाग गया। वन विभाग की टीमें कुमकी हाथियों के साथ उसे खोज रही हैं।"
-   },
-   "en": {
-    "title": "Escaped Vandalur tiger hit with tranquiliser dart, flees into bushes as search intensifies",
-    "summary": "The 12-year-old tiger that escaped from the rescue centre at Vandalur zoo near Chennai on December 5 was darted on Friday but fled into the bushes, with trackers and kumki elephants now combing the area."
    }
   }
  ]
