@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-11T17:16:35+05:30",
+ "updatedAt": "2026-12-11T17:29:51+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hingoli-seven-robbers-tie-two-women-loot-rs-511100-basmat-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hingoli-seven-robbers-tie-two-women-loot-rs-511100-basmat-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "hingoli-seven-robbers-tie-two-women-loot-rs-511100-basmat-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hingoli-seven-robbers-tie-two-women-loot-rs-511100-basmat-december-11.jpg",
+   "publishedAt": "2026-12-11T17:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Hingoli",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "हिंगोली में 2 महिलाओं को बांधकर 7 लुटेरों ने लूटे 5.11 लाख के नकदी-जेवर",
+    "summary": "महाराष्ट्र के हिंगोली ज़िले के बसमत तालुका में गुरुवार शाम घर में घुसे 7 अज्ञात लुटेरों ने चाकू की नोक पर 2 महिलाओं के हाथ-पैर बांध दिए और 3 लाख रुपये नकद समेत 5,11,100 रुपये के जेवर लेकर भाग गए।"
+   },
+   "en": {
+    "title": "Seven robbers tie up two women, loot Rs 5.11 lakh in cash and jewellery in Hingoli",
+    "summary": "Seven unidentified robbers entered a house in Basmat taluka of Maharashtra's Hingoli district on Thursday evening, tied up two women at knife point and fled with Rs 3 lakh in cash and gold and silver ornaments worth Rs 5,11,100 in all."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mathura-rajendra-pal-gautam-jinnah-naman-apology-rahul-rally-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mathura-rajendra-pal-gautam-jinnah-naman-apology-rahul-rally-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "mathura-rajendra-pal-gautam-jinnah-naman-apology-rahul-rally-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mathura-rajendra-pal-gautam-jinnah-naman-apology-rahul-rally-december-11.jpg",
+   "publishedAt": "2026-12-11T17:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Congress",
+   "trending": true,
+   "district": "Mathura",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "राहुल की मथुरा रैली में 'जिन्नाह जी को नमन', फिर राजेंद्र पाल गौतम ने मांगी माफ़ी",
+    "summary": "कांग्रेस के यूपी प्रभारी राजेंद्र पाल गौतम ने मथुरा रैली में गांधी-नेहरू के साथ मुहम्मद अली जिन्नाह को भी नमन कर दिया। वीडियो वायरल होते ही उन्होंने इसे ज़ुबान फिसलना बताकर माफ़ी मांगी, जबकि बीजेपी और ओवैसी ने कांग्रेस पर हमला बोला।"
+   },
+   "en": {
+    "title": "'Jinnah ji ko naman' at Rahul Gandhi's Mathura rally, Congress leader Rajendra Pal Gautam apologises",
+    "summary": "UP Congress in-charge Rajendra Pal Gautam named Muhammad Ali Jinnah alongside Gandhi and Nehru in his opening salutation at the Mathura rally, then apologised calling it a slip of the tongue, even as the BJP and Asaduddin Owaisi attacked the Congress."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kollam-two-priests-booked-exhuming-burning-buried-mans-remains-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kollam-two-priests-booked-exhuming-burning-buried-mans-remains-december-11-hi.mp3",
@@ -3291,50 +3337,6 @@
    "en": {
     "title": "South Korea parliament impeaches Chief Justice Jo Hee-de, first in modern history",
     "summary": "South Korea’s parliament has voted to impeach Supreme Court Chief Justice Jo Hee-de, the first such impeachment in the country’s modern history. The case now goes to the Constitutional Court."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khelo-india-youth-games-open-hyderabad-5914-athletes-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khelo-india-youth-games-open-hyderabad-5914-athletes-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "khelo-india-youth-games-open-hyderabad-5914-athletes-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/khelo-india-youth-games-open-hyderabad-5914-athletes-december-11.jpg",
-   "publishedAt": "2026-12-11T04:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": true,
-   "district": "Hyderabad",
-   "state": "Telangana",
-   "hi": {
-    "title": "हैदराबाद में आज से खेलो इंडिया यूथ गेम्स, 5914 खिलाड़ी 29 खेलों में उतरेंगे",
-    "summary": "खेलो इंडिया यूथ गेम्स का 8वां संस्करण शुक्रवार को हैदराबाद के लाल बहादुर शास्त्री स्टेडियम से शुरू होगा। तेलंगाना पहली बार मेजबानी कर रहा है और 22 दिसंबर तक चलने वाले खेलों में करीब 6000 युवा खिलाड़ी हिस्सा लेंगे।"
-   },
-   "en": {
-    "title": "Khelo India Youth Games open in Hyderabad today, 5,914 athletes in 29 sports",
-    "summary": "The 8th edition of the Khelo India Youth Games begins on Friday at Lal Bahadur Shastri Stadium in Hyderabad. Telangana is hosting for the first time, with nearly 6,000 young athletes competing till December 22."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-top-world-archery-para-series-dubai-16-medals-8-gold-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-top-world-archery-para-series-dubai-16-medals-8-gold-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "india-top-world-archery-para-series-dubai-16-medals-8-gold-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-top-world-archery-para-series-dubai-16-medals-8-gold-december-10.jpg",
-   "publishedAt": "2026-12-11T04:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": true,
-   "hi": {
-    "title": "दुबई में भारत पदक तालिका में शीर्ष पर, 8 स्वर्ण समेत कुल 16 पदक",
-    "summary": "9वीं विश्व तीरंदाजी पैरा सीरीज में भावना और विजय सुंडी ने 3-3 स्वर्ण पदक जीते। शीतल देवी ने भी स्वर्ण जीता, जबकि कजाकिस्तान दूसरे और फ्रांस तीसरे स्थान पर रहा।"
-   },
-   "en": {
-    "title": "India top World Archery Para Series in Dubai with 16 medals, including 8 gold",
-    "summary": "Bhawna and Vijay Sundi clinched three gold medals each at the 9th World Archery Para Series. Sheetal Devi also won gold, while Kazakhstan finished second and France third in the standings."
    }
   }
  ]
