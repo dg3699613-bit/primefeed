@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-11T13:05:50+05:30",
+ "updatedAt": "2026-12-11T13:16:39+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/himachal-snowfall-264-roads-closed-671-transformers-lahaul-spiti-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/himachal-snowfall-264-roads-closed-671-transformers-lahaul-spiti-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "himachal-snowfall-264-roads-closed-671-transformers-lahaul-spiti-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/himachal-snowfall-264-roads-closed-671-transformers-lahaul-spiti-december-11.jpg",
+   "publishedAt": "2026-12-11T13:30:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "IMD Alerts",
+   "trending": true,
+   "hi": {
+    "title": "हिमाचल में बर्फबारी से 264 सड़कें बंद, लाहौल-स्पीति में अकेले 204 रास्ते ठप",
+    "summary": "ताज़ा बर्फबारी और बारिश से हिमाचल प्रदेश में 264 सड़कें, राष्ट्रीय राजमार्ग-05 समेत, बंद हो गई हैं और 671 बिजली ट्रांसफॉर्मर प्रभावित हुए हैं। सबसे बुरा हाल लाहौल और स्पीति का है, जहाँ 204 सड़कें बंद हैं।"
+   },
+   "en": {
+    "title": "Snow shuts 264 roads in Himachal, Lahaul-Spiti alone accounts for 204 closures",
+    "summary": "Fresh snowfall and rain have blocked 264 roads including NH-05 and hit 671 power transformers across Himachal Pradesh, with Lahaul and Spiti the worst-hit district at 204 blocked roads."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/russian-strikes-kill-six-ukraine-kyiv-southern-bridge-dnipro-sumy-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/russian-strikes-kill-six-ukraine-kyiv-southern-bridge-dnipro-sumy-december-11-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "russian-strikes-kill-six-ukraine-kyiv-southern-bridge-dnipro-sumy-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/russian-strikes-kill-six-ukraine-kyiv-southern-bridge-dnipro-sumy-december-11.jpg",
+   "publishedAt": "2026-12-11T13:30:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Europe",
+   "trending": true,
+   "hi": {
+    "title": "यूक्रेन पर रूसी हमलों में 6 की मौत, कीव के दक्षिणी पुल पर भी वार",
+    "summary": "रूस के ड्रोन और मिसाइल हमलों में कीव के पास, द्नीप्रो और सूमी क्षेत्र में कुल 6 लोग मारे गए। कीव के दक्षिणी पुल को भी निशाना बनाया गया, जिसके बाद वहाँ यातायात आंशिक रूप से रोका गया।"
+   },
+   "en": {
+    "title": "Russian strikes kill 6 in Ukraine, Kyiv Southern Bridge hit",
+    "summary": "Russian drone and missile strikes killed six people near Kyiv, in Dnipro and in the Sumy region, and hit the capital Southern Bridge, forcing partial traffic restrictions."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sikkim-two-women-researchers-missing-near-hangu-lake-found-safe-at-homestay-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sikkim-two-women-researchers-missing-near-hangu-lake-found-safe-at-homestay-december-11-hi.mp3",
@@ -3289,50 +3331,6 @@
    "en": {
     "title": "Bigg Boss 20: Kanika Mann out of Ticket to Finale race, Scout confronts Amrapali and Yung after exposed conversations",
     "summary": "Kanika Mann is out of the Ticket to Finale race in Bigg Boss 20, leaving Aamrapali Dubey, Qazi Touqeer and Yung DSA fighting for the first finalist spot. In episode 96, conversations held behind housemates backs were played out, after which Scout confronted Amrapali and Yung directly."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/seoni-tiger-skin-seized-1988-stolen-range-office-father-son-arrested-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/seoni-tiger-skin-seized-1988-stolen-range-office-father-son-arrested-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "seoni-tiger-skin-seized-1988-stolen-range-office-father-son-arrested-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/seoni-tiger-skin-seized-1988-stolen-range-office-father-son-arrested-december-10.jpg",
-   "publishedAt": "2026-12-10T23:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Seoni",
-   "state": "Madhya Pradesh",
-   "hi": {
-    "title": "1988 में जब्त बाघ की खाल रेंज कार्यालय से चोरी, सिवनी में पिता-पुत्र गिरफ्तार, 14 दिन की न्यायिक हिरासत",
-    "summary": "मध्य प्रदेश के सिवनी में वन विभाग ने 1988 में जब्त की गई बाघ की खाल एक घर से बरामद की है। आरोप है कि रेंज कार्यालय में लकड़ी के बक्से में रखी खाल चुराकर घर में छिपाई गई थी और उसे बेचने की तैयारी थी। पिता-पुत्र को गिरफ्तार कर 14 दिन की न्यायिक हिरासत में भेजा गया है।"
-   },
-   "en": {
-    "title": "Tiger skin seized in 1988 stolen from range office in Seoni, father and son arrested",
-    "summary": "The forest department has recovered from a house in Madhya Pradesh's Seoni a tiger skin it had seized in 1988. The skin, kept in a wooden box at the range office, was allegedly stolen and hidden at home to be sold. A father and son have been arrested and remanded in 14-day judicial custody."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karnataka-rs-2131-crore-drought-relief-4251916-farmers-parameshwara-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karnataka-rs-2131-crore-drought-relief-4251916-farmers-parameshwara-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Agriculture",
-   "featured": false,
-   "id": "karnataka-rs-2131-crore-drought-relief-4251916-farmers-parameshwara-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/karnataka-rs-2131-crore-drought-relief-4251916-farmers-parameshwara-december-10.jpg",
-   "publishedAt": "2026-12-10T23:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Farming",
-   "trending": false,
-   "hi": {
-    "title": "कर्नाटक में 42,51,916 किसानों के खातों में 2,131 करोड़ रुपये सूखा राहत पहुंची, परमेश्वर बोले- केंद्र ने 22,000 करोड़ की मांग पर जवाब नहीं दिया",
-    "summary": "कर्नाटक के उपमुख्यमंत्री जी. परमेश्वर ने विधानसभा परिषद में बताया कि 42,51,916 पात्र किसानों के बैंक खातों में 2,131 करोड़ रुपये सूखा राहत सीधे भेजी गई है। राज्य में सामान्य 852 मिमी के मुकाबले सिर्फ 551 मिमी बारिश हुई है और 240 में से 226 तालुके सूखाग्रस्त घोषित हैं।"
-   },
-   "en": {
-    "title": "Rs 2,131 crore drought relief credited to 42,51,916 farmers in Karnataka, Parameshwara says Centre silent on Rs 22,000 crore request",
-    "summary": "Karnataka Deputy Chief Minister G. Parameshwara told the Legislative Council that Rs 2,131 crore in drought relief has been credited directly to the bank accounts of 42,51,916 eligible farmers. The state received only 551 mm of rain against the normal 852 mm, and 226 of its 240 taluks have been declared drought-hit."
    }
   }
  ]
