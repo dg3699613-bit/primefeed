@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T11:05:53+05:30",
+ "updatedAt": "2026-12-11T11:16:15+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kullu-banjar-anni-schools-colleges-closed-snowfall-orange-alert-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kullu-banjar-anni-schools-colleges-closed-snowfall-orange-alert-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "kullu-banjar-anni-schools-colleges-closed-snowfall-orange-alert-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kullu-banjar-anni-schools-colleges-closed-snowfall-orange-alert-december-11.jpg",
+   "publishedAt": "2026-12-11T11:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "IMD Alerts",
+   "trending": true,
+   "district": "Kullu",
+   "state": "Himachal Pradesh",
+   "hi": {
+    "title": "कुल्लू, बंजार और आनी में स्कूल-कॉलेज बंद, बर्फ़बारी से हिमाचल में 183 सड़कें ठप",
+    "summary": "मौसम विभाग के ऑरेंज अलर्ट के बाद कुल्लू जिले के 3 उपमंडलों में शुक्रवार को सभी शिक्षण संस्थान बंद रखे गए हैं। बोर्ड परीक्षाएं तय कार्यक्रम से होंगी और कक्षाएं ऑनलाइन चलेंगी।"
+   },
+   "en": {
+    "title": "Schools and colleges shut in Kullu, Banjar and Anni as snowfall blocks 183 roads in Himachal",
+    "summary": "After the IMD orange alert, all educational institutions in three subdivisions of Kullu district were closed on Friday. Board exams will be held as scheduled and classes will run online."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/whatsapp-sim-binding-deadline-eased-graded-steps-dot-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/whatsapp-sim-binding-deadline-eased-graded-steps-dot-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Technology",
+   "featured": false,
+   "id": "whatsapp-sim-binding-deadline-eased-graded-steps-dot-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/whatsapp-sim-binding-deadline-eased-graded-steps-dot-december-10.jpg",
+   "publishedAt": "2026-12-11T11:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Apps",
+   "trending": true,
+   "hi": {
+    "title": "व्हाट्सएप बिना सिम के भी चलता रहेगा, सरकार ने सिम बाइंडिंग की सख्त समयसीमा हटाई",
+    "summary": "दूरसंचार विभाग ने 31 दिसंबर तक के मौजूदा उपयोगकर्ताओं के लिए सिम बाइंडिंग तुरंत लागू करने की शर्त हटा दी है। कंपनियों को अब चरणबद्ध तरीके से नियम लागू करने को कहा गया है।"
+   },
+   "en": {
+    "title": "WhatsApp will keep working without the SIM in the phone as government eases SIM-binding deadline",
+    "summary": "The telecom department has dropped immediate enforcement of SIM binding for existing users registered by December 31. Companies have now been asked to implement the rule in graded steps."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bathinda-sarpanch-satwant-kaur-son-killed-husband-suicide-kesar-singh-wala-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bathinda-sarpanch-satwant-kaur-son-killed-husband-suicide-kesar-singh-wala-hi.mp3",
@@ -3285,50 +3329,6 @@
    "en": {
     "title": "CM Sai pays tribute to Veer Narayan Singh at Sonakhan, announces solar power for 21 Barnawapara villages",
     "summary": "Chhattisgarh Chief Minister Vishnu Deo Sai reached Sonakhan, the birthplace of the state's first martyr Veer Narayan Singh, on his martyrdom day on Thursday, offered floral tributes at his statue and honoured his descendants. He announced mini solar grids for 21 villages of the Barnawapara area and several road and development works, including a 5.8 km road from Rawan to Chandradai."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-arrives-prague-first-indian-pm-czech-republic-guard-honour-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-arrives-prague-first-indian-pm-czech-republic-guard-honour-december-10-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "featured": false,
-   "id": "pm-modi-arrives-prague-first-indian-pm-czech-republic-guard-honour-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pm-modi-arrives-prague-first-indian-pm-czech-republic-guard-honour-december-10.jpg",
-   "publishedAt": "2026-12-10T22:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "National",
-   "trending": true,
-   "hi": {
-    "title": "प्राग पहुंचे पीएम मोदी, चेक गणराज्य जाने वाले पहले भारतीय प्रधानमंत्री, एयरपोर्ट पर मिला गार्ड ऑफ ऑनर",
-    "summary": "प्रधानमंत्री नरेंद्र मोदी गुरुवार को चेक गणराज्य की राजधानी प्राग पहुंचे। वह चेक गणराज्य का दौरा करने वाले पहले भारतीय प्रधानमंत्री हैं। एयरपोर्ट पर उप प्रधानमंत्री और विदेश मंत्री पेट्र मैसिंका ने उनका स्वागत किया और उन्हें गार्ड ऑफ ऑनर दिया गया। मोदी प्रधानमंत्री आंद्रेज बाबिश से बातचीत करेंगे और राष्ट्रपति पेट्र पावेल से मुलाकात करेंगे।"
-   },
-   "en": {
-    "title": "PM Modi arrives in Prague, first Indian prime minister to visit Czech Republic, accorded guard of honour",
-    "summary": "Prime Minister Narendra Modi arrived in Prague, the capital of the Czech Republic, on Thursday, becoming the first Indian prime minister to visit the country. He was received at the airport by Deputy Prime Minister and Foreign Minister Petr Macinka and accorded a guard of honour. Modi will hold talks with Prime Minister Andrej Babis and call on President Petr Pavel."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sambalpur-codeine-cough-syrup-accused-injured-police-firing-hirakud-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sambalpur-codeine-cough-syrup-accused-injured-police-firing-hirakud-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "sambalpur-codeine-cough-syrup-accused-injured-police-firing-hirakud-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sambalpur-codeine-cough-syrup-accused-injured-police-firing-hirakud-december-10.jpg",
-   "publishedAt": "2026-12-10T21:55:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Sambalpur",
-   "state": "Odisha",
-   "hi": {
-    "title": "संबलपुर में कोडीन कफ सिरप ले जा रहे आरोपी ने पुलिस पर चलाई गोली, जवाबी फायरिंग में पैर में लगी गोली",
-    "summary": "ओडिशा के संबलपुर जिले के हीराकुड में गुरुवार शाम कोडीन आधारित कफ सिरप की बड़ी खेप ले जाने के आरोपी मोहम्मद आलमगीर हुसैन ने पुलिस टीम पर गोली चला दी। पुलिस की जवाबी फायरिंग में आरोपी के बाएं पैर में गोली लगी और उसे बुर्ला के विमसार अस्पताल में भर्ती कराया गया। उसके पास से विनरेक्स कफ सिरप का बैग, देसी 7 मिमी पिस्तौल और 2 खाली कारतूस बरामद हुए।"
-   },
-   "en": {
-    "title": "Codeine cough syrup accused fires at police in Sambalpur, injured in retaliatory firing at Hirakud",
-    "summary": "Mohammad Alamgir Hussain, accused of transporting a large consignment of codeine-based cough syrup, opened fire at a police team at Hirakud in Odisha's Sambalpur district on Thursday evening. He was injured in the left leg in retaliatory police firing and shifted to VIMSAR hospital in Burla. Police seized a bag of Winrex cough syrup, a country-made 7 mm pistol and two empty cartridges from him."
    }
   }
  ]
