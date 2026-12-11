@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T16:57:55+05:30",
+ "updatedAt": "2026-12-11T17:06:25+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cheranalloor-kerala-high-court-minor-bail-plea-division-bench-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cheranalloor-kerala-high-court-minor-bail-plea-division-bench-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "cheranalloor-kerala-high-court-minor-bail-plea-division-bench-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cheranalloor-kerala-high-court-minor-bail-plea-division-bench-december-11.jpg",
+   "publishedAt": "2026-12-11T17:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": true,
+   "district": "Ernakulam",
+   "state": "Kerala",
+   "hi": {
+    "title": "जज के 17 साल के बेटे की जमानत पर फिर सुनवाई: केरल हाई कोर्ट ने याचिका डिवीजन बेंच को भेजी",
+    "summary": "चेरानल्लूर में स्कूटर सवार जयबालकृष्णन की मौत के मामले में नाबालिग आरोपी की जमानत रद्द करने की याचिका गलत श्रेणी में दर्ज हो गई थी। केरल हाई कोर्ट ने उसे सही नंबर देकर डिवीजन बेंच के सामने रखने का आदेश दिया है।"
+   },
+   "en": {
+    "title": "Judge's 17-year-old son's bail back before court: Kerala High Court sends plea to Division Bench",
+    "summary": "The plea to cancel the minor accused's bail in the Cheranalloor crash that killed scooter rider Jayabalakrishnan was filed in the wrong category. The Kerala High Court has ordered it renumbered and placed before a Division Bench."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kyiv-car-explosion-four-killed-terror-investigation-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kyiv-car-explosion-four-killed-terror-investigation-december-11-hi.mp3",
+   "breaking": true,
+   "category": "World",
+   "featured": false,
+   "id": "kyiv-car-explosion-four-killed-terror-investigation-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kyiv-car-explosion-four-killed-terror-investigation-december-11.jpg",
+   "publishedAt": "2026-12-11T17:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Europe",
+   "trending": true,
+   "hi": {
+    "title": "कीव के बीचोंबीच कार धमाका, 4 की मौत: यूक्रेन ने आतंकी हमले के तौर पर जांच शुरू की",
+    "summary": "यूक्रेन की राजधानी कीव के मध्य इलाके में शुक्रवार को एक कार में धमाका हुआ, जिसमें 4 लोगों की मौत हो गई और 1 महिला घायल हुई। मेयर ने कहा कि इसका रूसी हमले से कोई संबंध नहीं है।"
+   },
+   "en": {
+    "title": "Car explosion in central Kyiv kills 4, Ukraine opens terror investigation",
+    "summary": "A car exploded in central Kyiv on Friday, killing four people and injuring a woman. The mayor said it was not linked to the Russian attack on the city, and prosecutors are treating it as a terrorist attack."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakhimpur-two-students-die-mysterious-illness-chakulibharia-health-teams-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakhimpur-two-students-die-mysterious-illness-chakulibharia-health-teams-december-11-hi.mp3",
@@ -3291,52 +3335,6 @@
    "en": {
     "title": "19-year-old Bedabrat Bharali equals junior world record with 188 kg clean and jerk",
     "summary": "In the men 75 kg category at the Los Angeles Olympics Qualifier 1 in Doha, Assam lifter Bharali lifted 188 kg in clean and jerk and finished second in Group B with a personal best total of 338 kg."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nashik-80-engineers-threaten-quit-kumbh-field-duty-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nashik-80-engineers-threaten-quit-kumbh-field-duty-december-10-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "nashik-80-engineers-threaten-quit-kumbh-field-duty-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nashik-80-engineers-threaten-quit-kumbh-field-duty-december-10.jpg",
-   "publishedAt": "2026-12-11T03:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Maharashtra",
-   "trending": false,
-   "district": "Nashik",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "कुंभ की फील्ड ड्यूटी से हटाओ, वरना नौकरी छोड़ देंगे: नाशिक मनपा के करीब 80 इंजीनियरों की चेतावनी",
-    "summary": "नाशिक महानगरपालिका के इंजीनियरों ने महापौर और आयुक्त को ज्ञापन देकर सिंहस्थ कुंभ मेले के कामों की मैदानी निगरानी से मुक्त करने की मांग की है। उनका कहना है कि सड़क हादसों में बिना जांच उन पर आपराधिक मामले दर्ज किए जा रहे हैं।"
-   },
-   "en": {
-    "title": "Relieve us from Kumbh field duty or we will quit, around 80 Nashik civic engineers warn",
-    "summary": "Engineers of the Nashik Municipal Corporation have given a memorandum to the mayor and commissioner seeking relief from field supervision of Simhastha Kumbh Mela works, saying criminal cases are being filed against them over road accidents without any inquiry."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/neha-bora-fir-40-detained-sir-delimitation-protest-delhi-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/neha-bora-fir-40-detained-sir-delimitation-protest-delhi-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "neha-bora-fir-40-detained-sir-delimitation-protest-delhi-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/neha-bora-fir-40-detained-sir-delimitation-protest-delhi-december-10.jpg",
-   "publishedAt": "2026-12-11T03:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Elections",
-   "trending": true,
-   "district": "New Delhi",
-   "state": "Delhi",
-   "hi": {
-    "title": "दिल्ली में एसआईआर-परिसीमन विरोध पर 40 से ज्यादा हिरासत में, आइसा अध्यक्ष नेहा बोरा पर एफआईआर",
-    "summary": "मानवाधिकार दिवस पर मंडी हाउस के पास परिसीमन विधेयक और मतदाता सूची के विशेष गहन पुनरीक्षण के खिलाफ मार्च कर रहे प्रदर्शनकारियों को पुलिस ने रोका और हिरासत में लिया। नेहा बोरा समेत प्रदर्शनकारियों पर एफआईआर दर्ज हुई है।"
-   },
-   "en": {
-    "title": "Over 40 detained at Delhi SIR and delimitation protest, FIR against AISA president Neha Bora",
-    "summary": "Police stopped and detained protesters marching near Mandi House on Human Rights Day against the Delimitation Bill and the Special Intensive Revision of electoral rolls. An FIR has been registered against Neha Bora and other protesters."
    }
   }
  ]
