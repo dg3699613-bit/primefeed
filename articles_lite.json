@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T02:25:57+05:30",
+ "updatedAt": "2026-12-12T02:36:42+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-wild-tusker-tramples-31-year-old-man-rambha-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-wild-tusker-tramples-31-year-old-man-rambha-december-11-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "ganjam-wild-tusker-tramples-31-year-old-man-rambha-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ganjam-wild-tusker-tramples-31-year-old-man-rambha-december-11.jpg",
+   "publishedAt": "2026-12-12T02:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": false,
+   "district": "Ganjam",
+   "state": "Odisha",
+   "hi": {
+    "title": "गंजाम में जंगली हाथी ने 31 साल के युवक को कुचलकर मार डाला, रंभा के जंगल की घटना",
+    "summary": "शुक्रवार दोपहर रंभा के पास जंगल में 2 दोस्तों के साथ गए शुभकेश प्रधान का सामना जंगली हाथी से हो गया, अधिकारियों ने बताया।"
+   },
+   "en": {
+    "title": "Wild tusker tramples 31-year-old man to death near Rambha in Odisha's Ganjam",
+    "summary": "Subhakesh Pradhan was killed after he and two friends came face to face with a wild tusker in the forest near Rambha on Friday afternoon, officials said."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-h1b-minimum-wage-benchmarks-raised-february-2027-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-h1b-minimum-wage-benchmarks-raised-february-2027-december-11-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "us-h1b-minimum-wage-benchmarks-raised-february-2027-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/us-h1b-minimum-wage-benchmarks-raised-february-2027-december-11.jpg",
+   "publishedAt": "2026-12-12T02:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "USA",
+   "trending": true,
+   "hi": {
+    "title": "अमेरिका ने एच-1बी न्यूनतम वेतन मानक बढ़ाए, फरवरी से भारतीय टेक कर्मियों की भर्ती महंगी होगी",
+    "summary": "अमेरिकी श्रम विभाग ने चारों स्तरों पर वेतन की न्यूनतम सीमा बढ़ाने का नियम अंतिम रूप से तय कर दिया है, कुछ पदों पर 30 प्रतिशत या उससे ज्यादा बढ़ोतरी हो सकती है।"
+   },
+   "en": {
+    "title": "US raises H-1B minimum wage benchmarks, Indian tech hiring to get costlier from February",
+    "summary": "The US Department of Labor has finalised a rule lifting prevailing-wage floors across all four levels, with some positions facing increases of 30 percent or more."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuttack-odisha-masters-tanya-hemanth-tushar-suveer-semifinals-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuttack-odisha-masters-tanya-hemanth-tushar-suveer-semifinals-december-11-hi.mp3",
@@ -3301,50 +3345,6 @@
    "en": {
     "title": "Soil caves in at Panna diamond dig, 60-year-old Prembai Rajak dies hours before family was to head home",
     "summary": "Prembai Rajak, 60, who had come from Chhatarpur with her husband to search for diamonds, was buried when soil collapsed at a dig on the banks of the Runj river in Panna. The family had been digging for 3 days and was preparing to return home on Thursday when the accident happened."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sohrabuddin-encounter-case-supreme-court-reserves-order-92-witnesses-hostile-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sohrabuddin-encounter-case-supreme-court-reserves-order-92-witnesses-hostile-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "sohrabuddin-encounter-case-supreme-court-reserves-order-92-witnesses-hostile-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sohrabuddin-encounter-case-supreme-court-reserves-order-92-witnesses-hostile-december-11.jpg",
-   "publishedAt": "2026-12-11T13:55:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "hi": {
-    "title": "सोहराबुद्दीन केस: 92 गवाह मुकरे, सुप्रीम कोर्ट ने 22 आरोपियों की बरी पर आदेश सुरक्षित रखा",
-    "summary": "सुप्रीम कोर्ट ने शुक्रवार को सोहराबुद्दीन शेख एनकाउंटर मामले में सभी 22 आरोपियों को बरी करने के बॉम्बे हाईकोर्ट के फैसले के खिलाफ याचिका पर आदेश सुरक्षित रख लिया। सुनवाई में अदालत ने 92 गवाहों के मुकर जाने पर गहरी चिंता जताई और गवाहों की सुरक्षा को लेकर सीबीआई से सवाल पूछे।"
-   },
-   "en": {
-    "title": "Sohrabuddin case: 92 witnesses turned hostile, Supreme Court reserves order on acquittal of 22 accused",
-    "summary": "The Supreme Court on Friday reserved its order on a plea challenging the Bombay High Court verdict that upheld the acquittal of all 22 accused in the Sohrabuddin Shaikh encounter case. During the hearing, the court voiced deep concern that 92 witnesses had turned hostile and questioned the CBI over witness protection."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/basti-overloaded-school-auto-overturns-15-children-injured-rauna-kala-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/basti-overloaded-school-auto-overturns-15-children-injured-rauna-kala-december-11-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "basti-overloaded-school-auto-overturns-15-children-injured-rauna-kala-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/basti-overloaded-school-auto-overturns-15-children-injured-rauna-kala-december-11.jpg",
-   "publishedAt": "2026-12-11T13:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Uttar Pradesh",
-   "trending": true,
-   "district": "Basti",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "बस्ती में 15 बच्चों से भरा ऑटो पलटा, कई घायल; अभिभावकों ने सड़क जाम कर स्कूल पर कार्रवाई मांगी",
-    "summary": "रुधौली थाना क्षेत्र के रौना कला गांव के पास शुक्रवार सुबह क्षमता से अधिक स्कूली बच्चों को ले जा रहा ऑटो अनियंत्रित होकर पलट गया। करीब 15 बच्चे घायल हुए और उन्हें जिला अस्पताल पहुंचाया गया। गंभीर रूप से घायल बच्चों की संख्या को लेकर रिपोर्टों में अलग-अलग आंकड़े आए हैं।"
-   },
-   "en": {
-    "title": "Overloaded school auto overturns in Basti, 15 children injured; parents block road demanding action",
-    "summary": "An auto carrying far more schoolchildren than its capacity overturned near Rauna Kala village in the Rudhauli area on Friday morning. About 15 children were injured and taken to the district hospital, with reports differing on how many are critical."
    }
   }
  ]
