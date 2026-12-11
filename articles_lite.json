@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T17:48:06+05:30",
+ "updatedAt": "2026-12-11T17:49:06+05:30",
  "articles": [
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amritsar-100-electric-buses-9-routes-174-km-punjab-e-bus-mission-december-11-en.mp3",
@@ -3273,29 +3273,6 @@
    }
   },
   {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madurai-supreme-court-uroos-flag-hoisting-inside-dargah-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madurai-supreme-court-uroos-flag-hoisting-inside-dargah-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "madurai-supreme-court-uroos-flag-hoisting-inside-dargah-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/madurai-supreme-court-uroos-flag-hoisting-inside-dargah-december-10.jpg",
-   "publishedAt": "2026-12-11T04:55:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "district": "Madurai",
-   "state": "Tamil Nadu",
-   "hi": {
-    "title": "मदुरै दरगाह में उर्स की इजाजत, लेकिन विवादित पेड़ के पास झंडा नहीं, सुप्रीम कोर्ट का आदेश",
-    "summary": "सुप्रीम कोर्ट ने तिरुपरनकुंद्रम पहाड़ी स्थित सिकंदर बादुशा दरगाह में सालाना उर्स और संदनकूडु की इजाजत दी है। झंडा विवादित स्थान पर नहीं, दरगाह परिसर के अंदर सीआरपीएफ की निगरानी में ही फहराया जा सकेगा।"
-   },
-   "en": {
-    "title": "Supreme Court allows Uroos at Madurai dargah, but flag only inside premises under CRPF watch",
-    "summary": "The Supreme Court has allowed the annual Uroos and Sandhanakoodu festivals at the Sikandar Badhusha Dargah in Madurai, but barred hoisting the ceremonial flag at the disputed tree outside the shrine."
-   }
-  },
-  {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mokokchung-district-hospital-third-als-ambulance-nhpc-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mokokchung-district-hospital-third-als-ambulance-nhpc-december-10-hi.mp3",
    "breaking": false,
@@ -3337,6 +3314,29 @@
    "en": {
     "title": "Haryana STF brings back 17 fugitives from abroad in 2026, arrests 765 accused",
     "summary": "Haryana Police says its Special Task Force brought 17 criminals back to India through deportation or extradition in 2026 and arrested 765 accused during the year, including 382 gang members."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/etawah-unordered-meesho-parcel-blood-stained-kurta-teacher-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/etawah-unordered-meesho-parcel-blood-stained-kurta-teacher-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "etawah-unordered-meesho-parcel-blood-stained-kurta-teacher-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/etawah-unordered-meesho-parcel-blood-stained-kurta-teacher-december-10.jpg",
+   "publishedAt": "2026-12-11T04:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Etawah",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "बिना ऑर्डर आया पार्सल, अंदर निकला खून जैसे दाग वाला कुर्ता; इटावा में शिक्षिका के घर हड़कंप",
+    "summary": "इटावा में एक शिक्षिका के घर मीशो के नाम से बिना ऑर्डर किया पार्सल पहुंचा। मां ने पैसे देकर ले लिया, खोलने पर बदबूदार लाल कुर्ता और 3 लड़कियों के नाम-पते वाली पर्चियां मिलीं। पुलिस जांच कर रही है।"
+   },
+   "en": {
+    "title": "Unordered parcel with blood-like stained kurta reaches home of Etawah teacher, police probe on",
+    "summary": "A parcel in the name of Meesho reached an Etawah teacher home though she had ordered nothing. Inside were a foul-smelling red kurta with blood-like stains and slips bearing three girls names and addresses."
    }
   }
  ]
