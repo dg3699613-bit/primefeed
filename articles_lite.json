@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T02:36:42+05:30",
+ "updatedAt": "2026-12-12T02:46:12+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karnal-ctet-22218-candidates-17-centres-december-12-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karnal-ctet-22218-candidates-17-centres-december-12-13-hi.mp3",
+   "breaking": false,
+   "category": "Education",
+   "featured": false,
+   "id": "karnal-ctet-22218-candidates-17-centres-december-12-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/karnal-ctet-22218-candidates-17-centres-december-12-13.jpg",
+   "publishedAt": "2026-12-12T02:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Govt Exams",
+   "trending": false,
+   "district": "Karnal",
+   "state": "Haryana",
+   "hi": {
+    "title": "करनाल में आज और कल 17 केंद्रों पर 22,218 अभ्यर्थी देंगे सीटीईटी, 300 पुलिसकर्मी तैनात",
+    "summary": "केंद्रीय शिक्षक पात्रता परीक्षा 12 और 13 दिसंबर को 2 पालियों में होगी, हर केंद्र के आसपास निषेधाज्ञा लागू रहेगी और पास की फोटोकॉपी दुकानें बंद रखने का आदेश है।"
+   },
+   "en": {
+    "title": "22,218 candidates to sit CTET at 17 centres in Karnal today and tomorrow, 300 police deployed",
+    "summary": "The Central Teacher Eligibility Test will be held in two shifts on December 12 and 13, with prohibitory orders around every centre and photocopy shops nearby ordered shut."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-kenya-defence-cooperation-maritime-security-training-jdcc-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-kenya-defence-cooperation-maritime-security-training-jdcc-december-11-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "india-kenya-defence-cooperation-maritime-security-training-jdcc-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-kenya-defence-cooperation-maritime-security-training-jdcc-december-11.jpg",
+   "publishedAt": "2026-12-12T02:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Defence",
+   "trending": false,
+   "hi": {
+    "title": "भारत और केन्या रक्षा संबंध बढ़ाने पर सहमत, समुद्री सुरक्षा और प्रशिक्षण पर जोर",
+    "summary": "भारत-केन्या संयुक्त रक्षा सहयोग समिति की 5वीं बैठक 10-11 दिसंबर को नई दिल्ली में हुई, जिसमें प्रशिक्षण दल, सूचना साझेदारी, सैन्य चिकित्सा और रक्षा उद्योग साझेदारी पर चर्चा हुई।"
+   },
+   "en": {
+    "title": "India, Kenya agree to expand defence ties, focus on maritime security and training",
+    "summary": "The 5th India-Kenya Joint Defence Cooperation Committee met in New Delhi on December 10-11 and discussed training teams, information sharing, military medicine and defence industry partnerships."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-wild-tusker-tramples-31-year-old-man-rambha-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-wild-tusker-tramples-31-year-old-man-rambha-december-11-hi.mp3",
@@ -3301,50 +3345,6 @@
    "en": {
     "title": "360 kg of suspected fake ghee hidden in a school van, caught at Alwar's Jail Chauraha",
     "summary": "A school van with black-filmed windows was stopped and searched, revealing 9 blue drums inside, each holding 40 kg of ghee. Samples have gone to a laboratory and the driver is being questioned."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bihar-cabinet-51-proposals-rs-871-crore-industrial-land-four-districts-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bihar-cabinet-51-proposals-rs-871-crore-industrial-land-four-districts-december-11-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "bihar-cabinet-51-proposals-rs-871-crore-industrial-land-four-districts-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bihar-cabinet-51-proposals-rs-871-crore-industrial-land-four-districts-december-11.jpg",
-   "publishedAt": "2026-12-11T14:10:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Bihar",
-   "trending": true,
-   "hi": {
-    "title": "बिहार कैबिनेट के 51 फैसले: 4 जिलों में उद्योग के लिए 871 करोड़ की जमीन, गन्ना सहायता दोगुनी",
-    "summary": "किशनगंज, जमुई, समस्तीपुर और दरभंगा में 1089.56 एकड़ जमीन अधिग्रहण को मंजूरी मिली। गन्ना किसानों की राज्य सहायता 10 रुपये से बढ़ाकर 20 रुपये प्रति क्विंटल की गई और 11 डॉक्टरों को सेवा से हटाने पर भी मुहर लगी।"
-   },
-   "en": {
-    "title": "Bihar cabinet clears 51 proposals: Rs 871 crore industrial land in 4 districts, sugarcane support doubled",
-    "summary": "Land acquisition of 1,089.56 acres was approved in Kishanganj, Jamui, Samastipur and Darbhanga. State assistance to sugarcane farmers rises from Rs 10 to Rs 20 per quintal, and 11 doctors face dismissal or removal."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/panna-diamond-mine-soil-collapse-60-year-old-prembai-rajak-dies-runj-river-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/panna-diamond-mine-soil-collapse-60-year-old-prembai-rajak-dies-runj-river-december-11-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "panna-diamond-mine-soil-collapse-60-year-old-prembai-rajak-dies-runj-river-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/panna-diamond-mine-soil-collapse-60-year-old-prembai-rajak-dies-runj-river-december-11.jpg",
-   "publishedAt": "2026-12-11T13:55:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Madhya Pradesh",
-   "trending": true,
-   "district": "Panna",
-   "state": "Madhya Pradesh",
-   "hi": {
-    "title": "पन्ना में हीरे की तलाश में खदान धंसी, घर लौटने से पहले 60 साल की प्रेमबाई की मौत",
-    "summary": "छतरपुर से पति के साथ हीरा खोजने पन्ना आईं 60 वर्षीय प्रेमबाई रजक रुंज नदी किनारे खदान की मिट्टी धंसने से दब गईं। परिवार 3 दिन से खुदाई कर रहा था और गुरुवार को घर लौटने की तैयारी थी, तभी यह हादसा हो गया।"
-   },
-   "en": {
-    "title": "Soil caves in at Panna diamond dig, 60-year-old Prembai Rajak dies hours before family was to head home",
-    "summary": "Prembai Rajak, 60, who had come from Chhatarpur with her husband to search for diamonds, was buried when soil collapsed at a dig on the banks of the Runj river in Panna. The family had been digging for 3 days and was preparing to return home on Thursday when the accident happened."
    }
   }
  ]
