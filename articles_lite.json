@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T12:35:36+05:30",
+ "updatedAt": "2026-12-11T12:45:37+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tiruvarur-encounter-accused-in-8-year-old-girl-murder-case-shot-dead-by-police-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tiruvarur-encounter-accused-in-8-year-old-girl-murder-case-shot-dead-by-police-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "tiruvarur-encounter-accused-in-8-year-old-girl-murder-case-shot-dead-by-police-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tiruvarur-encounter-accused-in-8-year-old-girl-murder-case-shot-dead-by-police-december-11.jpg",
+   "publishedAt": "2026-12-11T12:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Tiruvarur",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "तिरुवरूर एनकाउंटर: 8 साल की बच्ची की हत्या के आरोपी गौतम को पुलिस ने गोली मारी",
+    "summary": "तमिलनाडु के तिरुवरूर जिले में 8 साल की बच्ची के कथित यौन उत्पीड़न और हत्या के मुख्य आरोपी गौतम को पुलिस ने एनकाउंटर में मार गिराया। पुलिस का कहना है कि गिरफ्तारी के दौरान उसने हंसिए से टीम पर हमला किया था। मामले में 2 आरोपी गुरुवार को पहले ही गिरफ्तार किए जा चुके हैं।"
+   },
+   "en": {
+    "title": "Tiruvarur encounter: Accused in 8-year-old girl's murder case shot dead by police",
+    "summary": "Police in Tamil Nadu's Tiruvarur district shot dead Gautham, the main accused in the alleged sexual assault and murder of an 8-year-old girl. Police said he attacked the arrest team with a sickle. Two other accused were arrested on Thursday."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/up-cm-kamal-yojana-3-crore-women-to-get-rs-10000-first-instalment-before-december-25-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/up-cm-kamal-yojana-3-crore-women-to-get-rs-10000-first-instalment-before-december-25-hi.mp3",
+   "breaking": false,
+   "category": "Government Schemes",
+   "featured": true,
+   "id": "up-cm-kamal-yojana-3-crore-women-to-get-rs-10000-first-instalment-before-december-25",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/up-cm-kamal-yojana-3-crore-women-to-get-rs-10000-first-instalment-before-december-25.jpg",
+   "publishedAt": "2026-12-11T12:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Women",
+   "trending": true,
+   "hi": {
+    "title": "यूपी में 3 करोड़ महिलाओं को मिलेंगे 10,000 रुपये, योगी ने सीएम कमल योजना का किया ऐलान",
+    "summary": "मुख्यमंत्री योगी आदित्यनाथ ने विधान परिषद में सीएम कमल योजना का ऐलान किया है। पहले चरण में 18 से 60 साल की 3 करोड़ महिला मतदाताओं को 10,000 रुपये की पहली किस्त मिलेगी, फिर कौशल प्रशिक्षण के बाद 10,000 रुपये और दिए जाएंगे। कारोबार बढ़ाने के लिए 5 से 10 लाख रुपये तक का ब्याजमुक्त और गारंटीमुक्त कर्ज भी मिलेगा।"
+   },
+   "en": {
+    "title": "UP's 3 crore women to get Rs 10,000 each as Yogi announces CM Kamal Yojana",
+    "summary": "Chief Minister Yogi Adityanath announced the CM Kamal Yojana in the Legislative Council on Friday. In the first phase, 3 crore women voters aged 18 to 60 will get a first instalment of Rs 10,000, followed by another Rs 10,000 after skill training, along with interest-free and guarantee-free loans of Rs 5 lakh to Rs 10 lakh to expand their businesses."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cachar-highway-robbery-four-arrested-rs-6-20-lakh-looted-rs-3-20-lakh-recovered-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cachar-highway-robbery-four-arrested-rs-6-20-lakh-looted-rs-3-20-lakh-recovered-december-11-hi.mp3",
@@ -1126,7 +1170,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/eu-council-authorises-india-eu-fta-signing-december-16-brussels-december-10-hi.mp3",
    "breaking": false,
    "category": "Business",
-   "featured": true,
+   "featured": false,
    "id": "eu-council-authorises-india-eu-fta-signing-december-16-brussels-december-10",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/eu-council-authorises-india-eu-fta-signing-december-16-brussels-december-10.jpg",
    "publishedAt": "2026-12-11T08:05:00+05:30",
@@ -3289,50 +3333,6 @@
    "en": {
     "title": "Trump says US will extend trade truce with China ahead of G20 meeting with Xi",
     "summary": "US President Donald Trump said on Thursday that Washington will extend its trade truce with China, which was due to expire on January 10, and that Beijing will buy a lot more American soybeans and other goods. Trump and Xi Jinping are expected to meet at the G20 summit in Miami on December 14 and 15."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kamrup-tribal-organisations-oppose-aerocity-land-acquisition-rani-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kamrup-tribal-organisations-oppose-aerocity-land-acquisition-rani-december-10-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "kamrup-tribal-organisations-oppose-aerocity-land-acquisition-rani-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kamrup-tribal-organisations-oppose-aerocity-land-acquisition-rani-december-10.jpg",
-   "publishedAt": "2026-12-10T23:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Kamrup",
-   "state": "Assam",
-   "hi": {
-    "title": "गुवाहाटी एयरपोर्ट के पास एयरोसिटी के लिए जमीन अधिग्रहण का आदिवासी संगठनों ने किया विरोध, आंदोलन की चेतावनी",
-    "summary": "कामरूप जिले के रानी इलाके में एयरोसिटी परियोजना के लिए प्रस्तावित जमीन अधिग्रहण के खिलाफ आदिवासी संगठन एकजुट हो गए हैं। सज्जनपारा में हुई जनसभा में संगठनों ने कहा कि ट्राइबल बेल्ट और ब्लॉक की पैतृक जमीन किसी कीमत पर नहीं दी जाएगी और जरूरत पड़ी तो अदालत का दरवाजा खटखटाया जाएगा।"
-   },
-   "en": {
-    "title": "Tribal organisations in Kamrup oppose Aerocity land acquisition in Rani, warn of united stir",
-    "summary": "Tribal organisations have united against the proposed land acquisition for an Aerocity project in the greater Rani area of Kamrup district. At a public meeting in Sajjanpara, they said ancestral land in the Tribal Belt and Block would not be given up at any cost and warned of legal action."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/andhra-pradesh-gsdp-growth-9-80-percent-16-25-lakh-crore-naidu-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/andhra-pradesh-gsdp-growth-9-80-percent-16-25-lakh-crore-naidu-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "featured": false,
-   "id": "andhra-pradesh-gsdp-growth-9-80-percent-16-25-lakh-crore-naidu-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/andhra-pradesh-gsdp-growth-9-80-percent-16-25-lakh-crore-naidu-december-10.jpg",
-   "publishedAt": "2026-12-10T23:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Economy",
-   "trending": true,
-   "hi": {
-    "title": "आंध्र प्रदेश की अर्थव्यवस्था 9.80 प्रतिशत बढ़ी, राष्ट्रीय औसत से आगे, जीएसडीपी 16.25 लाख करोड़ रुपये पहुंची",
-    "summary": "मुख्यमंत्री एन. चंद्रबाबू नायडू ने गुरुवार को बताया कि नए आधार वर्ष 2022-23 के हिसाब से आंध्र प्रदेश की जीएसडीपी 2025-26 में 16.25 लाख करोड़ रुपये हो गई और वृद्धि दर 9.80 प्रतिशत रही, जो राष्ट्रीय दर 8.61 प्रतिशत से ज्यादा है। प्रति व्यक्ति आय 2,70,508 रुपये पहुंच गई है।"
-   },
-   "en": {
-    "title": "Andhra Pradesh economy grows 9.80%, beats national average as GSDP touches Rs 16.25 lakh crore",
-    "summary": "Chief Minister N. Chandrababu Naidu said on Thursday that under the new 2022-23 base year, Andhra Pradesh GSDP reached Rs 16.25 lakh crore in 2025-26 with growth of 9.80%, above the national rate of 8.61%. Per capita income rose to Rs 2,70,508."
    }
   }
  ]
