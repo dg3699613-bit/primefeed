@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T18:59:31+05:30",
+ "updatedAt": "2026-12-11T19:07:45+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-park-circus-six-accused-barefoot-crime-scene-reconstruction-19-arrests-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-park-circus-six-accused-barefoot-crime-scene-reconstruction-19-arrests-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "kolkata-park-circus-six-accused-barefoot-crime-scene-reconstruction-19-arrests-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kolkata-park-circus-six-accused-barefoot-crime-scene-reconstruction-19-arrests-december-11.jpg",
+   "publishedAt": "2026-12-11T19:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Kolkata",
+   "state": "West Bengal",
+   "hi": {
+    "title": "कोलकाता पार्क सर्कस: पुलिस पर हमले के 6 आरोपी नंगे पांव घटनास्थल लाए गए, गिरफ्तारियां 19 हुईं",
+    "summary": "ट्रैफिक पुलिसकर्मियों पर कथित हमले और सरकारी वाहन में तोड़फोड़ के मामले में कोलकाता पुलिस ने शुक्रवार को 6 आरोपियों से पार्क सर्कस में घटना का पुनर्निर्माण कराया। 2 और गिरफ्तारियों के साथ कुल आरोपी 19 हो गए हैं।"
+   },
+   "en": {
+    "title": "Kolkata Park Circus: Six accused brought barefoot for crime scene reconstruction, arrests rise to 19",
+    "summary": "Kolkata Police took six accused back to Park Circus on Friday to reconstruct the alleged attack on traffic police and vandalism of a government vehicle. Two more arrests have taken the total to 19."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-women-youth-hockey5s-world-cup-final-beat-china-shootout-nousheen-naz-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-women-youth-hockey5s-world-cup-final-beat-china-shootout-nousheen-naz-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": true,
+   "id": "india-women-youth-hockey5s-world-cup-final-beat-china-shootout-nousheen-naz-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-women-youth-hockey5s-world-cup-final-beat-china-shootout-nousheen-naz-december-11.jpg",
+   "publishedAt": "2026-12-11T19:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Hockey",
+   "trending": true,
+   "hi": {
+    "title": "6 सेकंड बचे थे, नौशीन नाज़ ने बराबरी की: भारत ने चीन को शूटआउट में हराकर हॉकी5 विश्व कप फाइनल में जगह बनाई",
+    "summary": "काहिरा में खेले गए पहले युवा हॉकी5 विश्व कप के सेमीफाइनल में भारत की महिला युवा टीम ने चीन से 4-4 की बराबरी के बाद शूटआउट 3-1 से जीत लिया। फाइनल में भारत का सामना यूक्रेन से होगा।"
+   },
+   "en": {
+    "title": "Six seconds left, Nousheen Naz equalised: India beat China in shootout to reach Hockey5s World Cup final",
+    "summary": "India's women's youth team drew 4-4 with China in the inaugural Youth Hockey5s World Cup semifinal in Cairo, then won the shootout 3-1. India will face Ukraine in the final."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ujjain-khade-hanuman-idol-milk-abhishek-11-brahmins-high-court-reserves-verdict-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ujjain-khade-hanuman-idol-milk-abhishek-11-brahmins-high-court-reserves-verdict-december-11-hi.mp3",
@@ -475,7 +519,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakshya-sen-beats-world-champion-lanier-bwf-world-tour-finals-semifinal-december-11-hi.mp3",
    "breaking": false,
    "category": "Cricket & Sports",
-   "featured": true,
+   "featured": false,
    "id": "lakshya-sen-beats-world-champion-lanier-bwf-world-tour-finals-semifinal-december-11",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lakshya-sen-beats-world-champion-lanier-bwf-world-tour-finals-semifinal-december-11.jpg",
    "publishedAt": "2026-12-11T17:20:00+05:30",
@@ -3299,50 +3343,6 @@
    "en": {
     "title": "GMC Srinagar faculty oppose routine night duties, cite over 40% staff shortage in most departments",
     "summary": "Teaching faculty at GMC Srinagar have asked the Jammu and Kashmir government to review routine night duties, warning that departments already short of over 40% of sanctioned faculty cannot spare consultants at night without hitting daytime services, surgeries and teaching."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ncb-dea-five-international-drug-networks-16-arrested-41-lakh-tablets-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ncb-dea-five-international-drug-networks-16-arrested-41-lakh-tablets-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "ncb-dea-five-international-drug-networks-16-arrested-41-lakh-tablets-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ncb-dea-five-international-drug-networks-16-arrested-41-lakh-tablets-december-10.jpg",
-   "publishedAt": "2026-12-11T06:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "hi": {
-    "title": "5 राज्यों में 5 अंतरराष्ट्रीय ड्रग नेटवर्क ध्वस्त, 16 गिरफ्तार, 41 लाख से अधिक गोलियां जब्त: अमित शाह",
-    "summary": "मादक पदार्थ विरोधी एजेंसियों ने दिल्ली, कर्नाटक, छत्तीसगढ़, महाराष्ट्र और उत्तराखंड से चल रहे 5 अंतरराष्ट्रीय ड्रग तस्करी नेटवर्क ध्वस्त कर 16 लोगों को गिरफ्तार किया है। कार्रवाई में 41 लाख से अधिक गोलियां, 1.84 करोड़ रुपये नकद और क्रिप्टोकरेंसी जब्त हुई, गृह मंत्री अमित शाह ने बताया।"
-   },
-   "en": {
-    "title": "5 international drug networks busted across 5 states, 16 arrested, over 41 lakh tablets seized: Amit Shah",
-    "summary": "Anti-narcotics agencies have dismantled five international drug trafficking networks operating from Delhi, Karnataka, Chhattisgarh, Maharashtra and Uttarakhand, arresting 16 people and seizing over 41 lakh tablets, Rs 1.84 crore in cash and cryptocurrency, Home Minister Amit Shah said."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khunti-gang-rape-case-two-arrested-minor-detained-raids-for-three-more-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khunti-gang-rape-case-two-arrested-minor-detained-raids-for-three-more-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "khunti-gang-rape-case-two-arrested-minor-detained-raids-for-three-more-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/khunti-gang-rape-case-two-arrested-minor-detained-raids-for-three-more-december-10.jpg",
-   "publishedAt": "2026-12-11T05:55:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Khunti",
-   "state": "Jharkhand",
-   "hi": {
-    "title": "खूंटी सामूहिक दुष्कर्म मामले में 2 आरोपी गिरफ़्तार, 1 नाबालिग हिरासत में, बाकी 3 की तलाश में छापेमारी",
-    "summary": "झारखंड के खूंटी जिले में 4 लड़कियों से कथित सामूहिक दुष्कर्म के मामले में पुलिस ने 2 आरोपियों को गिरफ़्तार किया है और 17 साल के एक नाबालिग को हिरासत में लिया है। बाकी 3 आरोपियों की तलाश में छापेमारी जारी है।"
-   },
-   "en": {
-    "title": "Khunti gang-rape case: 2 arrested, minor detained, raids on for 3 more accused",
-    "summary": "Police in Jharkhand's Khunti district have arrested two accused and detained a 17-year-old minor in the alleged gang-rape of four girls. Raids are under way to trace the remaining three accused."
    }
   }
  ]
