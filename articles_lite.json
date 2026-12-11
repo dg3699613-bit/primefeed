@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-11T09:35:39+05:30",
+ "updatedAt": "2026-12-11T09:45:35+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thiruvallam-boat-capsizes-wedding-photoshoot-photographer-missing-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thiruvallam-boat-capsizes-wedding-photoshoot-photographer-missing-december-11-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "thiruvallam-boat-capsizes-wedding-photoshoot-photographer-missing-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/thiruvallam-boat-capsizes-wedding-photoshoot-photographer-missing-december-11.jpg",
+   "publishedAt": "2026-12-11T09:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": true,
+   "district": "Thiruvananthapuram",
+   "state": "Kerala",
+   "hi": {
+    "title": "तिरुवल्लम में शादी के फोटोशूट के दौरान नाव पलटी, दूल्हा-दुल्हन बचाए गए, फोटोग्राफर लापता",
+    "summary": "तिरुवनंतपुरम के तिरुवल्लम में शुक्रवार सुबह शादी के फोटोशूट के लिए ली गई नाव पलट गई। दूल्हा और दुल्हन को बचा लिया गया, लेकिन एक फोटोग्राफर लापता है और पुलिस व अग्निशमन दल मुहाने पर उसकी तलाश कर रहे हैं।"
+   },
+   "en": {
+    "title": "Wedding photoshoot turns tragic in Thiruvallam: boat capsizes, bride and groom rescued, photographer missing",
+    "summary": "A boat hired for a wedding photoshoot capsized at Thiruvallam in Thiruvananthapuram on Friday morning. The bride and groom were rescued, but a photographer is missing and police and Fire and Rescue teams are searching the estuary."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-moirang-police-rescue-kuki-zo-man-crossed-kangvai-buffer-zone-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-moirang-police-rescue-kuki-zo-man-crossed-kangvai-buffer-zone-hi.mp3",
@@ -3312,27 +3335,6 @@
    "en": {
     "title": "Rohtas: Rs 3 crore Kochas jewellery loot cracked, 2 accused of UP Bahera gang arrested",
     "summary": "Rohtas police on Thursday cracked the October 27 loot of jewellery and cash worth about Rs 3 crore from New Kanchan Jewellers in Kochas market. Police arrested Abhay Singh alias Chhotu and Nahar Singh of Bahera village in Jaunpur district of Uttar Pradesh. SP Raj said other members of the gang have been identified and raids are on to arrest them."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/england-cricketers-alert-shooting-350-metres-team-hotel-umhlanga-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/england-cricketers-alert-shooting-350-metres-team-hotel-umhlanga-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "england-cricketers-alert-shooting-350-metres-team-hotel-umhlanga-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/england-cricketers-alert-shooting-350-metres-team-hotel-umhlanga-december-10.jpg",
-   "publishedAt": "2026-12-10T20:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cricket",
-   "trending": true,
-   "hi": {
-    "title": "इंग्लैंड के क्रिकेटरों को सतर्क रहने को कहा गया, टीम होटल से 350 मीटर दूर खत्म हुई गोलीबारी",
-    "summary": "दक्षिण अफ्रीका दौरे पर गई इंग्लैंड क्रिकेट टीम के खिलाड़ियों को हर समय सतर्क रहने को कहा गया है। डरबन के उत्तर में उमहलांगा में गुरुवार तड़के 1 ज्वेलरी दुकान में सशस्त्र लूट के बाद पुलिस से गोलीबारी हुई, जिसमें 2 पुलिस अधिकारी घायल हो गए। संदिग्धों की गाड़ी का पीछा टीम होटल से करीब 350 मीटर दूर जाकर खत्म हुआ और संदिग्ध फरार हैं।"
-   },
-   "en": {
-    "title": "England cricketers told to stay alert after shooting ends 350 metres from team hotel in Umhlanga",
-    "summary": "England's cricketers on tour in South Africa have been told to remain on alert at all times after a shooting that ended close to their team hotel in Umhlanga, north of Durban. An armed robbery at a jewellery store early on Thursday led to a shootout with police in which 2 officers were injured. The chase ended about 350 metres from the hotel and the suspects remain at large."
    }
   }
  ]
