@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T23:15:31+05:30",
+ "updatedAt": "2026-12-11T23:27:07+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tumakuru-kunigal-car-ksrtc-bus-crash-4-dental-students-killed-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tumakuru-kunigal-car-ksrtc-bus-crash-4-dental-students-killed-december-11-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "tumakuru-kunigal-car-ksrtc-bus-crash-4-dental-students-killed-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tumakuru-kunigal-car-ksrtc-bus-crash-4-dental-students-killed-december-11.jpg",
+   "publishedAt": "2026-12-11T23:30:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": true,
+   "district": "Tumakuru",
+   "state": "Karnataka",
+   "hi": {
+    "title": "डिवाइडर पार कर केएसआरटीसी बस से टकराई कार: कुणिगल के पास बेंगलुरु के 4 डेंटल छात्र मारे गए, 1 गंभीर",
+    "summary": "तुमकूरु जिले के कुणिगल तालुक में सिद्धापुरा के पास राष्ट्रीय राजमार्ग 75 पर शुक्रवार रात एक कार डिवाइडर पार कर कुक्के सुब्रह्मण्य से आ रही केएसआरटीसी बस से टकरा गई, जिससे बेंगलुरु के राजराजेश्वरी डेंटल कॉलेज के 4 छात्रों की मौत हो गई और 1 छात्र गंभीर रूप से घायल हो गया।"
+   },
+   "en": {
+    "title": "Car crosses divider, rams KSRTC bus near Kunigal: 4 Bengaluru dental students killed, 1 critical",
+    "summary": "Four students of Bengaluru's Rajarajeshwari Dental College were killed and another was seriously injured when their car crossed the divider on National Highway 75 near Siddapura in Tumakuru district's Kunigal taluk and rammed a KSRTC bus coming from Kukke Subrahmanya on Friday night."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-putin-holiday-ceasefire-ukraine-december-31-january-8-prisoner-exchange-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-putin-holiday-ceasefire-ukraine-december-31-january-8-prisoner-exchange-december-11-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": true,
+   "id": "trump-putin-holiday-ceasefire-ukraine-december-31-january-8-prisoner-exchange-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/trump-putin-holiday-ceasefire-ukraine-december-31-january-8-prisoner-exchange-december-11.jpg",
+   "publishedAt": "2026-12-11T23:30:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Europe",
+   "trending": true,
+   "hi": {
+    "title": "ट्रंप का दावा: पुतिन यूक्रेन में छुट्टियों के युद्धविराम पर राज़ी, 31 दिसंबर-2 जनवरी और 6-8 जनवरी को थमेगी लड़ाई, 3,404 कैदी घर लौटेंगे",
+    "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने शुक्रवार को कहा कि रूसी राष्ट्रपति व्लादिमीर पुतिन यूक्रेन युद्ध में 2 अस्थायी छुट्टी-युद्धविराम पर सहमत हो गए हैं, पहला 31 दिसंबर से 2 जनवरी तक और दूसरा 6 जनवरी से 8 जनवरी तक, और दोनों तरफ से 1,702-1,702 कैदियों की अदला-बदली भी तय हो गई है।"
+   },
+   "en": {
+    "title": "Trump says Putin agreed to holiday ceasefires in Ukraine: Dec 31-Jan 2 and Jan 6-8, 3,404 prisoners to go home",
+    "summary": "US President Donald Trump said on Friday that Russian President Vladimir Putin has agreed to two temporary holiday ceasefires in the Ukraine war, from December 31 to January 2 and again from January 6 to January 8, and that a prisoner exchange of 1,702 people from each side has been finalised."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ranchi-fake-liquor-mini-factory-sikidiri-5021-bottles-seized-3-arrested-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ranchi-fake-liquor-mini-factory-sikidiri-5021-bottles-seized-3-arrested-december-11-hi.mp3",
@@ -364,7 +408,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madhya-pradesh-uniform-civil-code-bill-president-murmu-assent-notification-next-december-11-hi.mp3",
    "breaking": false,
    "category": "India",
-   "featured": true,
+   "featured": false,
    "id": "madhya-pradesh-uniform-civil-code-bill-president-murmu-assent-notification-next-december-11",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/madhya-pradesh-uniform-civil-code-bill-president-murmu-assent-notification-next-december-11.jpg",
    "publishedAt": "2026-12-11T22:00:00+05:30",
@@ -3301,50 +3345,6 @@
    "en": {
     "title": "Kaliabor: Night bus rams oil tanker at Phulguri, several passengers injured, minister Atul Bora helps in rescue",
     "summary": "The Trishul Travels bus travelling from Jorhat to Guwahati hit the rear of an oil tanker moving in the same direction on Thursday night. The injured were admitted to Kaliabor Sub-Divisional Civil Hospital and none of the injuries was reported serious."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hadi-matar-salman-rushdie-attacker-additional-10-years-federal-prison-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hadi-matar-salman-rushdie-attacker-additional-10-years-federal-prison-december-10-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "hadi-matar-salman-rushdie-attacker-additional-10-years-federal-prison-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hadi-matar-salman-rushdie-attacker-additional-10-years-federal-prison-december-10.jpg",
-   "publishedAt": "2026-12-11T11:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "USA",
-   "trending": true,
-   "hi": {
-    "title": "सलमान रुश्दी के हमलावर हादी मतर को 10 साल की और सजा, अब कुल 35 साल जेल में रहना होगा",
-    "summary": "अमेरिका की संघीय अदालत ने गुरुवार को हादी मतर को आतंकवाद के मामले में 30 साल की सजा सुनाई, जिसमें से 20 साल राज्य की 25 साल की सजा के साथ चलेंगे और 10 साल उसके बाद अलग से भुगतने होंगे। रुश्दी पर 2022 में मंच पर चाकू से हमला हुआ था।"
-   },
-   "en": {
-    "title": "Salman Rushdie's attacker Hadi Matar gets 10 more years, will now spend 35 years in prison",
-    "summary": "A US federal judge on Thursday sentenced Matar to 30 years on terrorism charges, with 20 years running alongside his 25-year state sentence and 10 more to be served after it ends. Rushdie was stabbed on stage in 2022."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/upper-siang-army-rescues-six-injured-yingkiong-overturned-vehicle-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/upper-siang-army-rescues-six-injured-yingkiong-overturned-vehicle-december-10-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "upper-siang-army-rescues-six-injured-yingkiong-overturned-vehicle-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/upper-siang-army-rescues-six-injured-yingkiong-overturned-vehicle-december-10.jpg",
-   "publishedAt": "2026-12-11T10:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Upper Siang",
-   "state": "Arunachal Pradesh",
-   "hi": {
-    "title": "ऊपरी सियांग में नाले में पलटी गाड़ी, सेना के जवानों ने 6 घायलों को निकालकर अस्पताल पहुंचाया",
-    "summary": "यिंगकियोंग के पास दोपहर करीब 1 बजे गाड़ी सड़क किनारे नाले में पलट गई थी। रायांग से यिंगकियोंग जा रहे सेना के काफिले ने रुककर 2 पुरुषों और 4 महिलाओं को बाहर निकाला और प्राथमिक उपचार दिया।"
-   },
-   "en": {
-    "title": "Upper Siang: Army convoy stops for overturned vehicle near Yingkiong, pulls out 6 injured",
-    "summary": "The vehicle had overturned into a roadside drain around 1 pm on December 10. A Spear Corps convoy travelling from Rayang to Yingkiong stopped, extricated 2 men and 4 women and gave them first aid."
    }
   }
  ]
