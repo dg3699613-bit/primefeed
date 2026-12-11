@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-12T04:58:16+05:30",
+ "updatedAt": "2026-12-12T05:09:23+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/akhilesh-yadav-alleges-bogus-voting-conspiracy-deleted-names-restored-up-voter-list-80-lakh-duplicate-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/akhilesh-yadav-alleges-bogus-voting-conspiracy-deleted-names-restored-up-voter-list-80-lakh-duplicate-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "akhilesh-yadav-alleges-bogus-voting-conspiracy-deleted-names-restored-up-voter-list-80-lakh-duplicate-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/akhilesh-yadav-alleges-bogus-voting-conspiracy-deleted-names-restored-up-voter-list-80-lakh-duplicate-december-11.jpg",
+   "publishedAt": "2026-12-12T05:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Regional Parties",
+   "trending": true,
+   "hi": {
+    "title": "अखिलेश का बड़ा आरोप: कटे नाम फिर जोड़कर फर्जी मतदान की साजिश, यूपी मतदाता सूची में 80 लाख से ज़्यादा दोहरी प्रविष्टियां",
+    "summary": "समाजवादी पार्टी अध्यक्ष अखिलेश यादव ने भाजपा पर आरोप लगाया है कि मतदाता सूची से पहले काटे गए नाम फिर जोड़े जा रहे हैं ताकि उनके नाम पर फर्जी वोट डाले जा सकें। एक दिन पहले उन्होंने सूची में 80 लाख से ज़्यादा फर्जी और दोहरी प्रविष्टियों का दावा किया था।"
+   },
+   "en": {
+    "title": "Akhilesh Yadav alleges bogus voting conspiracy in UP, says deleted names being restored and voter list has over 80 lakh duplicate entries",
+    "summary": "Samajwadi Party president Akhilesh Yadav has accused the BJP of conspiring to facilitate bogus voting by restoring names deleted from Uttar Pradesh voter rolls, a day after claiming the list carries more than 80 lakh fake and duplicate entries."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/satara-shivthar-leopard-attacks-sugarcane-worker-woman-priyanka-rathod-second-incident-two-months-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/satara-shivthar-leopard-attacks-sugarcane-worker-woman-priyanka-rathod-second-incident-two-months-december-11-hi.mp3",
@@ -3318,29 +3339,6 @@
    "en": {
     "title": "PM Modi's passport among records exposed as Nigeria confirms massive data breach across 6 countries",
     "summary": "Nigeria has confirmed a 2025 cyberattack on its immigration system after a security researcher said passport and visa records of millions, including Prime Minister Narendra Modi and other world leaders, were accessible through flaws in six countries' border systems."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhar-pithampur-pratibha-syntex-factory-fire-two-workers-dead-five-burnt-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhar-pithampur-pratibha-syntex-factory-fire-two-workers-dead-five-burnt-december-11-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "dhar-pithampur-pratibha-syntex-factory-fire-two-workers-dead-five-burnt-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dhar-pithampur-pratibha-syntex-factory-fire-two-workers-dead-five-burnt-december-11.jpg",
-   "publishedAt": "2026-12-11T16:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Madhya Pradesh",
-   "trending": false,
-   "district": "Dhar",
-   "state": "Madhya Pradesh",
-   "hi": {
-    "title": "पीथमपुर की प्रतिभा सिंटेक्स फैक्ट्री में भीषण आग, महिला समेत 2 मजदूरों की मौत, 5 झुलसे",
-    "summary": "धार जिले के पीथमपुर औद्योगिक क्षेत्र में शुक्रवार सुबह प्रतिभा सिंटेक्स की स्पिनिंग मिक्सिंग यूनिट में आग लग गई। 28 साल की नेहा चौधरी की मौके पर मौत हो गई, बिहार के रोहतास के राजू सिंह ने इंदौर के अस्पताल में दम तोड़ा। 5 मजदूर झुलस गए हैं।"
-   },
-   "en": {
-    "title": "Fire at Pithampur's Pratibha Syntex factory kills 2 workers including a woman, 5 burnt",
-    "summary": "A fire broke out on Friday morning in the spinning mixing unit of Pratibha Syntex in Dhar district's Pithampur industrial area. Neha Chaudhary, 28, died on the spot, while Raju Singh from Bihar's Rohtas died at a hospital in Indore. Five workers suffered burn injuries."
    }
   }
  ]
