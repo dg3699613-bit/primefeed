@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T03:16:56+05:30",
+ "updatedAt": "2026-12-12T03:26:22+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kallakurichi-tvk-mla-arul-vignesh-judicial-custody-extended-december-24-obscene-messages-collector-case-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kallakurichi-tvk-mla-arul-vignesh-judicial-custody-extended-december-24-obscene-messages-collector-case-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "kallakurichi-tvk-mla-arul-vignesh-judicial-custody-extended-december-24-obscene-messages-collector-case",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kallakurichi-tvk-mla-arul-vignesh-judicial-custody-extended-december-24-obscene-messages-collector-case.jpg",
+   "publishedAt": "2026-12-12T03:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": false,
+   "district": "Kallakurichi",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "कल्लाकुरिची: कलेक्टर को संदेश मामले में टीवीके विधायक अरुल विग्नेश 24 दिसंबर तक न्यायिक हिरासत में रहेंगे",
+    "summary": "पहली 14 दिन की रिमांड खत्म होने पर जज भानुमती ने हिरासत 13 दिन और बढ़ा दी; कुड्डालोर केंद्रीय जेल में बंद विधायक वीडियो कॉन्फ्रेंसिंग से पेश हुए।"
+   },
+   "en": {
+    "title": "Kallakurichi: TVK MLA Arul Vignesh to stay in judicial custody till December 24 in Collector messages case",
+    "summary": "Judge Bhanumathi extended the remand by 13 days after the earlier 14-day period ended; the MLA, lodged in Cuddalore Central Prison, appeared through video conferencing."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bjp-calls-keralam-delimitation-rejection-fraud-politics-rajeev-chandrasekhar-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bjp-calls-keralam-delimitation-rejection-fraud-politics-rajeev-chandrasekhar-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "bjp-calls-keralam-delimitation-rejection-fraud-politics-rajeev-chandrasekhar-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bjp-calls-keralam-delimitation-rejection-fraud-politics-rajeev-chandrasekhar-december-11.jpg",
+   "publishedAt": "2026-12-12T03:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "BJP",
+   "trending": true,
+   "hi": {
+    "title": "'धोखे की राजनीति': केरलम विधानसभा के परिसीमन प्रस्ताव ठुकराने पर भाजपा का पलटवार",
+    "summary": "राजीव चंद्रशेखर ने कहा कि सिर्फ आबादी के आधार पर परिसीमन हुआ तो केरलम के सांसद 20 से घटकर 14 रह जाएंगे, जबकि संशोधन से प्रतिनिधित्व और महिला सीटें बढ़ेंगी।"
+   },
+   "en": {
+    "title": "'Fraud politics': BJP hits back after Keralam Assembly rejects delimitation ratification",
+    "summary": "Rajeev Chandrasekhar said a population-only delimitation would cut Keralam's MPs from 20 to 14, while the amendment would raise representation and women's seats."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangra-4-arrested-four-drug-cases-929-grams-chitta-10422-grams-charas-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangra-4-arrested-four-drug-cases-929-grams-chitta-10422-grams-charas-december-11-hi.mp3",
@@ -3301,50 +3345,6 @@
    "en": {
     "title": "Kasaragod education department transfers two teachers who died months ago",
     "summary": "A transfer order in Kerala's Kasaragod district has come under scrutiny after two teachers who died months ago were shifted to other schools. The December 9 order moved M Sujatha, who died on June 6, and Baby Kookanam, who died last month. The department has noted the errors and is examining how their names were included."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/malkangiri-bsf-head-constable-shibesh-kumar-gunshot-death-camp-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/malkangiri-bsf-head-constable-shibesh-kumar-gunshot-death-camp-december-11-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "malkangiri-bsf-head-constable-shibesh-kumar-gunshot-death-camp-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/malkangiri-bsf-head-constable-shibesh-kumar-gunshot-death-camp-december-11.jpg",
-   "publishedAt": "2026-12-11T14:40:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Malkangiri",
-   "state": "Odisha",
-   "hi": {
-    "title": "मलकानगिरि कैंप में गोली लगने से बीएसएफ हेड कांस्टेबल की मौत, हादसा या आत्महत्या, जांच जारी",
-    "summary": "ओडिशा के मलकानगिरि जिले के एमवी-3 बीएसएफ कैंप में बिहार के वैशाली निवासी हेड कांस्टेबल शिबेश कुमार वाहन के अंदर गोली लगने से मृत मिले। पुलिस ने उनकी सर्विस ए.के.-47 राइफल जब्त कर ली है और शव पोस्टमार्टम के लिए भेजा गया है।"
-   },
-   "en": {
-    "title": "BSF head constable found dead with gunshot wound at Malkangiri camp, probe under way",
-    "summary": "Head Constable Shibesh Kumar, from Bihar's Vaishali district, was found dead inside a vehicle at the MV-3 BSF camp in Odisha's Malkangiri district. Police have seized his service AK-47 rifle and sent the body for post-mortem."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/harmanpreet-kaur-131-out-wyngaard-five-wickets-india-421-8-gqeberha-test-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/harmanpreet-kaur-131-out-wyngaard-five-wickets-india-421-8-gqeberha-test-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "harmanpreet-kaur-131-out-wyngaard-five-wickets-india-421-8-gqeberha-test-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/harmanpreet-kaur-131-out-wyngaard-five-wickets-india-421-8-gqeberha-test-december-11.jpg",
-   "publishedAt": "2026-12-11T14:40:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cricket",
-   "trending": true,
-   "hi": {
-    "title": "हरमनप्रीत 131 रन बनाकर आउट, डेब्यू पर विंगार्ड के 5 विकेट, भारत 421/8 पर 145 रन आगे",
-    "summary": "ग्केबरहा टेस्ट के तीसरे दिन हरमनप्रीत कौर 131 रन बनाकर आउट हुईं और दक्षिण अफ्रीका की कैटलिन विंगार्ड ने डेब्यू टेस्ट में 5 विकेट पूरे किए। भारत ने 421/8 तक पहुंचकर पहली पारी में 145 रन की बढ़त बना ली है।"
-   },
-   "en": {
-    "title": "Harmanpreet falls for 131 as debutant Wyngaard takes five, India stretch lead to 145 at 421/8",
-    "summary": "Harmanpreet Kaur was dismissed for 131 on day three of the Gqeberha Test as South Africa's Caitlin Wyngaard completed a five-wicket haul on debut. India reached 421/8, a first-innings lead of 145 runs."
    }
   }
  ]
