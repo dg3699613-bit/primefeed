@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T17:06:25+05:30",
+ "updatedAt": "2026-12-11T17:16:35+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kollam-two-priests-booked-exhuming-burning-buried-mans-remains-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kollam-two-priests-booked-exhuming-burning-buried-mans-remains-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "kollam-two-priests-booked-exhuming-burning-buried-mans-remains-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kollam-two-priests-booked-exhuming-burning-buried-mans-remains-december-11.jpg",
+   "publishedAt": "2026-12-11T17:20:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Kollam",
+   "state": "Kerala",
+   "hi": {
+    "title": "कब्र से निकालकर जला दिए 72 साल के बुज़ुर्ग के अवशेष, कोल्लम में 2 पादरियों समेत 4 पर केस",
+    "summary": "कोल्लम के कुंडरा में चर्च कब्रिस्तान की तहख़ाना-कब्र से 72 वर्षीय सेल्वन के अवशेष परिवार को बताए बिना निकालकर जलाने के आरोप में 2 पादरियों, चर्च ट्रस्टी और कब्र खोदने वाले पर केस दर्ज हुआ है।"
+   },
+   "en": {
+    "title": "Buried man's remains exhumed and burnt in Kollam, two priests among four booked",
+    "summary": "Kundara police in Kollam have booked two priests, a church trustee and a gravedigger for allegedly exhuming and burning the remains of 72-year-old Selvan without his family's consent."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakshya-sen-beats-world-champion-lanier-bwf-world-tour-finals-semifinal-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakshya-sen-beats-world-champion-lanier-bwf-world-tour-finals-semifinal-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": true,
+   "id": "lakshya-sen-beats-world-champion-lanier-bwf-world-tour-finals-semifinal-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lakshya-sen-beats-world-champion-lanier-bwf-world-tour-finals-semifinal-december-11.jpg",
+   "publishedAt": "2026-12-11T17:20:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Badminton",
+   "trending": true,
+   "hi": {
+    "title": "विश्व चैंपियन लैनियर को हराकर सेमीफ़ाइनल में लक्ष्य सेन, ग्रुप में 3 में 3 जीत",
+    "summary": "हांगझोऊ में बीडब्ल्यूएफ़ वर्ल्ड टूर फ़ाइनल्स के आख़िरी ग्रुप मैच में लक्ष्य सेन ने फ्रांस के विश्व चैंपियन एलेक्स लैनियर को 21-12, 21-13 से हराकर सेमीफ़ाइनल में जगह बनाई।"
+   },
+   "en": {
+    "title": "Lakshya Sen beats world champion Lanier to reach BWF World Tour Finals semi-final",
+    "summary": "Lakshya Sen beat France's world champion Alex Lanier 21-12, 21-13 in his final group match in Hangzhou to enter the BWF World Tour Finals semi-finals unbeaten."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cheranalloor-kerala-high-court-minor-bail-plea-division-bench-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cheranalloor-kerala-high-court-minor-bail-plea-division-bench-december-11-hi.mp3",
@@ -1164,7 +1208,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/up-cm-kamal-yojana-3-crore-women-to-get-rs-10000-first-instalment-before-december-25-hi.mp3",
    "breaking": false,
    "category": "Government Schemes",
-   "featured": true,
+   "featured": false,
    "id": "up-cm-kamal-yojana-3-crore-women-to-get-rs-10000-first-instalment-before-december-25",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/up-cm-kamal-yojana-3-crore-women-to-get-rs-10000-first-instalment-before-december-25.jpg",
    "publishedAt": "2026-12-11T12:55:00+05:30",
@@ -3291,50 +3335,6 @@
    "en": {
     "title": "India top World Archery Para Series in Dubai with 16 medals, including 8 gold",
     "summary": "Bhawna and Vijay Sundi clinched three gold medals each at the 9th World Archery Para Series. Sheetal Devi also won gold, while Kazakhstan finished second and France third in the standings."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pilibhit-200-vultures-sharda-bank-three-species-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pilibhit-200-vultures-sharda-bank-three-species-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Science",
-   "featured": false,
-   "id": "pilibhit-200-vultures-sharda-bank-three-species-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pilibhit-200-vultures-sharda-bank-three-species-december-10.jpg",
-   "publishedAt": "2026-12-11T04:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Environment",
-   "trending": false,
-   "district": "Pilibhit",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "पीलीभीत टाइगर रिजर्व में शारदा किनारे करीब 200 गिद्ध, 3 प्रजातियों की पहचान",
-    "summary": "बराही रेंज के फैजुल्लागंज सेक्शन में 8 दिसंबर को करीब 200 गिद्धों का झुंड देखा गया, जिनमें ज्यादातर किशोर अवस्था के हैं। सफेद पीठ वाले, भारतीय और हिमालयन ग्रिफॉन प्रजातियों की पहचान हुई है।"
-   },
-   "en": {
-    "title": "Around 200 vultures gather on Sharda bank in Pilibhit Tiger Reserve, three species identified",
-    "summary": "A flock of about 200 vultures, most of them juveniles, was spotted on December 8 in the Faizullaganj section of the Barahi range. White-rumped, Indian and Himalayan griffon vultures were identified in the group."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bedabrat-bharali-equals-junior-world-record-188kg-clean-jerk-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bedabrat-bharali-equals-junior-world-record-188kg-clean-jerk-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "bedabrat-bharali-equals-junior-world-record-188kg-clean-jerk-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bedabrat-bharali-equals-junior-world-record-188kg-clean-jerk-december-10.jpg",
-   "publishedAt": "2026-12-11T04:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Weightlifting",
-   "trending": true,
-   "hi": {
-    "title": "19 साल के बेदब्रत भराली ने 188 किलोग्राम उठाकर जूनियर विश्व रिकॉर्ड की बराबरी की",
-    "summary": "दोहा में लॉस एंजेलिस ओलंपिक क्वालीफायर 1 के पुरुष 75 किलोग्राम वर्ग में असम के भराली ने क्लीन एंड जर्क में 188 किलोग्राम उठाया और कुल 338 किलोग्राम के निजी सर्वश्रेष्ठ के साथ ग्रुप बी में दूसरे स्थान पर रहे।"
-   },
-   "en": {
-    "title": "19-year-old Bedabrat Bharali equals junior world record with 188 kg clean and jerk",
-    "summary": "In the men 75 kg category at the Los Angeles Olympics Qualifier 1 in Doha, Assam lifter Bharali lifted 188 kg in clean and jerk and finished second in Group B with a personal best total of 338 kg."
    }
   }
  ]
