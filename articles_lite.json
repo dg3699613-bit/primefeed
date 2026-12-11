@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T03:06:53+05:30",
+ "updatedAt": "2026-12-12T03:16:56+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangra-4-arrested-four-drug-cases-929-grams-chitta-10422-grams-charas-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangra-4-arrested-four-drug-cases-929-grams-chitta-10422-grams-charas-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "kangra-4-arrested-four-drug-cases-929-grams-chitta-10422-grams-charas-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kangra-4-arrested-four-drug-cases-929-grams-chitta-10422-grams-charas-december-11.jpg",
+   "publishedAt": "2026-12-12T03:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Kangra",
+   "state": "Himachal Pradesh",
+   "hi": {
+    "title": "कांगड़ा: 4 अलग मामलों में 4 आरोपी गिरफ्तार, 9.29 ग्राम चिट्टा और 104.22 ग्राम चरस बरामद",
+    "summary": "3 मामले पालमपुर पुलिस और 1 मामला धर्मशाला पुलिस के तहत दर्ज हुए हैं, बरामदगी वाहन जांच और गश्त के दौरान हुई।"
+   },
+   "en": {
+    "title": "Kangra: 4 arrested in 4 drug cases, 9.29 grams of chitta and 104.22 grams of charas seized",
+    "summary": "Three of the cases were registered by Palampur police and one by Dharamshala police, with recoveries made during vehicle checks and patrols in the district."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/milwaukee-islamic-dawah-center-shooting-2-dead-including-suspected-gunman-1-injured-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/milwaukee-islamic-dawah-center-shooting-2-dead-including-suspected-gunman-1-injured-december-11-hi.mp3",
+   "breaking": true,
+   "category": "World",
+   "featured": false,
+   "id": "milwaukee-islamic-dawah-center-shooting-2-dead-including-suspected-gunman-1-injured-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/milwaukee-islamic-dawah-center-shooting-2-dead-including-suspected-gunman-1-injured-december-11.jpg",
+   "publishedAt": "2026-12-12T03:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "USA",
+   "trending": true,
+   "hi": {
+    "title": "मिलवॉकी इस्लामिक सेंटर में गोलीबारी: संदिग्ध हमलावर समेत 2 की मौत, 1 घायल, जुमे की नमाज़ के बाद हुई घटना",
+    "summary": "समुदाय के एक नेता के अनुसार सैन्य पोशाक पहने एक व्यक्ति ने केंद्र में घुसने की कोशिश की और हथियारबंद सुरक्षा गार्ड ने उसे गोली मार दी, पुलिस और एफबीआई ने इलाके को घेर लिया।"
+   },
+   "en": {
+    "title": "Milwaukee Islamic centre shooting: 2 dead, including suspected gunman, 1 injured after Friday prayers",
+    "summary": "A man in fatigues allegedly tried to enter the Islamic Dawah Center and was shot by an armed security guard, a community leader said, as police and the FBI secured the scene."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/namakkal-70-year-old-woman-arrested-rs-5-crore-half-price-fraud-25-people-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/namakkal-70-year-old-woman-arrested-rs-5-crore-half-price-fraud-25-people-december-11-hi.mp3",
@@ -3301,50 +3345,6 @@
    "en": {
     "title": "Harmanpreet falls for 131 as debutant Wyngaard takes five, India stretch lead to 145 at 421/8",
     "summary": "Harmanpreet Kaur was dismissed for 131 on day three of the Gqeberha Test as South Africa's Caitlin Wyngaard completed a five-wicket haul on debut. India reached 421/8, a first-innings lead of 145 runs."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balangir-son-accused-killing-father-wooden-plank-money-dispute-arrested-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balangir-son-accused-killing-father-wooden-plank-money-dispute-arrested-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "balangir-son-accused-killing-father-wooden-plank-money-dispute-arrested-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/balangir-son-accused-killing-father-wooden-plank-money-dispute-arrested-december-11.jpg",
-   "publishedAt": "2026-12-11T14:30:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Balangir",
-   "state": "Odisha",
-   "hi": {
-    "title": "बलांगीर में उधार के पैसे पर झगड़ा, बेटे पर पिता की हत्या का आरोप; आरोपी गिरफ्तार",
-    "summary": "खापराखोल थाना क्षेत्र के तेलनपाली गांव में मां से झगड़ रहे पिता को रोकने आए 30 साल के छोटे बेटे पर लकड़ी के तख्ते से सिर पर वार करने का आरोप है। अस्पताल में डॉक्टरों ने कृष्ण पुजाहारी को मृत घोषित किया।"
-   },
-   "en": {
-    "title": "Balangir son accused of killing father with wooden plank over borrowed money, arrested",
-    "summary": "In Telenpali village under Khaprakhol police limits, the 30-year-old younger son allegedly struck his father on the head after intervening in an argument with his mother. Krishna Pujahari was declared dead at hospital."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tata-motors-commercial-vehicle-prices-rise-up-to-2-percent-january-1-2027-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tata-motors-commercial-vehicle-prices-rise-up-to-2-percent-january-1-2027-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "featured": false,
-   "id": "tata-motors-commercial-vehicle-prices-rise-up-to-2-percent-january-1-2027",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tata-motors-commercial-vehicle-prices-rise-up-to-2-percent-january-1-2027.jpg",
-   "publishedAt": "2026-12-11T14:30:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Auto",
-   "trending": true,
-   "hi": {
-    "title": "टाटा मोटर्स के ट्रक-बस 1 जनवरी से 2% तक महंगे होंगे, इस वित्त वर्ष में चौथी बढ़ोतरी",
-    "summary": "कंपनी ने कच्चे माल और दूसरी लागत बढ़ने का हवाला दिया है। बढ़ोतरी हर मॉडल और वेरिएंट के हिसाब से अलग होगी, नई कीमतों की सूची अभी जारी नहीं हुई है।"
-   },
-   "en": {
-    "title": "Tata Motors trucks and buses to cost up to 2% more from January 1, fourth hike this fiscal",
-    "summary": "The company has cited rising commodity prices and other input costs. The increase will vary by model and variant, and the revised price list has not been disclosed yet."
    }
   }
  ]
