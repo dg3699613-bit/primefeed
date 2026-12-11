@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T15:56:18+05:30",
+ "updatedAt": "2026-12-11T16:06:11+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uttarkashi-avalanche-gangotri-highway-closed-jaspur-purali-yellow-alert-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uttarkashi-avalanche-gangotri-highway-closed-jaspur-purali-yellow-alert-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "uttarkashi-avalanche-gangotri-highway-closed-jaspur-purali-yellow-alert-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/uttarkashi-avalanche-gangotri-highway-closed-jaspur-purali-yellow-alert-december-11.jpg",
+   "publishedAt": "2026-12-11T16:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "IMD Alerts",
+   "trending": false,
+   "district": "Uttarkashi",
+   "state": "Uttarakhand",
+   "hi": {
+    "title": "उत्तरकाशी में हिमस्खलन से गंगोत्री हाईवे बंद, उत्तराखंड के लिए 5 दिन का येलो अलर्ट",
+    "summary": "जसपुर गांव के पास आए हिमस्खलन की बर्फ और मलबे से शुक्रवार को जसपुर-पुराली सड़क बंद हो गई। ऊंची पहाड़ियों पर भारी बर्फबारी जारी है और हरशिल व भटवाड़ी में स्कूलों की छुट्टी कर दी गई है।"
+   },
+   "en": {
+    "title": "Avalanche shuts Gangotri highway in Uttarkashi as IMD issues 5-day yellow alert for Uttarakhand",
+    "summary": "Snow and debris from an avalanche near Jaspur village blocked the Jaspur-Purali road on Friday, while heavy snowfall continued across Uttarakhand's high hills and schools in Harshil and Bhatwari were shut for the day."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nigeria-data-breach-modi-passport-world-leaders-six-countries-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nigeria-data-breach-modi-passport-world-leaders-six-countries-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "nigeria-data-breach-modi-passport-world-leaders-six-countries-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nigeria-data-breach-modi-passport-world-leaders-six-countries-december-11.jpg",
+   "publishedAt": "2026-12-11T16:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cyber Crime",
+   "trending": true,
+   "hi": {
+    "title": "6 देशों के सिस्टम से लाखों रिकॉर्ड लीक, पीएम मोदी के पासपोर्ट का डेटा भी शामिल, नाइजीरिया ने हमले की पुष्टि की",
+    "summary": "नाइजीरिया ने अपने आव्रजन सिस्टम पर 2025 में हुए साइबर हमले की पुष्टि की है। एक सुरक्षा शोधकर्ता का कहना है कि 6 देशों के सीमा सिस्टम की खामियों से प्रधानमंत्री नरेंद्र मोदी समेत दुनिया के कई नेताओं के पासपोर्ट और वीजा रिकॉर्ड तक पहुंच संभव थी।"
+   },
+   "en": {
+    "title": "PM Modi's passport among records exposed as Nigeria confirms massive data breach across 6 countries",
+    "summary": "Nigeria has confirmed a 2025 cyberattack on its immigration system after a security researcher said passport and visa records of millions, including Prime Minister Narendra Modi and other world leaders, were accessible through flaws in six countries' border systems."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhar-pithampur-pratibha-syntex-factory-fire-two-workers-dead-five-burnt-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhar-pithampur-pratibha-syntex-factory-fire-two-workers-dead-five-burnt-december-11-hi.mp3",
@@ -3293,50 +3337,6 @@
    "en": {
     "title": "Three killed, including two brothers, as car hits unidentified vehicle on Agra-Lucknow Expressway",
     "summary": "A car heading from Agra towards Lucknow rammed into an unidentified vehicle ahead of it near Fatehabad around 11:45 pm on Wednesday. Gaurav Mishra and driver Akash died on the spot, while Gaurav's brother Sagar Mishra succumbed during treatment. The three were travelling from Haridwar to Sultanpur for a wedding."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jammu-kashmir-heavy-snowfall-mughal-road-ssg-sinthan-closed-flight-cancelled-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jammu-kashmir-heavy-snowfall-mughal-road-ssg-sinthan-closed-flight-cancelled-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Weather",
-   "featured": false,
-   "id": "jammu-kashmir-heavy-snowfall-mughal-road-ssg-sinthan-closed-flight-cancelled-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jammu-kashmir-heavy-snowfall-mughal-road-ssg-sinthan-closed-flight-cancelled-december-10.jpg",
-   "publishedAt": "2026-12-11T02:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "IMD Alerts",
-   "trending": true,
-   "hi": {
-    "title": "जम्मू-कश्मीर में भारी बर्फबारी से मुगल रोड समेत 3 रास्ते बंद, श्रीनगर-लेह उड़ान रद्द",
-    "summary": "ऊपरी इलाकों में भारी बर्फबारी और मैदानों में बारिश के चलते मुगल रोड, सिंथन टॉप और श्रीनगर-सोनमर्ग-गुमरी सड़क अस्थायी रूप से बंद कर दी गई हैं। लेह हवाई अड्डे पर खराब मौसम के कारण श्रीनगर-लेह उड़ान भी रद्द हुई, जबकि जम्मू-श्रीनगर राष्ट्रीय राजमार्ग पर यातायात चलता रहा। कई पहाड़ी जिलों में हिमस्खलन की चेतावनी जारी है।"
-   },
-   "en": {
-    "title": "Heavy snowfall shuts Mughal Road, SSG and Sinthan Top in J&K, Srinagar-Leh flight cancelled",
-    "summary": "Heavy snowfall in the upper reaches and rain in the plains forced the temporary closure of the Mughal Road, Sinthan Top and Srinagar-Sonamarg-Gumri roads in Jammu and Kashmir on Thursday. An Air India Srinagar-Leh flight was also cancelled due to bad weather at Leh, while the Jammu-Srinagar national highway stayed open. Avalanche advisories have been issued in several mountainous districts."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kasaragod-youth-congress-two-leaders-removed-unnithan-row-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kasaragod-youth-congress-two-leaders-removed-unnithan-row-december-10-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "kasaragod-youth-congress-two-leaders-removed-unnithan-row-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kasaragod-youth-congress-two-leaders-removed-unnithan-row-december-10.jpg",
-   "publishedAt": "2026-12-11T02:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "South India",
-   "trending": false,
-   "district": "Kasaragod",
-   "state": "Kerala",
-   "hi": {
-    "title": "कासरगोड में युवा कांग्रेस के 2 नेता हटाए गए, सांसद उन्नीथन से विवाद पर जांच बैठी",
-    "summary": "केरल युवा कांग्रेस अध्यक्ष ओ जे जनीश ने कासरगोड के जिला महासचिव मार्टिन जॉर्ज और पूर्व जिला उपाध्यक्ष नोएल जोसेफ को जांच लंबित रहने तक प्राथमिक सदस्यता से हटा दिया है। जिला अध्यक्ष से 7 दिन में स्पष्टीकरण मांगा गया है। विवाद सांसद राजमोहन उन्नीथन पर लगाए गए आरोपों से जुड़ा है, जिन्हें सांसद ने खारिज किया है।"
-   },
-   "en": {
-    "title": "Two Youth Congress leaders removed in Kasaragod, inquiry ordered in Unnithan row",
-    "summary": "Kerala Youth Congress president O J Janeesh has removed Kasaragod district general secretary Martin George and former district vice-president Noel Joseph from primary membership pending an inquiry, and sought an explanation from the district president within seven days. The row stems from allegations against MP Rajmohan Unnithan, which he has denied."
    }
   }
  ]
