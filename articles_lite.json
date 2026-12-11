@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-11T06:07:22+05:30",
+ "updatedAt": "2026-12-11T06:16:33+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/baran-farmer-kcc-rs-23-70-lakh-otp-fraud-bank-relationship-manager-arrested-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/baran-farmer-kcc-rs-23-70-lakh-otp-fraud-bank-relationship-manager-arrested-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "baran-farmer-kcc-rs-23-70-lakh-otp-fraud-bank-relationship-manager-arrested-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/baran-farmer-kcc-rs-23-70-lakh-otp-fraud-bank-relationship-manager-arrested-december-10.jpg",
+   "publishedAt": "2026-12-11T06:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cyber Crime",
+   "trending": false,
+   "district": "Baran",
+   "state": "Rajasthan",
+   "hi": {
+    "title": "फसल बीमा जांच के बहाने किसान से ओटीपी लिया, केसीसी खाते से 23.70 लाख उड़ाए; बैंक का रिलेशनशिप मैनेजर गिरफ्तार",
+    "summary": "बारां साइबर थाना पुलिस ने आईडीएफसी बैंक के रिलेशनशिप मैनेजर आरोपी को गिरफ्तार किया है। पुलिस के मुताबिक ठगी की रकम से करीब 16 लाख रुपये के सोने के आभूषण ऑनलाइन मंगाए गए थे, जिनकी डिलीवरी कोटा में होनी थी।"
+   },
+   "en": {
+    "title": "Farmer loses Rs 23.70 lakh from KCC account after OTP taken on crop-insurance pretext, bank relationship manager arrested in Baran",
+    "summary": "Baran cyber police have arrested an IDFC Bank relationship manager accused of taking a farmer’s OTP and draining his Kisan Credit Card account. Police say about Rs 16 lakh of the money was used to order gold jewellery online for delivery in Kota."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jhansi-bida-master-plan-2045-62599-acres-6-lakh-jobs-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jhansi-bida-master-plan-2045-62599-acres-6-lakh-jobs-december-10-hi.mp3",
@@ -3302,29 +3325,6 @@
    "en": {
     "title": "Love & War trailer out: Ranbir and Vicky turn rivals for Alia, film arrives January 21",
     "summary": "The trailer of Sanjay Leela Bhansali's Love & War was unveiled on Thursday. Ranbir Kapoor and Vicky Kaushal play Air Force pilots Samar and Karam, while Alia Bhatt plays cabaret performer Rozy. The film releases in theatres on January 21, 2027."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-nawabganj-tractor-trolley-drain-sankit-yadav-dies-four-injured-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-nawabganj-tractor-trolley-drain-sankit-yadav-dies-four-injured-december-10-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "gonda-nawabganj-tractor-trolley-drain-sankit-yadav-dies-four-injured-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gonda-nawabganj-tractor-trolley-drain-sankit-yadav-dies-four-injured-december-10.jpg",
-   "publishedAt": "2026-12-10T17:15:02+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Uttar Pradesh",
-   "trending": false,
-   "district": "Gonda",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "गोंडा में मिट्टी लदी ट्रैक्टर-ट्रॉली नाले में पलटी, संकित की मौत, 4 साथी घायल",
-    "summary": "गोंडा के नवाबगंज थाना क्षेत्र के तुलसीपुर मांझा गांव में बुधवार रात मिट्टी लदी ट्रैक्टर-ट्रॉली फिसलकर नाले में पलट गई। साकीपुर के संकित कुमार यादव ट्रैक्टर के नीचे दब गए और पानी में डूबने से उनकी मौत हो गई, जबकि साथ के 4 लोगों को मामूली चोटें आईं।"
-   },
-   "en": {
-    "title": "Soil-laden tractor-trolley overturns into drain in Gonda, Sankit Yadav dies, 4 injured",
-    "summary": "A soil-laden tractor-trolley slipped and overturned into a drain at Tulsipur Manjha village in Gonda's Nawabganj area on Wednesday night. Sankit Kumar Yadav of Sakipur village was trapped under the tractor and drowned, while his four companions escaped with minor injuries."
    }
   }
  ]
