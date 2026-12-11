@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T13:26:27+05:30",
+ "updatedAt": "2026-12-11T13:35:55+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-lawyers-boycott-judicial-officer-court-procession-protest-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-lawyers-boycott-judicial-officer-court-procession-protest-december-11-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "gonda-lawyers-boycott-judicial-officer-court-procession-protest-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gonda-lawyers-boycott-judicial-officer-court-procession-protest-december-11.jpg",
+   "publishedAt": "2026-12-11T13:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Uttar Pradesh",
+   "trending": false,
+   "district": "Gonda",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "गोंडा में अधिवक्ताओं का बहिष्कार: न्यायिक अधिकारी के खिलाफ जुलूस निकालकर किया धरना-प्रदर्शन",
+    "summary": "सिविल कोर्ट में एक अधिवक्ता से कहासुनी के बाद गोंडा के अधिवक्ता एकजुट हो गए। शुक्रवार को संबंधित न्यायिक अधिकारी के न्यायालय का बहिष्कार किया गया और बार परिसर से जुलूस निकालकर विरोध प्रदर्शन हुआ।"
+   },
+   "en": {
+    "title": "Gonda lawyers boycott judicial officer's court, take out procession in protest",
+    "summary": "After an argument between a lawyer and a judicial officer in the civil court, Gonda's lawyers united in protest. On Friday they boycotted the officer's court for a day and took out a procession from the bar premises."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/twisha-sharma-case-supreme-court-grants-bail-giribala-singh-shifts-trial-delhi-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/twisha-sharma-case-supreme-court-grants-bail-giribala-singh-shifts-trial-delhi-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "twisha-sharma-case-supreme-court-grants-bail-giribala-singh-shifts-trial-delhi-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/twisha-sharma-case-supreme-court-grants-bail-giribala-singh-shifts-trial-delhi-december-11.jpg",
+   "publishedAt": "2026-12-11T13:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": true,
+   "hi": {
+    "title": "ट्विशा शर्मा केस: सुप्रीम कोर्ट ने गिरिबाला सिंह को दी जमानत, मुकदमा भोपाल से दिल्ली शिफ्ट",
+    "summary": "सुप्रीम कोर्ट ने ट्विशा शर्मा मृत्यु मामले का ट्रायल भोपाल से दिल्ली के राउज एवेन्यू कोर्ट में स्थानांतरित कर दिया है। साथ ही आरोपी सास और सेवानिवृत्त जज गिरिबाला सिंह को गवाहों को प्रभावित न करने की शर्त पर जमानत मिल गई है।"
+   },
+   "en": {
+    "title": "Twisha Sharma case: Supreme Court grants bail to Giribala Singh, shifts trial from Bhopal to Delhi",
+    "summary": "The Supreme Court has transferred the Twisha Sharma death case trial from Bhopal to Delhi's Rouse Avenue courts. Accused mother-in-law and retired judge Giribala Singh has also been granted bail on the condition that she will not influence witnesses."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chittorgarh-wanted-accused-dilip-kanjar-shot-leg-arrested-13-cases-three-states-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chittorgarh-wanted-accused-dilip-kanjar-shot-leg-arrested-13-cases-three-states-hi.mp3",
@@ -3285,52 +3329,6 @@
    "en": {
     "title": "33 lakh register for Tirumala Vaikunta Dwara Darshan, 1.59 lakh selected for first two days",
     "summary": "As many as 33 lakh devotees have registered for the Vaikunta Dwara Darshan at Tirumala from December 20 to 29, well above last year's 23 lakh. A total of 1.59 lakh devotees have been selected through a lucky dip for slot-based darshan on December 20 and 21."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nawada-warisaliganj-armed-robbery-rs-50-lakh-jewellery-woman-held-hostage-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nawada-warisaliganj-armed-robbery-rs-50-lakh-jewellery-woman-held-hostage-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "nawada-warisaliganj-armed-robbery-rs-50-lakh-jewellery-woman-held-hostage-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nawada-warisaliganj-armed-robbery-rs-50-lakh-jewellery-woman-held-hostage-december-10.jpg",
-   "publishedAt": "2026-12-11T00:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Nawada",
-   "state": "Bihar",
-   "hi": {
-    "title": "नवादा में पिस्तौल दिखाकर महिला को बंधक बनाया, 50 लाख से ज्यादा के जेवर और नकदी लूटकर भागे 3 बदमाश",
-    "summary": "नवादा के वारिसलीगंज में 3 हथियारबंद बदमाशों ने देर रात एक घर में घुसकर महिला को पिस्तौल दिखाकर बंधक बना लिया और 50 लाख रुपये से ज्यादा के सोने-चांदी के जेवर व नकदी लूट ली। पुलिस मामले की जांच कर रही है।"
-   },
-   "en": {
-    "title": "Three armed men hold woman hostage in Nawada home, flee with jewellery and cash worth over Rs 50 lakh",
-    "summary": "Three armed men entered a house in Warisaliganj in Nawada late at night, held a woman hostage at gunpoint and looted gold and silver jewellery and cash worth more than Rs 50 lakh. Police are investigating the case."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakshadweep-new-coral-species-blastomussa-angularis-bangaram-35-metres-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakshadweep-new-coral-species-blastomussa-angularis-bangaram-35-metres-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Science",
-   "featured": false,
-   "id": "lakshadweep-new-coral-species-blastomussa-angularis-bangaram-35-metres-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lakshadweep-new-coral-species-blastomussa-angularis-bangaram-35-metres-december-10.jpg",
-   "publishedAt": "2026-12-11T00:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Environment",
-   "trending": false,
-   "district": "Lakshadweep",
-   "state": "Lakshadweep",
-   "hi": {
-    "title": "लक्षद्वीप में मिली मूंगे की नई प्रजाति, बंगाराम द्वीप के पास 35 मीटर गहराई में दिखा बैंगनी-नीला ब्लास्टोमुसा एंगुलरिस",
-    "summary": "भारतीय प्राणी सर्वेक्षण के वैज्ञानिकों ने लक्षद्वीप के बंगाराम द्वीप के पास 35 मीटर गहराई में मूंगे की नई प्रजाति ब्लास्टोमुसा एंगुलरिस की पहचान की है। यह लक्षद्वीप में इस वंश का पहला रिकॉर्ड है और दुनिया में इसकी ज्ञात जीवित प्रजातियां अब 6 हो गई हैं।"
-   },
-   "en": {
-    "title": "New violet-blue coral species found 35 metres deep off Bangaram Island in Lakshadweep",
-    "summary": "Zoological Survey of India scientists have formally described a new coral species, Blastomussa angularis, found at a depth of 35 metres off Bangaram Island in Lakshadweep. It is the first record of the genus from Lakshadweep and takes the known living species worldwide to six."
    }
   }
  ]
