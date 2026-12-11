@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T01:28:27+05:30",
+ "updatedAt": "2026-12-12T01:39:17+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-class-10-student-dies-sit-ups-punishment-late-school-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-class-10-student-dies-sit-ups-punishment-late-school-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "hyderabad-class-10-student-dies-sit-ups-punishment-late-school-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hyderabad-class-10-student-dies-sit-ups-punishment-late-school-december-11.jpg",
+   "publishedAt": "2026-12-12T01:40:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Hyderabad",
+   "state": "Telangana",
+   "hi": {
+    "title": "हैदराबाद में देर से आने पर उठक-बैठक की सज़ा, 10वीं के छात्र की मौत; परिवार बोला, दिल की बीमारी बताई थी",
+    "summary": "चैतन्यपुरी के एक निजी स्कूल में 16 साल का छात्र सज़ा के बाद कक्षा में बेहोश हो गया और अस्पताल में मृत घोषित किया गया। पुलिस ने लापरवाही से मौत का मामला दर्ज किया है।"
+   },
+   "en": {
+    "title": "Hyderabad Class 10 student dies after sit-ups punishment for arriving late; family says school knew of his heart condition",
+    "summary": "The 16-year-old collapsed in his classroom at a private school in Chaitanyapuri and was declared brought dead at a hospital. Police have registered a case of causing death by negligence."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/phonepe-first-profit-rs-201-crore-ipo-revenue-rs-4889-crore-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/phonepe-first-profit-rs-201-crore-ipo-revenue-rs-4889-crore-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "featured": false,
+   "id": "phonepe-first-profit-rs-201-crore-ipo-revenue-rs-4889-crore-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/phonepe-first-profit-rs-201-crore-ipo-revenue-rs-4889-crore-december-11.jpg",
+   "publishedAt": "2026-12-12T01:40:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Startups",
+   "trending": true,
+   "hi": {
+    "title": "आईपीओ से पहले फ़ोनपे पहली बार मुनाफ़े में, 6 महीने में 201.2 करोड़ रुपये का शुद्ध लाभ",
+    "summary": "वॉलमार्ट समर्थित फ़ोनपे ने वित्त वर्ष 2026-27 की पहली छमाही में पहली बार समेकित मुनाफ़ा दर्ज किया है। एक साल पहले इसी अवधि में कंपनी को 1,249.7 करोड़ रुपये का घाटा हुआ था।"
+   },
+   "en": {
+    "title": "PhonePe turns profitable for the first time ahead of IPO, posts Rs 201.2 crore half-year profit",
+    "summary": "The Walmart-backed payments company has reported its first consolidated profit in the first half of FY27, against a loss of Rs 1,249.7 crore in the same period last year."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/yogi-adityanath-longest-serving-uttar-pradesh-chief-minister-9-years-mayawati-record-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/yogi-adityanath-longest-serving-uttar-pradesh-chief-minister-9-years-mayawati-record-december-11-hi.mp3",
@@ -3297,52 +3341,6 @@
    "en": {
     "title": "Manipur displaced voters to cast postal ballot from relief camps, Election Commission announces",
     "summary": "Chief Election Commissioner Gyanesh Kumar announced in Imphal that internally displaced voters in Manipur can vote by postal ballot from their relief camps by submitting Form 12D. All 3,078 polling stations in the state will also have webcasting."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-cabinet-child-policy-2026-imphal-west-100-bed-district-hospital-259-posts-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-cabinet-child-policy-2026-imphal-west-100-bed-district-hospital-259-posts-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Health",
-   "featured": false,
-   "id": "manipur-cabinet-child-policy-2026-imphal-west-100-bed-district-hospital-259-posts-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/manipur-cabinet-child-policy-2026-imphal-west-100-bed-district-hospital-259-posts-december-11.jpg",
-   "publishedAt": "2026-12-11T12:55:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Diseases",
-   "trending": false,
-   "district": "Imphal West",
-   "state": "Manipur",
-   "hi": {
-    "title": "इंफाल वेस्ट को मिलेगा पहला जिला अस्पताल, मणिपुर कैबिनेट ने 100 बिस्तरों और 259 पदों को मंजूरी दी",
-    "summary": "मणिपुर कैबिनेट ने बच्चों के लिए राज्य नीति 2026 को मंजूरी दी है। साथ ही मायांग इंफाल में 100 बिस्तरों वाला जिला अस्पताल बनाने का फैसला हुआ है, जिसके लिए 259 पद स्वीकृत किए गए हैं और 170 पदों पर नई भर्ती होगी।"
-   },
-   "en": {
-    "title": "Imphal West to get its first district hospital as Manipur Cabinet clears 100 beds and 259 posts",
-    "summary": "The Manipur Cabinet has approved the State Policy for Children, 2026 and cleared a 100-bedded district hospital at Mayang Imphal in Imphal West. It sanctioned 259 posts for the hospital, with 170 to be filled through fresh recruitment."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/altaf-bukhari-to-contest-srinagar-lok-sabha-by-poll-apni-party-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/altaf-bukhari-to-contest-srinagar-lok-sabha-by-poll-apni-party-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "altaf-bukhari-to-contest-srinagar-lok-sabha-by-poll-apni-party-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/altaf-bukhari-to-contest-srinagar-lok-sabha-by-poll-apni-party-december-11.jpg",
-   "publishedAt": "2026-12-11T12:55:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Elections",
-   "trending": true,
-   "district": "Srinagar",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "श्रीनगर लोकसभा उपचुनाव में खुद उतरेंगे अल्ताफ बुखारी, बोले, तैयारी शुरू कर दी है",
-    "summary": "अपनी पार्टी के अध्यक्ष सैयद मोहम्मद अल्ताफ बुखारी ने श्रीनगर लोकसभा सीट के उपचुनाव में खुद मैदान में उतरने का फैसला किया है। यह सीट आगा रूहुल्लाह मेहदी के इस्तीफे के बाद खाली हुई थी और चुनाव आयोग ने अभी कार्यक्रम घोषित नहीं किया है।"
-   },
-   "en": {
-    "title": "Altaf Bukhari to contest Srinagar Lok Sabha by-poll himself, says preparations have begun",
-    "summary": "Apni Party president Syed Mohammad Altaf Bukhari has decided to contest the Srinagar Lok Sabha by-election himself. The seat fell vacant after Aga Ruhullah Mehdi resigned, and the Election Commission is yet to announce the schedule."
    }
   }
  ]
