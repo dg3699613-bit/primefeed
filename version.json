@@ -1,1 +1,6 @@
-{"apkUrl":"https://github.com/dg3699613-bit/primefeed/releases/download/v2.0.0/PrimeFeed.apk","notes":"PrimeFeed 2.0.0 — Naya premium look aa gaya hai: saaf-suthra Home, badi Breaking khabar ka bada card, Top Story badge aur behtar article page. Suraksha sudhaar: khabar ke link ab surakshit tareeke se khulenge aur update sirf PrimeFeed ke apne bharosemand source se aayega. Notification setting ab asal me kaam karegi — Breaking band karne par push bhi band ho jayega. App ke andar taazi khabron ka packet bhi update hai.","versionCode":47,"versionName":"2.0.0"}
+{
+  "apkUrl": "https://github.com/dg3699613-bit/primefeed/releases/download/v2.0.1/PrimeFeed.apk",
+  "notes": "Har khabar card par uski category ke rang ka border. Breaking khabar ka laal border pehle jaisa hi rahega.",
+  "versionCode": 48,
+  "versionName": "2.0.1"
+}
