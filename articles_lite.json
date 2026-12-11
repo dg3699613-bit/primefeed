@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-11T08:05:47+05:30",
+ "updatedAt": "2026-12-11T08:15:38+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vandalur-escaped-tiger-hit-tranquiliser-dart-flees-bushes-search-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vandalur-escaped-tiger-hit-tranquiliser-dart-flees-bushes-search-december-11-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "vandalur-escaped-tiger-hit-tranquiliser-dart-flees-bushes-search-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vandalur-escaped-tiger-hit-tranquiliser-dart-flees-bushes-search-december-11.jpg",
+   "publishedAt": "2026-12-11T08:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": true,
+   "district": "Chengalpattu",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "वंडालूर का भागा बाघ बेहोशी के डार्ट के बाद झाड़ियों में गायब, कुमकी हाथियों के साथ तलाश तेज़",
+    "summary": "चेन्नई के पास वंडालूर चिड़ियाघर के बचाव केंद्र से 5 दिसंबर को भागे 12 साल के बाघ को शुक्रवार को बेहोशी का डार्ट लगा, लेकिन वह झाड़ियों में भाग गया। वन विभाग की टीमें कुमकी हाथियों के साथ उसे खोज रही हैं।"
+   },
+   "en": {
+    "title": "Escaped Vandalur tiger hit with tranquiliser dart, flees into bushes as search intensifies",
+    "summary": "The 12-year-old tiger that escaped from the rescue centre at Vandalur zoo near Chennai on December 5 was darted on Friday but fled into the bushes, with trackers and kumki elephants now combing the area."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kota-mobile-tower-rru-theft-gang-four-delhi-accused-arrested-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kota-mobile-tower-rru-theft-gang-four-delhi-accused-arrested-december-11-hi.mp3",
@@ -3308,27 +3331,6 @@
    "en": {
     "title": "Jamshedpur demolition drive turns violent: lathi-charge, tear gas over 145 houses, several injured",
     "summary": "An anti-encroachment drive in Bhuiyadih in Jamshedpur turned violent on Thursday as residents of Indira Nagar and Kalyan Nagar opposed the proposed demolition of 145 houses along the Subarnarekha river. Police resorted to a lathi-charge and fired tear gas shells after stone-pelting, leaving several people, including policemen and mediapersons, injured. A large police contingent remains deployed in the area."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dario-amodei-time-person-of-the-year-2026-anthropic-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dario-amodei-time-person-of-the-year-2026-anthropic-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Technology",
-   "featured": false,
-   "id": "dario-amodei-time-person-of-the-year-2026-anthropic-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dario-amodei-time-person-of-the-year-2026-anthropic-december-10.jpg",
-   "publishedAt": "2026-12-10T19:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "AI",
-   "trending": true,
-   "hi": {
-    "title": "एंथ्रोपिक के सीईओ डारियो अमोडेई टाइम के 2026 पर्सन ऑफ द ईयर, एआई की दौड़ के अगुवा को मिला सम्मान",
-    "summary": "क्लॉड बनाने वाली एआई कंपनी एंथ्रोपिक के अरबपति सीईओ डारियो अमोडेई को टाइम पत्रिका ने 2026 का पर्सन ऑफ द ईयर चुना है। पत्रिका ने कहा कि अमोडेई को एक नई तरह की बुद्धिमत्ता की अगुवाई करने, इस नए युग की संभावनाओं और खतरों को आवाज देने और युग बदलने वाली दौड़ का नेतृत्व करने के लिए चुना गया है। 43 साल के अमोडेई की कंपनी 6 साल से भी कम समय में दुनिया की अग्रणी एआई कंपनी बन गई है।"
-   },
-   "en": {
-    "title": "Anthropic CEO Dario Amodei named TIME 2026 Person of the Year",
-    "summary": "Dario Amodei, the billionaire CEO of AI company Anthropic, has been named TIME magazine's 2026 Person of the Year. The publication said Amodei was chosen for pioneering a new form of intelligence, giving voice to the promise and risks of this new age, and leading an epoch-defining race. Anthropic, created less than six years ago, has become the world's leading AI company, TIME said in its profile of the 43-year-old."
    }
   }
  ]
