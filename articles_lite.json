@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-11T21:36:59+05:30",
+ "updatedAt": "2026-12-11T21:45:59+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nimisha-priya-partial-paralysis-yemen-prison-chandy-oommen-urgent-intervention-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nimisha-priya-partial-paralysis-yemen-prison-chandy-oommen-urgent-intervention-december-11-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "nimisha-priya-partial-paralysis-yemen-prison-chandy-oommen-urgent-intervention-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nimisha-priya-partial-paralysis-yemen-prison-chandy-oommen-urgent-intervention-december-11.jpg",
+   "publishedAt": "2026-12-11T21:50:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": true,
+   "district": "Kottayam",
+   "state": "Kerala",
+   "hi": {
+    "title": "यमन की जेल में निमिषा प्रिया को आंशिक लकवा, विधायक ने मांगी तत्काल मदद",
+    "summary": "कांग्रेस विधायक चांडी ऊम्मेन ने कहा कि यमन में मौत की सजा झेल रहीं मलयाली नर्स निमिषा प्रिया को जेल में आंशिक लकवा हुआ है और उन्हें तुरंत चिकित्सा सहायता चाहिए। उनकी मदद के लिए करीब 2 लाख रुपये भेजे गए हैं।"
+   },
+   "en": {
+    "title": "Partial paralysis in Yemen prison: MLA seeks urgent help for death-row nurse Nimisha Priya",
+    "summary": "Congress MLA Chandy Oommen said Nimisha Priya, the Malayali nurse on death row in Yemen, has suffered partial paralysis in prison and needs immediate medical attention. Around Rs 2 lakh has been sent for her assistance."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kasaragod-education-officer-savitha-suspended-dead-teachers-transfer-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kasaragod-education-officer-savitha-suspended-dead-teachers-transfer-december-11-hi.mp3",
@@ -3320,29 +3343,6 @@
    "en": {
     "title": "IIT Guwahati students bag 982 job offers, 74% of BTech candidates placed in Phase 1",
     "summary": "In the first phase of IIT Guwahati's placement drive, 135 companies made 982 offers to 815 students. Of those placed, 640 are from undergraduate programmes, and 74% of participating BTech students have secured jobs so far."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vaishali-international-buddhist-conference-1400-delegates-22-countries-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vaishali-international-buddhist-conference-1400-delegates-22-countries-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Dharm-Astrology",
-   "featured": false,
-   "id": "vaishali-international-buddhist-conference-1400-delegates-22-countries-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vaishali-international-buddhist-conference-1400-delegates-22-countries-december-11.jpg",
-   "publishedAt": "2026-12-11T09:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Katha & Dharm News",
-   "trending": true,
-   "district": "Vaishali",
-   "state": "Bihar",
-   "hi": {
-    "title": "वैशाली में 3 दिवसीय अंतरराष्ट्रीय बौद्ध सम्मेलन शुरू, 22 देशों के 1400 प्रतिनिधियों के आने की उम्मीद",
-    "summary": "वैशाली में शुक्रवार से बुद्ध सम्यक दर्शन संग्रहालय सह स्मृति स्तूप परिसर में 3 दिवसीय अंतरराष्ट्रीय बौद्ध सम्मेलन शुरू हो रहा है। मुख्यमंत्री सम्राट चौधरी इसका उद्घाटन करेंगे और 22 देशों के करीब 1400 प्रतिनिधियों के शामिल होने की उम्मीद है।"
-   },
-   "en": {
-    "title": "Vaishali hosts 3-day international Buddhist conference, 1,400 delegates from 22 countries expected",
-    "summary": "The 3-day International Buddhist Conference begins in Vaishali on Friday at the Buddha Samyak Darshan Museum-cum-Memorial Stupa complex. Chief Minister Samrat Choudhary will inaugurate it, with about 1,400 delegates from 22 countries expected."
    }
   }
  ]
