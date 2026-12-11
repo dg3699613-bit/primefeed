@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-11T14:46:49+05:30",
+ "updatedAt": "2026-12-11T14:56:51+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/leh-all-commercial-flights-cancelled-snowfall-roads-disrupted-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/leh-all-commercial-flights-cancelled-snowfall-roads-disrupted-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "leh-all-commercial-flights-cancelled-snowfall-roads-disrupted-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/leh-all-commercial-flights-cancelled-snowfall-roads-disrupted-december-11.jpg",
+   "publishedAt": "2026-12-11T15:00:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "IMD Alerts",
+   "trending": false,
+   "district": "Leh",
+   "state": "Ladakh",
+   "hi": {
+    "title": "लेह में बर्फबारी से सभी व्यावसायिक उड़ानें रद्द, हवाई अड्डे पर यात्री फंसे, कई सड़कें भी प्रभावित",
+    "summary": "लद्दाख में ताजा बर्फबारी के बाद शुक्रवार को लेह आने-जाने वाली सभी निर्धारित व्यावसायिक उड़ानें रद्द कर दी गईं, दिन भर सिर्फ सेना की 1 चार्टर उड़ान चल सकी। लेह-पदुम-दारचा राजमार्ग, लेह-नुब्रा और लेह-तांगत्से मार्गों पर भी आवाजाही बाधित रही और ज़ोजिला मार्ग वाहनों के लिए बंद कर दिया गया।"
+   },
+   "en": {
+    "title": "All commercial flights to and from Leh cancelled as snowfall cuts air and road links",
+    "summary": "Fresh snowfall across Ladakh forced the cancellation of all scheduled commercial flights to and from Leh on Friday, with only one Army-chartered flight operating during the day. Movement was also disrupted on the Leh-Padum-Darcha highway, the Leh-Nubra and Leh-Tangtse roads, and the Zojila axis was closed to traffic."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-sai-ganesh-hospital-licence-cancellation-notice-newborn-case-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-sai-ganesh-hospital-licence-cancellation-notice-newborn-case-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "raipur-sai-ganesh-hospital-licence-cancellation-notice-newborn-case-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/raipur-sai-ganesh-hospital-licence-cancellation-notice-newborn-case-december-11.jpg",
+   "publishedAt": "2026-12-11T15:00:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Raipur",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "रायपुर नवजात खरीद-फरोख्त मामला: श्री साईं गणेश हॉस्पिटल को लाइसेंस निरस्त करने का नोटिस, 30 दिन में जवाब मांगा",
+    "summary": "रायपुर में नवजात बच्चों की अवैध खरीद-फरोख्त के मामले में स्वास्थ्य विभाग ने गुढ़ियारी की जनता कॉलोनी स्थित श्री साईं गणेश हॉस्पिटल का लाइसेंस निरस्त करने का नोटिस जारी किया है। कलेक्टर के आदेश पर अस्पताल प्रबंधन को 30 दिन में जवाब देना होगा। इससे पहले बसंत बिहार स्थित दिवाकर हॉस्पिटल भी बंद कराया जा चुका है।"
+   },
+   "en": {
+    "title": "Raipur newborn trafficking case: Sai Ganesh Hospital gets licence cancellation notice, 30 days to reply",
+    "summary": "In the Raipur newborn buying-and-selling case, the health department has issued a notice to cancel the licence of Shri Sai Ganesh Hospital in Gudhiyari's Janta Colony. On the collector's order, the hospital management must reply within 30 days. Diwakar Hospital in Basant Bihar has already been shut in the same case."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kullu-car-plunges-into-gorge-bhekhli-road-one-dead-one-injured-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kullu-car-plunges-into-gorge-bhekhli-road-one-dead-one-injured-december-11-hi.mp3",
@@ -3283,50 +3329,6 @@
    "en": {
     "title": "India, Czech Republic elevate ties to strategic partnership, target triple trade in 5 years",
     "summary": "India and the Czech Republic on Thursday elevated their bilateral ties to a strategic partnership after talks between Prime Minister Narendra Modi and Czech Prime Minister Andrej Babis in Prague. The two sides set a target to triple annual bilateral trade, now over $4 billion, in 5 years and launched a joint action plan on innovation and talent mobility."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maharajganj-nepali-woman-arrested-sonauli-indian-passport-aadhaar-pan-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maharajganj-nepali-woman-arrested-sonauli-indian-passport-aadhaar-pan-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "maharajganj-nepali-woman-arrested-sonauli-indian-passport-aadhaar-pan-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/maharajganj-nepali-woman-arrested-sonauli-indian-passport-aadhaar-pan-december-10.jpg",
-   "publishedAt": "2026-12-11T01:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Maharajganj",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "महाराजगंज के सोनौली बॉर्डर पर भारतीय पासपोर्ट, आधार और पैन के साथ नेपाली महिला गिरफ़्तार",
-    "summary": "उत्तर प्रदेश के महाराजगंज ज़िले में सोनौली सीमा पर आव्रजन अधिकारियों ने एक नेपाली महिला को पकड़ा, जिसके पास फ़र्ज़ी दस्तावेज़ों के आधार पर बना बताया जा रहा भारतीय पासपोर्ट, आधार कार्ड और पैन कार्ड मिला। पुलिस ने सोनौली थाने में मामला दर्ज कर आरोपी को गुरुवार को अदालत में पेश किया।"
-   },
-   "en": {
-    "title": "Nepali woman arrested at Sonauli border in Maharajganj with Indian passport, Aadhaar and PAN",
-    "summary": "Immigration officials at the Sonauli border in Uttar Pradesh Maharajganj district intercepted a Nepali woman carrying an Indian passport, Aadhaar card and PAN card allegedly obtained using forged documents. Police registered a case at Sonauli police station and produced the accused before a court on Thursday."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gujarat-ats-arrests-three-khilafat-e-hind-online-module-jaish-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gujarat-ats-arrests-three-khilafat-e-hind-online-module-jaish-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "gujarat-ats-arrests-three-khilafat-e-hind-online-module-jaish-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gujarat-ats-arrests-three-khilafat-e-hind-online-module-jaish-december-10.jpg",
-   "publishedAt": "2026-12-11T01:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "hi": {
-    "title": "गुजरात एटीएस ने ऑनलाइन ख़िलाफ़त-ए-हिंद मॉड्यूल में 3 आरोपी पकड़े, जैश से जुड़ाव का आरोप",
-    "summary": "गुजरात एटीएस ने गुरुवार को ऑनलाइन कट्टरपंथ और भर्ती के कथित मॉड्यूल का भंडाफोड़ कर 19 से 21 साल के 3 युवकों को गिरफ़्तार किया। आरोप है कि इंस्टाग्राम समूह ख़िलाफ़त-ए-हिंद के ज़रिए युवाओं को प्रतिबंधित आतंकी संगठन जैश-ए-मोहम्मद से जोड़ने की कोशिश हो रही थी। अदालत ने तीनों को 10 दिन की पुलिस हिरासत में भेजा है।"
-   },
-   "en": {
-    "title": "Gujarat ATS arrests 3 in online Khilafat-e-Hind module, alleged Jaish links",
-    "summary": "The Gujarat ATS on Thursday said it busted an alleged online radicalisation and recruitment module and arrested 3 men aged 19 to 21. The accused allegedly used an Instagram group called Khilafat-e-Hind to draw youths towards the banned terror outfit Jaish-e-Mohammed. A court sent all 3 to 10 days police remand."
    }
   }
  ]
