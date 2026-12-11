@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-12T02:07:00+05:30",
+ "updatedAt": "2026-12-12T02:16:16+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ranchi-rss-office-attack-nia-first-chargesheet-3-accused-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ranchi-rss-office-attack-nia-first-chargesheet-3-accused-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "ranchi-rss-office-attack-nia-first-chargesheet-3-accused-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ranchi-rss-office-attack-nia-first-chargesheet-3-accused-december-11.jpg",
+   "publishedAt": "2026-12-12T02:20:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Ranchi",
+   "state": "Jharkhand",
+   "hi": {
+    "title": "रांची आरएसएस कार्यालय हमला: एनआईए ने 3 आरोपियों के खिलाफ पहला आरोपपत्र दाखिल किया",
+    "summary": "जून में रांची के निवराणपुर स्थित आरएसएस झारखंड कार्यालय पर हुए हमले में एनआईए ने विशेष अदालत में 3 आरोपियों के खिलाफ पहला आरोपपत्र दाखिल किया है। बड़े षड्यंत्र और विदेशी व वित्तीय कड़ियों की जांच अभी जारी है।"
+   },
+   "en": {
+    "title": "Ranchi RSS office attack: NIA files first chargesheet against 3 accused",
+    "summary": "The NIA has filed its first chargesheet against three accused in the June attack on the RSS Jharkhand office in Ranchi, while its probe into the larger conspiracy and suspected overseas and financial links continues."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sikkim-assembly-ratifies-132nd-amendment-seven-point-delimitation-demands-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sikkim-assembly-ratifies-132nd-amendment-seven-point-delimitation-demands-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "sikkim-assembly-ratifies-132nd-amendment-seven-point-delimitation-demands-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sikkim-assembly-ratifies-132nd-amendment-seven-point-delimitation-demands-december-11.jpg",
+   "publishedAt": "2026-12-12T02:20:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Regional Parties",
+   "trending": false,
+   "district": "Gangtok",
+   "state": "Sikkim",
+   "hi": {
+    "title": "सिक्किम विधानसभा ने 132वें संशोधन विधेयक को सर्वसम्मति से मंजूरी दी, परिसीमन पर 7 सूत्री मांगें रखीं",
+    "summary": "सिक्किम विधानसभा ने विशेष सत्र में संविधान के 132वें संशोधन विधेयक का सर्वसम्मति से अनुमोदन किया और परिसीमन में अनुच्छेद 371 एफ व समुदायों की सीटों की सुरक्षा समेत 7 सूत्री मांगों वाला प्रस्ताव भी पारित किया।"
+   },
+   "en": {
+    "title": "Sikkim Assembly ratifies 132nd Amendment Bill, adopts seven-point delimitation demands",
+    "summary": "In a special session, the Sikkim Assembly unanimously ratified the Constitution (132nd Amendment) Bill and passed a seven-point charter seeking protection of Article 371F and community seats in the coming delimitation."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kargil-chief-secretary-ashish-kundra-inspects-chiktan-shargole-rs-85-crore-road-indoor-stadium-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kargil-chief-secretary-ashish-kundra-inspects-chiktan-shargole-rs-85-crore-road-indoor-stadium-december-11-hi.mp3",
@@ -3301,50 +3347,6 @@
    "en": {
     "title": "Gonda lawyers boycott judicial officer's court, take out procession in protest",
     "summary": "After an argument between a lawyer and a judicial officer in the civil court, Gonda's lawyers united in protest. On Friday they boycotted the officer's court for a day and took out a procession from the bar premises."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/twisha-sharma-case-supreme-court-grants-bail-giribala-singh-shifts-trial-delhi-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/twisha-sharma-case-supreme-court-grants-bail-giribala-singh-shifts-trial-delhi-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "twisha-sharma-case-supreme-court-grants-bail-giribala-singh-shifts-trial-delhi-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/twisha-sharma-case-supreme-court-grants-bail-giribala-singh-shifts-trial-delhi-december-11.jpg",
-   "publishedAt": "2026-12-11T13:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "hi": {
-    "title": "ट्विशा शर्मा केस: सुप्रीम कोर्ट ने गिरिबाला सिंह को दी जमानत, मुकदमा भोपाल से दिल्ली शिफ्ट",
-    "summary": "सुप्रीम कोर्ट ने ट्विशा शर्मा मृत्यु मामले का ट्रायल भोपाल से दिल्ली के राउज एवेन्यू कोर्ट में स्थानांतरित कर दिया है। साथ ही आरोपी सास और सेवानिवृत्त जज गिरिबाला सिंह को गवाहों को प्रभावित न करने की शर्त पर जमानत मिल गई है।"
-   },
-   "en": {
-    "title": "Twisha Sharma case: Supreme Court grants bail to Giribala Singh, shifts trial from Bhopal to Delhi",
-    "summary": "The Supreme Court has transferred the Twisha Sharma death case trial from Bhopal to Delhi's Rouse Avenue courts. Accused mother-in-law and retired judge Giribala Singh has also been granted bail on the condition that she will not influence witnesses."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chittorgarh-wanted-accused-dilip-kanjar-shot-leg-arrested-13-cases-three-states-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chittorgarh-wanted-accused-dilip-kanjar-shot-leg-arrested-13-cases-three-states-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "chittorgarh-wanted-accused-dilip-kanjar-shot-leg-arrested-13-cases-three-states",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chittorgarh-wanted-accused-dilip-kanjar-shot-leg-arrested-13-cases-three-states.jpg",
-   "publishedAt": "2026-12-11T13:40:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Chittorgarh",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "चित्तौड़गढ़ में 3 राज्यों में वांछित आरोपी पैर में गोली लगने के बाद गिरफ्तार, 13 मामलों में तलाश थी",
-    "summary": "राजस्थान, मध्य प्रदेश और हरियाणा में चोरी के 13 मामलों में वांछित दिलीप कंजर को चित्तौड़गढ़ पुलिस ने मुठभेड़ के बाद गिरफ्तार किया। पुलिस का कहना है कि नाकाबंदी के दौरान आरोपी ने फायरिंग की, जवाबी कार्रवाई में उसके पैर में गोली लगी।"
-   },
-   "en": {
-    "title": "Wanted in 13 cases across 3 states, accused shot in leg and arrested in Chittorgarh",
-    "summary": "Chittorgarh police arrested Dilip Kanjar, wanted in 13 theft cases across Rajasthan, Madhya Pradesh and Haryana, after an encounter near Nandwai. Police say he fired at the team during a blockade and was hit in the leg in return fire."
    }
   }
  ]
