@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T07:07:16+05:30",
+ "updatedAt": "2026-12-11T07:16:12+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mp-no-confidence-motion-defeated-voice-vote-congress-overnight-dharna-bhopal-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mp-no-confidence-motion-defeated-voice-vote-congress-overnight-dharna-bhopal-december-10-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "mp-no-confidence-motion-defeated-voice-vote-congress-overnight-dharna-bhopal-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mp-no-confidence-motion-defeated-voice-vote-congress-overnight-dharna-bhopal-december-10.jpg",
+   "publishedAt": "2026-12-11T07:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Regional Parties",
+   "trending": true,
+   "district": "Bhopal",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "बिना चर्चा के गिरा अविश्वास प्रस्ताव, कांग्रेस विधायक रातभर विधानसभा में धरने पर बैठे",
+    "summary": "मध्य प्रदेश विधानसभा में मोहन यादव सरकार के खिलाफ कांग्रेस का अविश्वास प्रस्ताव ध्वनि मत से गिर गया। हंगामे के बीच सदन अनिश्चितकाल के लिए स्थगित हुआ और कांग्रेस विधायक रातभर धरने पर बैठे रहे।"
+   },
+   "en": {
+    "title": "No-confidence motion falls without debate, Congress MLAs sit on overnight dharna in MP Assembly",
+    "summary": "The Congress no-confidence motion against the Mohan Yadav government was defeated by voice vote in the Madhya Pradesh Assembly. Amid uproar the House was adjourned sine die and Congress MLAs stayed on an overnight sit-in inside."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/assam-child-marriages-fall-84-percent-girls-29165-prevented-report-december-10-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/assam-child-marriages-fall-84-percent-girls-29165-prevented-report-december-10-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "assam-child-marriages-fall-84-percent-girls-29165-prevented-report-december-10",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/assam-child-marriages-fall-84-percent-girls-29165-prevented-report-december-10.jpg",
+   "publishedAt": "2026-12-11T07:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "National",
+   "trending": false,
+   "hi": {
+    "title": "असम में लड़कियों के बाल विवाह में 84 प्रतिशत की गिरावट, 3 साल में 29,165 विवाह रोके गए",
+    "summary": "एक नई रिपोर्ट के मुताबिक अप्रैल 2022 से मार्च 2025 के बीच असम में लड़कियों के बाल विवाह में 84 प्रतिशत और लड़कों के मामलों में 91 प्रतिशत की गिरावट आई है।"
+   },
+   "en": {
+    "title": "Child marriages of girls fall 84 percent in Assam, 29,165 marriages prevented in 3 years: report",
+    "summary": "A new report says child marriages involving girls fell 84 percent and those involving boys dropped 91 percent in Assam between April 2022 and March 2025."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/allahabad-hc-withdraw-psos-politicians-without-post-judges-security-december-10-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/allahabad-hc-withdraw-psos-politicians-without-post-judges-security-december-10-hi.mp3",
@@ -3281,50 +3325,6 @@
    "en": {
     "title": "Vedanta to invest Rs 80,000 crore in Rajasthan, Hindustan Zinc capacity to double",
     "summary": "Vedanta Group Chairman Anil Agarwal on Thursday announced in Jaipur that the group will invest Rs 80,000 crore in Rajasthan over the next three to five years to double Hindustan Zinc's capacity, taking its annual zinc capacity to 2 million tonnes and silver output to 1,500 tonnes."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pondicherry-university-minor-girl-found-dead-hostel-protests-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pondicherry-university-minor-girl-found-dead-hostel-protests-december-10-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "pondicherry-university-minor-girl-found-dead-hostel-protests-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pondicherry-university-minor-girl-found-dead-hostel-protests-december-10.jpg",
-   "publishedAt": "2026-12-10T18:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Puducherry",
-   "state": "Puducherry",
-   "hi": {
-    "title": "पांडिचेरी विश्वविद्यालय परिसर में हॉस्टल के पीछे नाबालिग बच्ची का शव मिला, छात्रों का प्रदर्शन",
-    "summary": "पांडिचेरी विश्वविद्यालय परिसर में बुधवार रात एक कर्मचारी की नाबालिग बेटी का शव हॉस्टल भवन के पीछे मिला। बच्ची शाम को घर के बाहर खेलते समय लापता हो गई थी। पुलिस को यौन उत्पीड़न और हत्या का संदेह है, पोस्टमार्टम रिपोर्ट का इंतजार है और परिसर में सुरक्षा को लेकर छात्रों व निवासियों ने प्रदर्शन किया।"
-   },
-   "en": {
-    "title": "Minor girl found dead behind hostel on Pondicherry University campus, students protest over security",
-    "summary": "A minor girl, the daughter of a Pondicherry University staff member, was found dead behind a hostel building on the campus on Wednesday night after she went missing while playing outside her home in the evening. Police suspect sexual assault and murder, the autopsy report is awaited, and students and residents protested over campus security."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bmw-india-price-hike-up-to-3-percent-january-1-2027-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bmw-india-price-hike-up-to-3-percent-january-1-2027-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "featured": false,
-   "id": "bmw-india-price-hike-up-to-3-percent-january-1-2027",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bmw-india-price-hike-up-to-3-percent-january-1-2027.jpg",
-   "publishedAt": "2026-12-10T18:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Auto",
-   "trending": false,
-   "hi": {
-    "title": "बीएमडब्ल्यू और मिनी कारें 1 जनवरी से 3 प्रतिशत तक महंगी होंगी, कंपनी ने बढ़ती लागत बताई वजह",
-    "summary": "बीएमडब्ल्यू ग्रुप इंडिया ने गुरुवार को कहा कि वह 1 जनवरी 2027 से बीएमडब्ल्यू और मिनी रेंज की कीमतें 3 प्रतिशत तक बढ़ाएगी। यह बढ़ोतरी भारत में बनी और आयातित, दोनों तरह की गाड़ियों पर लागू होगी और कंपनी ने इसकी वजह कच्चे माल व लॉजिस्टिक्स की बढ़ती लागत बताई है।"
-   },
-   "en": {
-    "title": "BMW and MINI cars to cost up to 3 per cent more from January 1, company cites rising input and logistics costs",
-    "summary": "BMW Group India said on Thursday it will raise prices across its BMW and MINI ranges by up to 3 per cent from January 1, 2027. The increase will cover both locally produced and imported vehicles, and the company cited higher input and logistics costs."
    }
   }
  ]
