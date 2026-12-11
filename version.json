@@ -1,6 +1,1 @@
-{
-  "versionCode": 46,
-  "versionName": "1.9.9",
-  "apkUrl": "https://github.com/dg3699613-bit/primefeed/releases/download/v1.9.9/PrimeFeed.apk",
-  "notes": "PrimeFeed 1.9.9 — Is update me teen sudhaar kiye gaye hain: (1) Net band hone par ya photo load na hone par ab khali 'P' wala dabba nahi dikhega — uski jagah khabar ki category ke rang ka tile, uska icon aur naam dikhega. (2) Home ki khabar list ab screen ki poori chaudi me dikhegi — dono taraf ki khali jagah khatm. (3) Categories screen se har category ke neeche dikhne wali khabron ki ginti wali line hata di gayi hai aur layout saaf set kar diya gaya hai. Saath me app ke andar rakhi taazi khabron ka packet bhi update kar diya gaya hai."
-}
+{"apkUrl":"https://github.com/dg3699613-bit/primefeed/releases/download/v2.0.0/PrimeFeed.apk","notes":"PrimeFeed 2.0.0 — Naya premium look aa gaya hai: saaf-suthra Home, badi Breaking khabar ka bada card, Top Story badge aur behtar article page. Suraksha sudhaar: khabar ke link ab surakshit tareeke se khulenge aur update sirf PrimeFeed ke apne bharosemand source se aayega. Notification setting ab asal me kaam karegi — Breaking band karne par push bhi band ho jayega. App ke andar taazi khabron ka packet bhi update hai.","versionCode":47,"versionName":"2.0.0"}
