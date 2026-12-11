@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-11T18:01:57+05:30",
+ "updatedAt": "2026-12-11T18:12:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-class-10-student-dies-30-squats-punishment-late-school-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-class-10-student-dies-30-squats-punishment-late-school-december-11-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "hyderabad-class-10-student-dies-30-squats-punishment-late-school-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hyderabad-class-10-student-dies-30-squats-punishment-late-school-december-11.jpg",
+   "publishedAt": "2026-12-11T18:10:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": true,
+   "district": "Hyderabad",
+   "state": "Telangana",
+   "hi": {
+    "title": "10 मिनट देर से पहुंचा, 30 उठक-बैठक की सज़ा मिली और 16 साल के छात्र की मौत हो गई",
+    "summary": "हैदराबाद के चैतन्यपुरी स्थित श्री चैतन्य टेक्नो स्कूल में कक्षा 10 के छात्र शेख मोहम्मद इरफ़ान की सज़ा के दौरान तबीयत बिगड़ गई। परिवार का आरोप है कि दिल की बीमारी बताने के बावजूद उसे उठक-बैठक कराई गई। पुलिस मामले की जांच कर रही है।"
+   },
+   "en": {
+    "title": "10 minutes late, made to do 30 squats: Hyderabad Class 10 student dies after collapsing at school",
+    "summary": "Shaik Mohammed Irfan, 16, collapsed while doing squats as punishment at Sri Chaitanya Techno School in Chaitanyapuri. His family says the school knew about his heart ailment. Police have registered a case and are investigating."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/irfc-first-railway-psu-maharatna-status-15th-cpse-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/irfc-first-railway-psu-maharatna-status-15th-cpse-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "featured": false,
+   "id": "irfc-first-railway-psu-maharatna-status-15th-cpse-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/irfc-first-railway-psu-maharatna-status-15th-cpse-december-11.jpg",
+   "publishedAt": "2026-12-11T18:10:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Banking & Finance",
+   "trending": true,
+   "hi": {
+    "title": "रेलवे की पहली महारत्न कंपनी बनी आईआरएफसी, देश की 15वीं महारत्न सीपीएसई",
+    "summary": "भारतीय रेलवे वित्त निगम को महारत्न का दर्जा मिल गया है। मार्च 2025 में नवरत्न बनने के बाद सिर्फ 21 महीने में यह दर्जा पाकर आईआरएफसी महारत्न बनने वाली सबसे तेज़ कंपनी भी बन गई है।"
+   },
+   "en": {
+    "title": "IRFC becomes first Railway PSU to get Maharatna status, India's 15th Maharatna CPSE",
+    "summary": "The Indian Railway Finance Corporation has been granted Maharatna status, the fastest elevation to the top CPSE category since it was created in 2010, just 21 months after it became a Navratna."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vaishali-800-acre-electronic-city-bihar-cabinet-approval-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vaishali-800-acre-electronic-city-bihar-cabinet-approval-december-11-hi.mp3",
@@ -3291,52 +3335,6 @@
    "en": {
     "title": "Malaria cases down 77 percent in India, yet country still has 52.3 percent of South-East Asia burden: WHO",
     "summary": "India cut malaria incidence by 77 percent and the mortality rate by nearly 80 percent between 2015 and 2025, but still accounted for 52.3 percent of confirmed cases in the WHO South-East Asia Region, the World Malaria Report 2026 says."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/darjeeling-suvendu-adhikari-permanent-solution-gta-360-crore-december-9-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/darjeeling-suvendu-adhikari-permanent-solution-gta-360-crore-december-9-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "darjeeling-suvendu-adhikari-permanent-solution-gta-360-crore-december-9",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/darjeeling-suvendu-adhikari-permanent-solution-gta-360-crore-december-9.jpg",
-   "publishedAt": "2026-12-11T04:55:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "West Bengal",
-   "trending": false,
-   "district": "Darjeeling",
-   "state": "West Bengal",
-   "hi": {
-    "title": "दार्जिलिंग में मुख्यमंत्री शुभेंदु अधिकारी का वादा, पहाड़ मुद्दे का स्थायी समाधान होगा, जीटीए को 360 करोड़",
-    "summary": "मुख्यमंत्री बनने के बाद पहली बार दार्जिलिंग पहुंचे शुभेंदु अधिकारी ने पहाड़ के मुद्दे के स्थायी समाधान का वादा किया। गोरखालैंड क्षेत्रीय प्रशासन का आवंटन 120 करोड़ रुपये से बढ़ाकर 360 करोड़ रुपये कर दिया गया है।"
-   },
-   "en": {
-    "title": "In Darjeeling, Suvendu Adhikari promises permanent solution to hill issue, GTA fund raised to Rs 360 crore",
-    "summary": "On his first visit to Darjeeling after becoming chief minister, Suvendu Adhikari promised a permanent solution to the hill issue and raised the Gorkhaland Territorial Administration allocation from Rs 120 crore to Rs 360 crore."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mokokchung-district-hospital-third-als-ambulance-nhpc-december-10-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mokokchung-district-hospital-third-als-ambulance-nhpc-december-10-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "mokokchung-district-hospital-third-als-ambulance-nhpc-december-10",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mokokchung-district-hospital-third-als-ambulance-nhpc-december-10.jpg",
-   "publishedAt": "2026-12-11T04:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Mokokchung",
-   "state": "Nagaland",
-   "hi": {
-    "title": "मोकोकचुंग जिला अस्पताल को इस साल तीसरी एएलएस एंबुलेंस मिली, एनएचपीसी ने सौंपी",
-    "summary": "नागालैंड के मोकोकचुंग जिला अस्पताल को एनएचपीसी की सीएसआर योजना से नई एडवांस्ड लाइफ सपोर्ट एंबुलेंस मिली है। अस्पताल के पास अब सीएसआर से मिली 3 एएलएस एंबुलेंस हो गई हैं।"
-   },
-   "en": {
-    "title": "Mokokchung district hospital gets third ALS ambulance this year as NHPC hands over new vehicle",
-    "summary": "Dr Imkongliba Memorial District Hospital in Mokokchung has received a new Advanced Life Support ambulance from NHPC under its CSR initiative, its third such ambulance under CSR in 2026."
    }
   }
  ]
