@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T01:47:42+05:30",
+ "updatedAt": "2026-12-13T01:58:02+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanpur-bjym-congress-workers-clash-tilak-hall-eggs-sticks-jinnah-remark-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanpur-bjym-congress-workers-clash-tilak-hall-eggs-sticks-jinnah-remark-december-12-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "kanpur-bjym-congress-workers-clash-tilak-hall-eggs-sticks-jinnah-remark-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kanpur-bjym-congress-workers-clash-tilak-hall-eggs-sticks-jinnah-remark-december-12.jpg",
+   "publishedAt": "2026-12-13T02:00:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Uttar Pradesh",
+   "trending": true,
+   "district": "Kanpur Nagar",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "कानपुर में कांग्रेस दफ्तर के बाहर भाजयुमो-कांग्रेस कार्यकर्ता भिड़े, अंडे और लाठी-डंडे चले, 10 थानों की पुलिस बुलानी पड़ी",
+    "summary": "राजेंद्र पाल गौतम के जिन्ना वाले बयान के विरोध में कानपुर के तिलक हाल पहुँचे भाजयुमो कार्यकर्ताओं और कांग्रेसियों के बीच करीब आधे घंटे तक मारपीट होती रही। दोनों पक्ष एक-दूसरे पर पहले हमला करने का आरोप लगा रहे हैं।"
+   },
+   "en": {
+    "title": "BJYM and Congress workers clash outside Kanpur Congress office, eggs and sticks fly over Jinnah remark",
+    "summary": "BJYM workers who reached Tilak Hall in Kanpur to protest Rajendra Pal Gautam's Jinnah remark fought with Congress workers for nearly half an hour. Both sides accuse the other of attacking first, and police from 10 stations had to be called in."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-arrives-ottawa-carney-talks-cepa-first-bilateral-canada-visit-since-2015-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-arrives-ottawa-carney-talks-cepa-first-bilateral-canada-visit-since-2015-december-12-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": true,
+   "id": "pm-modi-arrives-ottawa-carney-talks-cepa-first-bilateral-canada-visit-since-2015-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pm-modi-arrives-ottawa-carney-talks-cepa-first-bilateral-canada-visit-since-2015-december-12.jpg",
+   "publishedAt": "2026-12-13T02:00:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "National",
+   "trending": true,
+   "hi": {
+    "title": "ओटावा पहुँचे पीएम मोदी, कार्नी से आज अहम वार्ता, 2015 के बाद कनाडा की पहली द्विपक्षीय यात्रा",
+    "summary": "टोरंटो का कार्यक्रम निपटाकर प्रधानमंत्री नरेंद्र मोदी कनाडा की राजधानी ओटावा पहुँच गए हैं। वहाँ उनकी प्रधानमंत्री मार्क कार्नी से करीब 3 घंटे की वार्ता तय है, जिसमें व्यापार समझौते को अंतिम रूप देना सबसे बड़ा मुद्दा रहेगा।"
+   },
+   "en": {
+    "title": "PM Modi arrives in Ottawa for talks with Carney, first bilateral Canada visit since 2015",
+    "summary": "After addressing a large Indian community event in Toronto, Prime Minister Narendra Modi has reached Ottawa, where around three hours of talks with Prime Minister Mark Carney are scheduled, with finalising the trade agreement at the top of the agenda."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chennai-airport-dri-seizes-nearly-10-kg-gold-rs-1293-crore-13-arrested-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chennai-airport-dri-seizes-nearly-10-kg-gold-rs-1293-crore-13-arrested-december-12-hi.mp3",
@@ -119,7 +163,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-road-accident-deaths-record-184769-2025-morth-report-506-daily-december-12-hi.mp3",
    "breaking": false,
    "category": "India",
-   "featured": true,
+   "featured": false,
    "id": "india-road-accident-deaths-record-184769-2025-morth-report-506-daily-december-12",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-road-accident-deaths-record-184769-2025-morth-report-506-daily-december-12.jpg",
    "publishedAt": "2026-12-13T01:20:00+05:30",
@@ -3313,50 +3357,6 @@
    "en": {
     "title": "ISI-linked terror module busted in Amritsar, one arrested with two Arges grenades and a drone",
     "summary": "Punjab Police said its State Special Operations Cell in Amritsar has busted a suspected Pakistan ISI-sponsored terror module, arresting one operative and recovering two Arges hand grenades and a small drone. Police said the accused had retrieved the consignment on the directions of Pakistan-based handlers."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kiren-rijiju-sends-chadar-for-ajmer-sharif-dargah-815th-urs-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kiren-rijiju-sends-chadar-for-ajmer-sharif-dargah-815th-urs-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Dharm-Astrology",
-   "featured": false,
-   "id": "kiren-rijiju-sends-chadar-for-ajmer-sharif-dargah-815th-urs-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kiren-rijiju-sends-chadar-for-ajmer-sharif-dargah-815th-urs-december-12.jpg",
-   "publishedAt": "2026-12-12T14:40:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Mandir & Teerth",
-   "trending": false,
-   "hi": {
-    "title": "अजमेर शरीफ के 815वें उर्स के लिए किरेन रिजिजू ने भेजी चादर, प्रतिनिधिमंडल निजामुद्दीन होकर पहुंचेगा अजमेर",
-    "summary": "केंद्रीय अल्पसंख्यक कार्य मंत्री किरेन रिजिजू ने शनिवार को अजमेर शरीफ दरगाह में पेश करने के लिए पारंपरिक चादर सौंपी। ख्वाजा मोइनुद्दीन चिश्ती के 815वें उर्स पर यह चादर भाजपा अल्पसंख्यक मोर्चा के अध्यक्ष कुंवर बासित अली और मंत्रालय के संयुक्त सचिव मोहम्मद अफजाल के नेतृत्व वाला प्रतिनिधिमंडल लेकर जाएगा, जो पहले हजरत निजामुद्दीन दरगाह जाएगा और फिर अजमेर पहुंचेगा।"
-   },
-   "en": {
-    "title": "Rijiju sends chadar for Ajmer Sharif dargah on 815th Urs of Khwaja Moinuddin Chishti",
-    "summary": "Union Minority Affairs Minister Kiren Rijiju on Saturday handed over a ceremonial chadar to be offered at the Ajmer Sharif dargah on the occasion of the 815th Urs of Khwaja Moinuddin Chishti. A delegation led by BJP Minority Morcha president Kunwar Basit Ali will take it to the shrine via the Hazrat Nizamuddin dargah in Delhi."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gandhinagar-municipal-corporation-seals-159-properties-property-tax-22-37-lakh-recovered-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gandhinagar-municipal-corporation-seals-159-properties-property-tax-22-37-lakh-recovered-december-12-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "gandhinagar-municipal-corporation-seals-159-properties-property-tax-22-37-lakh-recovered-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gandhinagar-municipal-corporation-seals-159-properties-property-tax-22-37-lakh-recovered-december-12.jpg",
-   "publishedAt": "2026-12-12T14:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Gandhinagar",
-   "state": "Gujarat",
-   "hi": {
-    "title": "गांधीनगर में 1 ही दिन में 159 संपत्तियां सील, नगर निगम ने वसूले 22.37 लाख रुपये",
-    "summary": "गांधीनगर महानगरपालिका ने बकाया संपत्ति कर की वसूली के लिए शुक्रवार को कड़ी कार्रवाई करते हुए 1 ही दिन में 159 संपत्तियां सील कर दीं और 22,37,180 रुपये वसूल किए। निगम के मुताबिक यह चालू वित्त वर्ष में 1 दिन की सबसे बड़ी वसूली है।"
-   },
-   "en": {
-    "title": "Gandhinagar civic body seals 159 properties in a day, recovers Rs 22.37 lakh in property tax",
-    "summary": "The Gandhinagar Municipal Corporation on Friday sealed 159 properties in a single day in its drive to recover pending property tax, collecting Rs 22,37,180. The civic body said it was the biggest single-day recovery of the current financial year."
    }
   }
  ]
