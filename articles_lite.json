@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T00:08:49+05:30",
+ "updatedAt": "2026-12-13T00:20:08+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mahbubnagar-parveen-begum-stranded-oman-embassy-shelter-employer-demands-500-riyals-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mahbubnagar-parveen-begum-stranded-oman-embassy-shelter-employer-demands-500-riyals-december-12-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "mahbubnagar-parveen-begum-stranded-oman-embassy-shelter-employer-demands-500-riyals-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mahbubnagar-parveen-begum-stranded-oman-embassy-shelter-employer-demands-500-riyals-december-12.jpg",
+   "publishedAt": "2026-12-13T00:18:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": false,
+   "district": "Mahbubnagar",
+   "state": "Telangana",
+   "hi": {
+    "title": "ओमान में फंसी महबूबनगर की परवीन बेगम, मालिक ने वापसी के लिए मांगे 1.2 लाख रुपये से ज़्यादा",
+    "summary": "परवीन बेगम मस्कट में भारतीय दूतावास के आश्रय गृह में रह रही हैं। पति ने विदेश मंत्री को दूसरा स्मरण पत्र भेजकर उनकी सुरक्षित वापसी की गुहार लगाई है।"
+   },
+   "en": {
+    "title": "Mahbubnagar woman stranded in Oman embassy shelter as employer demands over Rs 1.2 lakh for her return",
+    "summary": "Parveen Begum is living in the Indian Embassy shelter home in Muscat. Her husband has sent a second reminder to the External Affairs Minister seeking her safe return."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/salman-khan-admits-maatrubhumi-did-not-do-expected-business-bigg-boss-20-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/salman-khan-admits-maatrubhumi-did-not-do-expected-business-bigg-boss-20-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Entertainment",
+   "featured": false,
+   "id": "salman-khan-admits-maatrubhumi-did-not-do-expected-business-bigg-boss-20-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/salman-khan-admits-maatrubhumi-did-not-do-expected-business-bigg-boss-20-december-12.jpg",
+   "publishedAt": "2026-12-13T00:18:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "TV",
+   "trending": true,
+   "hi": {
+    "title": "सलमान ख़ान ने माना, मातृभूमि ने उम्मीद के मुताबिक़ बिज़नेस नहीं किया",
+    "summary": "बिग बॉस 20 के वीकेंड का वार में सलमान ख़ान ने फिल्म के मिले-जुले रिस्पॉन्स और बॉक्स ऑफ़िस प्रदर्शन पर खुलकर बात की। उन्होंने कहा कि मेहनत नहीं छोड़नी चाहिए।"
+   },
+   "en": {
+    "title": "Salman Khan admits Maatrubhumi did not do the expected business, speaks out on Bigg Boss 20",
+    "summary": "On the Bigg Boss 20 Weekend Ka Vaar, Salman Khan spoke openly about the film's mixed response and box office performance, saying one should not stop working hard."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-metro-german-kfw-200-million-euro-loan-millennium-city-centre-cyber-city-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-metro-german-kfw-200-million-euro-loan-millennium-city-centre-cyber-city-december-12-hi.mp3",
@@ -3319,52 +3363,6 @@
    "en": {
     "title": "Rajinikanth turns 76, fans gather outside Chennai home, wooden statue installed in Madurai",
     "summary": "Superstar Rajinikanth celebrated his 76th birthday on Saturday. Fans gathered outside his Chennai residence from early morning, while a fan in Madurai installed a 3-foot neem-wood statue of him in his bus conductor look."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakhimpur-kheri-car-falls-30-feet-river-jauraha-bridge-father-daughter-missing-ndrf-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakhimpur-kheri-car-falls-30-feet-river-jauraha-bridge-father-daughter-missing-ndrf-december-12-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "lakhimpur-kheri-car-falls-30-feet-river-jauraha-bridge-father-daughter-missing-ndrf-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lakhimpur-kheri-car-falls-30-feet-river-jauraha-bridge-father-daughter-missing-ndrf-december-12.jpg",
-   "publishedAt": "2026-12-12T12:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Uttar Pradesh",
-   "trending": true,
-   "district": "Lakhimpur Kheri",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "जौराहा पुल से 30 फीट नीचे नदी में गिरी कार, पिता और 10 साल की बेटी लापता, मगरमच्छों के बीच तलाश जारी",
-    "summary": "लखीमपुर खीरी में शनिवार सुबह स्कूल संचालक जसवीर सिंह की कार जौराहा पुल से नदी में गिर गई। कार में पिता-पुत्री नहीं मिले, एनडीआरएफ को बुलाया गया है और नदी में मगरमच्छ होने से खोज मुश्किल हो रही है।"
-   },
-   "en": {
-    "title": "Car falls 30 feet into river from Jauraha bridge in Lakhimpur Kheri, father and 10-year-old daughter missing, NDRF called in",
-    "summary": "School operator Jasvir Singh and his 10-year-old daughter Sajaldeep Kaur went missing after their car fell off the Jauraha bridge on Saturday morning. They were not found inside the car, and crocodiles in the river are hampering the search."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhanbad-woman-gang-raped-six-men-husband-robbed-jharia-two-arrested-sit-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhanbad-woman-gang-raped-six-men-husband-robbed-jharia-two-arrested-sit-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "dhanbad-woman-gang-raped-six-men-husband-robbed-jharia-two-arrested-sit-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dhanbad-woman-gang-raped-six-men-husband-robbed-jharia-two-arrested-sit-december-12.jpg",
-   "publishedAt": "2026-12-12T12:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Dhanbad",
-   "state": "Jharkhand",
-   "hi": {
-    "title": "धनबाद में शादी से लौट रहे दंपती पर हमला, पति को लूटकर पत्नी से 6 आरोपियों ने किया सामूहिक दुष्कर्म, 2 गिरफ्तार",
-    "summary": "झरिया थाना क्षेत्र में गुरुवार देर रात 6 आरोपियों ने दंपती को रोका, पति से मारपीट और लूट की और महिला से सामूहिक दुष्कर्म किया। पुलिस ने 2 आरोपियों को गिरफ्तार किया है, 4 की तलाश में छापेमारी जारी है और एसआईटी बनाई गई है।"
-   },
-   "en": {
-    "title": "Couple attacked on way to wedding in Dhanbad, husband robbed and wife gang-raped by 6 accused, 2 arrested",
-    "summary": "Six accused stopped a couple in the Jharia area late on Thursday night, robbed and assaulted the husband and gang-raped the woman, police said. Two accused have been arrested, raids are on for the other four, and an SIT has been formed."
    }
   }
  ]
