@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T04:59:49+05:30",
+ "updatedAt": "2026-12-13T05:08:16+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indore-kanadia-police-arrest-seven-neemuch-interstate-gang-robbery-plot-rs-25-lakh-seizure-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indore-kanadia-police-arrest-seven-neemuch-interstate-gang-robbery-plot-rs-25-lakh-seizure-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "indore-kanadia-police-arrest-seven-neemuch-interstate-gang-robbery-plot-rs-25-lakh-seizure-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/indore-kanadia-police-arrest-seven-neemuch-interstate-gang-robbery-plot-rs-25-lakh-seizure-december-12.jpg",
+   "publishedAt": "2026-12-13T05:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Indore",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "इंदौर: फीनिक्स मॉल के पीछे डकैती की साजिश रचते नीमच गैंग के 7 आरोपी गिरफ्तार, ₹25 लाख का माल जब्त",
+    "summary": "कनाड़िया पुलिस ने इंदौर-नागपुर हाईवे से हथियारबंद 7 आरोपियों को पकड़ा। पुलिस के मुताबिक पूछताछ से हिंगोनिया और उपडी नाथा की 2 नकबजनी वारदातों का भी खुलासा हुआ है।"
+   },
+   "en": {
+    "title": "Indore: 7 Neemuch gang accused held behind Phoenix Mall while allegedly plotting robbery, Rs 25 lakh seized",
+    "summary": "Kanadia police caught 7 armed accused on the Indore-Nagpur Highway. Police say questioning also cracked 2 burglaries at Hingonia and Updi Natha."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-saudi-nuclear-deal-finalisation-abraham-accords-israel-recognition-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-saudi-nuclear-deal-finalisation-abraham-accords-israel-recognition-december-12-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "us-saudi-nuclear-deal-finalisation-abraham-accords-israel-recognition-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/us-saudi-nuclear-deal-finalisation-abraham-accords-israel-recognition-december-12.jpg",
+   "publishedAt": "2026-12-13T05:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Middle East",
+   "trending": true,
+   "hi": {
+    "title": "सऊदी परमाणु डील पर अमेरिका की शर्त: इस्राइल को मान्यता और अब्राहम समझौते के बिना अंतिम मंज़ूरी नहीं",
+    "summary": "संसद में डील रोकने की कोशिश नाकाम होने के बाद भी ट्रंप प्रशासन ने साफ़ किया है कि वाशिंगटन और रियाद के बीच नोटों का आदान-प्रदान तभी होगा, जब सऊदी अरब अब्राहम समझौते में शामिल होगा।"
+   },
+   "en": {
+    "title": "US says Saudi nuclear deal will not be finalised until Riyadh recognises Israel and joins Abraham Accords",
+    "summary": "Days after Congress failed to block the pact, the Trump administration has made clear the exchange of notes between Washington and Riyadh will wait until Saudi Arabia joins the Abraham Accords."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/himachal-robotic-surgery-1100-patients-tanda-nerchowk-55-percent-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/himachal-robotic-surgery-1100-patients-tanda-nerchowk-55-percent-december-12-hi.mp3",
@@ -3297,52 +3341,6 @@
    "en": {
     "title": "Around 700 injured, several killed in blasts at Serbia explosives plant near Belgrade",
     "summary": "Around 700 people were injured and several others killed in powerful explosions at the state-owned Prva Iskra defence plant in Baric near Serbia's capital Belgrade early on Saturday. Officials have confirmed fatalities, including a firefighter, but have not given a precise death toll. Areas near the facility have been evacuated."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajnath-singh-announce-rs-500-crore-national-military-drone-hub-iit-kanpur-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajnath-singh-announce-rs-500-crore-national-military-drone-hub-iit-kanpur-december-13-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "featured": false,
-   "id": "rajnath-singh-announce-rs-500-crore-national-military-drone-hub-iit-kanpur-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajnath-singh-announce-rs-500-crore-national-military-drone-hub-iit-kanpur-december-13.jpg",
-   "publishedAt": "2026-12-12T16:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Defence",
-   "trending": true,
-   "district": "Kanpur Nagar",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "आईआईटी कानपुर में बनेगा 500 करोड़ रुपये का नेशनल मिलिट्री ड्रोन हब, 13 दिसंबर को राजनाथ सिंह करेंगे घोषणा",
-    "summary": "रक्षा मंत्री राजनाथ सिंह 13 दिसंबर को आईआईटी कानपुर में नेशनल मिलिट्री ड्रोन टेक्नोलॉजी हब की स्थापना की घोषणा करेंगे। करीब 500 करोड़ रुपये के शुरुआती बजट वाले इस हब में सैन्य ड्रोन की डिजाइन, रिसर्च, टेस्टिंग और सर्टिफिकेशन की सुविधा एक ही जगह मिलेगी और ड्रोन पायलटों को ट्रेनिंग भी दी जाएगी।"
-   },
-   "en": {
-    "title": "Rajnath Singh to announce Rs 500 crore National Military Drone Hub at IIT Kanpur on December 13",
-    "summary": "Defence Minister Rajnath Singh will announce a National Military Drone Technology Hub at IIT Kanpur on December 13, with a proposed initial budget of Rs 500 crore. The hub will offer design, research, testing and certification of military drones under one roof, and will also train drone pilots."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puri-jagannath-temple-41-42-acres-land-restored-rs-540-crore-board-of-revenue-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puri-jagannath-temple-41-42-acres-land-restored-rs-540-crore-board-of-revenue-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Dharm-Astrology",
-   "featured": false,
-   "id": "puri-jagannath-temple-41-42-acres-land-restored-rs-540-crore-board-of-revenue-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/puri-jagannath-temple-41-42-acres-land-restored-rs-540-crore-board-of-revenue-december-12.jpg",
-   "publishedAt": "2026-12-12T16:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Mandir & Teerth",
-   "trending": true,
-   "district": "Puri",
-   "state": "Odisha",
-   "hi": {
-    "title": "पुरी में भगवान जगन्नाथ को वापस मिली 41.42 एकड़ जमीन, कीमत 540 करोड़ रुपये से ज्यादा",
-    "summary": "ओडिशा राजस्व बोर्ड ने 5 फैसलों में पुरी जिले की 41.42 एकड़ जमीन भगवान जगन्नाथ के नाम वापस दर्ज करने का आदेश दिया है। करीब 5 दशक से यह जमीन निजी लोगों और सरकार के नाम दर्ज थी। पिछले 3 महीने में मंदिर की करीब 300 एकड़ जमीन वापस मिल चुकी है, जिसकी कीमत 3,000 करोड़ रुपये से ज्यादा आंकी गई है।"
-   },
-   "en": {
-    "title": "Jagannath temple gets back 41.42 acres in Puri worth over Rs 540 crore after nearly five decades",
-    "summary": "The Odisha Board of Revenue has restored 41.42 acres in Puri district to Lord Jagannath through five judgments, ending nearly five decades of the land standing in private and government names. Around 300 acres worth over Rs 3,000 crore have now been recovered for the deity in three months."
    }
   }
  ]
