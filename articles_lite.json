@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T07:16:07+05:30",
+ "updatedAt": "2026-12-12T07:25:46+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gorakhpur-vinay-shankar-tiwari-five-gunners-security-withdrawn-high-court-review-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gorakhpur-vinay-shankar-tiwari-five-gunners-security-withdrawn-high-court-review-december-12-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "gorakhpur-vinay-shankar-tiwari-five-gunners-security-withdrawn-high-court-review-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gorakhpur-vinay-shankar-tiwari-five-gunners-security-withdrawn-high-court-review-december-12.jpg",
+   "publishedAt": "2026-12-12T07:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Uttar Pradesh",
+   "trending": false,
+   "district": "Gorakhpur",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "गोरखपुर में विनय शंकर तिवारी समेत 5 के गनर हटे, हाईकोर्ट की टिप्पणी के बाद पुलिस ने वापस ली सुरक्षा",
+    "summary": "चिल्लूपार के पूर्व विधायक और सपा के राष्ट्रीय सचिव विनय शंकर तिवारी समेत गोरखपुर में गनर लेकर चल रहे 5 लोगों की सुरक्षा वापस ले ली गई है। सूची में पूर्व विधायक बेचन राम और भाजपा नेता अश्वनी त्रिपाठी का नाम भी है। पुलिस प्रशासन ने हाईकोर्ट की टिप्पणी के बाद गनर आवंटन की समीक्षा कर यह कार्रवाई की है।"
+   },
+   "en": {
+    "title": "Gunners withdrawn from Vinay Shankar Tiwari and 4 others in Gorakhpur after High Court remark, police review",
+    "summary": "Police security has been withdrawn from 5 people in Gorakhpur who had gunners, including former Chillupar MLA and SP national secretary Vinay Shankar Tiwari. Former MLA Bechan Ram and BJP leader Ashwani Tripathi are also on the list. The police administration acted after reviewing gunner allotments following a High Court remark."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-toronto-rogers-centre-diaspora-we-dream-we-deliver-carney-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-toronto-rogers-centre-diaspora-we-dream-we-deliver-carney-december-11-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": true,
+   "id": "pm-modi-toronto-rogers-centre-diaspora-we-dream-we-deliver-carney-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pm-modi-toronto-rogers-centre-diaspora-we-dream-we-deliver-carney-december-11.jpg",
+   "publishedAt": "2026-12-12T07:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "National",
+   "trending": true,
+   "hi": {
+    "title": "टोरंटो में 30,000 भारतीयों के बीच मोदी: ‘हम सपने देखते हैं, पूरे भी करते हैं’, कार्नी की तारीफ में कहा, रिश्तों में नई ऊर्जा",
+    "summary": "प्रधानमंत्री नरेंद्र मोदी ने टोरंटो के रोजर्स सेंटर में भारतीय समुदाय के बड़े कार्यक्रम को संबोधित किया। उन्होंने मेपल सिरप और चाशनी की मिठास का उदाहरण देते हुए भारत-कनाडा रिश्तों में नई ऊर्जा और गति की बात कही और इसका बड़ा श्रेय प्रधानमंत्री मार्क कार्नी के नेतृत्व को दिया।"
+   },
+   "en": {
+    "title": "Before 30,000 Indians in Toronto, Modi says 'we dream, we deliver', credits Carney for new energy in India-Canada ties",
+    "summary": "Prime Minister Narendra Modi addressed a large Indian community gathering at Toronto's Rogers Centre. Using the sweetness of maple syrup and chashni as an analogy, he spoke of new energy and momentum in India-Canada relations and gave much of the credit to Prime Minister Mark Carney's leadership."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/burhanpur-bahadarpur-gym-dispute-stone-pelting-4-injured-police-flag-march-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/burhanpur-bahadarpur-gym-dispute-stone-pelting-4-injured-police-flag-march-december-11-hi.mp3",
@@ -385,7 +429,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-halts-toronto-motorcade-canadian-security-person-medical-emergency-ambulance-hi.mp3",
    "breaking": false,
    "category": "India",
-   "featured": true,
+   "featured": false,
    "id": "pm-modi-halts-toronto-motorcade-canadian-security-person-medical-emergency-ambulance",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pm-modi-halts-toronto-motorcade-canadian-security-person-medical-emergency-ambulance.jpg",
    "publishedAt": "2026-12-12T06:00:00+05:30",
@@ -3299,50 +3343,6 @@
    "en": {
     "title": "10 minutes late, made to do 30 squats: Hyderabad Class 10 student dies after collapsing at school",
     "summary": "Shaik Mohammed Irfan, 16, collapsed while doing squats as punishment at Sri Chaitanya Techno School in Chaitanyapuri. His family says the school knew about his heart ailment. Police have registered a case and are investigating."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/irfc-first-railway-psu-maharatna-status-15th-cpse-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/irfc-first-railway-psu-maharatna-status-15th-cpse-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "featured": false,
-   "id": "irfc-first-railway-psu-maharatna-status-15th-cpse-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/irfc-first-railway-psu-maharatna-status-15th-cpse-december-11.jpg",
-   "publishedAt": "2026-12-11T18:10:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Banking & Finance",
-   "trending": true,
-   "hi": {
-    "title": "रेलवे की पहली महारत्न कंपनी बनी आईआरएफसी, देश की 15वीं महारत्न सीपीएसई",
-    "summary": "भारतीय रेलवे वित्त निगम को महारत्न का दर्जा मिल गया है। मार्च 2025 में नवरत्न बनने के बाद सिर्फ 21 महीने में यह दर्जा पाकर आईआरएफसी महारत्न बनने वाली सबसे तेज़ कंपनी भी बन गई है।"
-   },
-   "en": {
-    "title": "IRFC becomes first Railway PSU to get Maharatna status, India's 15th Maharatna CPSE",
-    "summary": "The Indian Railway Finance Corporation has been granted Maharatna status, the fastest elevation to the top CPSE category since it was created in 2010, just 21 months after it became a Navratna."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vaishali-800-acre-electronic-city-bihar-cabinet-approval-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vaishali-800-acre-electronic-city-bihar-cabinet-approval-december-11-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "vaishali-800-acre-electronic-city-bihar-cabinet-approval-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vaishali-800-acre-electronic-city-bihar-cabinet-approval-december-11.jpg",
-   "publishedAt": "2026-12-11T18:00:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Bihar",
-   "trending": false,
-   "district": "Vaishali",
-   "state": "Bihar",
-   "hi": {
-    "title": "वैशाली में 800 एकड़ की इलेक्ट्रॉनिक सिटी बनेगी, बिहार कैबिनेट ने दी मंज़ूरी",
-    "summary": "मुख्यमंत्री सम्राट चौधरी की अध्यक्षता में हुई बिहार कैबिनेट की बैठक में वैशाली ज़िले में 800 एकड़ में इलेक्ट्रॉनिक सिटी और उससे जुड़े उद्योग लगाने के प्रस्ताव को मंज़ूरी मिली। साथ ही वैशाली में ही फूड प्रोसेसिंग और फार्मा क्लस्टर के लिए भी ज़मीन तय की गई है।"
-   },
-   "en": {
-    "title": "800-acre electronic city to come up in Vaishali as Bihar cabinet gives approval",
-    "summary": "The Bihar cabinet, chaired by Chief Minister Samrat Chaudhary, has approved an 800-acre electronic city with related industries in Vaishali district. Land in the district has also been earmarked for a food-processing unit and a pharma cluster."
    }
   }
  ]
