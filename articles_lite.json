@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T16:38:11+05:30",
+ "updatedAt": "2026-12-12T16:46:51+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indore-airport-runway-pilot-vehicle-hits-employee-mahendra-singh-dies-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indore-airport-runway-pilot-vehicle-hits-employee-mahendra-singh-dies-december-12-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "indore-airport-runway-pilot-vehicle-hits-employee-mahendra-singh-dies-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/indore-airport-runway-pilot-vehicle-hits-employee-mahendra-singh-dies-december-12.jpg",
+   "publishedAt": "2026-12-12T16:50:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true,
+   "district": "Indore",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "इंदौर एयरपोर्ट के रनवे पर पायलट वाहन की टक्कर से कर्मचारी महेंद्र सिंह की मौत, उस वक्त रनवे पर खड़ी थीं 2 फ्लाइट",
+    "summary": "देवी अहिल्याबाई होलकर एयरपोर्ट पर पक्षियों को भगाने की ड्यूटी पर तैनात 45 साल के महेंद्र सिंह शनिवार सुबह करीब 7 बजे लगेज गाड़ी लेकर रनवे क्षेत्र से जा रहे थे, तभी पीछे से आए पायलट वाहन ने उनकी गाड़ी को टक्कर मार दी। गंभीर हालत में उन्हें अरविंदो अस्पताल ले जाया गया, जहां उनकी मौत हो गई। एरोड्रम पुलिस ने मर्ग दर्ज कर जांच शुरू कर दी है और वाहन चालक की पहचान हो गई है।"
+   },
+   "en": {
+    "title": "Indore airport employee Mahendra Singh dies after pilot vehicle hits his luggage cart on runway, 2 flights were parked nearby",
+    "summary": "Mahendra Singh, 45, who was deployed to drive birds away at Devi Ahilyabai Holkar Airport, was taking a luggage cart through the runway area around 7 am on Saturday when a pilot vehicle hit his cart from behind. He was rushed to Aurobindo Hospital in critical condition but could not be saved. Aerodrome police have registered a case of unnatural death and begun an investigation, and the driver has been identified."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shreyas-iyer-dropped-playing-xi-ishan-kishan-number-four-sri-lanka-odi-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shreyas-iyer-dropped-playing-xi-ishan-kishan-number-four-sri-lanka-odi-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": false,
+   "id": "shreyas-iyer-dropped-playing-xi-ishan-kishan-number-four-sri-lanka-odi-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/shreyas-iyer-dropped-playing-xi-ishan-kishan-number-four-sri-lanka-odi-december-12.jpg",
+   "publishedAt": "2026-12-12T16:50:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cricket",
+   "trending": true,
+   "hi": {
+    "title": "श्रेयस अय्यर प्लेइंग 11 से बाहर, श्रीलंका के खिलाफ पहले वनडे में ईशान किशन खेलेंगे नंबर 4 पर, गिल ने किया एलान",
+    "summary": "कप्तान शुभमन गिल ने विशाखापत्तनम में रविवार से शुरू हो रही श्रीलंका के खिलाफ 3 मैचों की वनडे सीरीज के पहले मैच से पहले साफ कर दिया है कि ईशान किशन नंबर 4 पर खेलेंगे और श्रेयस अय्यर प्लेइंग 11 में नहीं होंगे। गिल ने इसके पीछे ईशान की शानदार फॉर्म और टॉप 5 में बाएं हाथ के बल्लेबाज की जरूरत बताई। अय्यर पहले ही उप-कप्तानी केएल राहुल से गंवा चुके हैं।"
+   },
+   "en": {
+    "title": "Shreyas Iyer dropped from playing XI, Ishan Kishan to bat at No. 4 against Sri Lanka, Gill confirms",
+    "summary": "Captain Shubman Gill has confirmed ahead of Sunday's first ODI against Sri Lanka in Visakhapatnam that Ishan Kishan will bat at No. 4 and Shreyas Iyer will not be in the playing XI. Gill cited Kishan's form and the need for a left-hander in the top five. Iyer has already lost the vice-captaincy to KL Rahul."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pondicherry-university-7-year-old-girl-murder-accused-juvenile-observation-home-students-protest-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pondicherry-university-7-year-old-girl-murder-accused-juvenile-observation-home-students-protest-december-12-hi.mp3",
@@ -3311,52 +3355,6 @@
    "en": {
     "title": "Hugo Lloris retires at 39: France's World Cup-winning captain ends his career with LAFC",
     "summary": "Former France captain Hugo Lloris, who lifted the 2018 World Cup and holds his country's appearance record with 145 caps, has announced his retirement after three seasons with Los Angeles FC."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sagar-central-jail-life-convict-dhiraj-pal-wedding-inside-prison-high-court-order-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sagar-central-jail-life-convict-dhiraj-pal-wedding-inside-prison-high-court-order-december-12-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "sagar-central-jail-life-convict-dhiraj-pal-wedding-inside-prison-high-court-order-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sagar-central-jail-life-convict-dhiraj-pal-wedding-inside-prison-high-court-order-december-12.jpg",
-   "publishedAt": "2026-12-12T03:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Madhya Pradesh",
-   "trending": true,
-   "district": "Sagar",
-   "state": "Madhya Pradesh",
-   "hi": {
-    "title": "सागर: हाईकोर्ट के आदेश पर उम्रकैद का बंदी आज केंद्रीय जेल के अंदर लेगा सात फेरे, मध्य प्रदेश में पहला मामला",
-    "summary": "2022 से आजीवन कारावास की सजा काट रहे धीरज पाल का विवाह शनिवार सुबह 11 बजे सागर केंद्रीय जेल परिसर में होगा; कैदी बाराती बनेंगे और जेल प्रशासन मेजबानी करेगा।"
-   },
-   "en": {
-    "title": "Sagar: Life convict to marry inside Central Jail today after High Court order, a first for Madhya Pradesh",
-    "summary": "Dhiraj Pal, serving life imprisonment since 2022, will take the seven vows inside Sagar Central Jail at 11 am on Saturday, with fellow inmates as wedding guests and the jail administration hosting the ceremony."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kallakurichi-tvk-mla-arul-vignesh-judicial-custody-extended-december-24-obscene-messages-collector-case-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kallakurichi-tvk-mla-arul-vignesh-judicial-custody-extended-december-24-obscene-messages-collector-case-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "kallakurichi-tvk-mla-arul-vignesh-judicial-custody-extended-december-24-obscene-messages-collector-case",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kallakurichi-tvk-mla-arul-vignesh-judicial-custody-extended-december-24-obscene-messages-collector-case.jpg",
-   "publishedAt": "2026-12-12T03:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": false,
-   "district": "Kallakurichi",
-   "state": "Tamil Nadu",
-   "hi": {
-    "title": "कल्लाकुरिची: कलेक्टर को संदेश मामले में टीवीके विधायक अरुल विग्नेश 24 दिसंबर तक न्यायिक हिरासत में रहेंगे",
-    "summary": "पहली 14 दिन की रिमांड खत्म होने पर जज भानुमती ने हिरासत 13 दिन और बढ़ा दी; कुड्डालोर केंद्रीय जेल में बंद विधायक वीडियो कॉन्फ्रेंसिंग से पेश हुए।"
-   },
-   "en": {
-    "title": "Kallakurichi: TVK MLA Arul Vignesh to stay in judicial custody till December 24 in Collector messages case",
-    "summary": "Judge Bhanumathi extended the remand by 13 days after the earlier 14-day period ended; the MLA, lodged in Cuddalore Central Prison, appeared through video conferencing."
    }
   }
  ]
