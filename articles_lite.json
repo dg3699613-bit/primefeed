@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-13T04:37:46+05:30",
+ "updatedAt": "2026-12-13T04:47:06+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-smhs-hospital-31-heart-attack-cases-48-hours-winter-cold-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-smhs-hospital-31-heart-attack-cases-48-hours-winter-cold-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Health",
+   "featured": false,
+   "id": "srinagar-smhs-hospital-31-heart-attack-cases-48-hours-winter-cold-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/srinagar-smhs-hospital-31-heart-attack-cases-48-hours-winter-cold-december-12.jpg",
+   "publishedAt": "2026-12-13T04:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Diseases",
+   "trending": false,
+   "district": "Srinagar",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "कड़ाके की ठंड में श्रीनगर के एसएमएचएस अस्पताल में 48 घंटे में दिल के दौरे के 31 मामले, डॉक्टरों ने दी चेतावनी",
+    "summary": "श्रीनगर के एसएमएचएस अस्पताल में 48 घंटे में दिल के दौरे के 31 मामले आए हैं। मरीजों की उम्र 32 से 75 साल के बीच रही। डॉक्टरों ने ठंड से बचने, दवाइयां नियमित लेने और सुबह के समय अचानक भारी मेहनत न करने की सलाह दी है।"
+   },
+   "en": {
+    "title": "31 heart attack cases in 48 hours at Srinagar's SMHS Hospital as winter cold bites, doctors warn",
+    "summary": "SMHS Hospital in Srinagar recorded 31 heart attack cases in 48 hours, with patients aged between 32 and 75. Doctors have advised people to stay warm, take medicines regularly and avoid sudden exertion in the early morning cold."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gorakhpur-allahabad-high-court-summons-ssp-arrests-shown-48-hours-late-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gorakhpur-allahabad-high-court-summons-ssp-arrests-shown-48-hours-late-december-12-hi.mp3",
@@ -3322,29 +3345,6 @@
    "en": {
     "title": "9-hour duty for Rs 8,000 a month: Ahmedabad BRTS ticketing staff go on strike, Hanspura-Narol route hit",
     "summary": "Ticketing staff of the private agency running Ahmedabad BRTS counters struck work on Saturday, alleging they are paid about Rs 8,000 a month for nine hours of daily work without minimum wage, PF or ESI benefits. The administration says ticketing has resumed."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amit-shah-unveils-rs-20417-crore-projects-bihar-two-sugar-mills-darbhanga-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amit-shah-unveils-rs-20417-crore-projects-bihar-two-sugar-mills-darbhanga-december-12-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "amit-shah-unveils-rs-20417-crore-projects-bihar-two-sugar-mills-darbhanga-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amit-shah-unveils-rs-20417-crore-projects-bihar-two-sugar-mills-darbhanga-december-12.jpg",
-   "publishedAt": "2026-12-12T16:00:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Bihar",
-   "trending": true,
-   "district": "Darbhanga",
-   "state": "Bihar",
-   "hi": {
-    "title": "बिहार को 20,417 करोड़ की सौगात: दरभंगा से अमित शाह ने 2 बंद चीनी मिलों समेत कई योजनाओं की शुरुआत की",
-    "summary": "केंद्रीय गृह और सहकारिता मंत्री अमित शाह ने शनिवार को दरभंगा में बिहार के लिए 20,417 करोड़ रुपये की विकास परियोजनाओं की शुरुआत की। रैयाम और सकरी की बंद चीनी मिलों का शिलान्यास हुआ, 8 लाख परिवारों को घर की मंजूरी मिली और भारत टैक्सी सेवा भी शुरू हुई।"
-   },
-   "en": {
-    "title": "Amit Shah unveils Rs 20,417 crore projects in Bihar from Darbhanga, lays foundation for 2 defunct sugar mills",
-    "summary": "Union Home and Cooperation Minister Amit Shah on Saturday unveiled development projects worth Rs 20,417 crore for Bihar at a function in Darbhanga, laying foundation stones for the revival of the Raiyam and Sakri sugar mills, approving houses for 8 lakh families and launching the Bharat Taxi service."
    }
   }
  ]
