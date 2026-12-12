@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-12T12:05:54+05:30",
+ "updatedAt": "2026-12-12T12:15:52+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/abhishek-banerjee-convoy-attacked-joka-kolkata-eggs-bricks-stones-car-glass-smashed-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/abhishek-banerjee-convoy-attacked-joka-kolkata-eggs-bricks-stones-car-glass-smashed-december-12-hi.mp3",
+   "breaking": true,
+   "category": "Politics",
+   "featured": true,
+   "id": "abhishek-banerjee-convoy-attacked-joka-kolkata-eggs-bricks-stones-car-glass-smashed-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/abhishek-banerjee-convoy-attacked-joka-kolkata-eggs-bricks-stones-car-glass-smashed-december-12.jpg",
+   "publishedAt": "2026-12-12T13:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Regional Parties",
+   "trending": true,
+   "district": "Kolkata",
+   "state": "West Bengal",
+   "hi": {
+    "title": "जोका में अभिषेक बनर्जी के काफिले पर ईंट-पत्थर और अंडों से हमला, गाड़ी का पिछला शीशा टूटा",
+    "summary": "डायमंड हार्बर के सांसद अभिषेक बनर्जी शनिवार को सेबाश्रय मामले में पुलिस अधीक्षक कार्यालय में पेशी के लिए जा रहे थे, तभी कोलकाता के जोका क्रॉसिंग पर उनके काफिले पर ईंट-पत्थर, अंडे और लाठी-डंडों से हमला हुआ। कई गाड़ियों के शीशे टूट गए और 1 व्यक्ति के घायल होने की खबर है। तृणमूल ने हमले के लिए भाजपा के लोगों को जिम्मेदार ठहराया है।"
+   },
+   "en": {
+    "title": "Abhishek Banerjee convoy attacked with eggs, bricks and stones at Joka in Kolkata, car glass smashed",
+    "summary": "Trinamool MP Abhishek Banerjee was on his way to appear before the Diamond Harbour police chief in the Sebaashray case on Saturday when his convoy was attacked with bricks, stones, eggs and sticks at Joka crossing in Kolkata. Glass of several vehicles was smashed and one person was reported injured. The Trinamool has blamed BJP men for the attack."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raichur-district-prison-motivational-wall-paintings-90-inmates-vocational-training-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raichur-district-prison-motivational-wall-paintings-90-inmates-vocational-training-december-12-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "raichur-district-prison-motivational-wall-paintings-90-inmates-vocational-training-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/raichur-district-prison-motivational-wall-paintings-90-inmates-vocational-training-december-12.jpg",
+   "publishedAt": "2026-12-12T13:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": false,
+   "district": "Raichur",
+   "state": "Karnataka",
+   "hi": {
+    "title": "रायचूर जेल की दीवारों पर प्रेरक चित्र, करीब 90 कैदियों को हुनर की ट्रेनिंग भी शुरू",
+    "summary": "कर्नाटक के रायचूर जिला कारागार की दीवारों और बैरकों पर देशभक्ति, पर्यावरण, सफाई, शिक्षा और मानव मूल्यों के संदेश वाले चित्र बनाए गए हैं। उपायुक्त पूविता एस ने प्रेरक दीवार चित्रकला परियोजना का उद्घाटन किया और साथ ही करीब 90 कैदियों के लिए व्यावसायिक हुनर प्रशिक्षण भी शुरू किया गया, ताकि रिहाई के बाद वे अपने दम पर रोजगार खड़ा कर सकें।"
+   },
+   "en": {
+    "title": "Raichur prison walls get motivational paintings, vocational training begins for nearly 90 inmates",
+    "summary": "The walls and barracks of Raichur District Prison in Karnataka now carry artworks and inspirational quotes on patriotism, environment, cleanliness, education and human values. Deputy Commissioner Poovitha S inaugurated the Motivational Wall Painting Project, and vocational skill training was also launched for nearly 90 inmates so they can earn a living after release."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/wokha-first-womens-futsal-championship-seven-teams-final-saturday-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/wokha-first-womens-futsal-championship-seven-teams-final-saturday-december-12-hi.mp3",
@@ -322,7 +368,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chhatrapati-sambhajinagar-chikalthana-midc-nitric-acid-gas-leak-five-workers-dead-harman-finochem-december-12-hi.mp3",
    "breaking": false,
    "category": "State & Local",
-   "featured": true,
+   "featured": false,
    "id": "chhatrapati-sambhajinagar-chikalthana-midc-nitric-acid-gas-leak-five-workers-dead-harman-finochem-december-12",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chhatrapati-sambhajinagar-chikalthana-midc-nitric-acid-gas-leak-five-workers-dead-harman-finochem-december-12.jpg",
    "publishedAt": "2026-12-12T11:25:00+05:30",
@@ -3295,50 +3341,6 @@
    "en": {
     "title": "Amethi's own jail is ready: Rs 176.12 crore district prison for 990 inmates to start in new year",
     "summary": "Amethi's modern district jail, built at Sakrawan village in Gauriganj at a cost of Rs 176.12 crore with capacity for 990 inmates, is complete and expected to become operational in the new year, District Magistrate Shashank Chaudhary said on Friday."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vinesh-phogat-delhi-high-court-wfi-six-month-suspension-stay-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vinesh-phogat-delhi-high-court-wfi-six-month-suspension-stay-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "vinesh-phogat-delhi-high-court-wfi-six-month-suspension-stay-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vinesh-phogat-delhi-high-court-wfi-six-month-suspension-stay-december-11.jpg",
-   "publishedAt": "2026-12-11T22:56:39+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Wrestling",
-   "trending": true,
-   "hi": {
-    "title": "'आखिरी तक लड़ूंगी': विनेश फोगाट 6 महीने के निलंबन के खिलाफ दिल्ली हाईकोर्ट पहुंचीं, रोक की मांग",
-    "summary": "पहलवान और कांग्रेस विधायक विनेश फोगाट शुक्रवार को भारतीय कुश्ती महासंघ के 6 महीने के निलंबन पर रोक की मांग लेकर दिल्ली हाईकोर्ट पहुंचीं; उनका कहना है कि निलंबन आदेश उन्हें औपचारिक रूप से मिला ही नहीं, न्यायमूर्ति अमित महाजन 14 दिसंबर को उनके आवेदन पर सुनवाई करेंगे।"
-   },
-   "en": {
-    "title": "'I will fight till the very end': Vinesh Phogat moves Delhi High Court against WFI's 6-month suspension",
-    "summary": "Wrestler and Congress MLA Vinesh Phogat on Friday approached the Delhi High Court seeking a stay on the Wrestling Federation of India's six-month suspension, saying she was never formally served the order; Justice Amit Mahajan will hear her application on December 14."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-new-police-commissioner-ram-gopal-garg-bilaspur-ig-appointed-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-new-police-commissioner-ram-gopal-garg-bilaspur-ig-appointed-december-11-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "raipur-new-police-commissioner-ram-gopal-garg-bilaspur-ig-appointed-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/raipur-new-police-commissioner-ram-gopal-garg-bilaspur-ig-appointed-december-11.jpg",
-   "publishedAt": "2026-12-11T22:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Raipur",
-   "state": "Chhattisgarh",
-   "hi": {
-    "title": "रायपुर को मिला नया पुलिस कमिश्नर, बिलासपुर के आईजी राम गोपाल गर्ग को राजधानी की कमान",
-    "summary": "छत्तीसगढ़ सरकार ने शुक्रवार को 2007 बैच के आईपीएस अधिकारी राम गोपाल गर्ग को रायपुर का पुलिस कमिश्नर नियुक्त किया; वे अब तक बिलासपुर रेंज के आईजी थे, जबकि दुर्ग आईजी अभिषेक शांडिल्य को बिलासपुर रेंज का अतिरिक्त प्रभार मिला है।"
-   },
-   "en": {
-    "title": "Raipur gets its new police commissioner: Bilaspur IG Ram Gopal Garg handed charge of the capital",
-    "summary": "The Chhattisgarh government on Friday appointed 2007-batch IPS officer Ram Gopal Garg, till now Bilaspur range IG, as Raipur police commissioner; Durg IG Abhishek Shandilya gets additional charge of Bilaspur range."
    }
   }
  ]
