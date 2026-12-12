@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T00:29:09+05:30",
+ "updatedAt": "2026-12-13T00:37:46+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balasore-rupsa-sbi-robbery-bid-foiled-home-guard-karunakar-jena-seriously-injured-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balasore-rupsa-sbi-robbery-bid-foiled-home-guard-karunakar-jena-seriously-injured-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "balasore-rupsa-sbi-robbery-bid-foiled-home-guard-karunakar-jena-seriously-injured-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/balasore-rupsa-sbi-robbery-bid-foiled-home-guard-karunakar-jena-seriously-injured-december-12.jpg",
+   "publishedAt": "2026-12-13T00:38:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Balasore",
+   "state": "Odisha",
+   "hi": {
+    "title": "बालासोर में एसबीआई शाखा लूटने की कोशिश नाकाम, होम गार्ड करुणाकर जेना गंभीर घायल",
+    "summary": "रुपसा स्टेशन बाज़ार में रात करीब 2 बजे बैंक के पीछे से घुसे बदमाशों को टोकने पर होम गार्ड पर लोहे की रॉड और हथियारों से हमला किया गया। आरोपी गैस कटर छोड़कर भाग गए, पुलिस उनकी तलाश कर रही है।"
+   },
+   "en": {
+    "title": "SBI robbery bid foiled in Balasore, home guard Karunakar Jena seriously injured",
+    "summary": "Miscreants who broke into the Rupsa Station Bazaar branch around 2 a.m. attacked the patrolling home guard with iron rods and other weapons before fleeing, leaving a gas cutter behind. Police are searching for the accused."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/zaporizhzhia-russian-drone-strikes-two-buses-death-toll-27-ukraine-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/zaporizhzhia-russian-drone-strikes-two-buses-death-toll-27-ukraine-december-12-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "zaporizhzhia-russian-drone-strikes-two-buses-death-toll-27-ukraine-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/zaporizhzhia-russian-drone-strikes-two-buses-death-toll-27-ukraine-december-12.jpg",
+   "publishedAt": "2026-12-13T00:38:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Europe",
+   "trending": true,
+   "hi": {
+    "title": "ज़ापोरिज़िया में 2 बसों पर रूसी ड्रोन हमलों में मरने वालों की संख्या 27 हुई",
+    "summary": "शुक्रवार को पहले एक मिनीबस और फिर शाम को नगर निगम की भरी बस पर हुए हमलों में कुल 27 लोगों की मौत हुई। बस में सवार शिक्षिका विक्टोरिया बकानोवा ने उस पल को किसी डरावनी फ़िल्म जैसा बताया।"
+   },
+   "en": {
+    "title": "Death toll from Russian drone strikes on two buses in Zaporizhzhia rises to 27",
+    "summary": "Six people were killed in a strike on a minibus on Friday and 21 in an evening attack on a packed municipal bus. Teacher Viktoria Bakanova, who was on the bus, described the moment as like a horror film."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-to-visit-noorpur-hapur-december-23-charan-singh-birth-anniversary-rally-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-to-visit-noorpur-hapur-december-23-charan-singh-birth-anniversary-rally-hi.mp3",
@@ -3317,52 +3361,6 @@
    "en": {
     "title": "Blasts rip through Serbia explosives plant near Belgrade, whole town of Baric evacuated, many injured",
     "summary": "A series of powerful explosions tore through the state-owned Prva Iskra defence plant at Baric near Belgrade at around 3:30 am on Saturday. A state of emergency has been declared in Obrenovac municipality and the entire settlement evacuated. Many people are reported injured, but no official casualty count has been released yet."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shajapur-wedding-bus-hits-pole-nh52-steering-jammed-11-injured-pregnant-woman-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shajapur-wedding-bus-hits-pole-nh52-steering-jammed-11-injured-pregnant-woman-december-12-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "shajapur-wedding-bus-hits-pole-nh52-steering-jammed-11-injured-pregnant-woman-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/shajapur-wedding-bus-hits-pole-nh52-steering-jammed-11-injured-pregnant-woman-december-12.jpg",
-   "publishedAt": "2026-12-12T12:55:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Shajapur",
-   "state": "Madhya Pradesh",
-   "hi": {
-    "title": "शादी से लौट रही बारातियों की बस शाजापुर में खंभे से टकराई, गर्भवती महिला समेत 11 घायल",
-    "summary": "झांसी से आई बारात विदाई के बाद लौट रही थी। शनिवार तड़के करीब 5 बजे एनएच-52 पर सुनेरा थाना क्षेत्र में बस का स्टीयरिंग जाम हो गया और बस सड़क किनारे लगे खंभे से जा टकराई। सभी घायल जिला अस्पताल में भर्ती हैं और खतरे से बाहर बताए जा रहे हैं।"
-   },
-   "en": {
-    "title": "Wedding bus hits pole on NH-52 in Shajapur after steering jams, 11 injured including pregnant woman",
-    "summary": "The baraat from Jhansi was returning after the vidaai when the bus steering jammed near Ukawta in the Sunera police station area at around 5 am on Saturday. All 11 injured are in the district hospital and said to be out of danger."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bbl-first-match-outside-australia-chennai-chepauk-marsh-invites-dhoni-orange-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bbl-first-match-outside-australia-chennai-chepauk-marsh-invites-dhoni-orange-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "bbl-first-match-outside-australia-chennai-chepauk-marsh-invites-dhoni-orange-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bbl-first-match-outside-australia-chennai-chepauk-marsh-invites-dhoni-orange-december-12.jpg",
-   "publishedAt": "2026-12-12T12:55:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cricket",
-   "trending": true,
-   "district": "Chennai",
-   "state": "Tamil Nadu",
-   "hi": {
-    "title": "चेन्नई में आज बीबीएल का पहला विदेशी मैच, मार्श ने धोनी को नारंगी शर्ट में आने का न्योता दिया",
-    "summary": "ऑस्ट्रेलिया की बिग बैश लीग शनिवार को पहली बार देश से बाहर खेली जाएगी। चेपॉक में गत चैंपियन पर्थ स्कॉर्चर्स का सामना मेलबर्न रेनेगेड्स से होगा। मिशेल मार्श ने एमएस धोनी को संदेश भेजकर नारंगी शर्ट में मैच देखने आने को कहा है, लेकिन धोनी का जवाब अभी नहीं आया।"
-   },
-   "en": {
-    "title": "BBL plays first match outside Australia in Chennai today, Marsh invites Dhoni to turn up in orange",
-    "summary": "Australia's Big Bash League steps outside the country for the first time on Saturday, with defending champions Perth Scorchers facing Melbourne Renegades at Chepauk. Mitchell Marsh has messaged MS Dhoni asking him to watch in an orange shirt, but Dhoni has not replied yet."
    }
   }
  ]
