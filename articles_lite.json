@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T15:51:33+05:30",
+ "updatedAt": "2026-12-12T15:58:40+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mamata-alleges-dola-sen-beaten-left-on-street-2-hours-abhishek-convoy-attack-joka-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mamata-alleges-dola-sen-beaten-left-on-street-2-hours-abhishek-convoy-attack-joka-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "mamata-alleges-dola-sen-beaten-left-on-street-2-hours-abhishek-convoy-attack-joka-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mamata-alleges-dola-sen-beaten-left-on-street-2-hours-abhishek-convoy-attack-joka-december-12.jpg",
+   "publishedAt": "2026-12-12T16:00:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Regional Parties",
+   "trending": true,
+   "hi": {
+    "title": "\"2 घंटे सड़क पर पड़ी रहीं, उठ नहीं पा रही थीं\": अभिषेक के काफिले पर हमले के बाद ममता का दावा, सांसद डोला सेन से मारपीट का आरोप",
+    "summary": "जोका में अभिषेक बनर्जी के काफिले पर कथित हमले के बाद ममता बनर्जी ने आरोप लगाया कि तृणमूल सांसद डोला सेन को पीटा गया और वे करीब 2 घंटे सड़क पर पड़ी रहीं। ममता ने इसके लिए भाजपा से ज्यादा पुलिस को जिम्मेदार ठहराया।"
+   },
+   "en": {
+    "title": "'She lay on the street for 2 hours, unable to get up': Mamata alleges MP Dola Sen was beaten during attack on Abhishek's convoy",
+    "summary": "After the alleged attack on Abhishek Banerjee's convoy at Joka, Mamata Banerjee alleged that Trinamool MP Dola Sen was assaulted and left lying on the road for about 2 hours. She blamed the police more than the BJP."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmedabad-brts-ticketing-staff-strike-rs-8000-salary-9-hour-duty-hanspura-narol-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmedabad-brts-ticketing-staff-strike-rs-8000-salary-9-hour-duty-hanspura-narol-december-12-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "ahmedabad-brts-ticketing-staff-strike-rs-8000-salary-9-hour-duty-hanspura-narol-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ahmedabad-brts-ticketing-staff-strike-rs-8000-salary-9-hour-duty-hanspura-narol-december-12.jpg",
+   "publishedAt": "2026-12-12T16:00:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Ahmedabad",
+   "state": "Gujarat",
+   "hi": {
+    "title": "9 घंटे की ड्यूटी, महीने के सिर्फ 8,000 रुपये: अहमदाबाद बीआरटीएस टिकटिंग स्टाफ हड़ताल पर, हंसपुरा-नारोल रूट प्रभावित",
+    "summary": "अहमदाबाद में बीआरटीएस टिकटिंग का काम संभालने वाली निजी एजेंसी के कर्मचारी शनिवार को हड़ताल पर उतर गए। उनका आरोप है कि 9 घंटे काम के बदले उन्हें महीने के करीब 8,000 रुपये मिलते हैं और न्यूनतम वेतन, पीएफ व ईएसआई जैसे लाभ भी नहीं मिल रहे। प्रशासन का कहना है कि टिकटिंग सेवा फिर शुरू हो गई है।"
+   },
+   "en": {
+    "title": "9-hour duty for Rs 8,000 a month: Ahmedabad BRTS ticketing staff go on strike, Hanspura-Narol route hit",
+    "summary": "Ticketing staff of the private agency running Ahmedabad BRTS counters struck work on Saturday, alleging they are paid about Rs 8,000 a month for nine hours of daily work without minimum wage, PF or ESI benefits. The administration says ticketing has resumed."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amit-shah-unveils-rs-20417-crore-projects-bihar-two-sugar-mills-darbhanga-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amit-shah-unveils-rs-20417-crore-projects-bihar-two-sugar-mills-darbhanga-december-12-hi.mp3",
@@ -3309,50 +3353,6 @@
    "en": {
     "title": "India, Kenya agree to expand defence ties, focus on maritime security and training",
     "summary": "The 5th India-Kenya Joint Defence Cooperation Committee met in New Delhi on December 10-11 and discussed training teams, information sharing, military medicine and defence industry partnerships."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-wild-tusker-tramples-31-year-old-man-rambha-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-wild-tusker-tramples-31-year-old-man-rambha-december-11-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "ganjam-wild-tusker-tramples-31-year-old-man-rambha-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ganjam-wild-tusker-tramples-31-year-old-man-rambha-december-11.jpg",
-   "publishedAt": "2026-12-12T02:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "South India",
-   "trending": false,
-   "district": "Ganjam",
-   "state": "Odisha",
-   "hi": {
-    "title": "गंजाम में जंगली हाथी ने 31 साल के युवक को कुचलकर मार डाला, रंभा के जंगल की घटना",
-    "summary": "शुक्रवार दोपहर रंभा के पास जंगल में 2 दोस्तों के साथ गए शुभकेश प्रधान का सामना जंगली हाथी से हो गया, अधिकारियों ने बताया।"
-   },
-   "en": {
-    "title": "Wild tusker tramples 31-year-old man to death near Rambha in Odisha's Ganjam",
-    "summary": "Subhakesh Pradhan was killed after he and two friends came face to face with a wild tusker in the forest near Rambha on Friday afternoon, officials said."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-h1b-minimum-wage-benchmarks-raised-february-2027-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-h1b-minimum-wage-benchmarks-raised-february-2027-december-11-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "us-h1b-minimum-wage-benchmarks-raised-february-2027-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/us-h1b-minimum-wage-benchmarks-raised-february-2027-december-11.jpg",
-   "publishedAt": "2026-12-12T02:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "USA",
-   "trending": true,
-   "hi": {
-    "title": "अमेरिका ने एच-1बी न्यूनतम वेतन मानक बढ़ाए, फरवरी से भारतीय टेक कर्मियों की भर्ती महंगी होगी",
-    "summary": "अमेरिकी श्रम विभाग ने चारों स्तरों पर वेतन की न्यूनतम सीमा बढ़ाने का नियम अंतिम रूप से तय कर दिया है, कुछ पदों पर 30 प्रतिशत या उससे ज्यादा बढ़ोतरी हो सकती है।"
-   },
-   "en": {
-    "title": "US raises H-1B minimum wage benchmarks, Indian tech hiring to get costlier from February",
-    "summary": "The US Department of Labor has finalised a rule lifting prevailing-wage floors across all four levels, with some positions facing increases of 30 percent or more."
    }
   }
  ]
