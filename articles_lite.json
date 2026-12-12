@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-12T19:16:12+05:30",
+ "updatedAt": "2026-12-12T19:26:25+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/serbia-baric-blast-toll-rises-11-dead-over-1600-injured-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/serbia-baric-blast-toll-rises-11-dead-over-1600-injured-december-12-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "serbia-baric-blast-toll-rises-11-dead-over-1600-injured-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/serbia-baric-blast-toll-rises-11-dead-over-1600-injured-december-12.jpg",
+   "publishedAt": "2026-12-12T19:30:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Europe",
+   "trending": true,
+   "hi": {
+    "title": "सर्बिया विस्फोट: मृतकों की संख्या 11 हुई, 1,600 से ज़्यादा घायल, पूरा कस्बा खाली कराया गया",
+    "summary": "बेलग्रेड के पास बारिच स्थित प्रवा इस्क्रा विस्फोटक फैक्टरी में शनिवार तड़के हुए धमाकों में मरने वालों की संख्या बढ़कर 11 हो गई है और 1,600 से ज़्यादा लोग इलाज के लिए अस्पताल पहुंचे हैं। मृतकों में एक अग्निशमन कर्मी भी शामिल है।"
+   },
+   "en": {
+    "title": "Serbia blast toll rises to 11 dead, over 1,600 injured as whole town of Baric evacuated",
+    "summary": "The death toll from Saturday's early-morning blasts at the Prva Iskra explosives factory in Baric near Belgrade has risen to 11, with more than 1,600 people seeking medical help. A firefighter is among those killed."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sasaram-takia-leopard-caught-after-hours-long-rescue-rohtas-injured-sent-patna-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sasaram-takia-leopard-caught-after-hours-long-rescue-rohtas-injured-sent-patna-december-12-hi.mp3",
@@ -3340,27 +3361,6 @@
    "en": {
     "title": "7 illegal sheds demolished on government land in Shimla, structures linked to NDPS cases; 12 more encroachments marked",
     "summary": "A joint team of the administration demolished 7 illegal sheds built on government land in Shimla's Downdale and Phagli areas. SDM Sunny Sharma said the structures were linked to people involved in NDPS cases, and 12 more encroachments in the city have been identified for removal in the next phase."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karnataka-cow-protection-bill-passed-both-houses-vigilantism-punishable-fine-rs-10-lakh-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karnataka-cow-protection-bill-passed-both-houses-vigilantism-punishable-fine-rs-10-lakh-december-11-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "karnataka-cow-protection-bill-passed-both-houses-vigilantism-punishable-fine-rs-10-lakh-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/karnataka-cow-protection-bill-passed-both-houses-vigilantism-punishable-fine-rs-10-lakh-december-11.jpg",
-   "publishedAt": "2026-12-12T06:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "South India",
-   "trending": true,
-   "hi": {
-    "title": "कर्नाटक में गाय संरक्षण विधेयक दोनों सदनों से पारित, गोरक्षा के नाम पर गुंडागर्दी भी अपराध; जुर्माना 10 लाख तक",
-    "summary": "कर्नाटक विधानमंडल ने शुक्रवार को कर्नाटक गाय संरक्षण और मवेशी संरक्षण विधेयक 2026 पारित कर दिया, जो भाजपा सरकार के 2020 के कानून की जगह लेगा। मवेशी वध पर रोक बरकरार है, पहली बार के अपराध पर जुर्माना 2 से 5 लाख रुपये और दोबारा अपराध पर 10 लाख रुपये तक होगा, जबकि गोरक्षा के नाम पर निजी गुंडागर्दी करने वालों पर भी कार्रवाई होगी।"
-   },
-   "en": {
-    "title": "Karnataka passes cow protection Bill in both Houses, vigilantism now punishable, fine up to Rs 10 lakh",
-    "summary": "The Karnataka legislature on Friday passed the Karnataka Protection of Cow and Preservation of Cattle Bill, 2026, replacing the BJP-era 2020 law. The ban on cattle slaughter stays, the fine for a first offence rises to Rs 2 lakh to Rs 5 lakh per animal and up to Rs 10 lakh for repeat offences, while private vigilantism in the name of cow protection is made a punishable offence."
    }
   }
  ]
