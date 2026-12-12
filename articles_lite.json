@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T16:09:47+05:30",
+ "updatedAt": "2026-12-12T16:16:43+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhopal-congress-mlas-detained-lok-bhavan-protest-jitu-patwari-umang-singhar-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhopal-congress-mlas-detained-lok-bhavan-protest-jitu-patwari-umang-singhar-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "bhopal-congress-mlas-detained-lok-bhavan-protest-jitu-patwari-umang-singhar-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhopal-congress-mlas-detained-lok-bhavan-protest-jitu-patwari-umang-singhar-december-12.jpg",
+   "publishedAt": "2026-12-12T16:30:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Congress",
+   "trending": true,
+   "district": "Bhopal",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "भोपाल में लोकभवन के बाहर धरने पर बैठे कांग्रेस विधायक हिरासत में, जीतू पटवारी और उमंग सिंघार भी पुलिस बस में ले जाए गए",
+    "summary": "मध्य प्रदेश विधानसभा का विशेष सत्र बुलाने की मांग को लेकर लोकभवन के बाहर धरने पर बैठे कांग्रेस विधायकों को पुलिस ने हिरासत में ले लिया। प्रदेश कांग्रेस अध्यक्ष जीतू पटवारी और नेता प्रतिपक्ष उमंग सिंघार भी हिरासत में लिए गए। डीसीपी ने कहा कि विधायकों को अज्ञात स्थान पर ले जाया जा रहा है।"
+   },
+   "en": {
+    "title": "Congress MLAs detained during Lok Bhavan sit-in in Bhopal, Jitu Patwari and Umang Singhar taken away in police bus",
+    "summary": "Police detained Congress MLAs sitting on protest outside Lok Bhavan in Bhopal demanding a special session of the Madhya Pradesh Assembly. State Congress president Jitu Patwari and Leader of the Opposition Umang Singhar were among those detained, and a senior police officer said the legislators were being taken to an undisclosed location."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/serbia-baric-explosives-plant-blast-700-injured-several-killed-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/serbia-baric-explosives-plant-blast-700-injured-several-killed-december-12-hi.mp3",
+   "breaking": true,
+   "category": "World",
+   "featured": true,
+   "id": "serbia-baric-explosives-plant-blast-700-injured-several-killed-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/serbia-baric-explosives-plant-blast-700-injured-several-killed-december-12.jpg",
+   "publishedAt": "2026-12-12T16:30:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Europe",
+   "trending": true,
+   "hi": {
+    "title": "सर्बिया के हथियार कारखाने में धमाकों से करीब 700 लोग घायल, कई की मौत, एक फायरफाइटर भी मारा गया",
+    "summary": "सर्बिया की राजधानी बेलग्रेड के पास बारीच स्थित सरकारी रक्षा कारखाने प्रवा इस्क्रा में शनिवार तड़के हुए धमाकों में करीब 700 लोग घायल हो गए और कई लोगों की मौत हो गई। अधिकारियों ने मौतों की पुष्टि की है, लेकिन सही संख्या अभी नहीं बताई है। आसपास के इलाकों को खाली कराया गया है।"
+   },
+   "en": {
+    "title": "Around 700 injured, several killed in blasts at Serbia explosives plant near Belgrade",
+    "summary": "Around 700 people were injured and several others killed in powerful explosions at the state-owned Prva Iskra defence plant in Baric near Serbia's capital Belgrade early on Saturday. Officials have confirmed fatalities, including a firefighter, but have not given a precise death toll. Areas near the facility have been evacuated."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajnath-singh-announce-rs-500-crore-national-military-drone-hub-iit-kanpur-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajnath-singh-announce-rs-500-crore-national-military-drone-hub-iit-kanpur-december-13-hi.mp3",
@@ -680,7 +724,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balasore-simulia-hooch-tragedy-death-toll-39-18-arrested-methyl-alcohol-december-12-hi.mp3",
    "breaking": false,
    "category": "Crime & Law",
-   "featured": true,
+   "featured": false,
    "id": "balasore-simulia-hooch-tragedy-death-toll-39-18-arrested-methyl-alcohol-december-12",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/balasore-simulia-hooch-tragedy-death-toll-39-18-arrested-methyl-alcohol-december-12.jpg",
    "publishedAt": "2026-12-12T15:25:00+05:30",
@@ -3311,50 +3355,6 @@
    "en": {
     "title": "Namakkal: 70-year-old woman arrested over alleged Rs 5 crore half-price fraud, 25 people duped",
     "summary": "Police said the accused promised gold, vehicles and house plots at half price through a trust, collected Rs 1 lakh and more from people, then vanished on January 5."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/adilabad-govt-teacher-two-arrested-rs-220-crore-land-encroachment-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/adilabad-govt-teacher-two-arrested-rs-220-crore-land-encroachment-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "adilabad-govt-teacher-two-arrested-rs-220-crore-land-encroachment-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/adilabad-govt-teacher-two-arrested-rs-220-crore-land-encroachment-december-11.jpg",
-   "publishedAt": "2026-12-12T03:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Adilabad",
-   "state": "Telangana",
-   "hi": {
-    "title": "आदिलाबाद: 2.20 करोड़ रुपये की जमीन पर कब्जे के आरोप में सरकारी शिक्षक समेत 3 गिरफ्तार",
-    "summary": "पुलिस के मुताबिक आरोपियों ने 50,000 रुपये एडवांस देकर थंथोली गांव के पास की जमीन पर चारदीवारी बना ली, मालिकों को धमकाया और संपत्ति के दस्तावेज फाड़ दिए।"
-   },
-   "en": {
-    "title": "Adilabad: government teacher among 3 arrested over alleged encroachment of Rs 2.20 crore land",
-    "summary": "Police said the accused paid Rs 50,000 as advance, built a compound wall on the land near Thantholi village, threatened the owners and tore up property documents."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bombay-high-court-cbi-ed-probe-sinhgad-trust-funds-146-crore-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bombay-high-court-cbi-ed-probe-sinhgad-trust-funds-146-crore-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "bombay-high-court-cbi-ed-probe-sinhgad-trust-funds-146-crore-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bombay-high-court-cbi-ed-probe-sinhgad-trust-funds-146-crore-december-11.jpg",
-   "publishedAt": "2026-12-12T03:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "hi": {
-    "title": "बॉम्बे हाई कोर्ट ने सिंहगढ़ ट्रस्ट के फंड की सीबीआई, ईडी जांच के आदेश दिए; ट्रस्टियों को 146 करोड़ रुपये एडवांस की बात सामने आई",
-    "summary": "वेतन न मिलने पर कर्मचारियों की 240 से ज्यादा याचिकाओं की सुनवाई में कोर्ट ने सीबीआई की शुरुआती जांच पर हैरानी जताई और शिक्षा विभाग के अधिकारियों की भूमिका की भी जांच को कहा।"
-   },
-   "en": {
-    "title": "Bombay HC orders CBI, ED probe into Sinhgad trust funds; Rs 146 crore advanced to trustees, court told",
-    "summary": "Hearing over 240 petitions by employees over unpaid salaries, the court said it was aghast at the CBI's preliminary findings and asked agencies to probe education department officials too."
    }
   }
  ]
