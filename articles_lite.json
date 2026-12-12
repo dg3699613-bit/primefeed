@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-13T03:20:34+05:30",
+ "updatedAt": "2026-12-13T03:29:03+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uttarakhand-avalanche-alert-five-districts-uttarkashi-rudraprayag-chamoli-bageshwar-pithoragarh-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uttarakhand-avalanche-alert-five-districts-uttarkashi-rudraprayag-chamoli-bageshwar-pithoragarh-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "uttarakhand-avalanche-alert-five-districts-uttarkashi-rudraprayag-chamoli-bageshwar-pithoragarh-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/uttarakhand-avalanche-alert-five-districts-uttarkashi-rudraprayag-chamoli-bageshwar-pithoragarh-december-12.jpg",
+   "publishedAt": "2026-12-13T03:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "IMD Alerts",
+   "trending": false,
+   "hi": {
+    "title": "उत्तराखंड के 5 जिलों में हिमस्खलन का अलर्ट, ऊंचे इलाकों में बर्फ जमा होने से खतरा बढ़ा",
+    "summary": "रक्षा भू-सूचना अनुसंधान प्रतिष्ठान ने उत्तरकाशी, रुद्रप्रयाग, चमोली, बागेश्वर और पिथौरागढ़ के लिए हिमस्खलन की चेतावनी जारी की है। मौसम विभाग ने 13 और 14 दिसंबर को भी राज्य के कुछ हिस्सों में बारिश की संभावना जताई है, जबकि 14 और 15 दिसंबर को शीतलहर चल सकती है।"
+   },
+   "en": {
+    "title": "Avalanche alert for 5 Uttarakhand districts as snow piles up in high-altitude areas",
+    "summary": "The Defence Geoinformatics Research Establishment has issued an avalanche warning for Uttarkashi, Rudraprayag, Chamoli, Bageshwar and Pithoragarh. The IMD expects more rain in parts of the state on December 13 and 14, with cold wave conditions likely on December 14 and 15."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/houthis-claim-five-attacks-jeddah-port-saudi-east-west-pipeline-riyadh-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/houthis-claim-five-attacks-jeddah-port-saudi-east-west-pipeline-riyadh-december-12-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "houthis-claim-five-attacks-jeddah-port-saudi-east-west-pipeline-riyadh-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/houthis-claim-five-attacks-jeddah-port-saudi-east-west-pipeline-riyadh-december-12.jpg",
+   "publishedAt": "2026-12-13T03:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Middle East",
+   "trending": true,
+   "hi": {
+    "title": "हूती बोले- जेद्दा बंदरगाह और सऊदी तेल पाइपलाइन समेत 5 ठिकानों पर हमला किया, रियाद अब तक चुप",
+    "summary": "यमन के हूती समूह ने शनिवार को सऊदी अरब के 5 ठिकानों पर सैन्य अभियान चलाने का दावा किया, जिनमें जेद्दा बंदरगाह और ईस्ट-वेस्ट तेल पाइपलाइन का एक पंपिंग स्टेशन शामिल है। सऊदी अरब की ओर से तत्काल कोई प्रतिक्रिया नहीं आई है और दावों की स्वतंत्र पुष्टि नहीं हुई है।"
+   },
+   "en": {
+    "title": "Houthis claim 5 attacks on Jeddah port, Saudi oil pipeline and Riyadh sites; Riyadh yet to comment",
+    "summary": "Yemen's Houthi group said on Saturday it had carried out five military operations against Saudi targets, including Jeddah port and a pumping station on the East-West oil pipeline. Saudi Arabia has not commented immediately and the claims have not been independently verified."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/navsari-harsh-sanghavi-morari-bapu-bhiksha-bhojan-nihali-kurel-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/navsari-harsh-sanghavi-morari-bapu-bhiksha-bhojan-nihali-kurel-december-12-hi.mp3",
@@ -3311,52 +3353,6 @@
    "en": {
     "title": "Over 50 NDPS accused paraded publicly at Junagadh Sukhnath Chowk, police warn against drug trade",
     "summary": "As part of the statewide anti-drug mega drive in Gujarat, Junagadh police paraded more than 50 NDPS accused in public at Sukhnath Chowk. In the presence of the SP and DySP, all of them were warned to stop drug use, trade and trafficking at once."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jodhpur-folk-singer-jassu-khan-shooting-accused-richhpal-charan-police-custody-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jodhpur-folk-singer-jassu-khan-shooting-accused-richhpal-charan-police-custody-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "jodhpur-folk-singer-jassu-khan-shooting-accused-richhpal-charan-police-custody-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jodhpur-folk-singer-jassu-khan-shooting-accused-richhpal-charan-police-custody-december-12.jpg",
-   "publishedAt": "2026-12-12T14:40:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Jodhpur",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "जोधपुर में लोक गायक जस्सू खान की गोली लगने से मौत, मुख्य आरोपी रिछपाल चारण पुलिस हिरासत में",
-    "summary": "जोधपुर के बालेसर इलाके में शादी समारोह के दौरान फायरिंग में मांगणियार कलाकार जसमत खान उर्फ जस्सू खान की मौत के मामले में मुख्य आरोपी रिछपाल सिंह चारण को पुलिस ने देर रात हिरासत में ले लिया है। परिजन शुक्रवार को एमडीएम अस्पताल की मोर्चरी के बाहर गिरफ्तारी और 1 करोड़ रुपये मुआवजे की मांग को लेकर धरने पर बैठे थे।"
-   },
-   "en": {
-    "title": "Accused in Jodhpur folk singer Jassu Khan shooting taken into police custody",
-    "summary": "Police have taken the main accused, Richhpal Singh Charan, into custody late at night in the death of Manganiyar artist Jasmat Khan, known as Jassu Khan, in firing during a wedding in Jodhpur Balesar area. On Friday the family had sat on protest outside the MDM Hospital mortuary demanding his arrest and Rs 1 crore compensation."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mandla-16-labourers-return-home-maharashtra-sugarcane-unpaid-wages-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mandla-16-labourers-return-home-maharashtra-sugarcane-unpaid-wages-december-12-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "mandla-16-labourers-return-home-maharashtra-sugarcane-unpaid-wages-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mandla-16-labourers-return-home-maharashtra-sugarcane-unpaid-wages-december-12.jpg",
-   "publishedAt": "2026-12-12T14:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Madhya Pradesh",
-   "trending": true,
-   "district": "Mandla",
-   "state": "Madhya Pradesh",
-   "hi": {
-    "title": "महाराष्ट्र में फंसे मंडला के 16 मजदूर घर लौटे, 2 महीने से नहीं मिली थी मजदूरी",
-    "summary": "गन्ना कटाई के लिए महाराष्ट्र गए मंडला के 16 मजदूरों को मजदूरी नहीं मिल रही थी और घर भी नहीं लौटने दिया जा रहा था। परिजनों की शिकायत पर मंडला पुलिस ने महाराष्ट्र पुलिस से तालमेल कर सभी को सुरक्षित गांव पहुंचाया।"
-   },
-   "en": {
-    "title": "16 Mandla labourers return home from Maharashtra after two months without wages",
-    "summary": "The 16 labourers from Mandla who had gone to Maharashtra for sugarcane cutting were allegedly neither paid their wages nor allowed to return home. After their families complained, Mandla police coordinated with Maharashtra police and brought all of them back safely."
    }
   }
  ]
