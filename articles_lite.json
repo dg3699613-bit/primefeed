@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T10:06:06+05:30",
+ "updatedAt": "2026-12-12T10:15:39+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jalaun-dumper-runs-over-wedding-guests-four-dead-four-injured-kuthaund-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jalaun-dumper-runs-over-wedding-guests-four-dead-four-injured-kuthaund-december-12-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "jalaun-dumper-runs-over-wedding-guests-four-dead-four-injured-kuthaund-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jalaun-dumper-runs-over-wedding-guests-four-dead-four-injured-kuthaund-december-12.jpg",
+   "publishedAt": "2026-12-12T10:28:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Uttar Pradesh",
+   "trending": true,
+   "district": "Jalaun",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "शादी से लौटने की तैयारी कर रहे बारातियों को डंपर ने रौंदा, जालौन में 4 की मौत, 4 गंभीर घायल",
+    "summary": "जालौन के कुठौंद में देर रात तेज रफ्तार डंपर सड़क किनारे खड़े बारातियों और वाहनों पर चढ़ गया। भिंड से आई बारात के 4 लोगों की मौत हो गई, 4 गंभीर घायल हैं। चालक और हेल्पर हिरासत में हैं।"
+   },
+   "en": {
+    "title": "Dumper runs over wedding guests preparing to head home in Jalaun, 4 dead, 4 seriously injured",
+    "summary": "A speeding dumper ploughed into wedding guests and their parked vehicles near a petrol pump in Kuthaund, Jalaun, late on Friday night. Four members of the baraat from Bhind died and four were seriously injured. The driver and helper are in custody."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-senate-passes-funding-bill-82-14-averts-government-shutdown-trump-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-senate-passes-funding-bill-82-14-averts-government-shutdown-trump-december-12-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "us-senate-passes-funding-bill-82-14-averts-government-shutdown-trump-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/us-senate-passes-funding-bill-82-14-averts-government-shutdown-trump-december-12.jpg",
+   "publishedAt": "2026-12-12T10:28:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "USA",
+   "trending": true,
+   "hi": {
+    "title": "आधी रात की समयसीमा से कुछ घंटे पहले अमेरिकी सीनेट ने 82-14 से फंडिंग बिल पास किया, शटडाउन टला",
+    "summary": "अमेरिकी सीनेट ने शुक्रवार रात सरकार का फंडिंग बिल पास कर राष्ट्रपति डोनाल्ड ट्रंप के पास भेज दिया। इससे आधी रात से होने वाला सरकारी शटडाउन टल गया और अधिकांश एजेंसियों का फंड 19 मार्च तक बढ़ गया।"
+   },
+   "en": {
+    "title": "Hours before midnight deadline, US Senate passes funding bill 82-14, shutdown averted",
+    "summary": "The US Senate on Friday night passed a government funding bill and sent it to President Donald Trump, averting a midnight shutdown. Most federal agencies are now funded through March 19."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/faridabad-fake-doctor-mtp-kit-porter-delivery-800-rupees-anil-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/faridabad-fake-doctor-mtp-kit-porter-delivery-800-rupees-anil-december-11-hi.mp3",
@@ -3291,50 +3335,6 @@
    "en": {
     "title": "Soil caves in on 2 labourers in 10-foot sewerage pit in Ujjain, both pulled out dead after 2 hours",
     "summary": "Two labourers checking the level inside a sewerage pipeline pit in Ujjain's Wazir Park Colony were buried when wet soil collapsed on Friday afternoon. Rescuers dug for about 2 hours with a JCB, but both men were declared dead at Charak Hospital."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/houthis-evacuation-warning-jeddah-port-riyadh-financial-towers-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/houthis-evacuation-warning-jeddah-port-riyadh-financial-towers-december-11-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "houthis-evacuation-warning-jeddah-port-riyadh-financial-towers-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/houthis-evacuation-warning-jeddah-port-riyadh-financial-towers-december-11.jpg",
-   "publishedAt": "2026-12-11T21:00:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Middle East",
-   "trending": true,
-   "hi": {
-    "title": "जेद्दा बंदरगाह और रियाद की वित्तीय टावरें खाली करो: हूती विद्रोहियों की चेतावनी, सऊदी ने ड्रोन गिराया",
-    "summary": "यमन के हूती विद्रोहियों ने शुक्रवार को सऊदी अरब के जेद्दा बंदरगाह और रियाद के किंग अब्दुल्ला वित्तीय जिले की टावरों को तुरंत खाली करने को कहा और होदेइदा पर सऊदी हमलों के बाद इन्हें वैध लक्ष्य बताया। इसके बाद सऊदी वायु रक्षा ने देश के पश्चिमी क्षेत्र की ओर आ रहा एक हूती ड्रोन मार गिराया।"
-   },
-   "en": {
-    "title": "Evacuate Jeddah port and Riyadh's financial towers: Houthis issue warning, Saudi downs drone",
-    "summary": "Yemen's Houthis on Friday called for the immediate evacuation of Saudi Arabia's Jeddah port and towers in Riyadh's King Abdullah Financial District, calling them legitimate targets after Saudi strikes on Hodeidah. Saudi air defences then intercepted a Houthi drone heading towards the kingdom's western region."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khammam-vemsur-36-kg-ganja-seized-4-arrested-greenfield-highway-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khammam-vemsur-36-kg-ganja-seized-4-arrested-greenfield-highway-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "khammam-vemsur-36-kg-ganja-seized-4-arrested-greenfield-highway-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/khammam-vemsur-36-kg-ganja-seized-4-arrested-greenfield-highway-december-11.jpg",
-   "publishedAt": "2026-12-11T20:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Khammam",
-   "state": "Telangana",
-   "hi": {
-    "title": "ग्रीनफील्ड हाईवे के एग्जिट पर खड़ी इनोवा से 36 किलो गांजा बरामद, खम्मम में 4 आरोपी गिरफ्तार, 4 फरार",
-    "summary": "खम्मम जिले के वेमसूर में ग्रीनफील्ड हाईवे के एग्जिट नंबर 7 के पास संदिग्ध तरीके से खड़ी कार से पुलिस ने 18 लाख रुपये कीमत का 36 किलो गांजा बरामद किया और वारंगल जिले के 4 आरोपियों को गिरफ्तार किया। पुलिस के मुताबिक सप्लाई चेन से जुड़े 4 अन्य आरोपी फरार हैं।"
-   },
-   "en": {
-    "title": "36 kg ganja in a parked Innova at Greenfield Highway exit: 4 arrested in Khammam, 4 more on the run",
-    "summary": "Vemsur police seized 36 kg of ganja worth Rs 18 lakh from a suspiciously parked car near Exit No. 7 of the Greenfield Highway in Khammam district and arrested 4 accused from Warangal district. Police say 4 others linked to the supply chain are absconding."
    }
   }
  ]
