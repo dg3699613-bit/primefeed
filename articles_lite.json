@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T17:49:38+05:30",
+ "updatedAt": "2026-12-12T17:57:02+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/moradabad-dhaba-owner-arvind-shot-dead-payment-dispute-main-accused-veeru-arrested-encounter-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/moradabad-dhaba-owner-arvind-shot-dead-payment-dispute-main-accused-veeru-arrested-encounter-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "moradabad-dhaba-owner-arvind-shot-dead-payment-dispute-main-accused-veeru-arrested-encounter-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/moradabad-dhaba-owner-arvind-shot-dead-payment-dispute-main-accused-veeru-arrested-encounter-december-12.jpg",
+   "publishedAt": "2026-12-12T18:10:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Moradabad",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "मुरादाबाद में खाने के पैसे मांगने पर ढाबा संचालक को गोली मारी, मुख्य आरोपी वीरू मुठभेड़ के बाद गिरफ्तार",
+    "summary": "मुरादाबाद के शेरुआ चौराहे पर शिव ढाबा संचालक अरविंद कुमार उर्फ पप्पू की खाने के पैसे मांगने पर गोली मारकर हत्या कर दी गई। शनिवार सुबह अगवानपुर पुल के पास मुठभेड़ में मुख्य आरोपी वीरू के पैर में गोली लगी और वह गिरफ्तार हो गया, जबकि साथी शलभ गुर्जर फरार है।"
+   },
+   "en": {
+    "title": "Moradabad dhaba owner Arvind shot dead for asking food payment, main accused Veeru arrested after encounter",
+    "summary": "Shiv Dhaba owner Arvind Kumar alias Pappu was shot dead at Sherua crossing in Moradabad after he asked two men to pay for food. Main accused Veeru was arrested on Saturday morning after an encounter near Agwanpur bridge, while his associate Shalabh Gurjar is still absconding."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/president-murmu-assent-delimitation-women-reservation-bills-become-law-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/president-murmu-assent-delimitation-women-reservation-bills-become-law-december-12-hi.mp3",
+   "breaking": true,
+   "category": "Politics",
+   "featured": true,
+   "id": "president-murmu-assent-delimitation-women-reservation-bills-become-law-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/president-murmu-assent-delimitation-women-reservation-bills-become-law-december-12.jpg",
+   "publishedAt": "2026-12-12T18:10:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Parliament",
+   "trending": true,
+   "hi": {
+    "title": "राष्ट्रपति मुर्मू की मंजूरी से परिसीमन और महिला आरक्षण कानून बने, लोकसभा की सीटें 543 से बढ़कर 824 होंगी",
+    "summary": "राष्ट्रपति द्रौपदी मुर्मू ने शनिवार को परिसीमन और महिलाओं के 33% आरक्षण से जुड़े 3 कानूनों को मंजूरी दे दी। सीटों में 50% बढ़ोतरी के बाद लोकसभा की ताकत 543 से बढ़कर 824 हो जाएगी और राज्यों के बीच सीटों का अनुपात 2051 तक नहीं बदलेगा।"
+   },
+   "en": {
+    "title": "President Murmu's assent turns delimitation and women's reservation bills into law, Lok Sabha seats to rise from 543 to 824",
+    "summary": "President Droupadi Murmu on Saturday gave assent to 3 laws linked to delimitation and 33% reservation for women. With a 50% increase in seats, the Lok Sabha's strength will rise from 543 to 824, and the inter-state seat proportion will stay unchanged until 2051."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/banda-712-couples-married-mass-marriage-scheme-six-venues-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/banda-712-couples-married-mass-marriage-scheme-six-venues-december-12-hi.mp3",
@@ -412,7 +456,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/serbia-baric-explosives-plant-blast-700-injured-several-killed-december-12-hi.mp3",
    "breaking": true,
    "category": "World",
-   "featured": true,
+   "featured": false,
    "id": "serbia-baric-explosives-plant-blast-700-injured-several-killed-december-12",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/serbia-baric-explosives-plant-blast-700-injured-several-killed-december-12.jpg",
    "publishedAt": "2026-12-12T16:30:00+05:30",
@@ -3313,52 +3357,6 @@
    "en": {
     "title": "Akhilesh Yadav alleges bogus voting conspiracy in UP, says deleted names being restored and voter list has over 80 lakh duplicate entries",
     "summary": "Samajwadi Party president Akhilesh Yadav has accused the BJP of conspiring to facilitate bogus voting by restoring names deleted from Uttar Pradesh voter rolls, a day after claiming the list carries more than 80 lakh fake and duplicate entries."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/satara-shivthar-leopard-attacks-sugarcane-worker-woman-priyanka-rathod-second-incident-two-months-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/satara-shivthar-leopard-attacks-sugarcane-worker-woman-priyanka-rathod-second-incident-two-months-december-11-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "satara-shivthar-leopard-attacks-sugarcane-worker-woman-priyanka-rathod-second-incident-two-months-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/satara-shivthar-leopard-attacks-sugarcane-worker-woman-priyanka-rathod-second-incident-two-months-december-11.jpg",
-   "publishedAt": "2026-12-12T05:30:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Maharashtra",
-   "trending": false,
-   "district": "Satara",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "सातारा: शिवथर में तेंदुए ने गन्ना काटने वाली महिला मजदूर पर किया हमला, 2 महीने में दूसरी घटना, वन विभाग पर भड़के ग्रामीण",
-    "summary": "शुक्रवार शाम गन्ने के खेत में छिपे तेंदुए के हमले में प्रियांका नवनाथ राठोड के गले, आंख और हाथ-पैर पर गंभीर चोटें आईं। साथी मजदूरों के शोर मचाने पर तेंदुआ भागा और महिला का जिला सरकारी अस्पताल में इलाज चल रहा है।"
-   },
-   "en": {
-    "title": "Satara: Leopard attacks sugarcane worker woman in Shivthar, second incident in 2 months, villagers angry with forest department",
-    "summary": "Priyanka Navnath Rathod was seriously injured in the neck, eye and limbs when a leopard hiding in a sugarcane field attacked her on Friday evening. Fellow workers shouting drove the animal away and she is being treated at the district government hospital."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kadapa-khajipet-10-red-sanders-logs-seized-car-one-arrested-task-force-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kadapa-khajipet-10-red-sanders-logs-seized-car-one-arrested-task-force-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "kadapa-khajipet-10-red-sanders-logs-seized-car-one-arrested-task-force-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kadapa-khajipet-10-red-sanders-logs-seized-car-one-arrested-task-force-december-11.jpg",
-   "publishedAt": "2026-12-12T05:30:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Kadapa",
-   "state": "Andhra Pradesh",
-   "hi": {
-    "title": "कडप्पा: खाजीपेट में कार में लद रहे लाल चंदन के 10 लट्ठे जब्त, 1 गिरफ्तार, बाकी साथी भागे",
-    "summary": "लाल चंदन तस्करी विरोधी कार्य बल ने तमिलनाडु के धर्मपुरी जिले के रहने वाले एक व्यक्ति को पकड़ा, जबकि पुलिस को देखते ही उसके बाकी साथी भाग गए। लट्ठे और कार जब्त कर मामला दर्ज किया गया है।"
-   },
-   "en": {
-    "title": "Kadapa: Task force seizes 10 red sanders logs being loaded into car at Khajipet, 1 arrested, others flee",
-    "summary": "The Red Sanders Anti-Smuggling Task Force caught one man, a native of Tamil Nadu's Dharmapuri district, while the rest of the group ran away on seeing the police. The logs and the car were seized and a case has been registered."
    }
   }
  ]
