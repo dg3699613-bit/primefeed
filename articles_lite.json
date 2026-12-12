@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-12T07:07:06+05:30",
+ "updatedAt": "2026-12-12T07:16:07+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/burhanpur-bahadarpur-gym-dispute-stone-pelting-4-injured-police-flag-march-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/burhanpur-bahadarpur-gym-dispute-stone-pelting-4-injured-police-flag-march-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "burhanpur-bahadarpur-gym-dispute-stone-pelting-4-injured-police-flag-march-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/burhanpur-bahadarpur-gym-dispute-stone-pelting-4-injured-police-flag-march-december-11.jpg",
+   "publishedAt": "2026-12-12T07:20:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Burhanpur",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "बुरहानपुर में जिम के विवाद से दो पक्ष भिड़े, पत्थरबाजी में 4 घायल; गांव में भारी पुलिस बल, फ्लैग मार्च",
+    "summary": "बहादरपुर गांव में शुक्रवार रात जिम में वर्कआउट को लेकर शुरू हुआ विवाद लाठी-डंडों और पत्थरबाजी तक पहुंच गया। 4 लोग घायल हुए, किसी को गंभीर चोट नहीं आई। पुलिस ने गांव में बल तैनात कर गश्त और फ्लैग मार्च शुरू किया है।"
+   },
+   "en": {
+    "title": "Gym dispute turns into stone-pelting clash in Burhanpur village, 4 injured; heavy police deployed, flag march held",
+    "summary": "A workout dispute at a gym in Bahadarpur village escalated into a clash with sticks and stone-pelting on Friday night. Four people were injured, none seriously. Police have deployed heavily in the village and begun patrolling and a flag march."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagaland-riin-bill-referred-select-committee-centre-consultations-january-15-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagaland-riin-bill-referred-select-committee-centre-consultations-january-15-december-11-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "nagaland-riin-bill-referred-select-committee-centre-consultations-january-15-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nagaland-riin-bill-referred-select-committee-centre-consultations-january-15-december-11.jpg",
+   "publishedAt": "2026-12-12T07:20:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Regional Parties",
+   "trending": true,
+   "district": "Kohima",
+   "state": "Nagaland",
+   "hi": {
+    "title": "नागालैंड में आरआईआईएन विधेयक फिलहाल टला, केंद्र की सलाह पर प्रवर समिति को भेजा गया; 15 जनवरी तक अध्ययन पूरा करने का लक्ष्य",
+    "summary": "नागालैंड विधानसभा ने शुक्रवार को स्वदेशी निवासी पंजीकरण विधेयक को पारित करने के बजाय प्रवर समिति को भेज दिया। केंद्र ने पहले और परामर्श की सलाह दी थी। विधेयक 15 मान्यता प्राप्त नागा जनजातियों को स्वदेशी दर्जा देने का प्रस्ताव करता है, जबकि 4 गैर-नागा जनजातियां इससे बाहर हैं।"
+   },
+   "en": {
+    "title": "Nagaland puts RIIN Bill on hold, sends it to select committee after Centre seeks more consultations; study by January 15",
+    "summary": "The Nagaland Assembly on Friday referred the Register of Indigenous Inhabitants of Nagaland Bill to a select committee instead of passing it, after the Centre advised further consultations. The Bill proposes indigenous status for 15 recognised Naga tribes, leaving out four non-Naga tribes."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-singhbhum-earthquake-4-2-magnitude-chaibasa-kolhan-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-singhbhum-earthquake-4-2-magnitude-chaibasa-kolhan-december-12-hi.mp3",
@@ -3297,50 +3343,6 @@
    "en": {
     "title": "800-acre electronic city to come up in Vaishali as Bihar cabinet gives approval",
     "summary": "The Bihar cabinet, chaired by Chief Minister Samrat Chaudhary, has approved an 800-acre electronic city with related industries in Vaishali district. Land in the district has also been earmarked for a food-processing unit and a pharma cluster."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pushpak-vimaan-teaser-jaideep-ahlawat-abhishek-banerjee-barun-sobti-netflix-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pushpak-vimaan-teaser-jaideep-ahlawat-abhishek-banerjee-barun-sobti-netflix-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Entertainment",
-   "featured": false,
-   "id": "pushpak-vimaan-teaser-jaideep-ahlawat-abhishek-banerjee-barun-sobti-netflix-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pushpak-vimaan-teaser-jaideep-ahlawat-abhishek-banerjee-barun-sobti-netflix-december-11.jpg",
-   "publishedAt": "2026-12-11T18:00:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "OTT / Web Series",
-   "trending": false,
-   "hi": {
-    "title": "'पुष्पक विमान' का टीज़र आया: जयदीप अहलावत, अभिषेक बनर्जी और बरुन सोबती की क्राइम-कॉमेडी",
-    "summary": "पाताल लोक और कोहरा बनाने वाले सुदीप शर्मा की नई नेटफ्लिक्स सीरीज़ 'पुष्पक विमान' का टीज़र शुक्रवार को जारी हुआ। 1 मिनट 4 सेकंड के टीज़र में एक कार की डिक्की के इर्द-गिर्द तीनों किरदारों की अफ़रा-तफ़री दिखाई गई है।"
-   },
-   "en": {
-    "title": "'Pushpak Vimaan' teaser out: Jaideep Ahlawat, Abhishek Banerjee and Barun Sobti in a crime comedy",
-    "summary": "The teaser of 'Pushpak Vimaan', the new Netflix series from 'Paatal Lok' and 'Kohrra' maker Sudip Sharma, was unveiled on Friday. The 1-minute-4-second teaser builds its chaos around the boot of one car and the three men who keep opening it."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amritsar-100-electric-buses-9-routes-174-km-punjab-e-bus-mission-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amritsar-100-electric-buses-9-routes-174-km-punjab-e-bus-mission-december-11-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "amritsar-100-electric-buses-9-routes-174-km-punjab-e-bus-mission-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amritsar-100-electric-buses-9-routes-174-km-punjab-e-bus-mission-december-11.jpg",
-   "publishedAt": "2026-12-11T17:55:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Amritsar",
-   "state": "Punjab",
-   "hi": {
-    "title": "अमृतसर को मिलेंगी 100 इलेक्ट्रिक एसी बसें, 9 रूटों पर 174 किलोमीटर का सफर, करीब 6 हफ्ते में पहली बसें सड़क पर",
-    "summary": "पंजाब ई-बस मिशन के तहत अमृतसर को 100 वातानुकूलित इलेक्ट्रिक बसें मिलेंगी, 50 बसें 9 मीटर और 50 बसें 12 मीटर की होंगी। माल मंडी और वेरका डिपो से चलने वाली इन बसों का किराया पहले 3 किलोमीटर के लिए 5 रुपये से शुरू होगा।"
-   },
-   "en": {
-    "title": "Amritsar to get 100 electric AC buses on 9 routes covering 174 km, first buses in about six weeks",
-    "summary": "Under the Punjab E-Bus Mission, Amritsar will get 100 air-conditioned electric buses, 50 each of 9 metres and 12 metres, running from depots at Mall Mandi and Verka. The fare will start at Rs 5 for the first 3 km."
    }
   }
  ]
