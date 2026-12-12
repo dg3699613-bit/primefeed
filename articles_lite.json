@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T12:56:18+05:30",
+ "updatedAt": "2026-12-12T13:06:46+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amritsar-ssoc-busts-isi-terror-module-one-arrested-two-arges-grenades-drone-seized-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amritsar-ssoc-busts-isi-terror-module-one-arrested-two-arges-grenades-drone-seized-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "amritsar-ssoc-busts-isi-terror-module-one-arrested-two-arges-grenades-drone-seized-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amritsar-ssoc-busts-isi-terror-module-one-arrested-two-arges-grenades-drone-seized-december-12.jpg",
+   "publishedAt": "2026-12-12T14:40:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Amritsar",
+   "state": "Punjab",
+   "hi": {
+    "title": "अमृतसर में आईएसआई से जुड़ा आतंकी मॉड्यूल पकड़ा गया, 2 हैंड ग्रेनेड और ड्रोन बरामद, 1 आरोपी गिरफ्तार",
+    "summary": "पंजाब पुलिस की स्टेट स्पेशल ऑपरेशंस सेल ने अमृतसर में पाकिस्तान की आईएसआई से जुड़ा संदिग्ध आतंकी मॉड्यूल पकड़ने का दावा किया है। कार्रवाई में 1 आरोपी गिरफ्तार हुआ और उसके पास से 2 अर्जेस हैंड ग्रेनेड व 1 छोटा ड्रोन बरामद हुआ। पुलिस के मुताबिक आरोपी ने यह खेप पाकिस्तान में बैठे हैंडलरों के निर्देश पर हासिल की थी।"
+   },
+   "en": {
+    "title": "ISI-linked terror module busted in Amritsar, one arrested with two Arges grenades and a drone",
+    "summary": "Punjab Police said its State Special Operations Cell in Amritsar has busted a suspected Pakistan ISI-sponsored terror module, arresting one operative and recovering two Arges hand grenades and a small drone. Police said the accused had retrieved the consignment on the directions of Pakistan-based handlers."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kiren-rijiju-sends-chadar-for-ajmer-sharif-dargah-815th-urs-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kiren-rijiju-sends-chadar-for-ajmer-sharif-dargah-815th-urs-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Dharm-Astrology",
+   "featured": false,
+   "id": "kiren-rijiju-sends-chadar-for-ajmer-sharif-dargah-815th-urs-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kiren-rijiju-sends-chadar-for-ajmer-sharif-dargah-815th-urs-december-12.jpg",
+   "publishedAt": "2026-12-12T14:40:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Mandir & Teerth",
+   "trending": false,
+   "hi": {
+    "title": "अजमेर शरीफ के 815वें उर्स के लिए किरेन रिजिजू ने भेजी चादर, प्रतिनिधिमंडल निजामुद्दीन होकर पहुंचेगा अजमेर",
+    "summary": "केंद्रीय अल्पसंख्यक कार्य मंत्री किरेन रिजिजू ने शनिवार को अजमेर शरीफ दरगाह में पेश करने के लिए पारंपरिक चादर सौंपी। ख्वाजा मोइनुद्दीन चिश्ती के 815वें उर्स पर यह चादर भाजपा अल्पसंख्यक मोर्चा के अध्यक्ष कुंवर बासित अली और मंत्रालय के संयुक्त सचिव मोहम्मद अफजाल के नेतृत्व वाला प्रतिनिधिमंडल लेकर जाएगा, जो पहले हजरत निजामुद्दीन दरगाह जाएगा और फिर अजमेर पहुंचेगा।"
+   },
+   "en": {
+    "title": "Rijiju sends chadar for Ajmer Sharif dargah on 815th Urs of Khwaja Moinuddin Chishti",
+    "summary": "Union Minority Affairs Minister Kiren Rijiju on Saturday handed over a ceremonial chadar to be offered at the Ajmer Sharif dargah on the occasion of the 815th Urs of Khwaja Moinuddin Chishti. A delegation led by BJP Minority Morcha president Kunwar Basit Ali will take it to the shrine via the Hazrat Nizamuddin dargah in Delhi."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gandhinagar-municipal-corporation-seals-159-properties-property-tax-22-37-lakh-recovered-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gandhinagar-municipal-corporation-seals-159-properties-property-tax-22-37-lakh-recovered-december-12-hi.mp3",
@@ -3303,50 +3347,6 @@
    "en": {
     "title": "Vandalur tiger still elusive on day 7: darted at dawn, vanishes into thickets as search is halted",
     "summary": "The tiger was hit with a tranquiliser dart on Friday morning but fled into dense bushes. After more than six hours, kumki elephants Bomman and Giri were brought back to the zoo and the search was temporarily halted."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganga-water-treaty-expires-tonight-30-years-no-new-deal-india-bangladesh-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganga-water-treaty-expires-tonight-30-years-no-new-deal-india-bangladesh-december-11-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "featured": false,
-   "id": "ganga-water-treaty-expires-tonight-30-years-no-new-deal-india-bangladesh-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ganga-water-treaty-expires-tonight-30-years-no-new-deal-india-bangladesh-december-11.jpg",
-   "publishedAt": "2026-12-11T23:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "National",
-   "trending": true,
-   "hi": {
-    "title": "30 साल पुरानी गंगा जल संधि आज रात समाप्त, नया समझौता नहीं; भारत-बांग्लादेश में गतिरोध",
-    "summary": "1996 की संधि की मियाद पूरी हो रही है और उसकी जगह कोई नया समझौता नहीं है। भारत पुरानी शर्तों पर नवीनीकरण से इनकार कर रहा है, जबकि बांग्लादेश तत्काल बातचीत और गारंटी वाला प्रवाह मांग रहा है।"
-   },
-   "en": {
-    "title": "30-year Ganga water treaty expires tonight with no replacement; India and Bangladesh deadlocked",
-    "summary": "The 1996 treaty is completing its term with no new pact in place. India has declined renewal on the old terms, while Bangladesh is seeking immediate talks and a guaranteed flow."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ludhiana-mc-bomb-threat-email-buildings-evacuated-hoax-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ludhiana-mc-bomb-threat-email-buildings-evacuated-hoax-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "ludhiana-mc-bomb-threat-email-buildings-evacuated-hoax-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ludhiana-mc-bomb-threat-email-buildings-evacuated-hoax-december-11.jpg",
-   "publishedAt": "2026-12-11T23:40:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Ludhiana",
-   "state": "Punjab",
-   "hi": {
-    "title": "लुधियाना नगर निगम को बम धमकी वाला ईमेल, इमारतें खाली कराईं; तलाशी में कुछ नहीं मिला",
-    "summary": "शुक्रवार शाम नगर निगम के आधिकारिक ईमेल पर धमकी मिलने के बाद परिसर की कुछ इमारतें खाली कराई गईं। पुलिस ने चारों ज़ोन की तलाशी ली, लेकिन कोई संदिग्ध चीज़ नहीं मिली।"
-   },
-   "en": {
-    "title": "Bomb threat email empties Ludhiana MC buildings; search of all 4 zones finds nothing",
-    "summary": "A threat mail on the civic body official email on Friday evening led to buildings being evacuated as a precaution. Police swept all four zones and found nothing suspicious."
    }
   }
  ]
