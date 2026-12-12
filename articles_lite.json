@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T04:19:35+05:30",
+ "updatedAt": "2026-12-13T04:30:22+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raigarh-younger-brother-arrested-elder-brother-murder-liquor-dispute-kapu-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raigarh-younger-brother-arrested-elder-brother-murder-liquor-dispute-kapu-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "raigarh-younger-brother-arrested-elder-brother-murder-liquor-dispute-kapu-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/raigarh-younger-brother-arrested-elder-brother-murder-liquor-dispute-kapu-december-12.jpg",
+   "publishedAt": "2026-12-13T04:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Raigarh",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "रायगढ़: शराब के विवाद में बड़े भाई की हत्या का आरोपी छोटा भाई गिरफ्तार, टांगी और डंडा जब्त",
+    "summary": "रायगढ़ के कापू थाना क्षेत्र में शराब पीने के विवाद में 65 साल के सुकूल राम बरवा की हत्या के आरोप में पुलिस ने उनके छोटे भाई नान्ही राम बरवा को गिरफ्तार कर जेल भेज दिया है।"
+   },
+   "en": {
+    "title": "Raigarh: Younger brother arrested for elder brother's murder after liquor dispute in Kapu",
+    "summary": "Police in Raigarh's Kapu area have arrested Nanhi Ram Barwa for allegedly killing his 65-year-old elder brother Sukul Ram Barwa after a dispute over drinking, and seized an axe and a stick."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uganda-withdraw-remaining-aircrew-somalia-helicopter-crash-two-pilots-killed-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uganda-withdraw-remaining-aircrew-somalia-helicopter-crash-two-pilots-killed-december-12-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "uganda-withdraw-remaining-aircrew-somalia-helicopter-crash-two-pilots-killed-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/uganda-withdraw-remaining-aircrew-somalia-helicopter-crash-two-pilots-killed-december-12.jpg",
+   "publishedAt": "2026-12-13T04:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true,
+   "hi": {
+    "title": "हेलीकॉप्टर हादसे में 2 पायलटों की मौत के बाद युगांडा सोमालिया से बचे एयरक्रू भी तुरंत वापस बुलाएगा",
+    "summary": "सोमालिया के बाइदोआ के पास हेलीकॉप्टर हादसे में 2 युगांडा पायलटों समेत 13 लोगों की मौत के बाद युगांडा ने अपने बचे हुए एयरफोर्स क्रू को तुरंत वापस बुलाने का फैसला किया है। इससे दोनों देशों के द्विपक्षीय समझौते के तहत युगांडा की तैनाती खत्म हो जाएगी।"
+   },
+   "en": {
+    "title": "Uganda to withdraw remaining aircrew from Somalia after helicopter crash kills two pilots",
+    "summary": "Uganda will immediately withdraw its remaining air force crew from Somalia after a helicopter crash near Baidoa killed 13 people, including two Ugandan pilots, ending its bilateral deployment against al-Shabab."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/salem-three-arrested-sexual-assault-15-year-old-student-pocso-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/salem-three-arrested-sexual-assault-15-year-old-student-pocso-december-12-hi.mp3",
@@ -3301,52 +3345,6 @@
    "en": {
     "title": "Life convict Dheeraj Pal marries inside Sagar Central Jail on High Court order, a first for Madhya Pradesh",
     "summary": "For the first time in Madhya Pradesh, a prisoner was married inside a jail premises. Life convict Dheeraj Pal wed at Sagar Central Jail on Saturday under a Jabalpur High Court order, but the marriage does not end his sentence."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/up-leader-opposition-mata-prasad-pandey-faints-assembly-lucknow-stable-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/up-leader-opposition-mata-prasad-pandey-faints-assembly-lucknow-stable-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "up-leader-opposition-mata-prasad-pandey-faints-assembly-lucknow-stable-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/up-leader-opposition-mata-prasad-pandey-faints-assembly-lucknow-stable-december-12.jpg",
-   "publishedAt": "2026-12-12T15:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Regional Parties",
-   "trending": true,
-   "district": "Lucknow",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "विधानसभा से निकलते समय बेहोश हुए नेता प्रतिपक्ष माता प्रसाद पांडेय, मार्शल गोद में उठाकर ले गए, हालत स्थिर",
-    "summary": "उत्तर प्रदेश विधानसभा के शीतकालीन सत्र के दूसरे दिन नेता प्रतिपक्ष माता प्रसाद पांडेय सदन से बाहर निकलते समय लड़खड़ाकर गिर पड़े। डॉक्टरों की टीम ने उनकी जांच की और उनकी हालत स्थिर बताई जा रही है।"
-   },
-   "en": {
-    "title": "UP Leader of Opposition Mata Prasad Pandey faints leaving Assembly in Lucknow, marshals carry him out, condition stable",
-    "summary": "On the second day of the Uttar Pradesh Assembly's winter session, Leader of the Opposition Mata Prasad Pandey collapsed while leaving the House. A team of doctors examined him and his condition is reported to be stable."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/malda-kaliachak-grocery-trader-abhiram-mondal-hacked-death-returning-market-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/malda-kaliachak-grocery-trader-abhiram-mondal-hacked-death-returning-market-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "malda-kaliachak-grocery-trader-abhiram-mondal-hacked-death-returning-market-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/malda-kaliachak-grocery-trader-abhiram-mondal-hacked-death-returning-market-december-12.jpg",
-   "publishedAt": "2026-12-12T15:40:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Malda",
-   "state": "West Bengal",
-   "hi": {
-    "title": "बाज़ार से लौट रहे 35 साल के किराना व्यापारी की कालियाचक में हत्या, मोबाइल और सोने का लॉकेट मिला सलामत",
-    "summary": "मालदा के कालियाचक में शुक्रवार रात बाज़ार से घर लौट रहे किराना व्यापारी अभिराम मंडल की धारदार हथियार से हत्या कर दी गई। उनका मोबाइल, मोटरबाइक और सोने का लॉकेट सलामत मिला है, इसलिए हत्या की वजह पुलिस के लिए पहेली बनी हुई है।"
-   },
-   "en": {
-    "title": "Grocery trader Abhiram Mondal, 35, hacked to death returning from market in Malda's Kaliachak, phone and gold locket found intact",
-    "summary": "Grocery trader Abhiram Mondal was killed with a sharp weapon in Malda's Kaliachak on Friday night while returning home from the market. His mobile phone, motorbike and gold locket were found intact, leaving the motive a puzzle for police."
    }
   }
  ]
