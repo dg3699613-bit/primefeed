@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T14:05:51+05:30",
+ "updatedAt": "2026-12-12T14:17:21+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karbi-anglong-rs-12-crore-morphine-yaba-seized-two-held-juvenile-dilai-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karbi-anglong-rs-12-crore-morphine-yaba-seized-two-held-juvenile-dilai-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "karbi-anglong-rs-12-crore-morphine-yaba-seized-two-held-juvenile-dilai-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/karbi-anglong-rs-12-crore-morphine-yaba-seized-two-held-juvenile-dilai-december-12.jpg",
+   "publishedAt": "2026-12-12T14:30:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Karbi Anglong",
+   "state": "Assam",
+   "hi": {
+    "title": "कार्बी आंगलोंग में ट्रक से 12 करोड़ के ड्रग्स बरामद, 16 साल का नाबालिग समेत 2 पकड़े गए",
+    "summary": "असम के कार्बी आंगलोंग जिले के दिलाई चेकपोस्ट पर पुलिस ने एक ट्रक से 1.721 किलोग्राम मॉर्फीन और 40,000 याबा टैबलेट बरामद किए। दोनों आरोपी मणिपुर के रहने वाले बताए गए हैं।"
+   },
+   "en": {
+    "title": "Rs 12 crore morphine and Yaba seized from truck in Karbi Anglong, two held including a 16-year-old",
+    "summary": "Police at a checkpoint in the Dilai area of Assam's Karbi Anglong district recovered 1.721 kg of morphine and 40,000 Yaba tablets from a truck. Both accused are natives of Manipur."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ima-questions-ayush-ministry-authority-chair-medical-regulators-meeting-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ima-questions-ayush-ministry-authority-chair-medical-regulators-meeting-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Health",
+   "featured": false,
+   "id": "ima-questions-ayush-ministry-authority-chair-medical-regulators-meeting-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ima-questions-ayush-ministry-authority-chair-medical-regulators-meeting-december-12.jpg",
+   "publishedAt": "2026-12-12T14:30:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Ayurveda",
+   "trending": true,
+   "hi": {
+    "title": "आयुष मंत्रालय को बैठक की अध्यक्षता का अधिकार किसने दिया, आईएमए ने मांगा जवाब",
+    "summary": "इंडियन मेडिकल एसोसिएशन ने आयुष मंत्री को पत्र लिखकर 19 मई की संयुक्त बैठक के मिनट्स वापस लेकर रद्द घोषित करने की मांग की है। संगठन का कहना है कि तीनों नियामक आयोग स्वायत्त हैं।"
+   },
+   "en": {
+    "title": "Who gave AYUSH ministry the right to chair regulators' meet, IMA asks, seeks minutes withdrawn",
+    "summary": "The Indian Medical Association has written to the AYUSH minister questioning the statutory authority behind the May 19 joint meeting of three medical regulators and demanding that its minutes be declared null and void."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/leopard-roaming-residential-area-trapped-forest-department-cage-kadur-chikkamagaluru-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/leopard-roaming-residential-area-trapped-forest-department-cage-kadur-chikkamagaluru-december-12-hi.mp3",
@@ -3309,50 +3353,6 @@
    "en": {
     "title": "Srinagar PM Unity Mall design to be finalised by December 31, construction to begin next month",
     "summary": "Divisional Commissioner Kashmir Anshul Garg has set December 31 as the deadline for finalising the design and architectural drawings of the proposed PM Unity Mall at Kashmir Haat in Srinagar, with construction scheduled to begin next month."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/matsya-6000-submersible-503-metres-bay-of-bengal-uncrewed-trial-samudrayaan-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/matsya-6000-submersible-503-metres-bay-of-bengal-uncrewed-trial-samudrayaan-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Science",
-   "featured": false,
-   "id": "matsya-6000-submersible-503-metres-bay-of-bengal-uncrewed-trial-samudrayaan-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/matsya-6000-submersible-503-metres-bay-of-bengal-uncrewed-trial-samudrayaan-december-11.jpg",
-   "publishedAt": "2026-12-12T01:00:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Research",
-   "trending": true,
-   "hi": {
-    "title": "मत्स्य 6000 ने बंगाल की खाड़ी में 503 मीटर गहराई तक गोता लगाया, 6000 मीटर के मानव मिशन की ओर बड़ा कदम",
-    "summary": "भारत की स्वदेशी मानव वैज्ञानिक पनडुब्बी मत्स्य 6000 ने बंगाल की खाड़ी में बिना चालक दल के खुले समुद्र परीक्षण में 503 मीटर की गहराई हासिल की। समुद्रयान मिशन के तहत यह वाहन 3 लोगों को 6000 मीटर गहराई तक ले जाने के लिए बनाया जा रहा है।"
-   },
-   "en": {
-    "title": "Matsya 6000 dives 503 metres in Bay of Bengal trial, step towards 6,000-metre human mission",
-    "summary": "India's indigenous human scientific submersible Matsya 6000 has completed uncrewed open-ocean trials in the Bay of Bengal, reaching a depth of 503 metres under the Samudrayaan Mission, which aims to carry three people 6,000 metres below the surface."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gir-somnath-pir-ahmedshah-dargah-demolition-gujarat-high-court-dismisses-pleas-waqf-tribunal-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gir-somnath-pir-ahmedshah-dargah-demolition-gujarat-high-court-dismisses-pleas-waqf-tribunal-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "gir-somnath-pir-ahmedshah-dargah-demolition-gujarat-high-court-dismisses-pleas-waqf-tribunal-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gir-somnath-pir-ahmedshah-dargah-demolition-gujarat-high-court-dismisses-pleas-waqf-tribunal-december-11.jpg",
-   "publishedAt": "2026-12-12T00:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": false,
-   "district": "Gir Somnath",
-   "state": "Gujarat",
-   "hi": {
-    "title": "सोमनाथ दरगाह ध्वस्तीकरण पर हाई कोर्ट ने याचिकाएं खारिज कीं, कहा- वक्फ ट्रिब्यूनल जाइए",
-    "summary": "गुजरात हाई कोर्ट ने गिर सोमनाथ के प्रभास पाटन में पीर अहमदशाह दरगाह गिराए जाने के खिलाफ 2 याचिकाएं खारिज कर दीं। अदालत ने याचिकाकर्ताओं को वक्फ ट्रिब्यूनल जाने को कहा, जबकि सरकार ने संपत्ति स्वेच्छा से सौंपे जाने की बात कही।"
-   },
-   "en": {
-    "title": "Gujarat High Court dismisses pleas against Somnath dargah demolition, sends petitioners to Waqf Tribunal",
-    "summary": "The Gujarat High Court dismissed two petitions against the demolition of the Pir Ahmedshah dargah at Prabhas Patan in Gir Somnath, directing the petitioners to the Waqf Tribunal while the government said the property was handed over voluntarily."
    }
   }
  ]
