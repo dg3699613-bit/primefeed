@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T00:20:08+05:30",
+ "updatedAt": "2026-12-13T00:29:09+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-to-visit-noorpur-hapur-december-23-charan-singh-birth-anniversary-rally-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-to-visit-noorpur-hapur-december-23-charan-singh-birth-anniversary-rally-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "pm-modi-to-visit-noorpur-hapur-december-23-charan-singh-birth-anniversary-rally",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pm-modi-to-visit-noorpur-hapur-december-23-charan-singh-birth-anniversary-rally.jpg",
+   "publishedAt": "2026-12-13T00:28:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Uttar Pradesh",
+   "trending": true,
+   "district": "Hapur",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "23 दिसंबर को हापुड़ के नूरपुर आएंगे पीएम मोदी, चौधरी चरण सिंह की जयंती पर किसान रैली",
+    "summary": "प्रधानमंत्री नरेंद्र मोदी पूर्व प्रधानमंत्री चौधरी चरण सिंह के पैतृक गांव नूरपुर में उनकी प्रतिमा पर श्रद्धांजलि देंगे और समृद्ध किसान, विकसित भारत संकल्प रैली को संबोधित करेंगे। मुख्यमंत्री योगी आदित्यनाथ और जयंत चौधरी भी मौजूद रहेंगे।"
+   },
+   "en": {
+    "title": "PM Modi to visit Charan Singh's ancestral village Noorpur in Hapur on December 23, address farmers' rally",
+    "summary": "Prime Minister Narendra Modi will pay floral tributes at Chaudhary Charan Singh's statue in Noorpur and address the Samriddh Kisan, Viksit Bharat Sankalp Rally. Chief Minister Yogi Adityanath and Jayant Chaudhary will also attend."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/houthis-say-55-killed-saudi-airstrike-saada-prison-yemen-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/houthis-say-55-killed-saudi-airstrike-saada-prison-yemen-december-12-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": true,
+   "id": "houthis-say-55-killed-saudi-airstrike-saada-prison-yemen-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/houthis-say-55-killed-saudi-airstrike-saada-prison-yemen-december-12.jpg",
+   "publishedAt": "2026-12-13T00:28:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Middle East",
+   "trending": true,
+   "hi": {
+    "title": "यमन के सादा में जेल पर सऊदी हवाई हमले में 55 की मौत का हूती दावा, 27 घायल",
+    "summary": "हूतियों की सबा समाचार एजेंसी का कहना है कि शुक्रवार के हमले में सुरक्षा और खुफिया विभाग की जेल से 55 शव निकाले गए। सऊदी अरब की ओर से इस दावे की पुष्टि नहीं हुई है।"
+   },
+   "en": {
+    "title": "Houthis say 55 killed in Saudi airstrike on Saada prison in Yemen, 27 wounded",
+    "summary": "The Houthi-run Saba news agency said 55 bodies were recovered from the security and intelligence detention facility struck on Friday. There has been no confirmation from Saudi Arabia."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mahbubnagar-parveen-begum-stranded-oman-embassy-shelter-employer-demands-500-riyals-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mahbubnagar-parveen-begum-stranded-oman-embassy-shelter-employer-demands-500-riyals-december-12-hi.mp3",
@@ -1704,7 +1748,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/president-murmu-assent-delimitation-women-reservation-bills-become-law-december-12-hi.mp3",
    "breaking": true,
    "category": "Politics",
-   "featured": true,
+   "featured": false,
    "id": "president-murmu-assent-delimitation-women-reservation-bills-become-law-december-12",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/president-murmu-assent-delimitation-women-reservation-bills-become-law-december-12.jpg",
    "publishedAt": "2026-12-12T18:10:00+05:30",
@@ -3319,50 +3363,6 @@
    "en": {
     "title": "BBL plays first match outside Australia in Chennai today, Marsh invites Dhoni to turn up in orange",
     "summary": "Australia's Big Bash League steps outside the country for the first time on Saturday, with defending champions Perth Scorchers facing Melbourne Renegades at Chepauk. Mitchell Marsh has messaged MS Dhoni asking him to watch in an orange shirt, but Dhoni has not replied yet."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kabirdham-school-bus-overturns-amarkantak-return-two-girls-killed-40-injured-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kabirdham-school-bus-overturns-amarkantak-return-two-girls-killed-40-injured-december-12-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "kabirdham-school-bus-overturns-amarkantak-return-two-girls-killed-40-injured-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kabirdham-school-bus-overturns-amarkantak-return-two-girls-killed-40-injured-december-12.jpg",
-   "publishedAt": "2026-12-12T12:40:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": true,
-   "district": "Kabirdham",
-   "state": "Chhattisgarh",
-   "hi": {
-    "title": "अमरकंटक से लौट रही स्कूली बस कबीरधाम में पलटी, 2 बच्चियों की मौत, 40 से अधिक छात्र-शिक्षक घायल",
-    "summary": "गरियाबंद के छुरा स्थित सरस्वती शिशु मंदिर के बच्चे और शिक्षक अमरकंटक दर्शन कर लौट रहे थे। शुक्रवार देर रात आगरपानी घाट पर बस पलट गई, 14 साल की ऐश्वर्या कंसारी और 5 साल की मलिश्का की मौके पर मौत हो गई।"
-   },
-   "en": {
-    "title": "School bus returning from Amarkantak overturns in Kabirdham, two girls killed and over 40 students and teachers injured",
-    "summary": "Students and teachers of Saraswati Shishu Mandir in Chhura, Gariaband, were returning from Amarkantak when their bus overturned at Agarpani ghat late on Friday night. Aishwarya Kansari, 14, and Malishka, 5, died on the spot."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajinikanth-turns-76-fans-gather-chennai-home-madurai-wooden-statue-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajinikanth-turns-76-fans-gather-chennai-home-madurai-wooden-statue-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Entertainment",
-   "featured": false,
-   "id": "rajinikanth-turns-76-fans-gather-chennai-home-madurai-wooden-statue-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajinikanth-turns-76-fans-gather-chennai-home-madurai-wooden-statue-december-12.jpg",
-   "publishedAt": "2026-12-12T12:40:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Celebrity",
-   "trending": true,
-   "hi": {
-    "title": "रजनीकांत 76 के हुए, चेन्नई में घर के बाहर जुटी प्रशंसकों की भीड़, मदुरै में लगी लकड़ी की मूर्ति",
-    "summary": "सुपरस्टार रजनीकांत ने शनिवार को अपना 76वां जन्मदिन मनाया। चेन्नई में उनके घर के बाहर प्रशंसक सुबह से जुटे, मदुरै में एक प्रशंसक ने बस कंडक्टर के रूप वाली 3 फीट ऊंची नीम की लकड़ी की मूर्ति स्थापित की।"
-   },
-   "en": {
-    "title": "Rajinikanth turns 76, fans gather outside Chennai home, wooden statue installed in Madurai",
-    "summary": "Superstar Rajinikanth celebrated his 76th birthday on Saturday. Fans gathered outside his Chennai residence from early morning, while a fan in Madurai installed a 3-foot neem-wood statue of him in his bus conductor look."
    }
   }
  ]
