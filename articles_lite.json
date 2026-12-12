@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-12T19:26:25+05:30",
+ "updatedAt": "2026-12-12T19:37:49+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-siang-bagra-pineapple-trial-shipment-bhutan-assam-gi-tag-expo-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-siang-bagra-pineapple-trial-shipment-bhutan-assam-gi-tag-expo-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Agriculture",
+   "featured": false,
+   "id": "west-siang-bagra-pineapple-trial-shipment-bhutan-assam-gi-tag-expo-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/west-siang-bagra-pineapple-trial-shipment-bhutan-assam-gi-tag-expo-december-12.jpg",
+   "publishedAt": "2026-12-12T19:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Farming",
+   "trending": false,
+   "district": "West Siang",
+   "state": "Arunachal Pradesh",
+   "hi": {
+    "title": "बागरा अनानास की खेप भूटान और असम रवाना, वेस्ट सियांग में जीआई टैग की मांग तेज",
+    "summary": "अरुणाचल पाइनएप्पल एक्सपो 4.0 में मुख्यमंत्री पेमा खांडू ने बागरा अनानास को राष्ट्रीय और अंतरराष्ट्रीय ब्रांड बनाने की बात कही। वेस्ट सियांग से हर साल करीब 9,000 मीट्रिक टन अनानास निकलता है।"
+   },
+   "en": {
+    "title": "Bagra pineapple heads to Bhutan and Assam as West Siang expo pushes for GI tag",
+    "summary": "At the Arunachal Pineapple Expo 4.0, Chief Minister Pema Khandu called for Bagra pineapple to become a national and international brand. West Siang alone produces around 9,000 metric tonnes of pineapple a year."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/alang-two-ship-recycling-yards-eu-approved-list-first-outside-oecd-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/alang-two-ship-recycling-yards-eu-approved-list-first-outside-oecd-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "featured": false,
+   "id": "alang-two-ship-recycling-yards-eu-approved-list-first-outside-oecd-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/alang-two-ship-recycling-yards-eu-approved-list-first-outside-oecd-december-12.jpg",
+   "publishedAt": "2026-12-12T19:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Economy",
+   "trending": true,
+   "district": "Bhavnagar",
+   "state": "Gujarat",
+   "hi": {
+    "title": "आलंग के 2 जहाज रीसाइक्लिंग यार्ड यूरोपीय सूची के लिए मंजूर, ओईसीडी के बाहर पहला मामला",
+    "summary": "यूरोपीय संघ के सदस्य देशों ने गुजरात के आलंग-सोसिया के 2 यार्डों की 3 सुविधाओं को अनुमोदित जहाज रीसाइक्लिंग सुविधाओं की यूरोपीय सूची में शामिल करने का समर्थन किया है।"
+   },
+   "en": {
+    "title": "Two Alang ship-recycling yards clear EU list hurdle, a first outside the OECD",
+    "summary": "European Union member states have backed including three facilities of two yards at Alang-Sosiya in Gujarat in the European List of Approved Ship Recycling Facilities."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/serbia-baric-blast-toll-rises-11-dead-over-1600-injured-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/serbia-baric-blast-toll-rises-11-dead-over-1600-injured-december-12-hi.mp3",
@@ -3317,50 +3363,6 @@
    "en": {
     "title": "Gulmarg Gondola resumes today after 4-day shutdown, boarding from 8:30 am",
     "summary": "The Gulmarg Gondola, shut since a technical fault on December 8, resumes normal operations on Saturday after safety inspections. Phase-I boarding begins at 8:30 am and Phase-II at 9:15 am."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sun-pharma-completes-11-75-billion-organon-acquisition-top-25-global-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sun-pharma-completes-11-75-billion-organon-acquisition-top-25-global-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "featured": false,
-   "id": "sun-pharma-completes-11-75-billion-organon-acquisition-top-25-global-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sun-pharma-completes-11-75-billion-organon-acquisition-top-25-global-december-11.jpg",
-   "publishedAt": "2026-12-12T07:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Economy",
-   "trending": true,
-   "hi": {
-    "title": "सन फार्मा ने 11.75 अरब डॉलर में अमेरिकी कंपनी ऑर्गनॉन खरीदी, दुनिया की शीर्ष 25 दवा कंपनियों में शामिल",
-    "summary": "सन फार्मा ने अमेरिकी कंपनी ऑर्गनॉन का अधिग्रहण पूरा कर लिया है। 14 डॉलर प्रति शेयर के इस नकद सौदे के बाद ऑर्गनॉन उसकी पूर्ण स्वामित्व वाली सहायक कंपनी बन गई है और संयुक्त कंपनी 150 देशों में काम करेगी।"
-   },
-   "en": {
-    "title": "Sun Pharma completes $11.75 billion Organon acquisition, enters global top 25",
-    "summary": "Sun Pharma has completed its acquisition of US-based Organon at $14 per share in cash. Organon is now its wholly owned subsidiary, and the combined company will operate across 150 countries with over 55,000 employees."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shimla-downdale-phagli-7-illegal-sheds-demolished-government-land-ndps-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shimla-downdale-phagli-7-illegal-sheds-demolished-government-land-ndps-december-11-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "shimla-downdale-phagli-7-illegal-sheds-demolished-government-land-ndps-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/shimla-downdale-phagli-7-illegal-sheds-demolished-government-land-ndps-december-11.jpg",
-   "publishedAt": "2026-12-12T06:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Himachal Pradesh",
-   "trending": false,
-   "district": "Shimla",
-   "state": "Himachal Pradesh",
-   "hi": {
-    "title": "शिमला में सरकारी जमीन पर बने 7 अवैध शेड ध्वस्त, एनडीपीएस मामलों से जुड़े थे ढांचे; 12 और कब्जे चिह्नित",
-    "summary": "शिमला के डाउनडेल और फागली इलाके में प्रशासन की संयुक्त टीम ने सरकारी भूमि पर बने 7 अवैध शेड गिरा दिए। एसडीएम सन्नी शर्मा के मुताबिक ये ढांचे एनडीपीएस मामलों में संलिप्त लोगों से जुड़े थे और शहर में 12 अन्य अतिक्रमण भी चिह्नित किए गए हैं, जिन्हें अगले चरण में हटाया जाएगा।"
-   },
-   "en": {
-    "title": "7 illegal sheds demolished on government land in Shimla, structures linked to NDPS cases; 12 more encroachments marked",
-    "summary": "A joint team of the administration demolished 7 illegal sheds built on government land in Shimla's Downdale and Phagli areas. SDM Sunny Sharma said the structures were linked to people involved in NDPS cases, and 12 more encroachments in the city have been identified for removal in the next phase."
    }
   }
  ]
