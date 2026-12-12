@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-12T06:01:04+05:30",
+ "updatedAt": "2026-12-12T06:07:32+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/university-of-western-australia-opens-chennai-campus-first-foreign-university-tamil-nadu-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/university-of-western-australia-opens-chennai-campus-first-foreign-university-tamil-nadu-hi.mp3",
+   "breaking": false,
+   "category": "Education",
+   "featured": false,
+   "id": "university-of-western-australia-opens-chennai-campus-first-foreign-university-tamil-nadu",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/university-of-western-australia-opens-chennai-campus-first-foreign-university-tamil-nadu.jpg",
+   "publishedAt": "2026-12-12T06:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Admissions",
+   "trending": false,
+   "district": "Chennai",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "चेन्नई में खुला तमिलनाडु का पहला विदेशी विश्वविद्यालय परिसर, वेलाचेरी में यूडब्ल्यूए ने खोले दरवाज़े",
+    "summary": "यूनिवर्सिटी ऑफ़ वेस्टर्न ऑस्ट्रेलिया ने चेन्नई में अपना दूसरा भारतीय परिसर शुरू किया है, जो तमिलनाडु का पहला विदेशी विश्वविद्यालय परिसर है; 7 पाठ्यक्रम चलेंगे और जुलाई 2027 के दाख़िले खुल गए हैं।"
+   },
+   "en": {
+    "title": "Chennai gets Tamil Nadu's first foreign university campus as UWA opens doors in Velachery",
+    "summary": "The University of Western Australia has inaugurated its second Indian campus in Chennai, the first foreign university campus in Tamil Nadu, with 7 programmes and July 2027 admissions open."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/whatsapp-telegram-sim-binding-january-1-deadline-dropped-graded-steps-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/whatsapp-telegram-sim-binding-january-1-deadline-dropped-graded-steps-hi.mp3",
+   "breaking": false,
+   "category": "Technology",
+   "featured": true,
+   "id": "whatsapp-telegram-sim-binding-january-1-deadline-dropped-graded-steps",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/whatsapp-telegram-sim-binding-january-1-deadline-dropped-graded-steps.jpg",
+   "publishedAt": "2026-12-12T06:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Apps",
+   "trending": true,
+   "hi": {
+    "title": "1 जनवरी को लॉगआउट नहीं होगा: व्हाट्सऐप और टेलीग्राम के लिए सिम-बाइंडिंग की अनिवार्य समय-सीमा हटी",
+    "summary": "दूरसंचार विभाग ने 1 जनवरी 2027 की वह समय-सीमा हटा दी है, जिसके तहत पंजीकृत सिम फ़ोन में न होने पर व्हाट्सऐप और टेलीग्राम उपयोगकर्ताओं को लॉगआउट करना पड़ता; अब कंपनियां चरणबद्ध तरीके से आगे बढ़ेंगी।"
+   },
+   "en": {
+    "title": "No January 1 logout: government drops mandatory SIM-binding deadline for WhatsApp, Telegram",
+    "summary": "The telecom department has dropped the January 1, 2027 deadline that would have forced WhatsApp and Telegram to log out users without their registered SIM, asking platforms to move in graded steps instead."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pratapgarh-132-grams-md-seized-one-accused-arrested-operation-trinetra-december-11-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pratapgarh-132-grams-md-seized-one-accused-arrested-operation-trinetra-december-11-hi.mp3",
@@ -1585,7 +1629,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-putin-holiday-ceasefire-ukraine-december-31-january-8-prisoner-exchange-december-11-hi.mp3",
    "breaking": false,
    "category": "World",
-   "featured": true,
+   "featured": false,
    "id": "trump-putin-holiday-ceasefire-ukraine-december-31-january-8-prisoner-exchange-december-11",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/trump-putin-holiday-ceasefire-ukraine-december-31-january-8-prisoner-exchange-december-11.jpg",
    "publishedAt": "2026-12-11T23:30:00+05:30",
@@ -3297,50 +3341,6 @@
    "en": {
     "title": "Fever, rashes, then two deaths in a week: health teams reach Lakhimpur village as mystery illness spreads fear",
     "summary": "Two students of a school in Assam's Lakhimpur district have died within a week after severe fever and skin rashes, and three others are in hospital with similar symptoms. Health teams, including ICMR officials, are collecting blood and water samples to find the cause."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cbse-75-percent-attendance-class-10-12-board-exams-2027-january-7-deadline-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cbse-75-percent-attendance-class-10-12-board-exams-2027-january-7-deadline-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Education",
-   "featured": false,
-   "id": "cbse-75-percent-attendance-class-10-12-board-exams-2027-january-7-deadline-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cbse-75-percent-attendance-class-10-12-board-exams-2027-january-7-deadline-december-11.jpg",
-   "publishedAt": "2026-12-11T17:00:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Board Exams",
-   "trending": true,
-   "hi": {
-    "title": "75% से कम उपस्थिति तो बोर्ड परीक्षा नहीं: सीबीएसई ने कक्षा 10 और 12 के कमी वाले मामलों के लिए 7 जनवरी की समय-सीमा तय की",
-    "summary": "सीबीएसई ने स्कूलों से कहा है कि 2027 की बोर्ड परीक्षाओं में बैठने के लिए कक्षा 10 और 12 के छात्रों की कम से कम 75% उपस्थिति ज़रूरी है, जिसकी गणना 1 जनवरी तक की होगी। दस्तावेज़ों समेत कमी वाले मामले 7 जनवरी तक क्षेत्रीय कार्यालयों तक पहुंचने चाहिए और 25% तक की छूट सिर्फ असली मामलों में ही मिलेगी।"
-   },
-   "en": {
-    "title": "Below 75% attendance, no board exam: CBSE fixes January 7 deadline for Class 10 and 12 shortage cases",
-    "summary": "CBSE has told schools that Class 10 and 12 students need at least 75% attendance to sit the 2027 board exams, counted as on January 1. Shortage cases with documents must reach regional offices by January 7, and relaxation of up to 25% will be considered only in genuine cases."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhubaneswar-duplex-fraud-14-retired-hal-employees-rs-686-crore-eow-case-december-11-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhubaneswar-duplex-fraud-14-retired-hal-employees-rs-686-crore-eow-case-december-11-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "bhubaneswar-duplex-fraud-14-retired-hal-employees-rs-686-crore-eow-case-december-11",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhubaneswar-duplex-fraud-14-retired-hal-employees-rs-686-crore-eow-case-december-11.jpg",
-   "publishedAt": "2026-12-11T16:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Scams & Fraud",
-   "trending": true,
-   "district": "Khordha",
-   "state": "Odisha",
-   "hi": {
-    "title": "डुप्लेक्स का सपना, 6.86 करोड़ रुपये गायब: 14 सेवानिवृत्त एचएएल कर्मचारियों की शिकायत पर बिल्डर के खिलाफ ईओडब्ल्यू का केस",
-    "summary": "14 सेवानिवृत्त एचएएल कर्मचारियों का कहना है कि उन्होंने भुवनेश्वर में डुप्लेक्स घरों के लिए पैसे दिए, लेकिन घर कभी नहीं मिले। ओडिशा ईओडब्ल्यू ने बिल्डर और उसके साझेदार के खिलाफ केस दर्ज कर पैसों के लेन-देन की जांच शुरू कर दी है।"
-   },
-   "en": {
-    "title": "Duplex dream, Rs 6.86 crore gone: Odisha EOW books builder over 14 retired HAL employees' complaint",
-    "summary": "Fourteen retired HAL employees say they paid for duplex houses in Bhubaneswar that were never handed over. The Odisha EOW has registered a case against the builder and his partner and begun probing the money trail."
    }
   }
  ]
