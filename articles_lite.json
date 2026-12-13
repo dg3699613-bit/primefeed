@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-14T01:08:15+05:30",
+ "updatedAt": "2026-12-14T01:18:14+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-kalindi-kunj-electric-taxi-crash-minor-girl-killed-5-injured-driver-detained-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-kalindi-kunj-electric-taxi-crash-minor-girl-killed-5-injured-driver-detained-december-13-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "delhi-kalindi-kunj-electric-taxi-crash-minor-girl-killed-5-injured-driver-detained-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-kalindi-kunj-electric-taxi-crash-minor-girl-killed-5-injured-driver-detained-december-13.jpg",
+   "publishedAt": "2026-12-14T01:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Delhi",
+   "trending": true,
+   "district": "South East Delhi",
+   "state": "Delhi",
+   "hi": {
+    "title": "दिल्ली के कालिंदी कुंज में बेकाबू इलेक्ट्रिक टैक्सी ने कुचला, नाबालिग लड़की की मौत, 5 घायल, चालक हिरासत में",
+    "summary": "दक्षिण-पूर्वी दिल्ली के कालिंदी कुंज में रविवार को एक इलेक्ट्रिक टैक्सी बेकाबू होकर कई वाहनों और राहगीरों से टकरा गई। एक नाबालिग लड़की को मृत अवस्था में अस्पताल लाया गया, 5 लोग घायल हैं और पुलिस ने चालक को हिरासत में लेकर वाहन जब्त कर लिया है।"
+   },
+   "en": {
+    "title": "Out-of-control electric taxi kills minor girl in Delhi's Kalindi Kunj, 5 injured, driver detained",
+    "summary": "An electric taxi went out of control in southeast Delhi's Kalindi Kunj on Sunday and hit several vehicles and pedestrians. A minor girl was brought dead to hospital, 5 people are injured, and police have detained the driver and seized the vehicle."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-lands-miami-g20-summit-trump-bilateral-trade-deal-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-lands-miami-g20-summit-trump-bilateral-trade-deal-december-14-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": true,
+   "id": "pm-modi-lands-miami-g20-summit-trump-bilateral-trade-deal-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pm-modi-lands-miami-g20-summit-trump-bilateral-trade-deal-december-14.jpg",
+   "publishedAt": "2026-12-14T01:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "USA",
+   "trending": true,
+   "hi": {
+    "title": "जी20 शिखर सम्मेलन के लिए मियामी पहुंचे पीएम मोदी, ट्रंप से मुलाकात और व्यापार समझौते पर नजर",
+    "summary": "प्रधानमंत्री नरेंद्र मोदी 14 और 15 दिसंबर को होने वाले 21वें जी20 नेताओं के शिखर सम्मेलन के लिए मियामी पहुंच गए हैं। सम्मेलन के इतर अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप से उनकी द्विपक्षीय मुलाकात की संभावना है और दोनों पक्ष व्यापार समझौते पर प्रगति के संकेत दे चुके हैं।"
+   },
+   "en": {
+    "title": "PM Modi lands in Miami for G20 summit, Trump bilateral and trade deal in focus",
+    "summary": "Prime Minister Narendra Modi has arrived in Miami for the 21st G20 Leaders' Summit on December 14 and 15. A bilateral meeting with US President Donald Trump is expected on the sidelines, with both sides signalling progress on a trade agreement."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-narela-two-minor-sisters-found-dead-locked-house-mother-elder-sister-critically-injured-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-narela-two-minor-sisters-found-dead-locked-house-mother-elder-sister-critically-injured-december-13-hi.mp3",
@@ -446,7 +490,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/asansol-chinakuri-mine-blast-one-dead-dozens-feared-trapped-ndrf-december-13-hi.mp3",
    "breaking": true,
    "category": "State & Local",
-   "featured": true,
+   "featured": false,
    "id": "asansol-chinakuri-mine-blast-one-dead-dozens-feared-trapped-ndrf-december-13",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/asansol-chinakuri-mine-blast-one-dead-dozens-feared-trapped-ndrf-december-13.jpg",
    "publishedAt": "2026-12-13T23:25:00+05:30",
@@ -3287,52 +3331,6 @@
    "en": {
     "title": "14,000 kg ganja seized in Dhule, guarded plants vanish overnight, minister warns police could face jail",
     "summary": "A multi-day crackdown in Shirpur taluka's Satpuda forest belt has uncovered a vast illegal cannabis cultivation. After plants kept under local police watch were cut and taken away at night, guardian minister Jaykumar Rawal has warned of stern action."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/diljit-dosanjh-mullanpur-first-pca-concert-packed-stadium-traffic-chaos-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/diljit-dosanjh-mullanpur-first-pca-concert-packed-stadium-traffic-chaos-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Entertainment",
-   "featured": false,
-   "id": "diljit-dosanjh-mullanpur-first-pca-concert-packed-stadium-traffic-chaos-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/diljit-dosanjh-mullanpur-first-pca-concert-packed-stadium-traffic-chaos-december-13.jpg",
-   "publishedAt": "2026-12-13T12:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Music",
-   "trending": true,
-   "district": "SAS Nagar",
-   "state": "Punjab",
-   "hi": {
-    "title": "मुल्लांपुर में दिलजीत का पहला कंसर्ट, 38,000 क्षमता वाला स्टेडियम खचाखच भरा, लौटते समय घंटों जाम में फंसे प्रशंसक",
-    "summary": "पीसीए स्टेडियम में पहली बार हुए कंसर्ट में दिलजीत दोसांझ ने हजारों प्रशंसकों के सामने प्रस्तुति दी। कार्यक्रम खत्म होने के बाद खराब पार्किंग और ट्रैफिक प्रबंधन के कारण लोगों को 1 घंटे से ज्यादा समय तक सड़कों पर फंसा रहना पड़ा।"
-   },
-   "en": {
-    "title": "Diljit's first Mullanpur concert packs 38,000-capacity stadium, fans stuck in traffic for over an hour on way out",
-    "summary": "Diljit Dosanjh performed before thousands at the first concert ever held at the PCA Stadium in Mullanpur. After the show, poor parking and traffic management left people stranded on the roads for more than an hour."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/begusarai-national-lok-adalat-16-benches-elderly-woman-rs-4000-help-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/begusarai-national-lok-adalat-16-benches-elderly-woman-rs-4000-help-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "begusarai-national-lok-adalat-16-benches-elderly-woman-rs-4000-help-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/begusarai-national-lok-adalat-16-benches-elderly-woman-rs-4000-help-december-13.jpg",
-   "publishedAt": "2026-12-13T12:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "district": "Begusarai",
-   "state": "Bihar",
-   "hi": {
-    "title": "बेगूसराय लोक अदालत: 500 रुपये लेकर आईं बुजुर्ग महिला, न्यायिक अधिकारी ने 4,000 रुपये देकर निपटाया मामला",
-    "summary": "बेगूसराय व्यवहार न्यायालय परिसर में शनिवार को राष्ट्रीय लोक अदालत लगी, जिसमें कुल 16 बेंचों पर सुलहनीय मामलों की सुनवाई हुई। वन विभाग के 13,000 रुपये जुर्माने वाले मामले में एक बुजुर्ग महिला सिर्फ 500 रुपये लेकर पहुंचीं, तो जिला विधिक सेवा प्राधिकार के सचिव ने 4,000 रुपये की मदद कर उनका मामला निपटवा दिया।"
-   },
-   "en": {
-    "title": "Begusarai Lok Adalat: Elderly woman came with Rs 500, judicial officer gave Rs 4,000 to settle her case",
-    "summary": "A National Lok Adalat was held at the Begusarai civil court campus on Saturday, with 16 benches hearing compoundable cases across the district. An elderly woman facing a Rs 13,000 forest department fine had brought only Rs 500, so the District Legal Services Authority secretary helped her with Rs 4,000 and got her case disposed of."
    }
   }
  ]
