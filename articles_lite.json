@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-14T03:08:02+05:30",
+ "updatedAt": "2026-12-14T03:18:16+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/asansol-chinakuri-mine-blast-two-dead-five-rescued-48-feared-trapped-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/asansol-chinakuri-mine-blast-two-dead-five-rescued-48-feared-trapped-december-14-hi.mp3",
+   "breaking": true,
+   "category": "State & Local",
+   "featured": false,
+   "id": "asansol-chinakuri-mine-blast-two-dead-five-rescued-48-feared-trapped-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/asansol-chinakuri-mine-blast-two-dead-five-rescued-48-feared-trapped-december-14.jpg",
+   "publishedAt": "2026-12-14T03:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "West Bengal",
+   "trending": true,
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "आसनसोल खदान धमाका: 2 मजदूरों की मौत, 5 बाहर निकाले गए, 48 अब भी फंसे होने की आशंका",
+    "summary": "कुल्टी की चिनाकुरी नंबर 3 खदान में धमाके के बाद बचाव दल 6 पिलर तक उतर चुका है और 32 पिलर तक जाएगा। वेंटिलेटर फैन बंद होने से अंदर की हालत और मुश्किल हो गई है, मुख्यमंत्री ने रात भर बचाव चलाने के निर्देश दिए हैं।"
+   },
+   "en": {
+    "title": "Asansol mine blast: 2 workers dead, 5 rescued, 48 still feared trapped",
+    "summary": "Rescue teams at the Chinakuri No. 3 colliery in Kulti have descended up to six pillars and will go down to 32, with the ventilator fan knocked out by the blast. The chief minister has directed that the rescue run through the night."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/italy-beat-spain-3-1-first-fifa-u17-world-cup-title-qatar-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/italy-beat-spain-3-1-first-fifa-u17-world-cup-title-qatar-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": false,
+   "id": "italy-beat-spain-3-1-first-fifa-u17-world-cup-title-qatar-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/italy-beat-spain-3-1-first-fifa-u17-world-cup-title-qatar-december-13.jpg",
+   "publishedAt": "2026-12-14T03:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Football",
+   "trending": true,
+   "hi": {
+    "title": "इटली ने स्पेन को 3-1 से हराकर पहली बार जीता फीफा अंडर-17 वर्ल्ड कप",
+    "summary": "कतर के अल रय्यान में खेले गए फाइनल में लांडी ने दूसरे मिनट में गोल किया, टुंकारा ने पेनल्टी से बराबरी की, लेकिन पेरिलो और कासाग्रांदे के गोलों ने इटली को पहला अंडर-17 विश्व खिताब दिला दिया।"
+   },
+   "en": {
+    "title": "Italy beat Spain 3-1 to win first FIFA U17 World Cup title in Qatar",
+    "summary": "Jacopo Landi scored in the second minute of the final in Al Rayyan, Ebrima Tunkara levelled from the penalty spot, but goals from Diego Perillo and Tommaso Casagrande gave Italy their first Under-17 world title."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuttack-cji-surya-kant-nyaya-sadan-odisha-advocate-general-routine-appeals-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuttack-cji-surya-kant-nyaya-sadan-odisha-advocate-general-routine-appeals-december-13-hi.mp3",
@@ -3281,50 +3325,6 @@
    "en": {
     "title": "Mauritius tourist undergoes awake brain surgery in Srinagar, speech preserved as tumour pressure eased",
     "summary": "A tourist from Mauritius underwent navigation-guided awake brain surgery at Paras Health Srinagar after developing speech and comprehension difficulties during a family trip to Kashmir. Tests found a left temporal brain tumour."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bjp-95-member-national-executive-nitin-nabin-35-special-invitees-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bjp-95-member-national-executive-nitin-nabin-35-special-invitees-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "bjp-95-member-national-executive-nitin-nabin-35-special-invitees-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bjp-95-member-national-executive-nitin-nabin-35-special-invitees-december-13.jpg",
-   "publishedAt": "2026-12-13T14:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "BJP",
-   "trending": true,
-   "hi": {
-    "title": "भाजपा की 95 सदस्यीय राष्ट्रीय कार्यकारिणी घोषित, मोदी-आडवाणी समेत बड़े नाम, 35 विशेष आमंत्रित सदस्य भी तय",
-    "summary": "भाजपा अध्यक्ष नितिन नवीन ने 95 सदस्यीय राष्ट्रीय कार्यकारिणी का गठन तत्काल प्रभाव से किया है। सूची में प्रधानमंत्री नरेंद्र मोदी, लालकृष्ण आडवाणी और मुरली मनोहर जोशी समेत वरिष्ठ नेता हैं, साथ ही 35 विशेष आमंत्रित सदस्य भी नियुक्त किए गए हैं।"
-   },
-   "en": {
-    "title": "BJP announces 95-member national executive with Modi and Advani, names 35 special invitees",
-    "summary": "BJP president Nitin Nabin has constituted the party's 95-member National Executive Committee with immediate effect, led by Prime Minister Narendra Modi, L K Advani and Murli Manohar Joshi, and appointed 35 special invitee members."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kollam-three-keralites-arrested-tuljapur-rs-2-5-crore-car-robbery-mastermind-absconding-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kollam-three-keralites-arrested-tuljapur-rs-2-5-crore-car-robbery-mastermind-absconding-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "kollam-three-keralites-arrested-tuljapur-rs-2-5-crore-car-robbery-mastermind-absconding-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kollam-three-keralites-arrested-tuljapur-rs-2-5-crore-car-robbery-mastermind-absconding-december-13.jpg",
-   "publishedAt": "2026-12-13T14:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Kollam",
-   "state": "Kerala",
-   "hi": {
-    "title": "तुलजापुर में कार से ₹2.5 करोड़ की लूट, केरल के 3 आरोपी गिरफ्तार, मास्टरमाइंड फरार",
-    "summary": "महाराष्ट्र के तुलजापुर में कार सवारों से ₹2.5 करोड़ लूटने के मामले में केरल के 3 आरोपियों को गिरफ्तार किया गया है। महाराष्ट्र पुलिस ने कोल्लम ग्रामीण पुलिस की मदद से शनिवार को गिरफ्तारी की, जबकि कथित मास्टरमाइंड अब भी फरार है।"
-   },
-   "en": {
-    "title": "3 Keralites arrested for Rs 2.5 crore car robbery in Tuljapur, mastermind still absconding",
-    "summary": "Three men from Kerala have been arrested over the robbery of Rs 2.5 crore from car occupants in Tuljapur, Maharashtra. Maharashtra Police made the arrests on Saturday with help from Kollam Rural Police, while the alleged mastermind remains absconding."
    }
   }
  ]
