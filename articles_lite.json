@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-13T15:56:57+05:30",
+ "updatedAt": "2026-12-13T16:08:23+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/himachal-snowfall-185-roads-blocked-lahaul-spiti-77-transformers-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/himachal-snowfall-185-roads-blocked-lahaul-spiti-77-transformers-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "himachal-snowfall-185-roads-blocked-lahaul-spiti-77-transformers-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/himachal-snowfall-185-roads-blocked-lahaul-spiti-77-transformers-december-13.jpg",
+   "publishedAt": "2026-12-13T16:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Rainfall",
+   "trending": true,
+   "hi": {
+    "title": "हिमाचल में बर्फबारी का असर घटा, फिर भी 185 सड़कें बंद, लाहौल-स्पीति सबसे ज्यादा प्रभावित",
+    "summary": "राज्य आपातकालीन संचालन केंद्र के मुताबिक रविवार सुबह हिमाचल प्रदेश में 2 राष्ट्रीय राजमार्गों समेत 185 सड़कें बंद रहीं। 77 बिजली ट्रांसफार्मर और 6 पेयजल योजनाएं भी प्रभावित हैं, हालांकि शनिवार शाम के मुकाबले हालात में सुधार हुआ है।"
+   },
+   "en": {
+    "title": "Himachal snowfall impact eases, 185 roads still blocked, Lahaul-Spiti worst hit",
+    "summary": "According to the State Emergency Operation Centre, 185 roads including two national highways remained blocked in Himachal Pradesh on Sunday morning. Seventy-seven electricity transformers and six water supply schemes are also affected, though the situation has improved since Saturday evening."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dgca-airlines-manual-check-in-boarding-it-outage-backup-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dgca-airlines-manual-check-in-boarding-it-outage-backup-december-13-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "dgca-airlines-manual-check-in-boarding-it-outage-backup-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dgca-airlines-manual-check-in-boarding-it-outage-backup-december-13.jpg",
+   "publishedAt": "2026-12-13T16:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Government & Policy",
+   "trending": false,
+   "hi": {
+    "title": "सिस्टम ठप हो तो हाथ से होगा चेक-इन, डीजीसीए ने एयरलाइंस को बैकअप तैयार रखने को कहा",
+    "summary": "नागरिक उड्डयन नियामक डीजीसीए ने सभी अनुसूचित एयरलाइंस से कहा है कि आईटी सिस्टम ठप होने की स्थिति में चेक-इन, बोर्डिंग और सामान संभालने की मैनुअल व्यवस्था तैयार रखें। किसी बड़े सिस्टम फेल होने पर एयरलाइन को 2 घंटे के अंदर डीजीसीए को सूचना देनी होगी।"
+   },
+   "en": {
+    "title": "Manual check-in if systems crash, DGCA tells airlines to keep backups ready",
+    "summary": "Aviation regulator DGCA has asked all scheduled airlines to keep manual arrangements ready for check-in, boarding and baggage handling in case of an IT outage. Airlines must inform the DGCA within two hours of any major system failure affecting flight operations."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-janadesh-parab-51000-families-pucca-houses-nitin-nabin-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-janadesh-parab-51000-families-pucca-houses-nitin-nabin-december-13-hi.mp3",
@@ -3299,50 +3341,6 @@
    "en": {
     "title": "Rs 4.54 crore school building and girls hostel opened in Budgam's Khansahib",
     "summary": "Education Minister Shameema Firdous on Saturday inaugurated a new building at Government Higher Secondary School Wager and a girls hostel in Khansahib in Budgam district, projects together costing over Rs 4.54 crore."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-canada-sign-defence-skills-pacts-ottawa-carney-deep-strategic-partnership-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-canada-sign-defence-skills-pacts-ottawa-carney-deep-strategic-partnership-december-12-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "featured": false,
-   "id": "india-canada-sign-defence-skills-pacts-ottawa-carney-deep-strategic-partnership-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-canada-sign-defence-skills-pacts-ottawa-carney-deep-strategic-partnership-december-12.jpg",
-   "publishedAt": "2026-12-13T03:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "National",
-   "trending": true,
-   "hi": {
-    "title": "ओटावा में भारत-कनाडा के रक्षा और कौशल समझौते, कार्नी बोले, पीढ़ियों तक चलने वाली साझेदारी की नींव रख रहे हैं",
-    "summary": "प्रधानमंत्री नरेंद्र मोदी की ओटावा यात्रा के दौरान भारत और कनाडा ने सुरक्षा, रक्षा सहयोग और कौशल से जुड़े समझौतों पर हस्ताक्षर किए। पार्लियामेंट हिल पर गार्ड ऑफ ऑनर के बाद कनाडा के प्रधानमंत्री मार्क कार्नी ने कहा कि दोनों देश गहरी रणनीतिक साझेदारी की नींव रख रहे हैं।"
-   },
-   "en": {
-    "title": "India, Canada sign defence and skills pacts in Ottawa as Carney promises partnership built through generations",
-    "summary": "India and Canada signed security, defence cooperation and skills agreements during Prime Minister Narendra Modi's Ottawa visit. After a ceremonial Guard of Honour on Parliament Hill, Canadian Prime Minister Mark Carney said the two countries are laying the foundations of a deep strategic partnership."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhemaji-thousands-block-nh-15-sissiborgaon-co-district-office-silapathar-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhemaji-thousands-block-nh-15-sissiborgaon-co-district-office-silapathar-december-12-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "dhemaji-thousands-block-nh-15-sissiborgaon-co-district-office-silapathar-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dhemaji-thousands-block-nh-15-sissiborgaon-co-district-office-silapathar-december-12.jpg",
-   "publishedAt": "2026-12-13T03:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": true,
-   "district": "Dhemaji",
-   "state": "Assam",
-   "hi": {
-    "title": "धेमाजी में हजारों लोगों ने NH-15 जाम किया, सिसिबोरगांव में ही सह-जिला कार्यालय की मांग",
-    "summary": "असम के धेमाजी जिले के सिसिबोरगांव में शनिवार शाम हजारों लोग सड़क पर उतर आए और राष्ट्रीय राजमार्ग 15 को जाम कर दिया। उनकी मांग है कि नया सिसिबोरगांव सह-जिला कार्यालय सिलापथार की जगह सिसिबोरगांव में ही खोला जाए।"
-   },
-   "en": {
-    "title": "Thousands block NH-15 in Dhemaji, demand Sissiborgaon co-district office at home, not Silapathar",
-    "summary": "Thousands of residents blocked National Highway 15 in Sissiborgaon in Assam's Dhemaji district on Saturday evening, demanding that the newly created Sissiborgaon co-district office be set up in their area instead of Silapathar."
    }
   }
  ]
