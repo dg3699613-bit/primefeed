@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T21:06:34+05:30",
+ "updatedAt": "2026-12-13T21:15:50+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sivasagar-bir-lachit-sena-ultimatum-muslim-vendors-farmers-market-abmsu-protest-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sivasagar-bir-lachit-sena-ultimatum-muslim-vendors-farmers-market-abmsu-protest-december-13-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "sivasagar-bir-lachit-sena-ultimatum-muslim-vendors-farmers-market-abmsu-protest-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sivasagar-bir-lachit-sena-ultimatum-muslim-vendors-farmers-market-abmsu-protest-december-13.jpg",
+   "publishedAt": "2026-12-13T21:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true,
+   "district": "Sivasagar",
+   "state": "Assam",
+   "hi": {
+    "title": "शिवसागर के किसान बाज़ार में वीर लाचित सेना का अल्टीमेटम, मुस्लिम सब्ज़ी विक्रेताओं को बाज़ार छोड़ने को कहा; एबीएमएसयू ने अदालत जाने की चेतावनी दी",
+    "summary": "असम के शिवसागर में वीर लाचित सेना के नेता श्रृंखल चालिहा ने रविवार के किसान बाज़ार में कुछ मुस्लिम सब्ज़ी विक्रेताओं को दुकान बंद कर बाज़ार छोड़ने का अल्टीमेटम दिया। संगठन ने इसे 8 दिसंबर की नेल्ली हिंसा से जोड़ा, जबकि ऑल असम माइनॉरिटी स्टूडेंट्स यूनियन ने इसे नफ़रत फैलाने वाला कदम बताकर राज्यव्यापी विरोध और कानूनी लड़ाई की घोषणा की है।"
+   },
+   "en": {
+    "title": "Bir Lachit Sena gives ultimatum to Muslim vendors at Sivasagar farmers' market, ABMSU vows court fight and statewide protests",
+    "summary": "Bir Lachit Sena leader Shrinkhal Chaliha confronted Muslim vegetable vendors at the Sunday farmers' market in Assam's Sivasagar and ordered them to shut their stalls and leave, linking the drive to the December 8 Nellie violence. The All Assam Minority Students' Union condemned the threats and announced statewide protests and legal action."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kusal-mendis-century-sri-lanka-253-2-chasing-341-india-visakhapatnam-odi-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kusal-mendis-century-sri-lanka-253-2-chasing-341-india-visakhapatnam-odi-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": true,
+   "id": "kusal-mendis-century-sri-lanka-253-2-chasing-341-india-visakhapatnam-odi-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kusal-mendis-century-sri-lanka-253-2-chasing-341-india-visakhapatnam-odi-december-13.jpg",
+   "publishedAt": "2026-12-13T21:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cricket",
+   "trending": true,
+   "hi": {
+    "title": "कुसल मेंडिस का शतक, रत्नायके के साथ 202 रन की साझेदारी; श्रीलंका 253/2, भारत के 341 के जवाब में जीत से 88 रन दूर",
+    "summary": "विशाखापत्तनम वनडे में कप्तान कुसल मेंडिस ने 81 गेंदों में शतक जड़कर श्रीलंका को भारत के 341 रन के लक्ष्य के करीब पहुंचा दिया है। पवन रत्नायके 89 रन पर नाबाद हैं और दोनों तीसरे विकेट के लिए 202 रन जोड़ चुके हैं। श्रीलंका को जीत के लिए 106 गेंदों में 88 रन चाहिए।"
+   },
+   "en": {
+    "title": "Kusal Mendis century and 202-run stand with Rathnayake take Sri Lanka to 253/2, 88 away from India's 341 in Visakhapatnam ODI",
+    "summary": "Sri Lanka captain Kusal Mendis struck a century off 81 balls and shared an unbroken 202-run third-wicket stand with Pavan Rathnayake (89 not out) to take the visitors to 253/2 chasing India's 341 in the first ODI in Visakhapatnam. Sri Lanka need 88 runs from 106 balls with eight wickets in hand."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sirohi-cyber-fraud-six-arrested-e-mitra-operator-hitesh-rawal-police-raids-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sirohi-cyber-fraud-six-arrested-e-mitra-operator-hitesh-rawal-police-raids-december-13-hi.mp3",
@@ -117,7 +161,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sri-lanka-195-2-28-overs-mendis-79-rathnayake-63-chase-341-india-visakhapatnam-december-13-hi.mp3",
    "breaking": false,
    "category": "Cricket & Sports",
-   "featured": true,
+   "featured": false,
    "id": "sri-lanka-195-2-28-overs-mendis-79-rathnayake-63-chase-341-india-visakhapatnam-december-13",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sri-lanka-195-2-28-overs-mendis-79-rathnayake-63-chase-341-india-visakhapatnam-december-13.jpg",
    "publishedAt": "2026-12-13T20:55:00+05:30",
@@ -3305,52 +3349,6 @@
    "en": {
     "title": "Tura: Govt has given nearly Rs 200 crore advance for GHADC salaries, December pay plus 2 months' backlog released",
     "summary": "Chief Minister Conrad Sangma said Garo Hills Autonomous District Council staff are now getting monthly salaries regularly and the old backlog is being cleared, even as the employees' association demands at least 15 of the 30 pending months."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/prayagraj-mahakumbh-stampede-judicial-report-up-cabinet-assembly-37-deaths-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/prayagraj-mahakumbh-stampede-judicial-report-up-cabinet-assembly-37-deaths-december-12-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "prayagraj-mahakumbh-stampede-judicial-report-up-cabinet-assembly-37-deaths-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/prayagraj-mahakumbh-stampede-judicial-report-up-cabinet-assembly-37-deaths-december-12.jpg",
-   "publishedAt": "2026-12-13T08:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Uttar Pradesh",
-   "trending": true,
-   "district": "Prayagraj",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "प्रयागराज महाकुंभ भगदड़: 37 मौतों की न्यायिक जांच रिपोर्ट सदन में रखेगी योगी सरकार, कैबिनेट ने दी मंजूरी",
-    "summary": "करीब 11 महीने बाद रिपोर्ट विधानसभा के पटल पर आएगी। आयोग ने भीड़ प्रबंधन और निगरानी की खामियों को हादसे की बड़ी वजह बताया है, जबकि किसी अफवाह या आतंकी साजिश से इनकार किया है।"
-   },
-   "en": {
-    "title": "Prayagraj Mahakumbh stampede: Yogi govt to table judicial report on 37 deaths in Assembly, Cabinet clears proposal",
-    "summary": "The report will reach the House after nearly 11 months. The commission has pointed to crowd-management and monitoring failures behind the tragedy, while ruling out any rumour or terror conspiracy."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anakapalli-wrong-side-car-apsrtc-bus-collision-five-killed-three-women-shankaram-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anakapalli-wrong-side-car-apsrtc-bus-collision-five-killed-three-women-shankaram-december-13-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "anakapalli-wrong-side-car-apsrtc-bus-collision-five-killed-three-women-shankaram-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/anakapalli-wrong-side-car-apsrtc-bus-collision-five-killed-three-women-shankaram-december-13.jpg",
-   "publishedAt": "2026-12-13T08:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "South India",
-   "trending": false,
-   "district": "Anakapalli",
-   "state": "Andhra Pradesh",
-   "hi": {
-    "title": "अनकापल्ली में 1 बजे रॉन्ग साइड से आ रही कार बस से टकराई, 3 महिलाओं समेत 5 की मौत",
-    "summary": "7 लोग पेंदुर्ती से माकवरापालेम जा रहे थे। शंकरम के पास एनएच-16 पर रॉन्ग साइड चल रही कार सबरीमाला जा रहे अयप्पा भक्तों की आरटीसी बस से आमने-सामने टकरा गई। 2 अन्य की हालत गंभीर है।"
-   },
-   "en": {
-    "title": "Wrong-side car rams APSRTC bus in Anakapalli at 1 am, 5 killed including 3 women",
-    "summary": "Seven people were travelling from Pendurthi to Makavarapalem when their car, allegedly on the wrong side of NH-16 near Shankaram, hit an RTC bus carrying Ayyappa devotees to Sabarimala. Two others are critical."
    }
   }
  ]
