@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-14T04:18:39+05:30",
+ "updatedAt": "2026-12-14T04:29:18+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/aligarh-amu-jinnah-portrait-bjp-right-wing-protest-effigy-burnt-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/aligarh-amu-jinnah-portrait-bjp-right-wing-protest-effigy-burnt-december-13-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "aligarh-amu-jinnah-portrait-bjp-right-wing-protest-effigy-burnt-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/aligarh-amu-jinnah-portrait-bjp-right-wing-protest-effigy-burnt-december-13.jpg",
+   "publishedAt": "2026-12-14T04:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Uttar Pradesh",
+   "trending": true,
+   "district": "Aligarh",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "अलीगढ़ में एएमयू की जिन्ना तस्वीर पर फिर बवाल, भाजपा और दक्षिणपंथी संगठनों ने फूंका पुतला",
+    "summary": "अलीगढ़ मुस्लिम विश्वविद्यालय के छात्रसंघ हॉल में लगी मोहम्मद अली जिन्ना की तस्वीर हटाने की मांग को लेकर रविवार को भाजपा और दक्षिणपंथी संगठनों ने प्रदर्शन किया और जिन्ना का पुतला फूंका। प्रदर्शनकारियों ने राष्ट्रपति के नाम ज्ञापन सौंपा, जबकि विश्वविद्यालय प्रशासन ने इस विवाद को अनावश्यक बताया है।"
+   },
+   "en": {
+    "title": "Jinnah portrait row returns to AMU as BJP and right-wing groups burn effigy in Aligarh",
+    "summary": "BJP and right-wing groups protested in Aligarh on Sunday demanding the removal of Muhammad Ali Jinnah's portrait from the AMU students' union hall and burnt his effigy. The university administration has called the renewed controversy unnecessary."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/former-canadian-prime-minister-paul-martin-dies-88-g20-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/former-canadian-prime-minister-paul-martin-dies-88-g20-december-13-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "former-canadian-prime-minister-paul-martin-dies-88-g20-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/former-canadian-prime-minister-paul-martin-dies-88-g20-december-13.jpg",
+   "publishedAt": "2026-12-14T04:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true,
+   "hi": {
+    "title": "कनाडा के पूर्व प्रधानमंत्री पॉल मार्टिन का 88 साल की उम्र में निधन, जी20 बनाने में निभाई थी अहम भूमिका",
+    "summary": "कनाडा के 21वें प्रधानमंत्री पॉल मार्टिन का 88 साल की उम्र में निधन हो गया है। वित्त मंत्री रहते हुए उन्होंने देश का संघीय घाटा खत्म किया था और 1999 में जी20 के गठन में अहम भूमिका निभाई थी। प्रधानमंत्री मार्क कार्नी ने उन्हें श्रद्धांजलि दी है।"
+   },
+   "en": {
+    "title": "Former Canadian prime minister Paul Martin, who helped create the G20, dies at 88",
+    "summary": "Paul Martin, Canada's 21st prime minister, has died at 88. As finance minister he eliminated the country's federal deficit, and in 1999 he played a key role in creating the G20. Prime Minister Mark Carney paid tribute to him."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/salt-lake-suv-rams-app-cab-eight-year-old-aratrika-killed-four-injured-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/salt-lake-suv-rams-app-cab-eight-year-old-aratrika-killed-four-injured-december-13-hi.mp3",
@@ -102,7 +146,7 @@
    "sub": "Railways",
    "trending": true,
    "hi": {
-    "title": "रेलवे के 90-100 वीआईपी सैलून कोच एक साल में खत्म होंगे, मंत्री वैष्णव ने अपना सैलून भी छोड़ा",
+    "title": "रेलवे के 90-100 वीआईपी सैलून कोच 1 साल में खत्म होंगे, मंत्री वैष्णव ने अपना सैलून भी छोड़ा",
     "summary": "रेल मंत्री अश्विनी वैष्णव ने जयपुर में कहा कि अधिकारियों के सैलून कोच की जगह आधुनिक इंस्पेक्शन ट्रेनें आएंगी। उन्होंने कहा कि रेलवे की असली प्राथमिकता जनरल, स्लीपर और थर्ड एसी के यात्री हैं, फर्स्ट एसी नहीं।"
    },
    "en": {
@@ -3273,52 +3317,6 @@
    "en": {
     "title": "Police lathi-charge Sheopur protesters over wedding procession stone-pelting, tent removed",
     "summary": "Police lathi-charged protesters who had been sitting outside Kotwali police station for over 30 hours on Sunday morning. The protesters are demanding NSA action, bulldozer action against the accused and removal of the SP."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rohit-sharma-fifty-joins-kohli-india-100-partnership-sri-lanka-visakhapatnam-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rohit-sharma-fifty-joins-kohli-india-100-partnership-sri-lanka-visakhapatnam-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "rohit-sharma-fifty-joins-kohli-india-100-partnership-sri-lanka-visakhapatnam-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rohit-sharma-fifty-joins-kohli-india-100-partnership-sri-lanka-visakhapatnam-december-13.jpg",
-   "publishedAt": "2026-12-13T15:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cricket",
-   "trending": true,
-   "district": "Visakhapatnam",
-   "state": "Andhra Pradesh",
-   "hi": {
-    "title": "रोहित का भी अर्धशतक, कोहली के साथ 100 रन की साझेदारी, भारत मजबूत स्थिति में",
-    "summary": "विशाखापत्तनम में श्रीलंका के खिलाफ पहले वनडे में रोहित शर्मा ने छक्के के साथ अर्धशतक पूरा किया। कोहली पहले ही अर्धशतक लगा चुके थे और दोनों की साझेदारी 100 रन के पार पहुंच गई।"
-   },
-   "en": {
-    "title": "Rohit Sharma fifty joins Kohli as India cross 100 partnership against Sri Lanka in Visakhapatnam",
-    "summary": "Rohit Sharma completed his half-century with a six in the first ODI against Sri Lanka in Visakhapatnam. Kohli had already reached his fifty and their partnership crossed 100 runs."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mirzapur-apna-dal-s-dharmendra-patel-scorpio-firing-rajgarh-brothers-escape-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mirzapur-apna-dal-s-dharmendra-patel-scorpio-firing-rajgarh-brothers-escape-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "mirzapur-apna-dal-s-dharmendra-patel-scorpio-firing-rajgarh-brothers-escape-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mirzapur-apna-dal-s-dharmendra-patel-scorpio-firing-rajgarh-brothers-escape-december-13.jpg",
-   "publishedAt": "2026-12-13T15:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Mirzapur",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "मीरजापुर में अपना दल (एस) नेता की स्कॉर्पियो पर ताबड़तोड़ फायरिंग, 2 भाई बाल-बाल बचे",
-    "summary": "राजगढ़ थाना क्षेत्र के तलरे जंगल में शनिवार देर रात करीब 1 बजे बाइक सवार हमलावरों ने धर्मेंद्र पटेल और उनके भाई जितेंद्र पटेल की स्कॉर्पियो पर गोलियां चलाईं। गाड़ी के शीशे टूट गए, लेकिन दोनों भाई सुरक्षित बच गए।"
-   },
-   "en": {
-    "title": "Gunmen fire at Apna Dal (S) leader Dharmendra Patel Scorpio in Mirzapur, two brothers escape",
-    "summary": "Bike-borne attackers opened fire on Dharmendra Patel and his brother Jitendra Patel near Talre forest in Rajgarh late on Saturday night. The Scorpio windows were shattered, but both brothers escaped unhurt."
    }
   }
  ]
