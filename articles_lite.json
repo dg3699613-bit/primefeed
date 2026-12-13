@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T10:28:18+05:30",
+ "updatedAt": "2026-12-13T10:40:31+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sikar-densest-fog-season-visibility-10-metres-cold-wave-yellow-alert-december-15-16-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sikar-densest-fog-season-visibility-10-metres-cold-wave-yellow-alert-december-15-16-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "sikar-densest-fog-season-visibility-10-metres-cold-wave-yellow-alert-december-15-16-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sikar-densest-fog-season-visibility-10-metres-cold-wave-yellow-alert-december-15-16-december-13.jpg",
+   "publishedAt": "2026-12-13T10:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "IMD Alerts",
+   "trending": false,
+   "district": "Sikar",
+   "state": "Rajasthan",
+   "hi": {
+    "title": "सीकर में सीजन का सबसे घना कोहरा, विजिबिलिटी सिर्फ 10 मीटर; 15-16 दिसंबर को शीतलहर का येलो अलर्ट",
+    "summary": "सीकर में रविवार सुबह इस सीजन का सबसे घना कोहरा छाया और विजिबिलिटी 10 मीटर रह गई। न्यूनतम तापमान 4 डिग्री से ज्यादा गिरा है और जयपुर मौसम केंद्र ने 15-16 दिसंबर को शीतलहर का येलो अलर्ट जारी किया है।"
+   },
+   "en": {
+    "title": "Sikar wrapped in season's densest fog, visibility down to 10 metres; cold wave yellow alert for December 15-16",
+    "summary": "Sikar woke to the season's densest fog on Sunday, with visibility down to 10 metres and the minimum temperature falling by more than 4 degrees. The Jaipur weather centre has issued a cold wave yellow alert for December 15 and 16."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/priyadarshini-mattoo-convict-santosh-singh-apology-letter-delhi-high-court-premature-release-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/priyadarshini-mattoo-convict-santosh-singh-apology-letter-delhi-high-court-premature-release-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "priyadarshini-mattoo-convict-santosh-singh-apology-letter-delhi-high-court-premature-release-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/priyadarshini-mattoo-convict-santosh-singh-apology-letter-delhi-high-court-premature-release-december-13.jpg",
+   "publishedAt": "2026-12-13T10:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": true,
+   "hi": {
+    "title": "प्रियदर्शिनी मट्टू केस: 30 साल बाद दोषी संतोष सिंह ने माफीनामा दिया, समय से पहले रिहाई के लिए हाई कोर्ट में अर्जी",
+    "summary": "1996 के प्रियदर्शिनी मट्टू दुष्कर्म और हत्या मामले में उम्रकैद काट रहे संतोष कुमार सिंह ने दिल्ली हाई कोर्ट में माफी का पत्र दिया है। वह 21 साल से ज्यादा जेल काटने और सुधर जाने का दावा कर समय से पहले रिहाई मांग रहे हैं, परिवार ने विरोध किया है।"
+   },
+   "en": {
+    "title": "Priyadarshini Mattoo case: Convict Santosh Singh tenders apology in High Court, seeks premature release after 21 years in jail",
+    "summary": "Santosh Kumar Singh, serving a life sentence for the 1996 rape and murder of law student Priyadarshini Mattoo, has tendered a letter of apology in the Delhi High Court while seeking premature release. Mattoo’s family has opposed the plea."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-attaches-rs-10-19-crore-assets-myanmar-betelnut-smuggling-champhai-silchar-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-attaches-rs-10-19-crore-assets-myanmar-betelnut-smuggling-champhai-silchar-december-12-hi.mp3",
@@ -3291,52 +3335,6 @@
    "en": {
     "title": "Naimisharanya road in Sitapur to become four-lane, Rs 307.38 crore approved for 29.75 km stretch",
     "summary": "The Yogi Cabinet has approved widening a 29.750 km stretch of the Neri-Sidhauli-Mahmudabad road in Sitapur district into a four-lane road. The 14-metre-wide road will directly benefit pilgrims heading to Naimisharanya and villages along the route."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/angelina-jolie-mani-bhavan-mumbai-gandhi-books-balcony-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/angelina-jolie-mani-bhavan-mumbai-gandhi-books-balcony-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Entertainment",
-   "featured": false,
-   "id": "angelina-jolie-mani-bhavan-mumbai-gandhi-books-balcony-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/angelina-jolie-mani-bhavan-mumbai-gandhi-books-balcony-december-12.jpg",
-   "publishedAt": "2026-12-12T21:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Celebrity",
-   "trending": true,
-   "district": "Mumbai City",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "मुंबई के मणि भवन पहुंचीं एंजेलिना जोली, गांधी जी की किताबें हाथ में लिए बालकनी से प्रशंसकों को किया अभिवादन",
-    "summary": "करीब 20 साल बाद भारत आईं हॉलीवुड अभिनेत्री एंजेलिना जोली ने शनिवार को मुंबई में महात्मा गांधी के ऐतिहासिक निवास मणि भवन का दौरा किया। वाराणसी के बाद मुंबई पहुंचीं जोली दोपहर में काला घोड़ा इलाके में खरीदारी करती भी दिखीं।"
-   },
-   "en": {
-    "title": "Angelina Jolie visits Mani Bhavan in Mumbai, waves to fans from balcony with Gandhi books in hand",
-    "summary": "Hollywood actor Angelina Jolie, in India after nearly 20 years, visited Mani Bhavan, Mahatma Gandhi's historic Mumbai residence, on Saturday. After Varanasi, Jolie was also seen shopping in the Kala Ghoda area in the afternoon."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/budgam-jkssb-constable-exam-8-centres-restrictions-16-lakh-candidates-1815-posts-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/budgam-jkssb-constable-exam-8-centres-restrictions-16-lakh-candidates-1815-posts-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Rozgar",
-   "featured": false,
-   "id": "budgam-jkssb-constable-exam-8-centres-restrictions-16-lakh-candidates-1815-posts-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/budgam-jkssb-constable-exam-8-centres-restrictions-16-lakh-candidates-1815-posts-december-12.jpg",
-   "publishedAt": "2026-12-12T21:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Sarkari Naukri",
-   "trending": true,
-   "district": "Budgam",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "बडगाम में कांस्टेबल परीक्षा के 8 केंद्रों के आसपास पाबंदी, 1,815 पदों के लिए 1,60,000 से ज़्यादा अभ्यर्थी कल देंगे परीक्षा",
-    "summary": "जम्मू-कश्मीर पुलिस कांस्टेबल भर्ती परीक्षा 13 दिसंबर को दोपहर 1 बजे से 3 बजे तक होगी। बडगाम में परीक्षा केंद्रों के 200 मीटर के दायरे में 5 या उससे ज़्यादा लोगों के इकट्ठा होने पर रोक रहेगी।"
-   },
-   "en": {
-    "title": "Restrictions around 8 Budgam centres as over 1.6 lakh candidates take JKSSB constable exam for 1,815 posts tomorrow",
-    "summary": "The J&K Police Constable recruitment examination will be held on December 13 from 1 pm to 3 pm. In Budgam, assembly of five or more people will be barred within 200 metres of exam centres."
    }
   }
  ]
