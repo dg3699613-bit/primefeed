@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-13T17:56:30+05:30",
+ "updatedAt": "2026-12-13T18:07:13+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pondicherry-university-7-year-old-parents-meet-cm-sit-probe-student-protest-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pondicherry-university-7-year-old-parents-meet-cm-sit-probe-student-protest-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "pondicherry-university-7-year-old-parents-meet-cm-sit-probe-student-protest-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pondicherry-university-7-year-old-parents-meet-cm-sit-probe-student-protest-december-13.jpg",
+   "publishedAt": "2026-12-13T18:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Puducherry",
+   "state": "Puducherry",
+   "hi": {
+    "title": "पांडिचेरी विश्वविद्यालय परिसर में 7 साल की बच्ची की हत्या: माता-पिता मुख्यमंत्री से मिले, एसआईटी जांच शुरू",
+    "summary": "कैंपस में 7 साल की बच्ची के साथ यौन उत्पीड़न और हत्या के मामले में माता-पिता शनिवार शाम मुख्यमंत्री एन रंगासामी से मिले। पुलिस ने एसआईटी बनाई है और छात्र सुरक्षा को लेकर प्रशासन से जवाब मांग रहे हैं।"
+   },
+   "en": {
+    "title": "Parents of 7-year-old killed on Pondicherry University campus meet CM as SIT probes case",
+    "summary": "The parents of the 7-year-old girl sexually assaulted and murdered on the Pondicherry University campus met Chief Minister N Rangasamy on Saturday evening. Police have formed a Special Investigation Team, while students keep pressing the administration over campus security."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-all-out-340-sri-lanka-need-341-visakhapatnam-odi-kohli-136-rohit-116-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-all-out-340-sri-lanka-need-341-visakhapatnam-odi-kohli-136-rohit-116-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": true,
+   "id": "india-all-out-340-sri-lanka-need-341-visakhapatnam-odi-kohli-136-rohit-116-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-all-out-340-sri-lanka-need-341-visakhapatnam-odi-kohli-136-rohit-116-december-13.jpg",
+   "publishedAt": "2026-12-13T18:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cricket",
+   "trending": true,
+   "district": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "hi": {
+    "title": "कोहली के 136, रोहित के 116 के बाद भारत ढहा, 340 पर ऑलआउट; श्रीलंका को 341 का लक्ष्य",
+    "summary": "विशाखापत्तनम वनडे में विराट कोहली और रोहित शर्मा के शतकों के बावजूद भारत आखिरी ओवरों में लड़खड़ा गया और 340 रन पर ऑलआउट हो गया। श्रीलंका को जीत के लिए 341 रन चाहिए।"
+   },
+   "en": {
+    "title": "Kohli 136, Rohit 116, then a collapse: India all out for 340, Sri Lanka need 341 in Visakhapatnam",
+    "summary": "Hundreds from Virat Kohli and Rohit Sharma set India up for a huge total in the Visakhapatnam ODI, but a late collapse left them all out for 340. Sri Lanka need 341 to win."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jabalpur-two-brothers-shot-dead-100-square-foot-plot-bajranggarh-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jabalpur-two-brothers-shot-dead-100-square-foot-plot-bajranggarh-december-13-hi.mp3",
@@ -477,7 +523,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/virat-kohli-56th-odi-century-six-sri-lanka-13000-home-runs-visakhapatnam-december-13-hi.mp3",
    "breaking": false,
    "category": "Cricket & Sports",
-   "featured": true,
+   "featured": false,
    "id": "virat-kohli-56th-odi-century-six-sri-lanka-13000-home-runs-visakhapatnam-december-13",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/virat-kohli-56th-odi-century-six-sri-lanka-13000-home-runs-visakhapatnam-december-13.jpg",
    "publishedAt": "2026-12-13T16:20:00+05:30",
@@ -3311,50 +3357,6 @@
    "en": {
     "title": "Vidisha: Bike returning from wedding collides head-on with scooty, 3 killed on spot, 3 seriously injured",
     "summary": "Mahesh Ahirwar, Dinesh Jatav and Lalit Malviya lost their lives in the late-night crash near Dafaryai village on the Vidisha-Shamshabad road. The injured have been referred to Vidisha district hospital."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indore-kanadia-police-arrest-seven-neemuch-interstate-gang-robbery-plot-rs-25-lakh-seizure-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indore-kanadia-police-arrest-seven-neemuch-interstate-gang-robbery-plot-rs-25-lakh-seizure-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "indore-kanadia-police-arrest-seven-neemuch-interstate-gang-robbery-plot-rs-25-lakh-seizure-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/indore-kanadia-police-arrest-seven-neemuch-interstate-gang-robbery-plot-rs-25-lakh-seizure-december-12.jpg",
-   "publishedAt": "2026-12-13T05:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Indore",
-   "state": "Madhya Pradesh",
-   "hi": {
-    "title": "इंदौर: फीनिक्स मॉल के पीछे डकैती की साजिश रचते नीमच गैंग के 7 आरोपी गिरफ्तार, ₹25 लाख का माल जब्त",
-    "summary": "कनाड़िया पुलिस ने इंदौर-नागपुर हाईवे से हथियारबंद 7 आरोपियों को पकड़ा। पुलिस के मुताबिक पूछताछ से हिंगोनिया और उपडी नाथा की 2 नकबजनी वारदातों का भी खुलासा हुआ है।"
-   },
-   "en": {
-    "title": "Indore: 7 Neemuch gang accused held behind Phoenix Mall while allegedly plotting robbery, Rs 25 lakh seized",
-    "summary": "Kanadia police caught 7 armed accused on the Indore-Nagpur Highway. Police say questioning also cracked 2 burglaries at Hingonia and Updi Natha."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-saudi-nuclear-deal-finalisation-abraham-accords-israel-recognition-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-saudi-nuclear-deal-finalisation-abraham-accords-israel-recognition-december-12-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "us-saudi-nuclear-deal-finalisation-abraham-accords-israel-recognition-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/us-saudi-nuclear-deal-finalisation-abraham-accords-israel-recognition-december-12.jpg",
-   "publishedAt": "2026-12-13T05:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Middle East",
-   "trending": true,
-   "hi": {
-    "title": "सऊदी परमाणु डील पर अमेरिका की शर्त: इस्राइल को मान्यता और अब्राहम समझौते के बिना अंतिम मंज़ूरी नहीं",
-    "summary": "संसद में डील रोकने की कोशिश नाकाम होने के बाद भी ट्रंप प्रशासन ने साफ़ किया है कि वाशिंगटन और रियाद के बीच नोटों का आदान-प्रदान तभी होगा, जब सऊदी अरब अब्राहम समझौते में शामिल होगा।"
-   },
-   "en": {
-    "title": "US says Saudi nuclear deal will not be finalised until Riyadh recognises Israel and joins Abraham Accords",
-    "summary": "Days after Congress failed to block the pact, the Trump administration has made clear the exchange of notes between Washington and Riyadh will wait until Saudi Arabia joins the Abraham Accords."
    }
   }
  ]
