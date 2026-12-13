@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T07:28:48+05:30",
+ "updatedAt": "2026-12-13T07:38:54+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gadag-bengaluru-ksrtc-non-ac-sleeper-bus-rs-900-night-service-december-11-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gadag-bengaluru-ksrtc-non-ac-sleeper-bus-rs-900-night-service-december-11-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "gadag-bengaluru-ksrtc-non-ac-sleeper-bus-rs-900-night-service-december-11",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gadag-bengaluru-ksrtc-non-ac-sleeper-bus-rs-900-night-service-december-11.jpg",
+   "publishedAt": "2026-12-13T07:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": false,
+   "district": "Gadag",
+   "state": "Karnataka",
+   "hi": {
+    "title": "गदग से बेंगलुरु अब रात भर सोते हुए सफर, केएसआरटीसी की नई स्लीपर बस का किराया 900 रुपये",
+    "summary": "केएसआरटीसी ने 11 दिसंबर से बेंगलुरु और गदग के बीच नॉन-एसी स्लीपर बस शुरू की है। बस रात 9:45 बजे बेंगलुरु से चलकर सुबह 5:45 बजे गदग पहुंचती है, वापसी में गदग से रात 8:40 बजे रवाना होती है।"
+   },
+   "en": {
+    "title": "Gadag to Bengaluru overnight now: KSRTC starts non-AC sleeper bus, fare Rs 900",
+    "summary": "KSRTC has started a non-AC sleeper bus between Bengaluru and Gadag from December 11. It leaves Bengaluru at 9:45 pm and reaches Gadag at 5:45 am; the return bus leaves Gadag at 8:40 pm."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-road-accidents-2025-record-184769-deaths-506-every-day-morth-report-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-road-accidents-2025-record-184769-deaths-506-every-day-morth-report-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "india-road-accidents-2025-record-184769-deaths-506-every-day-morth-report",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-road-accidents-2025-record-184769-deaths-506-every-day-morth-report.jpg",
+   "publishedAt": "2026-12-13T07:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "National",
+   "trending": true,
+   "hi": {
+    "title": "देश में हर दिन 506 लोगों की सड़क हादसों में मौत, 2025 में 1,84,769 जानें गईं; रिपोर्ट में रिकॉर्ड आंकड़ा",
+    "summary": "सड़क परिवहन मंत्रालय की रिपोर्ट के मुताबिक 2025 में देश में 5,03,945 सड़क हादसे हुए, जिनमें 1,84,769 लोगों की मौत हुई और 4,94,321 घायल हुए। यह एक साल में मौतों का अब तक का सबसे बड़ा आंकड़ा है।"
+   },
+   "en": {
+    "title": "506 people died every day on India's roads in 2025, toll of 1,84,769 is highest on record: MoRTH report",
+    "summary": "According to the road transport ministry's report, India recorded 5,03,945 road accidents in 2025, killing 1,84,769 people and injuring 4,94,321. It is the highest annual death toll on record."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mainpuri-jasmai-wedding-dispute-firing-two-injured-saifai-pgi-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mainpuri-jasmai-wedding-dispute-firing-two-injured-saifai-pgi-december-12-hi.mp3",
@@ -3289,50 +3333,6 @@
    "en": {
     "title": "UP cabinet clears 21 proposals: CM Kamal Yojana for 3 crore women, Jewar airport to carry Narendra Modi's name",
     "summary": "The Uttar Pradesh Cabinet on Saturday approved 21 proposals, including the CM Kamal Yojana targeting 3 crore women in its first phase, Seed Policy 2026, a Rs 512.51 crore State Data Centre 2.0 and the proposal to rename the Jewar airport."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bandipora-jail-run-narcotics-module-busted-four-held-charas-cash-seized-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bandipora-jail-run-narcotics-module-busted-four-held-charas-cash-seized-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "bandipora-jail-run-narcotics-module-busted-four-held-charas-cash-seized-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bandipora-jail-run-narcotics-module-busted-four-held-charas-cash-seized-december-12.jpg",
-   "publishedAt": "2026-12-12T18:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Bandipora",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "जेल से चल रहा था नशा नेटवर्क, बांदीपोरा में 4 आरोपी पकड़े गए; 550 ग्राम चरस जैसा पदार्थ और 5.86 लाख रुपये बरामद",
-    "summary": "बांदीपोरा पुलिस ने हाजिन इलाके में जेल से संचालित बताए जा रहे नशीले पदार्थों के नेटवर्क का भंडाफोड़ किया है। एक नाबालिग समेत 4 आरोपी पकड़े गए हैं और पुलिस को शक है कि जेल में बंद एक व्यक्ति बाहर के लोगों से यह धंधा चला रहा था।"
-   },
-   "en": {
-    "title": "Jail-run narcotics module busted in Bandipora, 4 held with 550 grams of charas-like substance and Rs 5.86 lakh cash",
-    "summary": "Bandipora police have busted an alleged narcotics network operating from inside a jail in the Hajin area. Four accused, including a juvenile, have been held, and police suspect a person lodged in jail was directing the distribution from behind bars."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-africa-women-lead-india-by-128-rain-forces-early-tea-final-day-test-gqeberha-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-africa-women-lead-india-by-128-rain-forces-early-tea-final-day-test-gqeberha-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "south-africa-women-lead-india-by-128-rain-forces-early-tea-final-day-test-gqeberha-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/south-africa-women-lead-india-by-128-rain-forces-early-tea-final-day-test-gqeberha-december-12.jpg",
-   "publishedAt": "2026-12-12T18:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cricket",
-   "trending": true,
-   "hi": {
-    "title": "बारिश ने भारत की उम्मीदों पर पानी फेरा, दक्षिण अफ्रीका की बढ़त 128 रन; महिला टेस्ट ड्रॉ की ओर",
-    "summary": "गकेबरहा में इकलौते महिला टेस्ट के आखिरी दिन दक्षिण अफ्रीका ने दूसरी पारी में 309/5 बनाकर भारत पर 128 रन की बढ़त ले ली है। बारिश के कारण समय से पहले चाय लेनी पड़ी और मैच अब ड्रॉ की ओर बढ़ता दिख रहा है।"
-   },
-   "en": {
-    "title": "Rain forces early tea as South Africa women stretch lead over India to 128 on final day of Gqeberha Test",
-    "summary": "South Africa reached 309/5 in their second innings to lead India by 128 runs on the fourth and final day of the one-off women's Test in Gqeberha, before rain forced an early tea and pushed the match towards a draw."
    }
   }
  ]
