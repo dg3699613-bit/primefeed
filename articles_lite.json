@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-13T19:36:25+05:30",
+ "updatedAt": "2026-12-13T19:46:28+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jagtial-nipah-review-4-positive-3-dead-216-home-quarantine-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jagtial-nipah-review-4-positive-3-dead-216-home-quarantine-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Health",
+   "featured": false,
+   "id": "jagtial-nipah-review-4-positive-3-dead-216-home-quarantine-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jagtial-nipah-review-4-positive-3-dead-216-home-quarantine-december-13.jpg",
+   "publishedAt": "2026-12-13T19:55:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Diseases",
+   "trending": true,
+   "district": "Jagtial",
+   "state": "Telangana",
+   "hi": {
+    "title": "जगित्याल में निपाह से 4 मरीज़, 3 की मौत; 216 लोग घर पर क्वारंटीन, स्वास्थ्य मंत्री ने की समीक्षा",
+    "summary": "जगित्याल ज़िले में अब तक 4 लोग निपाह पॉजिटिव पाए गए हैं, जिनमें से 3 की मौत हो चुकी है और 1 मरीज़ हैदराबाद के निजी अस्पताल में भर्ती है। 216 संपर्क घर पर और 57 करीबी संपर्क संस्थागत क्वारंटीन में हैं।"
+   },
+   "en": {
+    "title": "4 Nipah cases in Jagtial, 3 dead; 216 contacts in home quarantine as Health Minister reviews containment",
+    "summary": "Four people have tested positive for Nipah in Jagtial district so far, three of whom have died, while one patient is being treated in Hyderabad. As many as 216 contacts are in home quarantine and 57 close contacts in institutional quarantine."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ballari-kampli-three-youths-killed-motorcycle-wedding-ramasagara-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ballari-kampli-three-youths-killed-motorcycle-wedding-ramasagara-december-13-hi.mp3",
@@ -3332,27 +3355,6 @@
    "en": {
     "title": "Russia job promise of Rs 1.5 lakh a month, 18 youths cheated of Rs 42 lakh; Pilani police arrest accused Amit Kumar",
     "summary": "A gang running offices in the name of Shri Shyam Immigration in Pilani, Jhunjhunu cheated 18 unemployed youths of about Rs 42 lakh in 6 months after sending them to Russia. Police have arrested accused Amit Kumar of Haminpur, while the search for the other accused continues."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/telangana-veterinary-university-117-faculty-posts-assistant-associate-professor-january-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/telangana-veterinary-university-117-faculty-posts-assistant-associate-professor-january-13-hi.mp3",
-   "breaking": false,
-   "category": "Rozgar",
-   "featured": false,
-   "id": "telangana-veterinary-university-117-faculty-posts-assistant-associate-professor-january-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/telangana-veterinary-university-117-faculty-posts-assistant-associate-professor-january-13.jpg",
-   "publishedAt": "2026-12-13T07:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Sarkari Naukri",
-   "trending": false,
-   "hi": {
-    "title": "तेलंगाना पशु चिकित्सा विश्वविद्यालय में 117 फैकल्टी पद, आवेदन की आखिरी तारीख 13 जनवरी",
-    "summary": "पीवी नरसिम्हा राव तेलंगाना पशु चिकित्सा विश्वविद्यालय ने 67 असिस्टेंट प्रोफेसर और 50 एसोसिएट प्रोफेसर के बैकलॉग पदों पर आवेदन मांगे हैं। फॉर्म 14 दिसंबर से विश्वविद्यालय की वेबसाइट पर मिलेंगे और आवेदन 13 जनवरी 2027 शाम 4:30 बजे तक पहुंचने चाहिए।"
-   },
-   "en": {
-    "title": "117 faculty posts open at Telangana veterinary university, last date to apply January 13",
-    "summary": "PV Narasimha Rao Telangana Veterinary University has invited applications for 67 Assistant Professor and 50 Associate Professor backlog posts. Forms will be available on the university website from December 14 and applications must reach by 4:30 pm on January 13, 2027."
    }
   }
  ]
