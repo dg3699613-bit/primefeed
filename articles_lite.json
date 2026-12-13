@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-13T16:08:23+05:30",
+ "updatedAt": "2026-12-13T16:17:23+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/haridwar-anshul-kumar-1300-remote-grandfather-fan-light-30-metres-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/haridwar-anshul-kumar-1300-remote-grandfather-fan-light-30-metres-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Science",
+   "featured": false,
+   "id": "haridwar-anshul-kumar-1300-remote-grandfather-fan-light-30-metres-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/haridwar-anshul-kumar-1300-remote-grandfather-fan-light-30-metres-december-13.jpg",
+   "publishedAt": "2026-12-13T16:20:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Inventions",
+   "trending": false,
+   "district": "Haridwar",
+   "state": "Uttarakhand",
+   "hi": {
+    "title": "दादा को पंखा चलाने के लिए बुलाना न पड़े, हरिद्वार के 16 साल के अंशुल ने 1,300 रुपये में बना दिया रिमोट",
+    "summary": "हरिद्वार जिले के शाहदेवपुर गांव के कक्षा 10 के छात्र अंशुल कुमार ने अपने दादा की परेशानी देखकर ऐसा रिमोट-नियंत्रित स्विच बनाया है, जिससे 30 मीटर दूर से बल्ब और पंखे चलाए जा सकते हैं। करीब 1,300 रुपये में बना यह मॉडल उद्यम लर्निंग एक्सपो 2026 में भी दिखाया गया।"
+   },
+   "en": {
+    "title": "So grandfather need not call for help, Haridwar boy Anshul builds Rs 1,300 remote for fan and light",
+    "summary": "Anshul Kumar, a Class 10 student from Shahdevpur village in Haridwar district, built a remote-controlled switch that can operate bulbs and fans from 30 metres away after watching his grandfather struggle to reach the switchboard. The model, built for about Rs 1,300, was showcased at the Udhyam Learning Expo 2026."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/virat-kohli-56th-odi-century-six-sri-lanka-13000-home-runs-visakhapatnam-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/virat-kohli-56th-odi-century-six-sri-lanka-13000-home-runs-visakhapatnam-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": true,
+   "id": "virat-kohli-56th-odi-century-six-sri-lanka-13000-home-runs-visakhapatnam-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/virat-kohli-56th-odi-century-six-sri-lanka-13000-home-runs-visakhapatnam-december-13.jpg",
+   "publishedAt": "2026-12-13T16:20:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cricket",
+   "trending": true,
+   "district": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "hi": {
+    "title": "छक्के से शतक, कोहली का 56वां वनडे शतक, घर में 13,000 अंतरराष्ट्रीय रन पूरे करने वाले तीसरे बल्लेबाज बने",
+    "summary": "विशाखापत्तनम में श्रीलंका के खिलाफ पहले वनडे में विराट कोहली ने छक्का जड़कर अपना 56वां वनडे शतक पूरा किया। इसी पारी में उन्होंने भारत में 13,000 अंतरराष्ट्रीय रन भी पूरे किए, ऐसा करने वाले वह सचिन तेंदुलकर और रिकी पोंटिंग के बाद तीसरे बल्लेबाज हैं। 29 ओवर के बाद भारत 1 विकेट पर 195 रन पर था, रोहित शर्मा 84 रन पर नाबाद थे।"
+   },
+   "en": {
+    "title": "Century with a six: Kohli hits 56th ODI hundred, becomes third batter to 13,000 international runs at home",
+    "summary": "Virat Kohli brought up his 56th ODI century with a six in the first ODI against Sri Lanka in Visakhapatnam. In the same innings he completed 13,000 international runs in India, becoming only the third batter after Sachin Tendulkar and Ricky Ponting to reach the mark in one country. India were 195 for 1 after 29 overs, with Rohit Sharma unbeaten on 84."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/himachal-snowfall-185-roads-blocked-lahaul-spiti-77-transformers-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/himachal-snowfall-185-roads-blocked-lahaul-spiti-77-transformers-december-13-hi.mp3",
@@ -71,7 +117,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sanjay-kumar-jha-jdu-national-president-nitish-kumar-patna-december-13-hi.mp3",
    "breaking": false,
    "category": "Politics",
-   "featured": true,
+   "featured": false,
    "id": "sanjay-kumar-jha-jdu-national-president-nitish-kumar-patna-december-13",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sanjay-kumar-jha-jdu-national-president-nitish-kumar-patna-december-13.jpg",
    "publishedAt": "2026-12-13T16:05:00+05:30",
@@ -3297,50 +3343,6 @@
    "en": {
     "title": "Harsh Sanghavi seeks alms with Morari Bapu in Navsari, eats bhiksha meal at Nihali family home",
     "summary": "Gujarat Deputy Chief Minister Harsh Sanghavi joined Morari Bapu's prem sabha at Kurel village and then ate food collected as alms at an ordinary family's home in Nihali village, fulfilling a wish he expressed at the start of the Ram Katha a week earlier."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hdfc-bank-duplicate-transaction-alerts-november-customers-block-cards-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hdfc-bank-duplicate-transaction-alerts-november-customers-block-cards-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "featured": false,
-   "id": "hdfc-bank-duplicate-transaction-alerts-november-customers-block-cards-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hdfc-bank-duplicate-transaction-alerts-november-customers-block-cards-december-12.jpg",
-   "publishedAt": "2026-12-13T03:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Banking & Finance",
-   "trending": true,
-   "hi": {
-    "title": "रात 3 बजे एचडीएफसी के पुराने अलर्ट से ग्राहक घबराए, बैंक बोला- नवंबर के डुप्लीकेट मैसेज हैं, कोई नया लेनदेन नहीं",
-    "summary": "एचडीएफसी बैंक के कुछ ग्राहकों को शनिवार तड़के नवंबर के लेनदेन के अलर्ट फिर से मिले, जिससे कई लोगों ने कार्ड ब्लॉक कर दिए। बैंक ने कहा कि यह तकनीकी गलती से भेजे गए डुप्लीकेट नोटिफिकेशन हैं, खातों से कोई अतिरिक्त रकम नहीं कटी है और बदले कार्ड पर शुल्क नहीं लगेगा।"
-   },
-   "en": {
-    "title": "HDFC customers panic over 3 am alerts for November transactions; bank says duplicates, no fresh debit",
-    "summary": "Some HDFC Bank customers received repeat alerts for November transactions in the early hours of Saturday, prompting many to block their cards. The bank said the messages were duplicate notifications sent due to a technical error, no extra money was debited, and replacement cards will not be charged for."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/budgam-khansahib-girls-hostel-school-building-rs-454-crore-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/budgam-khansahib-girls-hostel-school-building-rs-454-crore-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Education",
-   "featured": false,
-   "id": "budgam-khansahib-girls-hostel-school-building-rs-454-crore-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/budgam-khansahib-girls-hostel-school-building-rs-454-crore-december-12.jpg",
-   "publishedAt": "2026-12-13T03:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Budgam",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "बडगाम के खानसाहिब में 4.54 करोड़ रुपये के स्कूल भवन और बालिका छात्रावास का उद्घाटन",
-    "summary": "शिक्षा मंत्री शमीमा फिरदौस ने शनिवार को बडगाम जिले के खानसाहिब में वागर उच्च माध्यमिक विद्यालय का नया भवन और बालिका छात्रावास खोला। दोनों परियोजनाओं पर कुल 4.54 करोड़ रुपये से अधिक खर्च हुए हैं।"
-   },
-   "en": {
-    "title": "Rs 4.54 crore school building and girls hostel opened in Budgam's Khansahib",
-    "summary": "Education Minister Shameema Firdous on Saturday inaugurated a new building at Government Higher Secondary School Wager and a girls hostel in Khansahib in Budgam district, projects together costing over Rs 4.54 crore."
    }
   }
  ]
