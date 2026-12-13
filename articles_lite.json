@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-14T00:50:32+05:30",
+ "updatedAt": "2026-12-14T00:59:04+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-garo-hills-four-bangladeshi-nationals-one-indian-detained-konarchar-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-garo-hills-four-bangladeshi-nationals-one-indian-detained-konarchar-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "west-garo-hills-four-bangladeshi-nationals-one-indian-detained-konarchar-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/west-garo-hills-four-bangladeshi-nationals-one-indian-detained-konarchar-december-13.jpg",
+   "publishedAt": "2026-12-14T01:05:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "West Garo Hills",
+   "state": "Meghalaya",
+   "hi": {
+    "title": "पश्चिम गारो हिल्स में 4 बांग्लादेशी नागरिक समेत 5 लोग हिरासत में, गांव वालों की सूचना पर पहुंची पुलिस",
+    "summary": "मेघालय के पश्चिम गारो हिल्स जिले के कोनारचर गांव में संदिग्ध हालत में घूमते मिले 5 लोगों को पुलिस ने हिरासत में लिया है। इनमें 4 बांग्लादेशी नागरिक और 1 भारतीय नागरिक बताया गया है।"
+   },
+   "en": {
+    "title": "4 Bangladeshi nationals among 5 detained in West Garo Hills after villagers alert police",
+    "summary": "Police in Meghalaya's West Garo Hills district have detained five people, including four Bangladeshi nationals and one Indian citizen, after villagers reported suspicious movement in Konarchar village."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amit-shah-two-day-uttar-pradesh-visit-agra-kanpur-varanasi-december-14-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amit-shah-two-day-uttar-pradesh-visit-agra-kanpur-varanasi-december-14-15-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "amit-shah-two-day-uttar-pradesh-visit-agra-kanpur-varanasi-december-14-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amit-shah-two-day-uttar-pradesh-visit-agra-kanpur-varanasi-december-14-15.jpg",
+   "publishedAt": "2026-12-14T01:05:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "BJP",
+   "trending": true,
+   "hi": {
+    "title": "अमित शाह आज से 2 दिन के यूपी दौरे पर, आगरा-कानपुर-वाराणसी में भाजपा की चुनावी रणनीति पर मंथन",
+    "summary": "केंद्रीय गृह मंत्री अमित शाह सोमवार से 2 दिन के उत्तर प्रदेश दौरे पर रहेंगे। वे आगरा, कानपुर और वाराणसी में कोर ग्रुप की बैठकें करेंगे और 3 विजय संकल्प सम्मेलनों को संबोधित करेंगे।"
+   },
+   "en": {
+    "title": "Amit Shah begins 2-day UP visit today, BJP poll strategy meets in Agra, Kanpur and Varanasi",
+    "summary": "Union Home Minister Amit Shah will be on a two-day visit to Uttar Pradesh from Monday, holding core group meetings and addressing three Vijay Sankalp Sammelans in Agra, Kanpur and Varanasi."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kondagaon-police-job-fraud-rs-410-lakh-four-youths-two-accused-arrested-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kondagaon-police-job-fraud-rs-410-lakh-four-youths-two-accused-arrested-december-13-hi.mp3",
@@ -3289,52 +3333,6 @@
    "en": {
     "title": "Udaipur auto driver murder: Four accused arrested in 12 hours, minor detained, family demands encounter",
     "summary": "Police have arrested four accused and detained a minor in the murder of loading-auto driver Rahul Gayri. His family has refused to take the body, and protests have spread across the city."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagaland-nsf-threatens-republic-day-boycott-vande-mataram-resolution-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagaland-nsf-threatens-republic-day-boycott-vande-mataram-resolution-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "nagaland-nsf-threatens-republic-day-boycott-vande-mataram-resolution-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nagaland-nsf-threatens-republic-day-boycott-vande-mataram-resolution-december-13.jpg",
-   "publishedAt": "2026-12-13T12:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Regional Parties",
-   "trending": true,
-   "district": "Kohima",
-   "state": "Nagaland",
-   "hi": {
-    "title": "वंदे मातरम विवाद: एनएसएफ ने दी गणतंत्र दिवस बहिष्कार की चेतावनी, बाध्यकारी प्रस्ताव की मांग",
-    "summary": "नागालैंड विधानसभा में समिति की रिपोर्ट वापस लिए जाने के बाद एनएसएफ ने कहा है कि मजबूत प्रस्ताव नहीं आया तो सरकारी कार्यक्रमों और 26 जनवरी 2027 के गणतंत्र दिवस समारोह का बहिष्कार किया जाएगा।"
-   },
-   "en": {
-    "title": "NSF threatens Republic Day boycott over Vande Mataram row, demands binding resolution in Nagaland",
-    "summary": "After the Nagaland Assembly withdrew its committee report, the NSF warned it would boycott government functions and the January 26, 2027 Republic Day celebrations if a strong resolution is not adopted."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhubaneswar-airport-four-passports-four-identities-gorakhpur-man-arrested-fake-passport-racket-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhubaneswar-airport-four-passports-four-identities-gorakhpur-man-arrested-fake-passport-racket-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "bhubaneswar-airport-four-passports-four-identities-gorakhpur-man-arrested-fake-passport-racket-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhubaneswar-airport-four-passports-four-identities-gorakhpur-man-arrested-fake-passport-racket-december-13.jpg",
-   "publishedAt": "2026-12-13T12:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Scams & Fraud",
-   "trending": true,
-   "district": "Khordha",
-   "state": "Odisha",
-   "hi": {
-    "title": "4 पासपोर्ट, 4 पहचान: भुवनेश्वर एयरपोर्ट पर गोरखपुर का आरोपी गिरफ्तार, फर्जी पासपोर्ट रैकेट का शक",
-    "summary": "बैंकॉक से लौटे 35 साल के राम विजय यादव के नाम से अलग-अलग नाम और जन्मतिथि वाले 4 भारतीय पासपोर्ट जुड़े मिले। पुलिस ने 15 दिन की रिमांड मांगी है और 2 साथियों की तलाश कर रही है।"
-   },
-   "en": {
-    "title": "Four passports, four identities: Gorakhpur man arrested at Bhubaneswar airport in fake passport racket",
-    "summary": "Ram Vijay Yadav, 35, who returned from Bangkok, was found linked to four Indian passports in different names and dates of birth. Police have sought 15 days remand and are tracing two associates."
    }
   }
  ]
