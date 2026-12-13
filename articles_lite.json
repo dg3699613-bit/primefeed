@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T21:25:35+05:30",
+ "updatedAt": "2026-12-13T21:36:41+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lucknow-nishad-party-workers-blacken-bjp-leaders-homes-reservation-protest-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lucknow-nishad-party-workers-blacken-bjp-leaders-homes-reservation-protest-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "lucknow-nishad-party-workers-blacken-bjp-leaders-homes-reservation-protest-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lucknow-nishad-party-workers-blacken-bjp-leaders-homes-reservation-protest-december-13.jpg",
+   "publishedAt": "2026-12-13T21:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Regional Parties",
+   "trending": true,
+   "district": "Lucknow",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "लखनऊ में निषाद पार्टी कार्यकर्ताओं ने भाजपा नेताओं के आवासों पर पोती कालिख, लिखा- 'जो फूल पर सवार, वो गद्दार है'",
+    "summary": "आरक्षण की मांग पर बढ़ी नाराजगी के बीच महिला कार्यकर्ताओं ने मंत्री नरेंद्र कश्यप और सांसद बाबूराम निषाद के सरकारी आवासों की नेमप्लेट और दीवारों पर काला रंग पोत दिया। संजय निषाद ने 17 दिसंबर को विधानसभा घेराव का ऐलान किया है।"
+   },
+   "en": {
+    "title": "Nishad Party workers blacken BJP leaders' homes in Lucknow, write 'who rides the flower is a traitor'",
+    "summary": "Amid growing anger over the reservation demand, women workers smeared black paint on the nameplates and walls of minister Narendra Kashyap and MP Baburam Nishad's official residences. Sanjay Nishad has announced an Assembly gherao on December 17."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mendis-rathnayake-record-243-partnership-sri-lanka-296-3-need-45-india-visakhapatnam-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mendis-rathnayake-record-243-partnership-sri-lanka-296-3-need-45-india-visakhapatnam-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": true,
+   "id": "mendis-rathnayake-record-243-partnership-sri-lanka-296-3-need-45-india-visakhapatnam-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mendis-rathnayake-record-243-partnership-sri-lanka-296-3-need-45-india-visakhapatnam-december-13.jpg",
+   "publishedAt": "2026-12-13T21:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cricket",
+   "trending": true,
+   "hi": {
+    "title": "मेंडिस-रत्नायके की 243 रन की रिकॉर्ड साझेदारी, रत्नायके 119 पर आउट फिर भी श्रीलंका 296/3, जीत से 45 रन दूर",
+    "summary": "विशाखापत्तनम में कुसल मेंडिस और पवन रत्नायके ने तीसरे विकेट के लिए श्रीलंका की सबसे बड़ी वनडे साझेदारी बनाई। बुमराह ने रत्नायके को आउट किया, लेकिन 37 ओवर में श्रीलंका को 78 गेंदों में सिर्फ 45 रन चाहिए।"
+   },
+   "en": {
+    "title": "Mendis-Rathnayake record 243-run stand takes Sri Lanka to 296/3, 45 runs from beating India in Visakhapatnam",
+    "summary": "Kusal Mendis and Pavan Rathnayake put together Sri Lanka's highest ODI partnership for the third wicket in Visakhapatnam. Bumrah dismissed Rathnayake for 119, but Sri Lanka need only 45 runs from 78 balls at 296 for 3 after 37 overs."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vellore-two-women-killed-separate-incidents-pernambut-katpadi-police-cases-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vellore-two-women-killed-separate-incidents-pernambut-katpadi-police-cases-december-13-hi.mp3",
@@ -29,7 +73,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mendis-rathnayake-centuries-sri-lanka-283-2-need-58-india-341-visakhapatnam-december-13-hi.mp3",
    "breaking": false,
    "category": "Cricket & Sports",
-   "featured": true,
+   "featured": false,
    "id": "mendis-rathnayake-centuries-sri-lanka-283-2-need-58-india-341-visakhapatnam-december-13",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mendis-rathnayake-centuries-sri-lanka-283-2-need-58-india-341-visakhapatnam-december-13.jpg",
    "publishedAt": "2026-12-13T21:35:00+05:30",
@@ -3303,50 +3347,6 @@
    "en": {
     "title": "Pulwama's Arvinder Singh wins bronze at World Pencak Silat Championship in Tashkent",
     "summary": "The J&K Police athlete, who hails from Tral, won bronze at the 21st World Pencak Silat Championship held from December 8 to 12. The medal has been hailed as a proud moment for the police force and the Union Territory."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-canada-isro-csa-letter-intent-human-spaceflight-quantum-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-canada-isro-csa-letter-intent-human-spaceflight-quantum-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Science",
-   "featured": false,
-   "id": "india-canada-isro-csa-letter-intent-human-spaceflight-quantum-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-canada-isro-csa-letter-intent-human-spaceflight-quantum-december-12.jpg",
-   "publishedAt": "2026-12-13T09:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Space",
-   "trending": true,
-   "hi": {
-    "title": "इसरो और कनाडाई अंतरिक्ष एजेंसी के बीच समझौता, मानव अंतरिक्ष उड़ान और क्वांटम तकनीक में साथ काम करेंगे दोनों देश",
-    "summary": "ओटावा में मोदी-कार्नी वार्ता के 21 परिणामों में इसरो और कनाडाई अंतरिक्ष एजेंसी के बीच आशय पत्र भी शामिल रहा। दोनों एजेंसियां वायुमंडलीय विज्ञान, पृथ्वी अवलोकन, अंतरिक्ष अन्वेषण और मानव अंतरिक्ष उड़ान में सहयोग बढ़ाएंगी।"
-   },
-   "en": {
-    "title": "ISRO, Canadian Space Agency sign Letter of Intent on human spaceflight and quantum technology",
-    "summary": "The Letter of Intent was among the 21 outcomes of the Modi-Carney talks in Ottawa. The two agencies will expand collaboration in atmospheric science, Earth observation, space exploration, human spaceflight and quantum technologies."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-vijaygarh-college-lawyers-conference-clash-raf-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-vijaygarh-college-lawyers-conference-clash-raf-december-13-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "kolkata-vijaygarh-college-lawyers-conference-clash-raf-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kolkata-vijaygarh-college-lawyers-conference-clash-raf-december-13.jpg",
-   "publishedAt": "2026-12-13T08:55:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "West Bengal",
-   "trending": true,
-   "district": "Kolkata",
-   "state": "West Bengal",
-   "hi": {
-    "title": "कोलकाता: विजयगढ़ में वकीलों के सम्मेलन और कॉलेज कार्यक्रम के बीच रात भर बवाल, आरएएफ उतारनी पड़ी",
-    "summary": "निरंजन सदन में वकीलों के राज्य सम्मेलन पर हमले और महिला वकीलों से मारपीट के आरोप लगे, जबकि दूसरी तरफ क्रीड़ा भारती के सदस्यों ने गलत जगह घुसने पर पीटे जाने का आरोप लगाया। दोनों पक्षों के लोग घायल बताए गए हैं।"
-   },
-   "en": {
-    "title": "Kolkata: Night clash between lawyers' conference and college event in Vijaygarh, RAF deployed",
-    "summary": "Lawyers alleged an attack on their state conference and assault on women lawyers, while Krida Bharati members said they were beaten after entering the wrong venue. People on both sides were reported injured."
    }
   }
  ]
