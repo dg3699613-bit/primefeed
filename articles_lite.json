@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T23:06:47+05:30",
+ "updatedAt": "2026-12-13T23:16:42+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/asansol-chinakuri-mine-blast-one-dead-dozens-feared-trapped-ndrf-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/asansol-chinakuri-mine-blast-one-dead-dozens-feared-trapped-ndrf-december-13-hi.mp3",
+   "breaking": true,
+   "category": "State & Local",
+   "featured": true,
+   "id": "asansol-chinakuri-mine-blast-one-dead-dozens-feared-trapped-ndrf-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/asansol-chinakuri-mine-blast-one-dead-dozens-feared-trapped-ndrf-december-13.jpg",
+   "publishedAt": "2026-12-13T23:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "West Bengal",
+   "trending": true,
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "आसनसोल खदान धमाका: 1 मजदूर की मौत, दर्जनों के फंसे होने की आशंका, रात भर चलेगा रेस्क्यू",
+    "summary": "कुल्टी की चिनाकुरी नंबर 3 कोयला खदान में धमाके के बाद 1 मजदूर का शव बरामद हुआ है। दर्जनों मजदूरों के अब भी अंदर फंसे होने की आशंका है और बचाव अभियान पूरी रात जारी रहेगा।"
+   },
+   "en": {
+    "title": "Asansol mine blast: 1 worker dead, dozens feared trapped, rescue to run through the night",
+    "summary": "One worker has been found dead after the explosion at the Chinakuri No. 3 coal mine in Kulti, Asansol. Dozens are still feared trapped underground and the rescue operation will continue through the night."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vinesh-phogat-haryana-wrestling-trials-postponed-december-16-high-court-relief-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vinesh-phogat-haryana-wrestling-trials-postponed-december-16-high-court-relief-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": false,
+   "id": "vinesh-phogat-haryana-wrestling-trials-postponed-december-16-high-court-relief-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vinesh-phogat-haryana-wrestling-trials-postponed-december-16-high-court-relief-december-13.jpg",
+   "publishedAt": "2026-12-13T23:25:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Wrestling",
+   "trending": true,
+   "hi": {
+    "title": "विनेश फोगाट की वापसी फिर टली: हाईकोर्ट से राहत के बाद हरियाणा ट्रायल 16 दिसंबर तक आगे बढ़ा",
+    "summary": "दिल्ली हाईकोर्ट ने विनेश फोगाट पर लगे 6 महीने के बैन पर 20 जनवरी तक रोक लगा दी, लेकिन हरियाणा कुश्ती संघ ने राज्य ट्रायल 2 दिन आगे बढ़ाकर 16 दिसंबर कर दिया है।"
+   },
+   "en": {
+    "title": "Vinesh Phogat comeback delayed again: Haryana trials pushed to December 16 after High Court relief",
+    "summary": "The Delhi High Court put the WFI six-month suspension of Vinesh Phogat on hold until January 20, but the Haryana wrestling association has postponed the state trials by two days to December 16."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rangareddy-512-govt-school-vocational-alumni-jobs-samagra-shiksha-mela-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rangareddy-512-govt-school-vocational-alumni-jobs-samagra-shiksha-mela-december-13-hi.mp3",
@@ -293,7 +337,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sri-lanka-beat-india-6-wickets-345-4-mendis-rathnayake-centuries-visakhapatnam-december-13-hi.mp3",
    "breaking": false,
    "category": "Cricket & Sports",
-   "featured": true,
+   "featured": false,
    "id": "sri-lanka-beat-india-6-wickets-345-4-mendis-rathnayake-centuries-visakhapatnam-december-13",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sri-lanka-beat-india-6-wickets-345-4-mendis-rathnayake-centuries-visakhapatnam-december-13.jpg",
    "publishedAt": "2026-12-13T22:05:00+05:30",
@@ -3297,50 +3341,6 @@
    "en": {
     "title": "Priyadarshini Mattoo case: Convict Santosh Singh tenders apology in High Court, seeks premature release after 21 years in jail",
     "summary": "Santosh Kumar Singh, serving a life sentence for the 1996 rape and murder of law student Priyadarshini Mattoo, has tendered a letter of apology in the Delhi High Court while seeking premature release. Mattoo’s family has opposed the plea."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-attaches-rs-10-19-crore-assets-myanmar-betelnut-smuggling-champhai-silchar-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-attaches-rs-10-19-crore-assets-myanmar-betelnut-smuggling-champhai-silchar-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "ed-attaches-rs-10-19-crore-assets-myanmar-betelnut-smuggling-champhai-silchar-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ed-attaches-rs-10-19-crore-assets-myanmar-betelnut-smuggling-champhai-silchar-december-12.jpg",
-   "publishedAt": "2026-12-13T10:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Champhai",
-   "state": "Mizoram",
-   "hi": {
-    "title": "म्यांमार से सुपारी तस्करी: ईडी ने चम्फाई की 4 संपत्तियों समेत 10.19 करोड़ की संपत्ति कुर्क की",
-    "summary": "प्रवर्तन निदेशालय ने मिजोरम के चम्फाई जिले की 6.44 करोड़ रुपये की 4 अचल संपत्तियां और सिलचर की एक कंपनी के खाते में पड़े करीब 3.76 करोड़ रुपये अस्थायी रूप से कुर्क किए हैं। आरोप है कि म्यांमार से बिना सीमा शुल्क चुकाए सुपारी भारत लाकर उसे स्थानीय उपज बताकर बेचा जाता था।"
-   },
-   "en": {
-    "title": "ED attaches Rs 10.19 crore assets in Myanmar betelnut smuggling case, 4 Champhai properties seized",
-    "summary": "The Enforcement Directorate has provisionally attached four properties worth Rs 6.44 crore in Mizoram's Champhai district and about Rs 3.76 crore in a Silchar company's bank account, in an alleged racket that smuggled Myanmar betelnuts into India and sold them as local produce."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/israeli-strikes-gaza-15-killed-eisenkot-first-days-pregnant-woman-baby-critical-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/israeli-strikes-gaza-15-killed-eisenkot-first-days-pregnant-woman-baby-critical-december-12-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "israeli-strikes-gaza-15-killed-eisenkot-first-days-pregnant-woman-baby-critical-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/israeli-strikes-gaza-15-killed-eisenkot-first-days-pregnant-woman-baby-critical-december-12.jpg",
-   "publishedAt": "2026-12-13T10:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Middle East",
-   "trending": true,
-   "hi": {
-    "title": "गाजा पर इजरायली हमलों में 15 फिलिस्तीनियों की मौत, गर्भवती महिला की मौत के बाद नवजात की हालत नाजुक",
-    "summary": "नए प्रधानमंत्री गादी आइजेनकोट के कार्यकाल के शुरुआती दिनों में गाजा पर हुए इजरायली हवाई हमलों में शुक्रवार और शनिवार सुबह कम से कम 15 फिलिस्तीनियों की मौत हुई है। इजरायली सेना का कहना है कि निशाना आतंकी संगठनों के कार्यकर्ता थे।"
-   },
-   "en": {
-    "title": "Israeli strikes kill 15 in Gaza in Eisenkot's first days, newborn critical after mother dies",
-    "summary": "Israeli airstrikes across Gaza on Friday and Saturday morning killed at least 15 Palestinians, health authorities said, days after Gadi Eisenkot became prime minister. The Israeli military said it targeted terror operatives."
    }
   }
  ]
