@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-13T23:38:16+05:30",
+ "updatedAt": "2026-12-13T23:49:45+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-every-multiplex-screen-bengali-film-prime-time-nandan-meeting-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-every-multiplex-screen-bengali-film-prime-time-nandan-meeting-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Entertainment",
+   "featured": false,
+   "id": "west-bengal-every-multiplex-screen-bengali-film-prime-time-nandan-meeting-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/west-bengal-every-multiplex-screen-bengali-film-prime-time-nandan-meeting-december-13.jpg",
+   "publishedAt": "2026-12-13T23:50:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true,
+   "hi": {
+    "title": "पश्चिम बंगाल के हर मल्टीप्लेक्स की हर स्क्रीन पर साल भर बांग्ला फिल्म दिखानी होगी, नंदन बैठक में फैसला",
+    "summary": "मिथुन चक्रवर्ती की अध्यक्षता में नंदन में हुई बैठक में वितरकों, निर्माताओं, प्रदर्शकों और निर्देशकों ने तय किया कि हर सिनेमाघर प्राइम टाइम में कम से कम 1 बांग्ला फिल्म दिखाएगा और मल्टीप्लेक्स की हर स्क्रीन पर साल भर यह नियम लागू रहेगा। स्क्रीन बंटवारे की गाइडलाइन के लिए 12 सदस्यीय समिति बनेगी।"
+   },
+   "en": {
+    "title": "Every multiplex screen in West Bengal must show a Bengali film through the year, Nandan meeting decides",
+    "summary": "At a meeting in Nandan chaired by Mithun Chakraborty, distributors, producers, exhibitors and directors agreed that every theatre will screen at least one Bengali film in prime time, and every screen of a multiplex will do so through the year. A 12-member committee will draft the screen-sharing guideline."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/belagavi-chandaragi-tata-ace-eicher-head-on-collision-six-killed-18-injured-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/belagavi-chandaragi-tata-ace-eicher-head-on-collision-six-killed-18-injured-december-13-hi.mp3",
@@ -3318,27 +3339,6 @@
    "en": {
     "title": "Four youths returning from wedding killed as car rams stationary truck on NH-31 in Bhagalpur",
     "summary": "A Swift car hit an already accident-damaged truck standing by the road near Bhatta Chowk on NH-31 in Bhagalpur late on Sunday night, killing all 4 youths returning from a wedding on the spot."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/northeast-99135-pucca-houses-rs-2509-crore-package-shivraj-singh-chouhan-shillong-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/northeast-99135-pucca-houses-rs-2509-crore-package-shivraj-singh-chouhan-shillong-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Government Schemes",
-   "featured": false,
-   "id": "northeast-99135-pucca-houses-rs-2509-crore-package-shivraj-singh-chouhan-shillong-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/northeast-99135-pucca-houses-rs-2509-crore-package-shivraj-singh-chouhan-shillong-december-12.jpg",
-   "publishedAt": "2026-12-13T11:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Centre Schemes",
-   "trending": true,
-   "hi": {
-    "title": "पूर्वोत्तर के 6 राज्यों में 99,135 पक्के घर बनेंगे, केंद्र ने 2,509.75 करोड़ रुपये का पैकेज दिया",
-    "summary": "केंद्रीय मंत्री शिवराज सिंह चौहान ने शिलांग में पूर्वोत्तर के लिए 2,509.75 करोड़ रुपये की परियोजनाएं घोषित कीं। इसमें 6 राज्यों में 99,135 नए पक्के घर और मेघालय में 143 सड़कें व 24 पुल शामिल हैं।"
-   },
-   "en": {
-    "title": "99,135 pucca houses for 6 Northeast states as Centre announces Rs 2,509.75 crore package",
-    "summary": "Union minister Shivraj Singh Chouhan announced projects worth Rs 2,509.75 crore for the Northeast in Shillong, including 99,135 new pucca houses across 6 states and 143 roads and 24 bridges in Meghalaya."
    }
   }
  ]
