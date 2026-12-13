@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T09:49:11+05:30",
+ "updatedAt": "2026-12-13T09:58:54+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ujjain-khade-hanuman-170-year-old-idol-shifted-chhatri-chowk-37-hours-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ujjain-khade-hanuman-170-year-old-idol-shifted-chhatri-chowk-37-hours-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Dharm-Astrology",
+   "featured": false,
+   "id": "ujjain-khade-hanuman-170-year-old-idol-shifted-chhatri-chowk-37-hours-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ujjain-khade-hanuman-170-year-old-idol-shifted-chhatri-chowk-37-hours-december-13.jpg",
+   "publishedAt": "2026-12-13T10:05:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Mandir & Teerth",
+   "trending": true,
+   "district": "Ujjain",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "37 घंटे की मशक्कत के बाद नए ठिकाने पर विराजे उज्जैन के खड़े हनुमान, 170 साल पुरानी प्रतिमा छत्री चौक पहुंची",
+    "summary": "उज्जैन के सराफा क्षेत्र की करीब 170 साल पुरानी खड़े हनुमान प्रतिमा को रविवार सुबह छत्री चौक के नए मंदिर स्थल पर स्थापित कर दिया गया। शुक्रवार शाम शुरू हुआ काम करीब 37 घंटे चला, प्रतिमा को फोम, लोहे के फ्रेम और क्रेन की मदद से बिना क्षति पहुंचाया गया। प्राण-प्रतिष्ठा और पूजन के बाद श्रद्धालुओं को दर्शन के लिए प्रवेश मिलेगा।"
+   },
+   "en": {
+    "title": "Ujjain's 170-year-old Khade Hanuman idol reaches Chhatri Chowk after 37-hour operation",
+    "summary": "The roughly 170-year-old Khade Hanuman idol from Ujjain's Sarafa area was installed at its new temple site at Chhatri Chowk on Sunday morning. The operation that began on Friday evening ran for about 37 hours, with the idol moved undamaged using foam padding, an iron frame and a crane. Devotees will be allowed darshan after the pran-pratishtha and prayers."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bharat-taxi-launched-five-bihar-cities-zero-commission-6500-drivers-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bharat-taxi-launched-five-bihar-cities-zero-commission-6500-drivers-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "featured": false,
+   "id": "bharat-taxi-launched-five-bihar-cities-zero-commission-6500-drivers-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bharat-taxi-launched-five-bihar-cities-zero-commission-6500-drivers-december-12.jpg",
+   "publishedAt": "2026-12-13T10:05:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Auto",
+   "trending": false,
+   "hi": {
+    "title": "बिहार के 5 शहरों में भारत टैक्सी शुरू: ड्राइवरों से जीरो कमीशन, पहले 4 किलोमीटर का किराया 30 रुपये",
+    "summary": "केंद्रीय गृह एवं सहकारिता मंत्री अमित शाह ने दरभंगा से बिहार के 5 शहरों — पटना, दरभंगा, मुजफ्फरपुर, गया जी और वैशाली — में सहकारी भारत टैक्सी सेवा का शुभारंभ किया और वाहनों को हरी झंडी दिखाई। करीब 6,500 चालक पहले ही जुड़ चुके हैं, ड्राइवरों को हर बुकिंग पर कोई कमीशन नहीं देना होगा और वे सहकारी के सदस्य व हिस्सेदार बनेंगे।"
+   },
+   "en": {
+    "title": "Bharat Taxi starts in 5 Bihar cities: zero commission for drivers, Rs 30 for first 4 km",
+    "summary": "Union Home and Cooperation Minister Amit Shah launched the cooperative Bharat Taxi service in five Bihar cities — Patna, Darbhanga, Muzaffarpur, Gaya Ji and Vaishali — and flagged off its vehicles from Darbhanga. About 6,500 drivers have already joined; they will pay no commission on bookings and will become members and shareholders of the cooperative."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/unnao-khoya-trader-mubeen-murder-live-in-partner-25-lakh-contract-five-arrested-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/unnao-khoya-trader-mubeen-murder-live-in-partner-25-lakh-contract-five-arrested-december-12-hi.mp3",
@@ -3293,52 +3337,6 @@
    "en": {
     "title": "Jagtial gets 1,500 PPE kits as Bandi Sanjay sends 3,000 kits to Nipah-hit Karimnagar and Jagtial hospitals",
     "summary": "Union Minister of State for Home Bandi Sanjay Kumar has sent 1,500 PPE kits, sanitisers and masks to Jagtial for health workers fighting Nipah. In all, 3,000 kits bought with his MPLADS funds have gone to hospitals in Karimnagar and Jagtial."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-gangster-ashwin-naik-dies-hinduja-hospital-pneumonia-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-gangster-ashwin-naik-dies-hinduja-hospital-pneumonia-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "mumbai-gangster-ashwin-naik-dies-hinduja-hospital-pneumonia-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mumbai-gangster-ashwin-naik-dies-hinduja-hospital-pneumonia-december-12.jpg",
-   "publishedAt": "2026-12-12T21:00:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Mumbai City",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "मुंबई अंडरवर्ल्ड का जाना-पहचाना नाम अश्विन नाइक नहीं रहा, हिंदुजा अस्पताल में निधन",
-    "summary": "मुंबई के पूर्व अंडरवर्ल्ड गैंगस्टर अश्विन नाइक का शनिवार शाम पी.डी. हिंदुजा अस्पताल में निधन हो गया। निमोनिया के इलाज के लिए 30 नवंबर को भर्ती नाइक वेंटिलेटर पर थे और शाम 5:44 बजे मल्टीपल ऑर्गन फेल्योर से उनकी मौत हुई।"
-   },
-   "en": {
-    "title": "Mumbai underworld figure Ashwin Naik dies at Hinduja Hospital after pneumonia battle",
-    "summary": "Former Mumbai underworld gangster Ashwin Naik died at P.D. Hinduja Hospital on Saturday evening. Admitted on November 30 with pneumonia and put on ventilator support, he succumbed to multiple organ failure at 5.44 pm."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rae-bareli-three-friends-killed-two-critical-car-truck-collision-bhadokhar-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rae-bareli-three-friends-killed-two-critical-car-truck-collision-bhadokhar-december-12-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "rae-bareli-three-friends-killed-two-critical-car-truck-collision-bhadokhar-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rae-bareli-three-friends-killed-two-critical-car-truck-collision-bhadokhar-december-12.jpg",
-   "publishedAt": "2026-12-12T20:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Uttar Pradesh",
-   "trending": true,
-   "district": "Rae Bareli",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "बारात से लौट रहे 3 दोस्तों की रायबरेली में मौत, भदोखर थाने के पास कार सीमेंट लदे ट्रक से भिड़ी, 2 गंभीर",
-    "summary": "दूल्हागंज में दोस्त की शादी से लौट रहे 5 दोस्तों की कार रात करीब 2 बजे भदोखर थाने से महज 100 मीटर दूर सीमेंट लदे ट्रक से आमने-सामने टकरा गई। पुलिस को कार काटकर युवकों को बाहर निकालना पड़ा।"
-   },
-   "en": {
-    "title": "Three friends returning from a wedding killed, two critical as car rams cement truck near Bhadokhar thana in Rae Bareli",
-    "summary": "Five friends were returning from a wedding in Dulhaganj when their car collided head-on with a cement-laden truck barely 100 metres from Bhadokhar police station around 2 am. Police had to cut the car open to pull them out."
    }
   }
  ]
