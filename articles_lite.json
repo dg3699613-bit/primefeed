@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T14:28:27+05:30",
+ "updatedAt": "2026-12-13T14:38:45+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thane-samruddhi-expressway-car-hits-parked-crane-two-charred-shere-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thane-samruddhi-expressway-car-hits-parked-crane-two-charred-shere-december-13-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "thane-samruddhi-expressway-car-hits-parked-crane-two-charred-shere-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/thane-samruddhi-expressway-car-hits-parked-crane-two-charred-shere-december-13.jpg",
+   "publishedAt": "2026-12-13T14:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Maharashtra",
+   "trending": true,
+   "district": "Thane",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "समृद्धि एक्सप्रेसवे पर खड़ी क्रेन से टकराई कार, आग में 2 लोगों की मौत",
+    "summary": "ठाणे जिले के शेरे गांव के पास रविवार सुबह नासिक से मुंबई एयरपोर्ट जा रही कार सड़क किनारे खड़ी हाइड्रोलिक क्रेन से टकराकर जल उठी। कार में सवार 2 लोगों की पहचान अभी नहीं हो सकी है।"
+   },
+   "en": {
+    "title": "Car hits parked crane on Samruddhi Expressway in Thane, two charred to death",
+    "summary": "A car travelling from Nashik to Mumbai airport rammed into a stationary hydraulic crane near Shere village on Sunday morning and caught fire, killing both occupants, who are yet to be identified."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-we-manipur-scheme-rs-350-crore-3-5-lakh-women-rs-10000-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-we-manipur-scheme-rs-350-crore-3-5-lakh-women-rs-10000-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Government Schemes",
+   "featured": false,
+   "id": "manipur-we-manipur-scheme-rs-350-crore-3-5-lakh-women-rs-10000-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/manipur-we-manipur-scheme-rs-350-crore-3-5-lakh-women-rs-10000-december-13.jpg",
+   "publishedAt": "2026-12-13T14:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Women",
+   "trending": false,
+   "hi": {
+    "title": "मणिपुर में 3.5 लाख महिलाओं के लिए ₹350 करोड़ की WE मणिपुर योजना शुरू",
+    "summary": "मुख्यमंत्री युमनाम खेमचंद सिंह ने इम्फाल में योजना शुरू की। हर लाभार्थी महिला को पहले ₹10,000 की सहायता और अगले 2 वर्षों में ₹20,000-₹20,000 के ब्याज-मुक्त ऋण मिलेंगे।"
+   },
+   "en": {
+    "title": "Manipur launches Rs 350 crore WE Manipur scheme for 3.5 lakh women",
+    "summary": "Chief Minister Yumnam Khemchand Singh launched the scheme in Imphal. Each beneficiary will get Rs 10,000 first, followed by interest-free loans of Rs 20,000 in each of the next two years."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-mauritius-tourist-awake-brain-surgery-paras-health-speech-preserved-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-mauritius-tourist-awake-brain-surgery-paras-health-speech-preserved-december-13-hi.mp3",
@@ -3297,50 +3341,6 @@
    "en": {
     "title": "Army carries pregnant woman through deep snow to ambulance in cut-off Baramulla village",
     "summary": "Heavy snowfall had cut off Gagarhill village in Baramulla's Boniyar area. Army soldiers trekked through knee-deep snow, carried pregnant Hameeda Begum on a stretcher to the roadhead, and she was taken to the Primary Health Centre in Boniyar."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-men-women-win-inaugural-fih-youth-hockey5s-world-cup-cairo-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-men-women-win-inaugural-fih-youth-hockey5s-world-cup-cairo-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "india-men-women-win-inaugural-fih-youth-hockey5s-world-cup-cairo-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-men-women-win-inaugural-fih-youth-hockey5s-world-cup-cairo-december-12.jpg",
-   "publishedAt": "2026-12-13T01:40:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Hockey",
-   "trending": true,
-   "hi": {
-    "title": "काहिरा में भारत का सुनहरा डबल, पुरुष और महिला दोनों टीमों ने जीता पहला यूथ हॉकी 5 विश्व कप",
-    "summary": "मिस्र की राजधानी काहिरा में खेले गए पहले एफआईएच यूथ हॉकी 5 विश्व कप में भारत ने दोनों खिताब अपने नाम किए। महिला टीम ने यूक्रेन को 3-2 से और पुरुष टीम ने दक्षिण अफ्रीका को 8-5 से हराया। दोनों टीमें पूरे टूर्नामेंट में अजेय रहीं।"
-   },
-   "en": {
-    "title": "Golden double in Cairo: India men and women win inaugural FIH Youth Hockey5s World Cup",
-    "summary": "India won both titles at the first FIH Youth Hockey5s World Cup in Cairo. The women beat Ukraine 3-2 in a tense final and the men defeated South Africa 8-5, with both Indian teams finishing the tournament unbeaten."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-airport-customs-seize-82-drones-rs-48-lakh-four-passengers-singapore-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-airport-customs-seize-82-drones-rs-48-lakh-four-passengers-singapore-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "hyderabad-airport-customs-seize-82-drones-rs-48-lakh-four-passengers-singapore-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hyderabad-airport-customs-seize-82-drones-rs-48-lakh-four-passengers-singapore-december-12.jpg",
-   "publishedAt": "2026-12-13T01:20:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Rangareddy",
-   "state": "Telangana",
-   "hi": {
-    "title": "हैदराबाद एयरपोर्ट पर सिंगापुर से आए 4 यात्रियों के बैग से 82 ड्रोन बरामद, कीमत 48.36 लाख रुपये",
-    "summary": "शमशाबाद एयरपोर्ट पर कस्टम अधिकारियों ने सिंगापुर से आए 4 यात्रियों के 6 ट्रॉली बैग से 82 ड्रोन और 135 एक्सेसरीज़ जब्त कीं। सामान की घोषणा नहीं की गई थी और भारत में ड्रोन का आयात प्रतिबंधित है।"
-   },
-   "en": {
-    "title": "Customs seize 82 drones worth Rs 48.36 lakh from four passengers from Singapore at Hyderabad airport",
-    "summary": "Customs officers at Shamshabad airport seized 82 drones and 135 accessories from six trolley bags belonging to four passengers who arrived from Singapore. The goods had not been declared, and the import of drones into India is prohibited."
    }
   }
  ]
