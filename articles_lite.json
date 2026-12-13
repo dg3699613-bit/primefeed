@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T05:49:34+05:30",
+ "updatedAt": "2026-12-13T05:58:02+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dibrugarh-two-youths-attacked-chennai-central-kerala-work-one-missing-december-12-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dibrugarh-two-youths-attacked-chennai-central-kerala-work-one-missing-december-12-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "dibrugarh-two-youths-attacked-chennai-central-kerala-work-one-missing-december-12",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dibrugarh-two-youths-attacked-chennai-central-kerala-work-one-missing-december-12.jpg",
+   "publishedAt": "2026-12-13T06:05:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Dibrugarh",
+   "state": "Assam",
+   "hi": {
+    "title": "रोज़गार की तलाश में केरल जा रहे डिब्रूगढ़ के 2 युवकों पर चेन्नई में हमला, 1 गंभीर घायल, दूसरा लापता",
+    "summary": "असम के डिब्रूगढ़ से काम की तलाश में केरल जा रहे 2 युवकों पर चेन्नई सेंट्रल स्टेशन के पास हमला हुआ। 31 साल के दामोदर दत्त गंभीर रूप से घायल मिले, जबकि उनके साथी डोनी बोरा का अब तक कोई पता नहीं चला है।"
+   },
+   "en": {
+    "title": "Two Dibrugarh youths attacked near Chennai Central on way to Kerala for work, one missing",
+    "summary": "Two men from Assam's Dibrugarh district travelling to Kerala in search of work were attacked near Chennai Central station. Damodar Dutta, 31, was rescued with serious injuries, while his companion Doni Bora is still missing."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uttar-pradesh-dense-fog-december-13-14-light-rain-east-imd-alert-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uttar-pradesh-dense-fog-december-13-14-light-rain-east-imd-alert-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "uttar-pradesh-dense-fog-december-13-14-light-rain-east-imd-alert",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/uttar-pradesh-dense-fog-december-13-14-light-rain-east-imd-alert.jpg",
+   "publishedAt": "2026-12-13T06:05:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "IMD Alerts",
+   "trending": true,
+   "hi": {
+    "title": "यूपी में आज और कल घने कोहरे की चेतावनी, पूर्वी हिस्सों में हल्की बारिश के आसार",
+    "summary": "मौसम विभाग ने 13 और 14 दिसंबर को पूर्वी और पश्चिमी उत्तर प्रदेश में घने कोहरे की चेतावनी दी है। पूर्वी यूपी के कुछ इलाकों में आज हल्की बारिश हो सकती है, जबकि पश्चिमी यूपी में मौसम शुष्क रहने का अनुमान है।"
+   },
+   "en": {
+    "title": "Dense fog warning for Uttar Pradesh today and tomorrow, light rain likely in eastern parts",
+    "summary": "The weather department has warned of dense fog across eastern and western Uttar Pradesh on December 13 and 14. Light rain is likely in parts of eastern UP today, while the western region is expected to stay dry."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barmer-rajasthan-high-court-sp-complete-land-dispute-probe-two-months-december-12-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barmer-rajasthan-high-court-sp-complete-land-dispute-probe-two-months-december-12-hi.mp3",
@@ -3299,52 +3343,6 @@
    "en": {
     "title": "Nagaland Assembly ratifies 132nd Amendment Bill by voice vote, taking women's reservation and delimitation a step forward",
     "summary": "The Nagaland Assembly on Saturday ratified the Constitution (132nd Amendment) Bill by voice vote, advancing the proposal for a 50 per cent increase in Lok Sabha and assembly seats and 33 per cent reservation for women after delimitation. A day earlier, the House had referred a separate resolution on its demand for three Lok Sabha seats to a Select Committee for talks with the Centre."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/durg-accused-deepak-naykar-14-cases-nsa-three-months-central-jail-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/durg-accused-deepak-naykar-14-cases-nsa-three-months-central-jail-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "durg-accused-deepak-naykar-14-cases-nsa-three-months-central-jail-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/durg-accused-deepak-naykar-14-cases-nsa-three-months-central-jail-december-12.jpg",
-   "publishedAt": "2026-12-12T17:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Durg",
-   "state": "Chhattisgarh",
-   "hi": {
-    "title": "दुर्ग में 14 मामलों के आरोपी दीपक नायकर पर रासुका, कलेक्टर के आदेश पर 3 महीने के लिए केंद्रीय जेल भेजा गया",
-    "summary": "दुर्ग के कलेक्टर एवं जिला दंडाधिकारी अभिजीत सिंह ने 25 साल के आरोपी दीपक नायकर को राष्ट्रीय सुरक्षा अधिनियम के तहत 3 महीने के लिए केंद्रीय जेल दुर्ग में निरुद्ध करने का आदेश दिया है। पुलिस रिपोर्ट के मुताबिक जामुल थाने में उसके खिलाफ मारपीट और धमकी, नकबजनी, लूट, बलात्कार, एनडीपीएस और आर्म्स एक्ट समेत कुल 14 मामले दर्ज हैं। आदेश के बाद पुलिस ने उसे गिरफ्तार कर जेल भेज दिया।"
-   },
-   "en": {
-    "title": "Durg accused Deepak Naykar, facing 14 cases, detained under NSA for 3 months in central jail",
-    "summary": "Durg collector and district magistrate Abhijeet Singh has ordered 25-year-old accused Deepak Naykar to be detained in Durg Central Jail for 3 months under the National Security Act. According to the police report, 14 cases are registered against him at Jamul police station, including assault and threats, burglary, robbery, rape, and offences under the NDPS and Arms Acts. Police arrested him after the order and sent him to jail."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indore-airport-runway-pilot-vehicle-hits-employee-mahendra-singh-dies-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indore-airport-runway-pilot-vehicle-hits-employee-mahendra-singh-dies-december-12-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "indore-airport-runway-pilot-vehicle-hits-employee-mahendra-singh-dies-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/indore-airport-runway-pilot-vehicle-hits-employee-mahendra-singh-dies-december-12.jpg",
-   "publishedAt": "2026-12-12T16:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": true,
-   "district": "Indore",
-   "state": "Madhya Pradesh",
-   "hi": {
-    "title": "इंदौर एयरपोर्ट के रनवे पर पायलट वाहन की टक्कर से कर्मचारी महेंद्र सिंह की मौत, उस वक्त रनवे पर खड़ी थीं 2 फ्लाइट",
-    "summary": "देवी अहिल्याबाई होलकर एयरपोर्ट पर पक्षियों को भगाने की ड्यूटी पर तैनात 45 साल के महेंद्र सिंह शनिवार सुबह करीब 7 बजे लगेज गाड़ी लेकर रनवे क्षेत्र से जा रहे थे, तभी पीछे से आए पायलट वाहन ने उनकी गाड़ी को टक्कर मार दी। गंभीर हालत में उन्हें अरविंदो अस्पताल ले जाया गया, जहां उनकी मौत हो गई। एरोड्रम पुलिस ने मर्ग दर्ज कर जांच शुरू कर दी है और वाहन चालक की पहचान हो गई है।"
-   },
-   "en": {
-    "title": "Indore airport employee Mahendra Singh dies after pilot vehicle hits his luggage cart on runway, 2 flights were parked nearby",
-    "summary": "Mahendra Singh, 45, who was deployed to drive birds away at Devi Ahilyabai Holkar Airport, was taking a luggage cart through the runway area around 7 am on Saturday when a pilot vehicle hit his cart from behind. He was rushed to Aurobindo Hospital in critical condition but could not be saved. Aerodrome police have registered a case of unnatural death and begun an investigation, and the driver has been identified."
    }
   }
  ]
