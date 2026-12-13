@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T13:28:16+05:30",
+ "updatedAt": "2026-12-13T13:39:02+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/churu-15-day-road-safety-campaign-bike-rally-rathore-surana-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/churu-15-day-road-safety-campaign-bike-rally-rathore-surana-december-13-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "churu-15-day-road-safety-campaign-bike-rally-rathore-surana-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/churu-15-day-road-safety-campaign-bike-rally-rathore-surana-december-13.jpg",
+   "publishedAt": "2026-12-13T13:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Churu",
+   "state": "Rajasthan",
+   "hi": {
+    "title": "चूरू में 15 दिन का सड़क सुरक्षा अभियान शुरू, बाइक रैली को हरी झंडी, हेलमेट पहनने का संदेश",
+    "summary": "पुराना कलेक्ट्रेट परिसर से जागरूकता रथ और बाइक रैली के साथ अभियान की शुरुआत हुई। 27 दिसंबर तक चलेगा अभियान, नियम मानने वाले चालक सम्मानित होंगे।"
+   },
+   "en": {
+    "title": "15-day road safety campaign begins in Churu with bike rally, helmet message",
+    "summary": "The campaign was flagged off from the old collectorate premises with an awareness chariot and a bike rally. It runs till December 27, and drivers who follow the rules will be honoured."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vinesh-phogat-delhi-high-court-haryana-trials-weigh-in-wfi-suspension-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vinesh-phogat-delhi-high-court-haryana-trials-weigh-in-wfi-suspension-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": true,
+   "id": "vinesh-phogat-delhi-high-court-haryana-trials-weigh-in-wfi-suspension-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vinesh-phogat-delhi-high-court-haryana-trials-weigh-in-wfi-suspension-december-13.jpg",
+   "publishedAt": "2026-12-13T13:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Wrestling",
+   "trending": true,
+   "hi": {
+    "title": "विनेश फोगाट को दिल्ली हाईकोर्ट से राहत, 6 महीने के बैन के बावजूद हरियाणा ट्रायल के वज़न में उतर सकेंगी",
+    "summary": "रविवार की विशेष सुनवाई में न्यायमूर्ति नीना बंसल कृष्णा ने विनेश को 14 दिसंबर के हरियाणा राज्य ट्रायल के वज़न में शामिल होने की अनुमति दी। सीनियर राष्ट्रीय चैंपियनशिप का रास्ता खुला रह गया है।"
+   },
+   "en": {
+    "title": "Vinesh Phogat gets Delhi High Court relief, can weigh in for Haryana trials despite six-month ban",
+    "summary": "In a special Sunday hearing, Justice Neena Bansal Krishna allowed Vinesh to take part in the December 14 Haryana state trials weigh-in. Her route to the Senior National Championships stays open."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raigarh-205-kg-ganja-secret-chamber-parcel-container-two-accused-arrested-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raigarh-205-kg-ganja-secret-chamber-parcel-container-two-accused-arrested-december-13-hi.mp3",
@@ -613,7 +657,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/samba-150-metre-cross-border-tunnel-detected-gaghwal-bsf-search-december-13-hi.mp3",
    "breaking": false,
    "category": "India",
-   "featured": true,
+   "featured": false,
    "id": "samba-150-metre-cross-border-tunnel-detected-gaghwal-bsf-search-december-13",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/samba-150-metre-cross-border-tunnel-detected-gaghwal-bsf-search-december-13.jpg",
    "publishedAt": "2026-12-13T11:15:00+05:30",
@@ -3293,50 +3337,6 @@
    "en": {
     "title": "Houthis say 55 killed in Saudi airstrike on Saada prison in Yemen, 27 wounded",
     "summary": "The Houthi-run Saba news agency said 55 bodies were recovered from the security and intelligence detention facility struck on Friday. There has been no confirmation from Saudi Arabia."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mahbubnagar-parveen-begum-stranded-oman-embassy-shelter-employer-demands-500-riyals-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mahbubnagar-parveen-begum-stranded-oman-embassy-shelter-employer-demands-500-riyals-december-12-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "mahbubnagar-parveen-begum-stranded-oman-embassy-shelter-employer-demands-500-riyals-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mahbubnagar-parveen-begum-stranded-oman-embassy-shelter-employer-demands-500-riyals-december-12.jpg",
-   "publishedAt": "2026-12-13T00:18:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "South India",
-   "trending": false,
-   "district": "Mahbubnagar",
-   "state": "Telangana",
-   "hi": {
-    "title": "ओमान में फंसी महबूबनगर की परवीन बेगम, मालिक ने वापसी के लिए मांगे 1.2 लाख रुपये से ज़्यादा",
-    "summary": "परवीन बेगम मस्कट में भारतीय दूतावास के आश्रय गृह में रह रही हैं। पति ने विदेश मंत्री को दूसरा स्मरण पत्र भेजकर उनकी सुरक्षित वापसी की गुहार लगाई है।"
-   },
-   "en": {
-    "title": "Mahbubnagar woman stranded in Oman embassy shelter as employer demands over Rs 1.2 lakh for her return",
-    "summary": "Parveen Begum is living in the Indian Embassy shelter home in Muscat. Her husband has sent a second reminder to the External Affairs Minister seeking her safe return."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/salman-khan-admits-maatrubhumi-did-not-do-expected-business-bigg-boss-20-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/salman-khan-admits-maatrubhumi-did-not-do-expected-business-bigg-boss-20-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Entertainment",
-   "featured": false,
-   "id": "salman-khan-admits-maatrubhumi-did-not-do-expected-business-bigg-boss-20-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/salman-khan-admits-maatrubhumi-did-not-do-expected-business-bigg-boss-20-december-12.jpg",
-   "publishedAt": "2026-12-13T00:18:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "TV",
-   "trending": true,
-   "hi": {
-    "title": "सलमान ख़ान ने माना, मातृभूमि ने उम्मीद के मुताबिक़ बिज़नेस नहीं किया",
-    "summary": "बिग बॉस 20 के वीकेंड का वार में सलमान ख़ान ने फिल्म के मिले-जुले रिस्पॉन्स और बॉक्स ऑफ़िस प्रदर्शन पर खुलकर बात की। उन्होंने कहा कि मेहनत नहीं छोड़नी चाहिए।"
-   },
-   "en": {
-    "title": "Salman Khan admits Maatrubhumi did not do the expected business, speaks out on Bigg Boss 20",
-    "summary": "On the Bigg Boss 20 Weekend Ka Vaar, Salman Khan spoke openly about the film's mixed response and box office performance, saying one should not stop working hard."
    }
   }
  ]
