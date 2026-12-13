@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-13T16:17:23+05:30",
+ "updatedAt": "2026-12-13T16:27:13+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/datia-jeweller-brijesh-soni-empty-house-theft-1-5-kg-gold-20-kg-silver-rs-5-lakh-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/datia-jeweller-brijesh-soni-empty-house-theft-1-5-kg-gold-20-kg-silver-rs-5-lakh-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "datia-jeweller-brijesh-soni-empty-house-theft-1-5-kg-gold-20-kg-silver-rs-5-lakh-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/datia-jeweller-brijesh-soni-empty-house-theft-1-5-kg-gold-20-kg-silver-rs-5-lakh-december-13.jpg",
+   "publishedAt": "2026-12-13T16:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Datia",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "कोहरे में गोरमी रुका परिवार, दतिया में ज्वेलर्स के सूने घर से 1.5 किलो सोना, करीब 20 किलो चांदी और 5 लाख नकद चोरी",
+    "summary": "दतिया के छोटा बाजार इलाके में ज्वेलर्स व्यवसायी बृजेश सोनी के सूने घर में चोरों ने ताले तोड़कर करीब 1.5 किलो सोना, लगभग 20 किलो चांदी और 5 लाख रुपये नकद चोरी कर लिया। परिवार शादी में गोरमी गया था और कोहरे के कारण रात में लौट नहीं पाया। आसपास के सीसीटीवी कैमरों में थैला लिए संदिग्ध कैद हुए हैं, पुलिस उनकी तलाश कर रही है।"
+   },
+   "en": {
+    "title": "Family stuck in Gormi by fog, thieves steal 1.5 kg gold, about 20 kg silver and Rs 5 lakh from Datia jeweller empty house",
+    "summary": "Thieves broke into the empty house of jeweller Brijesh Soni in Datia Chhota Bazar area and stole about 1.5 kg of gold, roughly 20 kg of silver and Rs 5 lakh in cash. The family had gone to Gormi for a wedding and could not return at night because of fog. Suspects carrying a bag were caught on nearby CCTV cameras and police are searching for them."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-police-41-arrested-rs-84-crore-nbfc-cyber-fraud-rs-27-crore-frozen-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-police-41-arrested-rs-84-crore-nbfc-cyber-fraud-rs-27-crore-frozen-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "delhi-police-41-arrested-rs-84-crore-nbfc-cyber-fraud-rs-27-crore-frozen-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-police-41-arrested-rs-84-crore-nbfc-cyber-fraud-rs-27-crore-frozen-december-13.jpg",
+   "publishedAt": "2026-12-13T16:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cyber Crime",
+   "trending": true,
+   "hi": {
+    "title": "7 मामलों में करीब 84 करोड़ की साइबर ठगी, दिल्ली पुलिस ने 41 आरोपी पकड़े, 27 करोड़ रुपये फ्रीज",
+    "summary": "दिल्ली पुलिस की आईएफएसओ इकाई ने एनबीएफसी कंपनियों को निशाना बनाने वाले संगठित साइबर ठगी गिरोहों के खिलाफ देशव्यापी कार्रवाई में 7 मामलों में 41 लोगों को गिरफ्तार किया है। इन मामलों में करीब 84 करोड़ रुपये के फर्जी लेनदेन हुए और करीब 27 करोड़ रुपये फ्रीज या लियन में रखे गए हैं। सबसे बड़े मामले में 16 नवंबर को 3.5 घंटे के भीतर 121 लेनदेन से 41.27 करोड़ रुपये निकाले गए थे।"
+   },
+   "en": {
+    "title": "41 arrested in Rs 84 crore NBFC cyber fraud across 7 cases, Delhi Police freezes Rs 27 crore",
+    "summary": "Delhi Police IFSO unit has arrested 41 people in seven cases in a nationwide crackdown on organised cyber fraud gangs targeting NBFCs. The cases involved fraudulent transactions of nearly Rs 84 crore, and around Rs 27 crore has been frozen or placed under lien. In the biggest case, Rs 41.27 crore was siphoned through 121 transactions within three and a half hours on November 16."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/haridwar-anshul-kumar-1300-remote-grandfather-fan-light-30-metres-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/haridwar-anshul-kumar-1300-remote-grandfather-fan-light-30-metres-december-13-hi.mp3",
@@ -3299,50 +3343,6 @@
    "en": {
     "title": "Avalanche alert for 5 Uttarakhand districts as snow piles up in high-altitude areas",
     "summary": "The Defence Geoinformatics Research Establishment has issued an avalanche warning for Uttarkashi, Rudraprayag, Chamoli, Bageshwar and Pithoragarh. The IMD expects more rain in parts of the state on December 13 and 14, with cold wave conditions likely on December 14 and 15."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/houthis-claim-five-attacks-jeddah-port-saudi-east-west-pipeline-riyadh-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/houthis-claim-five-attacks-jeddah-port-saudi-east-west-pipeline-riyadh-december-12-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "houthis-claim-five-attacks-jeddah-port-saudi-east-west-pipeline-riyadh-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/houthis-claim-five-attacks-jeddah-port-saudi-east-west-pipeline-riyadh-december-12.jpg",
-   "publishedAt": "2026-12-13T03:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Middle East",
-   "trending": true,
-   "hi": {
-    "title": "हूती बोले- जेद्दा बंदरगाह और सऊदी तेल पाइपलाइन समेत 5 ठिकानों पर हमला किया, रियाद अब तक चुप",
-    "summary": "यमन के हूती समूह ने शनिवार को सऊदी अरब के 5 ठिकानों पर सैन्य अभियान चलाने का दावा किया, जिनमें जेद्दा बंदरगाह और ईस्ट-वेस्ट तेल पाइपलाइन का एक पंपिंग स्टेशन शामिल है। सऊदी अरब की ओर से तत्काल कोई प्रतिक्रिया नहीं आई है और दावों की स्वतंत्र पुष्टि नहीं हुई है।"
-   },
-   "en": {
-    "title": "Houthis claim 5 attacks on Jeddah port, Saudi oil pipeline and Riyadh sites; Riyadh yet to comment",
-    "summary": "Yemen's Houthi group said on Saturday it had carried out five military operations against Saudi targets, including Jeddah port and a pumping station on the East-West oil pipeline. Saudi Arabia has not commented immediately and the claims have not been independently verified."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/navsari-harsh-sanghavi-morari-bapu-bhiksha-bhojan-nihali-kurel-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/navsari-harsh-sanghavi-morari-bapu-bhiksha-bhojan-nihali-kurel-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Dharm-Astrology",
-   "featured": false,
-   "id": "navsari-harsh-sanghavi-morari-bapu-bhiksha-bhojan-nihali-kurel-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/navsari-harsh-sanghavi-morari-bapu-bhiksha-bhojan-nihali-kurel-december-12.jpg",
-   "publishedAt": "2026-12-13T03:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Katha & Dharm News",
-   "trending": false,
-   "district": "Navsari",
-   "state": "Gujarat",
-   "hi": {
-    "title": "नवसारी में हर्ष संघवी ने मोरारीबापू के साथ भिक्षा मांगकर खाया भोजन, 1 सप्ताह पुराना संकल्प पूरा",
-    "summary": "गुजरात के उपमुख्यमंत्री हर्ष संघवी कुरेल गांव में मोरारीबापू की प्रेम सभा में शामिल हुए और फिर निहाली गांव के एक साधारण परिवार के घर भिक्षा से एकत्र भोजन ग्रहण किया। रामकथा की शुरुआत में व्यक्त की गई उनकी इच्छा 1 सप्ताह में पूरी हुई।"
-   },
-   "en": {
-    "title": "Harsh Sanghavi seeks alms with Morari Bapu in Navsari, eats bhiksha meal at Nihali family home",
-    "summary": "Gujarat Deputy Chief Minister Harsh Sanghavi joined Morari Bapu's prem sabha at Kurel village and then ate food collected as alms at an ordinary family's home in Nihali village, fulfilling a wish he expressed at the start of the Ram Katha a week earlier."
    }
   }
  ]
