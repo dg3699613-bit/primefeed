@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-14T08:10:00+05:30",
+ "updatedAt": "2026-12-14T08:15:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/asansol-chinakuri-mine-ventilation-restored-rescue-teams-reach-13-pillars-48-trapped-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/asansol-chinakuri-mine-ventilation-restored-rescue-teams-reach-13-pillars-48-trapped-december-14-hi.mp3",
+   "breaking": true,
+   "category": "State & Local",
+   "featured": true,
+   "id": "asansol-chinakuri-mine-ventilation-restored-rescue-teams-reach-13-pillars-48-trapped-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/asansol-chinakuri-mine-ventilation-restored-rescue-teams-reach-13-pillars-48-trapped-december-14.jpg",
+   "publishedAt": "2026-12-14T08:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "West Bengal",
+   "trending": true,
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "चिनाकुरी खदान में हवा फिर चलने लगी: बचाव दल 13 पिलर तक पहुंचा, 48 मजदूर अब भी फंसे",
+    "summary": "आसनसोल की कोयला खदान का क्षतिग्रस्त वेंटिलेशन पंखा ठीक कर दिया गया है, जिससे बचाव दल रविवार रात की 6 पिलर की सीमा से आगे बढ़ सका है। ईसीएल के मुताबिक 48 मजदूर अब भी अंदर फंसे हैं, जबकि कार्बन मोनोऑक्साइड की ऊंची मात्रा दल की रफ्तार रोक रही है।"
+   },
+   "en": {
+    "title": "Air moving again inside Chinakuri mine: rescue teams reach 13 pillars, 48 workers still trapped",
+    "summary": "The damaged ventilation fan at the Asansol colliery has been restored, letting rescuers advance well beyond the 6 pillars they could reach on Sunday night. ECL says 48 workers remain trapped, while high carbon monoxide is still slowing the teams."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lucknow-woman-accused-swapping-fake-rings-gold-three-tanishq-showrooms-arrested-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lucknow-woman-accused-swapping-fake-rings-gold-three-tanishq-showrooms-arrested-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "lucknow-woman-accused-swapping-fake-rings-gold-three-tanishq-showrooms-arrested-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lucknow-woman-accused-swapping-fake-rings-gold-three-tanishq-showrooms-arrested-december-13.jpg",
+   "publishedAt": "2026-12-14T08:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Lucknow",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "सोने की जगह नकली अंगूठी: लखनऊ के 3 शोरूम में अंगूठी बदलने की आरोपी महिला गिरफ्तार",
+    "summary": "महानगर पुलिस ने रविवार को 47 साल की अर्चना शुक्ला को गिरफ्तार कर 3 सोने की अंगूठियां और 1,240 रुपये नकद बरामद किए। पुलिस के मुताबिक वह ग्राहक बनकर आती थी, कर्मचारियों का ध्यान भटकाती थी और असली अंगूठी लेकर निकल जाती थी।"
+   },
+   "en": {
+    "title": "Fake ring in place of gold: woman accused of swapping rings at 3 Lucknow showrooms arrested",
+    "summary": "Mahanagar police arrested 47-year-old Archana Shukla on Sunday and recovered 3 gold rings and Rs 1,240 in cash. Police say she posed as a buyer, distracted sales staff and left with the real rings."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sitapur-constable-rahul-kumar-killed-speeding-pickup-traffic-duty-wedding-march-2027-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sitapur-constable-rahul-kumar-killed-speeding-pickup-traffic-duty-wedding-march-2027-december-13-hi.mp3",
@@ -532,7 +578,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/asansol-chinakuri-mine-one-more-worker-brought-out-alive-monday-48-feared-trapped-december-14-hi.mp3",
    "breaking": true,
    "category": "State & Local",
-   "featured": true,
+   "featured": false,
    "id": "asansol-chinakuri-mine-one-more-worker-brought-out-alive-monday-48-feared-trapped-december-14",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/asansol-chinakuri-mine-one-more-worker-brought-out-alive-monday-48-feared-trapped-december-14.jpg",
    "publishedAt": "2026-12-14T06:15:00+05:30",
@@ -3253,50 +3299,6 @@
    "en": {
     "title": "19,770 bottles of codeine syrup seized from two container trucks in Raipur, consignment came from Kolkata",
     "summary": "Police in Raipur's Urla area have seized 19,770 bottles of codeine phosphate cough syrup from two container trucks parked at the TCI company premises. The syrup and the two trucks together are valued at about Rs 80.12 lakh."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-bengal-beat-mumbai-city-2-0-ramirez-zwolinski-isl-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-bengal-beat-mumbai-city-2-0-ramirez-zwolinski-isl-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "east-bengal-beat-mumbai-city-2-0-ramirez-zwolinski-isl-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/east-bengal-beat-mumbai-city-2-0-ramirez-zwolinski-isl-december-13.jpg",
-   "publishedAt": "2026-12-13T19:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Football",
-   "trending": false,
-   "hi": {
-    "title": "दानी रामिरेज़ के गोल और असिस्ट से ईस्ट बंगाल ने मुंबई सिटी को 2-0 से हराया, 4 मैच बाद मिली जीत",
-    "summary": "आईएसएल 2026-27 में ईस्ट बंगाल ने मुंबई फुटबॉल एरिना में मुंबई सिटी एफसी को 2-0 से हराकर 4 मैचों का जीत का सूखा खत्म किया। दानी रामिरेज़ ने 19वें मिनट में गोल किया और 24वें मिनट में लुकास ज्वोलिंस्की के गोल में असिस्ट दिया।"
-   },
-   "en": {
-    "title": "Dani Ramirez scores and assists as East Bengal beat Mumbai City 2-0 to end four-match winless run in ISL",
-    "summary": "East Bengal beat Mumbai City FC 2-0 at the Mumbai Football Arena in ISL 2026-27 to end a four-match winless run. Dani Ramirez scored in the 19th minute and set up Lukasz Zwolinski in the 24th."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jagatsinghpur-bomb-attack-under-construction-house-talapada-land-dispute-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jagatsinghpur-bomb-attack-under-construction-house-talapada-land-dispute-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "jagatsinghpur-bomb-attack-under-construction-house-talapada-land-dispute-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jagatsinghpur-bomb-attack-under-construction-house-talapada-land-dispute-december-13.jpg",
-   "publishedAt": "2026-12-13T19:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Jagatsinghpur",
-   "state": "Odisha",
-   "hi": {
-    "title": "जगतसिंहपुर में बन रहे मकान पर 2 बम फेंके, 1 फटा और दूसरा रेत के ढेर पर मिला, जमीन विवाद का शक",
-    "summary": "ओडिशा के जगतसिंहपुर जिले के राहमा इलाके के तलापड़ा के पास बन रहे एक मकान पर रविवार सुबह करीब 11 बजे मोटरसाइकिल पर आए 2 अज्ञात लोगों ने 2 बम फेंके। 1 बम फट गया, जिससे सामने खड़ी कार के शीशे टूट गए, जबकि दूसरा बम मकान के पास रेत के ढेर पर बिना फटा मिला। तिरतोल पुलिस जांच कर रही है और जमीन विवाद को वजह माना जा रहा है।"
-   },
-   "en": {
-    "title": "Two bombs hurled at under-construction house in Jagatsinghpur, one explodes and other found on sand heap",
-    "summary": "Two unidentified men on a motorcycle hurled two bombs at an under-construction house near Talapada in the Rahama area of Odisha's Jagatsinghpur district at around 11 am on Sunday. One bomb exploded, breaking the windowpanes of a car parked outside, while the other was found unexploded on a heap of sand near the house. Tirtol police are investigating, with a land dispute suspected as the motive."
    }
   }
  ]
