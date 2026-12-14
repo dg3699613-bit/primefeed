@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-14T16:00:00+05:30",
+ "updatedAt": "2026-12-14T16:15:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kutch-bsf-detains-four-pakistani-nationals-boat-kori-creek-lakhpat-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kutch-bsf-detains-four-pakistani-nationals-boat-kori-creek-lakhpat-december-14-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "kutch-bsf-detains-four-pakistani-nationals-boat-kori-creek-lakhpat-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kutch-bsf-detains-four-pakistani-nationals-boat-kori-creek-lakhpat-december-14.jpg",
+   "publishedAt": "2026-12-14T16:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Defence",
+   "trending": true,
+   "district": "Kutch",
+   "state": "Gujarat",
+   "hi": {
+    "title": "कच्छ में समुद्री सीमा पर BSF की बड़ी कार्रवाई: पाकिस्तानी नाव के साथ 4 नागरिक पकड़े, मैंग्रोव की ओर भागने की कोशिश नाकाम",
+    "summary": "गुजरात के कच्छ जिले में लखपत के पास कोरी क्रीक क्षेत्र में सीमा सुरक्षा बल ने एक पाकिस्तानी नाव के साथ 4 पाकिस्तानी नागरिकों को हिरासत में लिया है। सोमवार सुबह गश्त के दौरान पकड़े गए चारों से सुरक्षा एजेंसियां पूछताछ कर रही हैं कि वे भारतीय जलसीमा में क्यों आए थे।"
+   },
+   "en": {
+    "title": "BSF detains 4 Pakistani nationals with boat near Kori Creek in Kutch, bid to flee into mangroves foiled",
+    "summary": "The Border Security Force has detained four Pakistani nationals along with a Pakistani boat in the Kori Creek area near Lakhpat in Gujarat's Kutch district. The four, caught during a patrol on Monday morning, are being questioned by security agencies on why they entered Indian waters."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/up-29-ips-officers-transferred-nine-districts-new-police-chiefs-ks-pratap-kumar-dg-pac-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/up-29-ips-officers-transferred-nine-districts-new-police-chiefs-ks-pratap-kumar-dg-pac-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "up-29-ips-officers-transferred-nine-districts-new-police-chiefs-ks-pratap-kumar-dg-pac-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/up-29-ips-officers-transferred-nine-districts-new-police-chiefs-ks-pratap-kumar-dg-pac-december-14.jpg",
+   "publishedAt": "2026-12-14T16:15:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Uttar Pradesh",
+   "trending": true,
+   "hi": {
+    "title": "यूपी पुलिस में बड़ा फेरबदल: 29 आईपीएस अफसरों के तबादले, 9 जिलों को मिले नए कप्तान, केएस प्रताप कुमार बने डीजी पीएसी",
+    "summary": "उत्तर प्रदेश सरकार ने पुलिस महकमे में बड़ा प्रशासनिक फेरबदल करते हुए 29 आईपीएस अधिकारियों के तबादले किए हैं। खीरी, सिद्धार्थनगर, सोनभद्र समेत 9 जिलों के पुलिस कप्तान बदले गए हैं, जबकि डॉ. केएस प्रताप कुमार को पीएसी का पुलिस महानिदेशक बनाया गया है।"
+   },
+   "en": {
+    "title": "Big reshuffle in UP Police: 29 IPS officers transferred, 9 districts get new police chiefs, KS Pratap Kumar made DG PAC",
+    "summary": "The Uttar Pradesh government has carried out a major administrative reshuffle in the police department, transferring 29 IPS officers. Police chiefs of nine districts including Kheri, Siddharthnagar and Sonbhadra have been changed, while Dr KS Pratap Kumar has been made Director General of the PAC."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kochi-amrita-ragging-case-counter-complaint-20-female-students-father-alleges-whatsapp-threat-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kochi-amrita-ragging-case-counter-complaint-20-female-students-father-alleges-whatsapp-threat-december-14-hi.mp3",
@@ -3281,50 +3325,6 @@
    "en": {
     "title": "4 Bangladeshi nationals among 5 detained in West Garo Hills after villagers alert police",
     "summary": "Police in Meghalaya's West Garo Hills district have detained five people, including four Bangladeshi nationals and one Indian citizen, after villagers reported suspicious movement in Konarchar village."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amit-shah-two-day-uttar-pradesh-visit-agra-kanpur-varanasi-december-14-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amit-shah-two-day-uttar-pradesh-visit-agra-kanpur-varanasi-december-14-15-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "amit-shah-two-day-uttar-pradesh-visit-agra-kanpur-varanasi-december-14-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amit-shah-two-day-uttar-pradesh-visit-agra-kanpur-varanasi-december-14-15.jpg",
-   "publishedAt": "2026-12-14T01:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "BJP",
-   "trending": true,
-   "hi": {
-    "title": "अमित शाह आज से 2 दिन के यूपी दौरे पर, आगरा-कानपुर-वाराणसी में भाजपा की चुनावी रणनीति पर मंथन",
-    "summary": "केंद्रीय गृह मंत्री अमित शाह सोमवार से 2 दिन के उत्तर प्रदेश दौरे पर रहेंगे। वे आगरा, कानपुर और वाराणसी में कोर ग्रुप की बैठकें करेंगे और 3 विजय संकल्प सम्मेलनों को संबोधित करेंगे।"
-   },
-   "en": {
-    "title": "Amit Shah begins 2-day UP visit today, BJP poll strategy meets in Agra, Kanpur and Varanasi",
-    "summary": "Union Home Minister Amit Shah will be on a two-day visit to Uttar Pradesh from Monday, holding core group meetings and addressing three Vijay Sankalp Sammelans in Agra, Kanpur and Varanasi."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kondagaon-police-job-fraud-rs-410-lakh-four-youths-two-accused-arrested-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kondagaon-police-job-fraud-rs-410-lakh-four-youths-two-accused-arrested-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "kondagaon-police-job-fraud-rs-410-lakh-four-youths-two-accused-arrested-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kondagaon-police-job-fraud-rs-410-lakh-four-youths-two-accused-arrested-december-13.jpg",
-   "publishedAt": "2026-12-14T00:55:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Scams & Fraud",
-   "trending": false,
-   "district": "Kondagaon",
-   "state": "Chhattisgarh",
-   "hi": {
-    "title": "पुलिस की नौकरी के नाम पर 4 युवकों से 4.10 लाख रुपये की ठगी, कोंडागांव में 2 आरोपी गिरफ्तार",
-    "summary": "कोंडागांव पुलिस ने जिला बल आरक्षक की नौकरी लगवाने का झांसा देकर 4 युवकों से 4,10,000 रुपये लेने के आरोप में 2 लोगों को गिरफ्तार कर न्यायिक रिमांड पर जेल भेज दिया है।"
-   },
-   "en": {
-    "title": "Promised constable jobs, 4 youths lose Rs 4.10 lakh in Kondagaon, 2 accused arrested",
-    "summary": "Kondagaon police have arrested two men accused of taking Rs 4,10,000 from four youths on the promise of District Force constable jobs and sent them to jail on judicial remand."
    }
   }
  ]
