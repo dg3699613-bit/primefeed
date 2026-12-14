@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-14T12:15:00+05:30",
+ "updatedAt": "2026-12-14T12:30:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/coimbatore-three-19-year-olds-killed-bus-motorcycle-lt-bypass-chettipalayam-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/coimbatore-three-19-year-olds-killed-bus-motorcycle-lt-bypass-chettipalayam-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "coimbatore-three-19-year-olds-killed-bus-motorcycle-lt-bypass-chettipalayam-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/coimbatore-three-19-year-olds-killed-bus-motorcycle-lt-bypass-chettipalayam-december-14.jpg",
+   "publishedAt": "2026-12-14T12:30:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": false,
+   "district": "Coimbatore",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "कोयंबटूर में बस की टक्कर से बाइक सवार 3 युवकों की मौत, तीनों की उम्र 19 साल थी",
+    "summary": "कोयंबटूर के चेट्टिपलायम इलाके में एलएंडटी बाईपास पर रविवार तड़के एक निजी बस ने मोटरसाइकिल को टक्कर मार दी। पोल्लाची के रहने वाले 19-19 साल के 3 युवकों की मौके पर ही मौत हो गई।"
+   },
+   "en": {
+    "title": "Three 19-year-olds killed as bus hits motorcycle on Coimbatore L&T Bypass",
+    "summary": "A private bus rammed a motorcycle on the L&T Bypass in Coimbatore's Chettipalayam area early on Sunday. The three riders, all aged 19 and from Pollachi, died on the spot."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/phek-hornbill-music-festival-extension-pre-christmas-14-artists-jericho-ward-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/phek-hornbill-music-festival-extension-pre-christmas-14-artists-jericho-ward-december-14-hi.mp3",
@@ -3288,29 +3311,6 @@
    "en": {
     "title": "Tractor rams scooter near Jonnawada in Nellore, two women and a boy killed",
     "summary": "A speeding tractor coming from the opposite direction hit a scooter near Jonnawada in Buchireddypalem mandal on Sunday. Narayanamma, Latha and a boy died during treatment at a Nellore hospital; police have detained the tractor driver and registered a case."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mohan-bhagwat-india-hindu-nation-muzaffarpur-25000-swayamsevaks-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mohan-bhagwat-india-hindu-nation-muzaffarpur-25000-swayamsevaks-december-13-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "featured": false,
-   "id": "mohan-bhagwat-india-hindu-nation-muzaffarpur-25000-swayamsevaks-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mohan-bhagwat-india-hindu-nation-muzaffarpur-25000-swayamsevaks-december-13.jpg",
-   "publishedAt": "2026-12-13T22:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "National",
-   "trending": true,
-   "district": "Muzaffarpur",
-   "state": "Bihar",
-   "hi": {
-    "title": "'भारत हिंदू राष्ट्र है': मुज़फ़्फ़रपुर में 25,000 स्वयंसेवकों से बोले मोहन भागवत",
-    "summary": "मुज़फ़्फ़रपुर में उत्तर बिहार के 31 संगठनात्मक ज़िलों से आए 25,000 से अधिक आरएसएस स्वयंसेवकों को संबोधित करते हुए मोहन भागवत ने कहा कि हिंदू समाज को मज़बूत और संगठित करना होगा, ताकि भारत अस्थिरता से जूझती दुनिया का मार्गदर्शन कर सके।"
-   },
-   "en": {
-    "title": "'India is a Hindu nation': Mohan Bhagwat tells 25,000 swayamsevaks in Muzaffarpur",
-    "summary": "Addressing more than 25,000 RSS volunteers from 31 organisational districts of north Bihar in Muzaffarpur, Mohan Bhagwat said Hindu society must be strengthened and organised so India can guide a world grappling with instability."
    }
   }
  ]
