@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-15T00:03:57+05:30",
+ "updatedAt": "2026-12-15T00:13:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jalpaiguri-church-vandalised-pastors-assaulted-pre-christmas-events-fir-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jalpaiguri-church-vandalised-pastors-assaulted-pre-christmas-events-fir-december-14-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "jalpaiguri-church-vandalised-pastors-assaulted-pre-christmas-events-fir-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jalpaiguri-church-vandalised-pastors-assaulted-pre-christmas-events-fir-december-14.jpg",
+   "publishedAt": "2026-12-15T00:13:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Jalpaiguri",
+   "state": "West Bengal",
+   "hi": {
+    "title": "जलपाईगुड़ी में 3 दिन के भीतर 2 घटनाएं: चर्च में तोड़फोड़ का आरोप, प्री-क्रिसमस कार्यक्रम में पादरियों से मारपीट",
+    "summary": "पश्चिम बंगाल के जलपाईगुड़ी जिले में क्रिसमस से पहले 6 दिसंबर को चर्च में घुसकर तोड़फोड़ और 9 दिसंबर को चाय बागान में प्री-क्रिसमस कार्यक्रम की तैयारी के दौरान 2 पादरियों से मारपीट के आरोप लगे हैं। 12 दिसंबर को दर्ज एफआईआर के बाद पुलिस ने कहा है कि जांच चल रही है, जबकि धर्मांतरण के आरोपों को लेकर दोनों पक्ष आमने-सामने हैं।"
+   },
+   "en": {
+    "title": "Two incidents in 3 days in Jalpaiguri: church vandalised, pastors assaulted at pre-Christmas event",
+    "summary": "In West Bengal's Jalpaiguri district, a church was allegedly vandalised on December 6 and two pastors were allegedly assaulted during preparations for a pre-Christmas programme at a tea garden on December 9. Police said investigation is on after an FIR was registered on December 12, while both sides are at odds over conversion allegations."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/korba-farsawani-farmer-paddy-heap-fire-one-acre-crop-burnt-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/korba-farsawani-farmer-paddy-heap-fire-one-acre-crop-burnt-december-14-hi.mp3",
@@ -3340,29 +3363,6 @@
    "en": {
     "title": "Kashi Vishwanath Dham turns 5: Mahayajna and Shobha Yatra in Varanasi, Modi sends greetings",
     "summary": "Five years after Prime Minister Narendra Modi inaugurated the redeveloped Dham on December 13, 2021, Varanasi marked the day with Vedic rituals and a religious procession. Modi said crores of devotees have had easier darshan of Baba Vishwanath since then."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/asansol-chinakuri-mine-ventilation-restored-rescue-teams-reach-13-pillars-48-trapped-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/asansol-chinakuri-mine-ventilation-restored-rescue-teams-reach-13-pillars-48-trapped-december-14-hi.mp3",
-   "breaking": true,
-   "category": "State & Local",
-   "featured": false,
-   "id": "asansol-chinakuri-mine-ventilation-restored-rescue-teams-reach-13-pillars-48-trapped-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/asansol-chinakuri-mine-ventilation-restored-rescue-teams-reach-13-pillars-48-trapped-december-14.jpg",
-   "publishedAt": "2026-12-14T08:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "West Bengal",
-   "trending": true,
-   "district": "Paschim Bardhaman",
-   "state": "West Bengal",
-   "hi": {
-    "title": "चिनाकुरी खदान में हवा फिर चलने लगी: बचाव दल 13 पिलर तक पहुंचा, 48 मजदूर अब भी फंसे",
-    "summary": "आसनसोल की कोयला खदान का क्षतिग्रस्त वेंटिलेशन पंखा ठीक कर दिया गया है, जिससे बचाव दल रविवार रात की 6 पिलर की सीमा से आगे बढ़ सका है। ईसीएल के मुताबिक 48 मजदूर अब भी अंदर फंसे हैं, जबकि कार्बन मोनोऑक्साइड की ऊंची मात्रा दल की रफ्तार रोक रही है।"
-   },
-   "en": {
-    "title": "Air moving again inside Chinakuri mine: rescue teams reach 13 pillars, 48 workers still trapped",
-    "summary": "The damaged ventilation fan at the Asansol colliery has been restored, letting rescuers advance well beyond the 6 pillars they could reach on Sunday night. ECL says 48 workers remain trapped, while high carbon monoxide is still slowing the teams."
    }
   }
  ]
