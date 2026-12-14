@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-14T19:30:00+05:30",
+ "updatedAt": "2026-12-14T19:45:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-families-protest-lathicharge-section-163-kulti-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-families-protest-lathicharge-section-163-kulti-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": true,
+   "id": "chinakuri-mine-families-protest-lathicharge-section-163-kulti-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-families-protest-lathicharge-section-163-kulti-december-14.jpg",
+   "publishedAt": "2026-12-14T19:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "West Bengal",
+   "trending": true,
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "चिनाकुरी खदान के बाहर फंसे मजदूरों के परिजनों का प्रदर्शन, पुलिस का लाठीचार्ज, धारा 163 लागू",
+    "summary": "आसनसोल की चिनाकुरी नंबर 3 खदान के बाहर सोमवार को परिजनों ने बचाव में देरी और जानकारी न मिलने पर प्रदर्शन किया। पुलिस ने लाठीचार्ज किया, कुछ लोगों को हिरासत में लिया और इलाके में धारा 163 के तहत प्रतिबंध लगा दिए।"
+   },
+   "en": {
+    "title": "Families of trapped Chinakuri miners protest outside colliery, police lathicharge, Section 163 imposed",
+    "summary": "Relatives of miners trapped in the Chinakuri No. 3 colliery near Asansol protested on Monday over rescue delays and lack of information. Police resorted to a lathicharge, detained a few protesters and imposed Section 163 restrictions."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-merchandise-trade-deficit-record-49-63-billion-november-gold-petroleum-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-merchandise-trade-deficit-record-49-63-billion-november-gold-petroleum-december-14-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "featured": false,
+   "id": "india-merchandise-trade-deficit-record-49-63-billion-november-gold-petroleum-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-merchandise-trade-deficit-record-49-63-billion-november-gold-petroleum-december-14.jpg",
+   "publishedAt": "2026-12-14T19:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Economy",
+   "trending": true,
+   "hi": {
+    "title": "भारत का व्यापार घाटा नवंबर में रिकॉर्ड 49.63 अरब डॉलर, सोने और पेट्रोलियम आयात ने बढ़ाया दबाव",
+    "summary": "नवंबर में भारत का वस्तु व्यापार घाटा रिकॉर्ड 49.63 अरब डॉलर पर पहुंच गया, जो अक्टूबर के 39.88 अरब डॉलर से काफी ऊपर है। वस्तु निर्यात 42.08 अरब डॉलर रहा, जबकि आयात बढ़कर 91.71 अरब डॉलर हो गया।"
+   },
+   "en": {
+    "title": "India's merchandise trade deficit hits record $49.63 billion in November as gold, petroleum imports surge",
+    "summary": "India's merchandise trade deficit widened to a record $49.63 billion in November, well above October's $39.88 billion. Merchandise exports stood at $42.08 billion while imports climbed to $91.71 billion."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/washim-new-bus-stand-maharashtra-11000-new-st-buses-no-faulty-bus-new-year-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/washim-new-bus-stand-maharashtra-11000-new-st-buses-no-faulty-bus-new-year-december-14-hi.mp3",
@@ -473,7 +517,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajasthan-fifth-state-pass-ucc-bill-congress-walkout-assembly-december-14-hi.mp3",
    "breaking": false,
    "category": "State & Local",
-   "featured": true,
+   "featured": false,
    "id": "rajasthan-fifth-state-pass-ucc-bill-congress-walkout-assembly-december-14",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajasthan-fifth-state-pass-ucc-bill-congress-walkout-assembly-december-14.jpg",
    "publishedAt": "2026-12-14T17:00:00+05:30",
@@ -3281,50 +3325,6 @@
    "en": {
     "title": "Asansol mine blast: 2 workers dead, 5 rescued, 48 still feared trapped",
     "summary": "Rescue teams at the Chinakuri No. 3 colliery in Kulti have descended up to six pillars and will go down to 32, with the ventilator fan knocked out by the blast. The chief minister has directed that the rescue run through the night."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/italy-beat-spain-3-1-first-fifa-u17-world-cup-title-qatar-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/italy-beat-spain-3-1-first-fifa-u17-world-cup-title-qatar-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "italy-beat-spain-3-1-first-fifa-u17-world-cup-title-qatar-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/italy-beat-spain-3-1-first-fifa-u17-world-cup-title-qatar-december-13.jpg",
-   "publishedAt": "2026-12-14T03:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Football",
-   "trending": true,
-   "hi": {
-    "title": "इटली ने स्पेन को 3-1 से हराकर पहली बार जीता फीफा अंडर-17 वर्ल्ड कप",
-    "summary": "कतर के अल रय्यान में खेले गए फाइनल में लांडी ने दूसरे मिनट में गोल किया, टुंकारा ने पेनल्टी से बराबरी की, लेकिन पेरिलो और कासाग्रांदे के गोलों ने इटली को पहला अंडर-17 विश्व खिताब दिला दिया।"
-   },
-   "en": {
-    "title": "Italy beat Spain 3-1 to win first FIFA U17 World Cup title in Qatar",
-    "summary": "Jacopo Landi scored in the second minute of the final in Al Rayyan, Ebrima Tunkara levelled from the penalty spot, but goals from Diego Perillo and Tommaso Casagrande gave Italy their first Under-17 world title."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuttack-cji-surya-kant-nyaya-sadan-odisha-advocate-general-routine-appeals-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuttack-cji-surya-kant-nyaya-sadan-odisha-advocate-general-routine-appeals-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "cuttack-cji-surya-kant-nyaya-sadan-odisha-advocate-general-routine-appeals-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cuttack-cji-surya-kant-nyaya-sadan-odisha-advocate-general-routine-appeals-december-13.jpg",
-   "publishedAt": "2026-12-14T03:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "district": "Cuttack",
-   "state": "Odisha",
-   "hi": {
-    "title": "कटक में न्याय सदन का उद्घाटन, मुख्य न्यायाधीश बोले: सरकार हर दावे से लड़ने के बजाय न्यायपूर्ण दावे स्वीकार करे",
-    "summary": "मुख्य न्यायाधीश सूर्य कांत ने कटक में ओडिशा के महाधिवक्ता कार्यालय के नए भवन न्याय सदन का वर्चुअल उद्घाटन किया। उन्होंने कहा कि सरकार के मुकदमा लड़ने का तरीका नागरिक के न्याय के इंतज़ार को छोटा भी कर सकता है और सालों लंबा भी।"
-   },
-   "en": {
-    "title": "CJI inaugurates Nyaya Sadan in Cuttack, tells Odisha government not to fight every claim in court",
-    "summary": "Chief Justice of India Surya Kant virtually inaugurated Nyaya Sadan, the new office of Odisha's Advocate General in Cuttack. He said the way a state conducts litigation can shorten a citizen's wait for justice or prolong it by years."
    }
   }
  ]
