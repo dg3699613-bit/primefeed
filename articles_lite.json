@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-14T11:35:00+05:30",
+ "updatedAt": "2026-12-14T11:50:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhilwara-knife-attack-accused-sahil-shahrukh-wounded-police-firing-bablu-jat-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhilwara-knife-attack-accused-sahil-shahrukh-wounded-police-firing-bablu-jat-december-14-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "bhilwara-knife-attack-accused-sahil-shahrukh-wounded-police-firing-bablu-jat-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhilwara-knife-attack-accused-sahil-shahrukh-wounded-police-firing-bablu-jat-december-14.jpg",
+   "publishedAt": "2026-12-14T11:50:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Bhilwara",
+   "state": "Rajasthan",
+   "hi": {
+    "title": "भीलवाड़ा में चाकूबाजी के 2 आरोपी पुलिस फायरिंग में घायल, रविवार को युवक पर किए थे ताबड़तोड़ वार",
+    "summary": "भीलवाड़ा में रविवार को बबलू जाट पर चाकू से हमले के आरोपी साहिल और शाहरुख सोमवार को पुलिस फायरिंग में घायल हो गए। दोनों को महात्मा गांधी अस्पताल ले जाया गया, जबकि घायल बबलू का इलाज जारी है।"
+   },
+   "en": {
+    "title": "Bhilwara knife-attack accused Sahil and Shahrukh wounded in police firing a day after stabbing",
+    "summary": "Sahil and Shahrukh, accused of stabbing Bablu Jat in Bhilwara on Sunday evening, were wounded in police firing on Monday and taken to Mahatma Gandhi Hospital, where Bablu is also being treated."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/churachandpur-kuki-inpi-rally-december-15-separate-administration-chalo-delhi-shutdown-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/churachandpur-kuki-inpi-rally-december-15-separate-administration-chalo-delhi-shutdown-december-14-hi.mp3",
@@ -3286,27 +3309,6 @@
    "en": {
     "title": "Sri Lanka chase down 341 to beat India by 6 wickets despite Kohli, Rohit centuries in Visakhapatnam",
     "summary": "Kusal Mendis (123) and Pavan Rathnayake (119) added a record 243 runs as Sri Lanka reached 345 for 4 in 42.1 overs, wasting Virat Kohli's 136 and Rohit Sharma's 116 in the first ODI."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jk-police-constable-exam-116475-candidates-1815-posts-72-59-percent-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jk-police-constable-exam-116475-candidates-1815-posts-72-59-percent-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Rozgar",
-   "featured": false,
-   "id": "jk-police-constable-exam-116475-candidates-1815-posts-72-59-percent-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jk-police-constable-exam-116475-candidates-1815-posts-72-59-percent-december-13.jpg",
-   "publishedAt": "2026-12-13T22:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Sarkari Naukri",
-   "trending": true,
-   "hi": {
-    "title": "जे एंड के पुलिस कांस्टेबल के 1,815 पदों की परीक्षा में 1,16,475 उम्मीदवार बैठे, उपस्थिति 72.59 प्रतिशत",
-    "summary": "जम्मू-कश्मीर के सभी 20 जिलों के 530 केंद्रों पर रविवार को कांस्टेबल (एग्जीक्यूटिव) पदों की लिखित परीक्षा हुई। 1,60,453 आवेदकों में से 43,978 परीक्षा में नहीं आए।"
-   },
-   "en": {
-    "title": "1,16,475 candidates sit J&K Police constable exam for 1,815 posts, attendance 72.59 percent",
-    "summary": "The JKSSB written examination for Constable (Executive) posts was held at 530 centres across all 20 districts of Jammu and Kashmir on Sunday, with 43,978 of the 1,60,453 applicants staying away."
    }
   }
  ]
