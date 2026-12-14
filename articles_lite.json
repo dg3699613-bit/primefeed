@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T00:41:32+05:30",
+ "updatedAt": "2026-12-15T00:50:48+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/palnadu-peddamakkena-tdp-ysrcp-clash-five-injured-sattenapalli-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/palnadu-peddamakkena-tdp-ysrcp-clash-five-injured-sattenapalli-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "palnadu-peddamakkena-tdp-ysrcp-clash-five-injured-sattenapalli-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/palnadu-peddamakkena-tdp-ysrcp-clash-five-injured-sattenapalli-december-14.jpg",
+   "publishedAt": "2026-12-15T00:50:48+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": false,
+   "district": "Palnadu",
+   "state": "Andhra Pradesh",
+   "hi": {
+    "title": "पलनाडु के पेद्दामक्केना में टीडीपी-वाईएसआरसीपी कार्यकर्ताओं में झड़प, डंडों से हमले में 5 घायल",
+    "summary": "आंध्र प्रदेश के पलनाडु जिले के सत्तेनापल्ली मंडल के पेद्दामक्केना गांव में टीडीपी और वाईएसआरसीपी कार्यकर्ताओं के बीच झड़प हो गई। पंचायत चुनाव के समय से चले आ रहे मतभेदों के बीच दोनों पक्षों ने एक-दूसरे पर डंडों से हमला किया। टीडीपी के 4 और वाईएसआरसीपी के 1 कार्यकर्ता घायल हुए हैं, जिनका सत्तेनापल्ली क्षेत्रीय अस्पताल में इलाज चल रहा है।"
+   },
+   "en": {
+    "title": "TDP-YSRCP workers clash in Palnadu's Peddamakkena, five injured in stick attack",
+    "summary": "Workers of the TDP and the YSRCP clashed in Peddamakkena village of Sattenapalli mandal in Andhra Pradesh's Palnadu district. Amid differences dating back to the panchayat elections, the two sides attacked each other with sticks. Four TDP workers and one YSRCP worker were injured and are being treated at the Sattenapalli area hospital."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kishtwar-northern-commander-pratik-sharma-reviews-counter-terrorism-grid-navapachi-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kishtwar-northern-commander-pratik-sharma-reviews-counter-terrorism-grid-navapachi-december-14-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "kishtwar-northern-commander-pratik-sharma-reviews-counter-terrorism-grid-navapachi-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kishtwar-northern-commander-pratik-sharma-reviews-counter-terrorism-grid-navapachi-december-14.jpg",
+   "publishedAt": "2026-12-15T00:50:48+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Defence",
+   "trending": false,
+   "district": "Kishtwar",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "किश्तवाड़ में उत्तरी कमांडर ने आतंकवाद-रोधी ग्रिड की समीक्षा की, जवानों से सतर्कता बनाए रखने को कहा",
+    "summary": "सेना के उत्तरी कमांडर लेफ्टिनेंट जनरल प्रतीक शर्मा ने सोमवार को जम्मू-कश्मीर के किश्तवाड़ जिले के नवापाची का दौरा कर आतंकवाद-रोधी ग्रिड और सुरक्षा स्थिति की समीक्षा की। उन्हें क्षेत्र की मौजूदा सुरक्षा स्थिति की जानकारी दी गई। उन्होंने सुरक्षा ढांचे को मजबूत करने और एजेंसियों के बीच समन्वय पर चर्चा की तथा सभी रैंकों से सतर्कता और ऑपरेशनल तैयारी बनाए रखने का आह्वान किया।"
+   },
+   "en": {
+    "title": "Northern Commander reviews counter-terrorism grid in Kishtwar, urges troops to stay vigilant",
+    "summary": "The Army's Northern Commander, Lieutenant General Pratik Sharma, on Monday visited Navapachi in Jammu and Kashmir's Kishtwar district to review the counter-terrorism grid and the security scenario. He was briefed on the prevailing security situation, discussed strengthening the security framework and inter-agency coordination, and urged all ranks to maintain vigil and operational readiness."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajnandgaon-second-east-zone-7th-national-water-award-60000-structures-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajnandgaon-second-east-zone-7th-national-water-award-60000-structures-december-14-hi.mp3",
@@ -3319,52 +3365,6 @@
    "en": {
     "title": "UGC NET December 2026 exam begins today: History in first shift, gates to close 30 minutes before test",
     "summary": "The National Testing Agency begins the UGC NET December 2026 examination today, December 14, running till December 18 and again on December 21. History, Pali, Prakrit and Comparative Literature are in the morning shift today, while Computer Science and six other subjects are in the evening."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bundi-taleda-namana-road-two-motorcycles-head-on-collision-couple-manish-meena-killed-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bundi-taleda-namana-road-two-motorcycles-head-on-collision-couple-manish-meena-killed-december-13-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "bundi-taleda-namana-road-two-motorcycles-head-on-collision-couple-manish-meena-killed-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bundi-taleda-namana-road-two-motorcycles-head-on-collision-couple-manish-meena-killed-december-13.jpg",
-   "publishedAt": "2026-12-14T08:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Bundi",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "बहन से मिलने जा रहे पति-पत्नी की मौत: बूंदी के नमाना रोड पर 2 बाइकों की भिड़ंत में 3 लोगों की जान गई",
-    "summary": "बूंदी के तालेड़ा थाना क्षेत्र में रविवार दोपहर नमाना रोड पर 2 मोटरसाइकिलों की आमने-सामने भिड़ंत हो गई। सिलोर गांव के अमर सिंह और उनकी पत्नी बलजीत कौर समेत 3 लोगों की मौत हो गई, तीसरे मृतक की पहचान गुमानपुरा निवासी मनीष मीणा के रूप में हुई है।"
-   },
-   "en": {
-    "title": "Couple riding to meet sister killed as two motorcycles collide head-on in Bundi, three dead",
-    "summary": "Two motorcycles collided head-on on Namana Road in the Taleda police station area of Bundi on Sunday afternoon, killing Amar Singh and his wife Baljeet Kaur of Silor village and Manish Meena of Gumanpura."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gaya-ctet-solver-gang-biometric-fraud-sheikhpura-sub-inspector-among-10-arrested-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gaya-ctet-solver-gang-biometric-fraud-sheikhpura-sub-inspector-among-10-arrested-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "gaya-ctet-solver-gang-biometric-fraud-sheikhpura-sub-inspector-among-10-arrested-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gaya-ctet-solver-gang-biometric-fraud-sheikhpura-sub-inspector-among-10-arrested-december-13.jpg",
-   "publishedAt": "2026-12-14T08:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Scams & Fraud",
-   "trending": true,
-   "district": "Gaya",
-   "state": "Bihar",
-   "hi": {
-    "title": "छुट्टी लेकर सीटीईटी में डमी अभ्यर्थी बैठाने का आरोप: गयाजी में सॉल्वर गैंग का भंडाफोड़, दारोगा समेत 10 गिरफ्तार",
-    "summary": "गयाजी में सीटीईटी परीक्षा के दौरान बायोमेट्रिक सिस्टम में सेंध लगाकर असली अभ्यर्थियों की जगह डमी अभ्यर्थी बैठाने वाले गिरोह का भंडाफोड़ हुआ है। शेखपुरा में तैनात दारोगा रवि रौशन उर्फ़ गौतम समेत 10 आरोपी गिरफ्तार हुए हैं और करीब 50 संदिग्ध अभ्यर्थियों की सूची पुलिस के हाथ लगी है।"
-   },
-   "en": {
-    "title": "CTET solver gang busted in Gaya: Sheikhpura sub-inspector among 10 arrested over biometric fraud",
-    "summary": "A gang that allegedly planted dummy candidates in the CTET examination by breaching the biometric system has been busted in Gaya. Ten accused, including Sheikhpura sub-inspector Ravi Raushan alias Gautam, have been arrested, and police have found a list of about 50 suspect candidates."
    }
   }
  ]
