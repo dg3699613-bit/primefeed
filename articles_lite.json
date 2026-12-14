@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-14T10:55:00+05:30",
+ "updatedAt": "2026-12-14T11:05:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajasthan-assembly-ucc-bill-debate-today-marriage-live-in-registration-60-days-tribals-exempt-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajasthan-assembly-ucc-bill-debate-today-marriage-live-in-registration-60-days-tribals-exempt-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "rajasthan-assembly-ucc-bill-debate-today-marriage-live-in-registration-60-days-tribals-exempt-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajasthan-assembly-ucc-bill-debate-today-marriage-live-in-registration-60-days-tribals-exempt-december-14.jpg",
+   "publishedAt": "2026-12-14T11:05:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Rajasthan",
+   "trending": true,
+   "hi": {
+    "title": "राजस्थान विधानसभा में आज यूसीसी बिल पर बहस, शादी और लिव-इन का 60 दिन में पंजीकरण, आदिवासी दायरे से बाहर",
+    "summary": "राजस्थान समान सिविल संहिता विधेयक 2026 पर सोमवार को विधानसभा में बहस के बाद इसे पारित करवाने की तैयारी है। बिल में शादी, तलाक, विरासत, भरण-पोषण और लिव-इन संबंधों के लिए एक समान कानूनी ढांचा प्रस्तावित है, जबकि आदिवासी समुदायों के रीति-रिवाज इसके दायरे से बाहर रखे गए हैं।"
+   },
+   "en": {
+    "title": "Rajasthan Assembly debates UCC Bill today: marriage and live-in registration in 60 days, tribals kept out",
+    "summary": "The Rajasthan Uniform Civil Code Bill, 2026 is up for debate in the Assembly on Monday, with the government preparing to get it passed after the discussion. The Bill proposes a common legal framework for marriage, divorce, inheritance, maintenance and live-in relationships, while keeping tribal customs outside its ambit."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mandsaur-gandhisagar-leopard-enters-residential-area-two-youths-injured-tranquilised-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mandsaur-gandhisagar-leopard-enters-residential-area-two-youths-injured-tranquilised-december-14-hi.mp3",
@@ -43,29 +64,6 @@
    "en": {
     "title": "WhatsApp, Instagram and Facebook hit by outage, users in India and elsewhere report messaging and login trouble",
     "summary": "Meta's three big platforms, WhatsApp, Instagram and Facebook, faced a widespread outage on Monday morning. Thousands of complaints were logged on Downdetector, while Meta had not explained the cause."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-budh-vihar-dj-shop-14-year-old-dies-generator-fumes-three-hospitalised-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-budh-vihar-dj-shop-14-year-old-dies-generator-fumes-three-hospitalised-december-13-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "delhi-budh-vihar-dj-shop-14-year-old-dies-generator-fumes-three-hospitalised-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-budh-vihar-dj-shop-14-year-old-dies-generator-fumes-three-hospitalised-december-13.jpg",
-   "publishedAt": "2026-12-14T10:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Delhi",
-   "trending": true,
-   "district": "North West Delhi",
-   "state": "Delhi",
-   "hi": {
-    "title": "बुध विहार की डीजे दुकान में सोए 4 लड़के बेहोश मिले, 14 साल के लड़के की मौत, 3 अस्पताल में",
-    "summary": "दिल्ली के बुध विहार में रविवार शाम एक डीजे दुकान के अंदर चार लड़के बेहोश मिले और अंदर साइलेंट डीजल जनरेटर चल रहा था। 14 साल के लड़के की मौत हो गई, तीन अन्य का संजय गांधी मेमोरियल अस्पताल में इलाज चल रहा है।"
-   },
-   "en": {
-    "title": "Four found unconscious in Budh Vihar DJ shop, 14-year-old dies, three in hospital",
-    "summary": "Four boys were found unconscious inside a DJ shop in Delhi's Budh Vihar on Sunday evening with a silent diesel generator running inside. A 14-year-old died and three others are being treated at Sanjay Gandhi Memorial Hospital."
    }
   },
   {
