@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T00:20:22+05:30",
+ "updatedAt": "2026-12-15T00:41:32+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajnandgaon-second-east-zone-7th-national-water-award-60000-structures-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajnandgaon-second-east-zone-7th-national-water-award-60000-structures-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "rajnandgaon-second-east-zone-7th-national-water-award-60000-structures-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajnandgaon-second-east-zone-7th-national-water-award-60000-structures-december-14.jpg",
+   "publishedAt": "2026-12-15T00:41:32+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Rajnandgaon",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "राजनांदगांव को लगातार दूसरे साल राष्ट्रीय जल पुरस्कार, पूर्वी जोन में दूसरा स्थान; 662 गांवों में 60,000 से ज्यादा संरचनाएं",
+    "summary": "छत्तीसगढ़ के राजनांदगांव जिले को 7वें राष्ट्रीय जल पुरस्कार 2025 में जल संसाधन प्रबंधन श्रेणी के पूर्वी जोन में दूसरा स्थान मिला है। पिछले साल जिला पहले स्थान पर रहा था। मिशन जल रक्षा के तहत 662 गांवों में 60,000 से अधिक जल संरक्षण संरचनाएं बनाई गई हैं और भूजल स्तर में औसतन करीब 2.04 मीटर वृद्धि दर्ज की गई है।"
+   },
+   "en": {
+    "title": "Rajnandgaon wins National Water Award for second straight year, second in East Zone; over 60,000 structures in 662 villages",
+    "summary": "Chhattisgarh's Rajnandgaon district has secured second place in the East Zone in the water resource management category of the 7th National Water Awards 2025. The district had stood first last year. Under Mission Jal Raksha, more than 60,000 water conservation structures have been built in 662 villages and the groundwater level has risen by about 2.04 metres on average."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-jaintia-hills-bataw-village-20-years-water-crisis-jsu-agitation-warning-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-jaintia-hills-bataw-village-20-years-water-crisis-jsu-agitation-warning-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "east-jaintia-hills-bataw-village-20-years-water-crisis-jsu-agitation-warning-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/east-jaintia-hills-bataw-village-20-years-water-crisis-jsu-agitation-warning-december-14.jpg",
+   "publishedAt": "2026-12-15T00:41:32+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "East Jaintia Hills",
+   "state": "Meghalaya",
+   "hi": {
+    "title": "पूर्वी जयंतिया हिल्स के बटाव गांव में 20 साल से पानी का संकट, नल लगे पर बूंद नहीं; छात्र संघ ने आंदोलन की चेतावनी दी",
+    "summary": "मेघालय के पूर्वी जयंतिया हिल्स जिले के बटाव गांव में करीब 20 साल से भरोसेमंद सार्वजनिक जल आपूर्ति नहीं है। जयंतिया छात्र संघ का कहना है कि जल जीवन मिशन के तहत घरों में नल लग गए, लेकिन उनमें पानी नहीं आता और ग्रामीणों को सर्दियों में उमहांग झील पर निर्भर रहना पड़ता है। संघ ने तत्काल निरीक्षण, स्थायी बांध और जांच की मांग करते हुए आंदोलन की चेतावनी दी है।"
+   },
+   "en": {
+    "title": "Bataw village in East Jaintia Hills faces 20-year water crisis, taps installed but dry; students' union warns of agitation",
+    "summary": "Bataw village in Meghalaya's East Jaintia Hills district has been without a reliable public water supply for nearly 20 years. The Jaintia Students' Union says household taps were installed under the Jal Jeevan Mission but no water flows through them, forcing villagers to depend on Umhang Lake in winter. The union has demanded an immediate inspection, a permanent dam and a probe, warning of agitation."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/banka-truck-secret-chamber-700-cartons-liquor-6220-litres-two-arrested-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/banka-truck-secret-chamber-700-cartons-liquor-6220-litres-two-arrested-december-14-hi.mp3",
@@ -3319,50 +3365,6 @@
    "en": {
     "title": "CTET solver gang busted in Gaya: Sheikhpura sub-inspector among 10 arrested over biometric fraud",
     "summary": "A gang that allegedly planted dummy candidates in the CTET examination by breaching the biometric system has been busted in Gaya. Ten accused, including Sheikhpura sub-inspector Ravi Raushan alias Gautam, have been arrested, and police have found a list of about 50 suspect candidates."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/fazilka-police-bsf-seize-5-978-kg-heroin-muhammad-pira-drone-thara-singh-wala-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/fazilka-police-bsf-seize-5-978-kg-heroin-muhammad-pira-drone-thara-singh-wala-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "fazilka-police-bsf-seize-5-978-kg-heroin-muhammad-pira-drone-thara-singh-wala-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/fazilka-police-bsf-seize-5-978-kg-heroin-muhammad-pira-drone-thara-singh-wala-december-13.jpg",
-   "publishedAt": "2026-12-14T08:40:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Fazilka",
-   "state": "Punjab",
-   "hi": {
-    "title": "फ़ाज़िलका के सरहदी गांव से 5.978 किलो हेरोइन बरामद, अलग अभियान में ड्रोन भी मिला",
-    "summary": "फ़ाज़िलका पुलिस और बीएसएफ ने मुहम्मद पीरा गांव के पास हेरोइन बरामद की और थाना सदर फ़ाज़िलका में एनडीपीएस एक्ट के तहत मामला दर्ज किया। एक अन्य अभियान में थारा सिंह वाला गांव के खेतों से ड्रोन मिला।"
-   },
-   "en": {
-    "title": "5.978 kg heroin seized near Fazilka border village, drone recovered in separate joint operation",
-    "summary": "Fazilka Police and the BSF recovered the heroin near Muhammad Pira village and registered an NDPS Act case at Sadar Fazilka police station. In another operation, a drone was found in fields near Thara Singh Wala village."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/china-gansu-earthquake-death-toll-rises-39-88-injured-41-trapped-huining-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/china-gansu-earthquake-death-toll-rises-39-88-injured-41-trapped-huining-december-14-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "china-gansu-earthquake-death-toll-rises-39-88-injured-41-trapped-huining-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/china-gansu-earthquake-death-toll-rises-39-88-injured-41-trapped-huining-december-14.jpg",
-   "publishedAt": "2026-12-14T08:40:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "China",
-   "trending": true,
-   "hi": {
-    "title": "चीन भूकंप में मौतें बढ़कर 39, गांसू में 88 घायल और 41 लोग अब भी मलबे में फंसे",
-    "summary": "सोमवार तड़के हुईनिंग काउंटी में आए 5.8 तीव्रता के भूकंप से गांसू में 37 और पड़ोसी निंगशिया में 2 लोगों की मौत हो गई। बचाव दल बर्फ़बारी के बीच गिरी इमारतों में तलाश कर रहे हैं।"
-   },
-   "en": {
-    "title": "China quake toll rises to 39, 88 injured and 41 still trapped under rubble in Gansu",
-    "summary": "The 5.8-magnitude earthquake that struck Huining county before dawn on Monday has killed 37 people in Gansu and 2 in neighbouring Ningxia. Rescue teams are searching collapsed buildings in snowy weather."
    }
   }
  ]
