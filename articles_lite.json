@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-14T20:46:28+05:30",
+ "updatedAt": "2026-12-14T20:56:38+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-rescue-teams-reach-level-19-need-10-to-14-more-hours-to-reach-trapped-miners-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-rescue-teams-reach-level-19-need-10-to-14-more-hours-to-reach-trapped-miners-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": true,
+   "id": "chinakuri-rescue-teams-reach-level-19-need-10-to-14-more-hours-to-reach-trapped-miners",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-rescue-teams-reach-level-19-need-10-to-14-more-hours-to-reach-trapped-miners.jpg",
+   "publishedAt": "2026-12-14T20:56:38+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "West Bengal",
+   "trending": true,
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "चिनाकुरी में बचाव दल 19वें स्तर तक पहुंचा, फंसे खनिकों तक पहुंचने में अभी 10 से 14 घंटे और लग सकते हैं",
+    "summary": "पश्चिम बर्धमान की चिनाकुरी नंबर 3 खदान में बचाव दल 19वें स्तर तक पहुंच गया है, जबकि धमाका 32वें स्तर पर हुआ था। जहरीली और ज्वलनशील गैसें आगे बढ़ने की रफ्तार रोक रही हैं और फंसे खनिकों की संख्या पर अधिकारियों के आंकड़े अभी भी अलग-अलग हैं।"
+   },
+   "en": {
+    "title": "Chinakuri rescue teams reach level 19, need 10 to 14 more hours to reach trapped miners",
+    "summary": "Rescuers at the Chinakuri No. 3 colliery in Paschim Bardhaman have reached level 19 and still have to descend to level 32, where Sunday evening's explosion happened. Toxic and inflammable gases are slowing the advance, and officials still differ on how many miners are trapped."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-pulls-up-karnataka-poll-panel-seeks-bengaluru-civic-election-schedule-by-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-pulls-up-karnataka-poll-panel-seeks-bengaluru-civic-election-schedule-by-december-16-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "supreme-court-pulls-up-karnataka-poll-panel-seeks-bengaluru-civic-election-schedule-by-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/supreme-court-pulls-up-karnataka-poll-panel-seeks-bengaluru-civic-election-schedule-by-december-16.jpg",
+   "publishedAt": "2026-12-14T20:56:38+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": true,
+   "district": "Bengaluru Urban",
+   "state": "Karnataka",
+   "hi": {
+    "title": "सुप्रीम कोर्ट ने कर्नाटक चुनाव आयोग को फटकारा, बेंगलुरु नगर चुनाव का कार्यक्रम 16 दिसंबर तक मांगा",
+    "summary": "सुप्रीम कोर्ट ने बेंगलुरु के 5 नगर निगमों के चुनाव टालने पर कर्नाटक राज्य चुनाव आयोग पर टालमटोल का आरोप लगाया और 16 दिसंबर तक पक्का कार्यक्रम व आश्वासन मांगा। पीठ ने 15 फरवरी को आखिरी सीमा बताया, जबकि आयोग ने फरवरी के अंत तक का समय मांगा।"
+   },
+   "en": {
+    "title": "Supreme Court pulls up Karnataka poll panel, seeks Bengaluru civic election schedule by December 16",
+    "summary": "The Supreme Court accused the Karnataka State Election Commission of delaying tactics over Bengaluru's five municipal corporation elections and asked for a definite schedule with an undertaking by December 16. The bench indicated February 15 as the outer limit, while the commission sought time until the end of February."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tenkasi-13-foot-king-cobra-rescued-farm-released-forest-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tenkasi-13-foot-king-cobra-rescued-farm-released-forest-december-14-hi.mp3",
@@ -651,7 +697,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-families-protest-lathicharge-section-163-kulti-december-14-hi.mp3",
    "breaking": false,
    "category": "State & Local",
-   "featured": true,
+   "featured": false,
    "id": "chinakuri-mine-families-protest-lathicharge-section-163-kulti-december-14",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-families-protest-lathicharge-section-163-kulti-december-14.jpg",
    "publishedAt": "2026-12-14T17:13:58+05:30",
@@ -3289,50 +3335,6 @@
    "en": {
     "title": "Ramayana: Part One extended edition to stream on rent on JioHotstar from December 17 in 7 languages, including Bhojpuri",
     "summary": "Nitesh Tiwari's Ramayana: Part One is coming home after its theatrical run. An exclusive extended edition with never-before-seen footage will be available to rent on JioHotstar from December 17, marking the platform's first transactional video-on-demand offering. The film will stream in seven languages, Hindi, Tamil, Telugu, Kannada, Malayalam, English and Bhojpuri, with the Bhojpuri version arriving for the first time."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gorakhpur-youth-19-arrested-allegedly-raping-16-year-old-girl-house-gulriha-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gorakhpur-youth-19-arrested-allegedly-raping-16-year-old-girl-house-gulriha-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "gorakhpur-youth-19-arrested-allegedly-raping-16-year-old-girl-house-gulriha-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gorakhpur-youth-19-arrested-allegedly-raping-16-year-old-girl-house-gulriha-december-13.jpg",
-   "publishedAt": "2026-12-14T06:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Gorakhpur",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "गोरखपुर में घर में घुसकर 16 साल की लड़की से दुष्कर्म का आरोप, 19 साल का युवक गिरफ्तार",
-    "summary": "गोरखपुर के गुलरिहा थाना क्षेत्र में 19 साल के एक युवक को 16 साल की लड़की के घर में जबरन घुसकर दुष्कर्म करने के आरोप में गिरफ्तार किया गया है। पुलिस के मुताबिक लड़की की चीख सुनकर परिवार वाले मौके पर पहुंचे और आरोपी को पकड़ लिया। मां की शिकायत पर मामला दर्ज कर आरोपी को जेल भेजने की प्रक्रिया शुरू कर दी गई है।"
-   },
-   "en": {
-    "title": "Youth, 19, arrested in Gorakhpur for allegedly raping 16-year-old girl after forcing his way into her house",
-    "summary": "A 19-year-old youth has been arrested in Gorakhpur's Gulriha area for allegedly raping a 16-year-old girl after forcibly entering her house. Police said family members rushed in on hearing her cries and caught the accused, who was then taken to the police station on the mother's complaint."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uk-intelligence-russia-highly-likely-intensify-ukraine-war-hybrid-attacks-europe-2027-knighton-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uk-intelligence-russia-highly-likely-intensify-ukraine-war-hybrid-attacks-europe-2027-knighton-december-14-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "uk-intelligence-russia-highly-likely-intensify-ukraine-war-hybrid-attacks-europe-2027-knighton-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/uk-intelligence-russia-highly-likely-intensify-ukraine-war-hybrid-attacks-europe-2027-knighton-december-14.jpg",
-   "publishedAt": "2026-12-14T06:05:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Europe",
-   "trending": true,
-   "hi": {
-    "title": "2027 में रूस यूक्रेन पर हमले और तेज करेगा, यूरोप में तोड़फोड़ भी बढ़ेगी: ब्रिटेन की खुफिया एजेंसियों की चेतावनी",
-    "summary": "ब्रिटेन की खुफिया एजेंसियों के संयुक्त आकलन के मुताबिक रूस 2027 में यूक्रेन पर दबाव और तेज करेगा और नाटो देशों के खिलाफ तोड़फोड़, साइबर हमलों जैसी गतिविधियां भी बढ़ाएगा। यह आकलन ब्रिटेन के सैन्य प्रमुख एयर चीफ मार्शल रिचर्ड नाइटन सोमवार शाम अपने वार्षिक भाषण में सार्वजनिक करेंगे। आकलन में यह भी कहा गया है कि रूस लगभग तय तौर पर नाटो से सीधा युद्ध नहीं चाहता।"
-   },
-   "en": {
-    "title": "Russia highly likely to intensify Ukraine war and hybrid attacks on Europe in 2027, UK intelligence warns",
-    "summary": "Russia is highly likely to step up its attacks on Ukraine in 2027 and probably launch more aggressive sabotage, cyber and other sub-threshold activity against NATO states, according to a declassified assessment by Britain's intelligence agencies. Chief of the Defence Staff Air Chief Marshal Sir Richard Knighton will disclose the assessment in his annual lecture on Monday evening, while also saying Russia almost certainly does not want war with NATO."
    }
   }
  ]
