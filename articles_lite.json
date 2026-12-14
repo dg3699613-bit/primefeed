@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-14T20:27:00+05:30",
+ "updatedAt": "2026-12-14T20:36:25+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/annamayya-district-first-south-zone-national-water-award-water-resource-management-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/annamayya-district-first-south-zone-national-water-award-water-resource-management-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "annamayya-district-first-south-zone-national-water-award-water-resource-management-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/annamayya-district-first-south-zone-national-water-award-water-resource-management-december-14.jpg",
+   "publishedAt": "2026-12-14T20:36:25+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": false,
+   "district": "Annamayya",
+   "state": "Andhra Pradesh",
+   "hi": {
+    "title": "अन्नामय्या जिले को राष्ट्रीय जल पुरस्कार में दक्षिण क्षेत्र का पहला स्थान, 5 महीने में भूजल स्तर 8.59 मीटर ऊपर आया",
+    "summary": "आंध्र प्रदेश के अन्नामय्या जिले ने 7वें राष्ट्रीय जल पुरस्कार 2025 में जल संसाधन प्रबंधन की सर्वश्रेष्ठ जिला श्रेणी में दक्षिण क्षेत्र में पहला स्थान हासिल किया है। जिला प्रशासन के मुताबिक 962 लघु सिंचाई तालाब बहाल किए गए और 5 महीने में भूजल स्तर 8.59 मीटर ऊपर आया। पुरस्कार 28 दिसंबर को राष्ट्रपति द्रौपदी मुर्मू देंगी।"
+   },
+   "en": {
+    "title": "Annamayya district tops South Zone in National Water Awards as groundwater rises 8.59 metres in five months",
+    "summary": "Andhra Pradesh's Annamayya district has won first place in the South Zone in the Best District (Water Resource Management) category of the 7th National Water Awards 2025. The district administration says 962 minor irrigation tanks were restored and groundwater levels rose by 8.59 metres within five months. President Droupadi Murmu will present the awards on December 28."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indian-railways-six-special-trains-indigo-cancellations-delhi-mumbai-patna-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indian-railways-six-special-trains-indigo-cancellations-delhi-mumbai-patna-december-14-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "indian-railways-six-special-trains-indigo-cancellations-delhi-mumbai-patna-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/indian-railways-six-special-trains-indigo-cancellations-delhi-mumbai-patna-december-14.jpg",
+   "publishedAt": "2026-12-14T20:36:25+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Railways",
+   "trending": true,
+   "hi": {
+    "title": "इंडिगो की उड़ानें रद्द होने से फंसे यात्रियों के लिए रेलवे चलाएगा 6 स्पेशल ट्रेनें, दिल्ली-मुंबई-पटना रूट पर आज रात से शुरुआत",
+    "summary": "माइक्रोसॉफ्ट एज़्योर आउटेज से इंडिगो की करीब 282 उड़ानें रद्द होने और 51,000 यात्रियों के प्रभावित होने के बाद भारतीय रेलवे ने दिल्ली, मुंबई और पटना के बीच 6 स्पेशल ट्रेन सेवाएं घोषित की हैं। 3 ट्रेनें सोमवार देर रात चलेंगी और वापसी की सेवाएं 15 और 16 दिसंबर को होंगी।"
+   },
+   "en": {
+    "title": "Railways to run six special trains for passengers stranded by IndiGo cancellations on Delhi-Mumbai-Patna routes",
+    "summary": "After a Microsoft Azure outage forced IndiGo to cancel nearly 282 flights and affected about 51,000 passengers, Indian Railways has announced six special train services linking Delhi, Mumbai and Patna. Three trains leave late on Monday night, with return services on December 15 and 16."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-rishika-sharma-homecoming-road-show-after-world-school-wrestling-gold-brazil-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-rishika-sharma-homecoming-road-show-after-world-school-wrestling-gold-brazil-december-14-hi.mp3",
@@ -3289,48 +3333,6 @@
    "en": {
     "title": "Lightning and rain wash out Centurion T20I with Bangladesh 32/5; South Africa take series 1-0",
     "summary": "The third and final T20I at Centurion was abandoned because of lightning and rain with Bangladesh on 32 for 5 in 5.1 overs. South Africa won the three-match series 1-0, and Bangladesh ended their tour without a win in any format. Dewald Brevis was named player of the series."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/australia-pm-albanese-ai-human-control-altman-amodei-pichai-cyberattacks-g20-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/australia-pm-albanese-ai-human-control-altman-amodei-pichai-cyberattacks-g20-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Technology",
-   "featured": false,
-   "id": "australia-pm-albanese-ai-human-control-altman-amodei-pichai-cyberattacks-g20-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/australia-pm-albanese-ai-human-control-altman-amodei-pichai-cyberattacks-g20-december-14.jpg",
-   "publishedAt": "2026-12-14T05:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "AI",
-   "trending": true,
-   "hi": {
-    "title": "साइबर हमलों से परेशान ऑस्ट्रेलिया के पीएम ने AI दिग्गजों से कहा, इंसान का नियंत्रण हर हाल में रहे",
-    "summary": "मियामी में G20 सम्मेलन के मौके पर एंथनी अल्बनीज़ ने सैम ऑल्टमैन, डारियो अमोडेई और सुंदर पिचाई से मुलाकात की और AI कंपनियों व ऑस्ट्रेलियाई सुरक्षा एजेंसियों के बीच करीबी सहयोग का प्रस्ताव रखा।"
-   },
-   "en": {
-    "title": "Australia PM tells AI chiefs humans must stay in control as cyberattacks hit big firms",
-    "summary": "Anthony Albanese met Sam Altman, Dario Amodei and Sundar Pichai on the G20 sidelines in Florida and proposed closer cooperation between AI firms and Australian intelligence and cybersecurity agencies."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lee-majors-six-million-dollar-man-fall-guy-star-dies-87-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lee-majors-six-million-dollar-man-fall-guy-star-dies-87-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Entertainment",
-   "featured": false,
-   "id": "lee-majors-six-million-dollar-man-fall-guy-star-dies-87-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lee-majors-six-million-dollar-man-fall-guy-star-dies-87-december-13.jpg",
-   "publishedAt": "2026-12-14T05:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "TV",
-   "trending": true,
-   "hi": {
-    "title": "'सिक्स मिलियन डॉलर मैन' के स्टार ली मेजर्स का 87 साल की उम्र में निधन",
-    "summary": "1970 और 1980 के दशक में अमेरिकी टेलीविज़न के सबसे बड़े सितारों में रहे ली मेजर्स का शनिवार को निधन हो गया। उनकी पत्नी फेथ मेजर्स ने रविवार को यह जानकारी दी, मौत की वजह नहीं बताई गई।"
-   },
-   "en": {
-    "title": "'Six Million Dollar Man' star Lee Majors dies at 87",
-    "summary": "Lee Majors, among the biggest stars of American television in the 1970s and 1980s, died on Saturday, his wife Faith Majors said on Sunday. No cause of death was announced."
    }
   }
  ]
