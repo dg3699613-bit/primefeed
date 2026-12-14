@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T04:54:44+05:30",
+ "updatedAt": "2026-12-15T05:06:43+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-delhi-narela-two-minor-sisters-found-dead-mother-elder-sister-critical-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-delhi-narela-two-minor-sisters-found-dead-mother-elder-sister-critical-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "north-delhi-narela-two-minor-sisters-found-dead-mother-elder-sister-critical-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/north-delhi-narela-two-minor-sisters-found-dead-mother-elder-sister-critical-december-13.jpg",
+   "publishedAt": "2026-12-15T05:06:43+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "North Delhi",
+   "state": "Delhi",
+   "hi": {
+    "title": "उत्तरी दिल्ली: नरेला में बंद कमरे में 7 और 4 साल की 2 बहनें मृत मिलीं, मां और बड़ी बहन गंभीर",
+    "summary": "दिल्ली के नरेला के पॉकेट-11 स्थित एक किराये के मकान में रविवार शाम 7 साल की वर्षा और 4 साल की अनुराधा मृत मिलीं। उनकी मां पिंकी (40) और बड़ी बहन रेशमा (20) गंभीर रूप से घायल मिलीं और राजा हरिश्चंद्र अस्पताल में भर्ती हैं। कमरे की कुंडी बाहर से बंद थी। पुलिस हत्या और हत्या के प्रयास के पहलू से जांच कर रही है, अभी कोई गिरफ्तारी नहीं हुई है।"
+   },
+   "en": {
+    "title": "North Delhi: Sisters aged 7 and 4 found dead in locked Narela room, mother and elder sister critical",
+    "summary": "Varsha, 7, and Anuradha, 4, were found dead inside a rented house in Pocket-11, Narela, on Sunday evening. Their mother Pinky, 40, and elder sister Reshma, 20, were found critically injured and are being treated at Raja Harishchandra Hospital. The room's latch was locked from outside. Police are investigating it as a suspected murder and attempt to murder; no arrest has been made yet."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lucknow-hazratganj-speeding-car-tea-stall-jaikishan-killed-three-injured-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lucknow-hazratganj-speeding-car-tea-stall-jaikishan-killed-three-injured-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "lucknow-hazratganj-speeding-car-tea-stall-jaikishan-killed-three-injured-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lucknow-hazratganj-speeding-car-tea-stall-jaikishan-killed-three-injured-december-14.jpg",
+   "publishedAt": "2026-12-15T05:06:43+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Uttar Pradesh",
+   "trending": true,
+   "district": "Lucknow",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "लखनऊ: हजरतगंज में तेज रफ्तार कार चाय की दुकान के पास खड़े 4 लोगों पर चढ़ी, जयकिशन की मौत, 3 घायल",
+    "summary": "लखनऊ के हजरतगंज में सोमवार दोपहर तेज रफ्तार वैगनआर कार मुड़ते समय अनियंत्रित होकर केवल टी स्टॉल के पास खड़े 4 लोगों से टकरा गई और पलट गई। हादसे में 35 साल के जयकिशन उर्फ जैकी की मौत हो गई, जबकि संजीव पांडेय, शशिकांत चतुर्वेदी और रनप्रीत सिंह घायल हो गए। आरोपी चालक इकबाल हुसैन को गिरफ्तार कर कार जब्त कर ली गई है।"
+   },
+   "en": {
+    "title": "Lucknow: Speeding car ploughs into 4 people at Hazratganj tea stall, Jaikishan killed, 3 injured",
+    "summary": "A speeding WagonR lost control while turning in Lucknow's Hazratganj on Monday afternoon and hit 4 people standing near Kewal Tea Stall before overturning. Jaikishan alias Jackie, 35, died in the accident, while Sanjeev Pandey, Shashikant Chaturvedi and Ranpreet Singh were injured. Accused driver Iqbal Hussain has been arrested and the car seized."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kheda-arif-accused-226-gram-mephedrone-snatches-woman-si-revolver-shot-leg-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kheda-arif-accused-226-gram-mephedrone-snatches-woman-si-revolver-shot-leg-december-13-hi.mp3",
@@ -3345,52 +3391,6 @@
    "en": {
     "title": "Mahasamund police seize 361 kg ganja hidden under empty crates, Rs 1.87 crore haul, driver arrested",
     "summary": "Under Operation Nishchay, the Anti-Narcotic Task Force and Singhoda police seized 361.680 kg of ganja in 16 sacks from a pickup on National Highway-53 in Mahasamund. The 24-year-old driver from Odisha, Shubham Guru, has been arrested under the NDPS Act."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bemetara-collector-appeals-farmers-skip-summer-paddy-save-groundwater-19-percent-less-rain-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bemetara-collector-appeals-farmers-skip-summer-paddy-save-groundwater-19-percent-less-rain-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Agriculture",
-   "featured": false,
-   "id": "bemetara-collector-appeals-farmers-skip-summer-paddy-save-groundwater-19-percent-less-rain-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bemetara-collector-appeals-farmers-skip-summer-paddy-save-groundwater-19-percent-less-rain-december-14.jpg",
-   "publishedAt": "2026-12-14T14:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Farming",
-   "trending": true,
-   "district": "Bemetara",
-   "state": "Chhattisgarh",
-   "hi": {
-    "title": "बेमेतरा में 19 प्रतिशत कम बारिश, कलेक्टर की अपील: गर्मी में धान छोड़ो, भूजल बचाओ",
-    "summary": "बेमेतरा की कलेक्टर प्रतिष्ठा ममगाईं ने किसानों से ग्रीष्मकालीन धान की जगह गेहूं, सरसों और चना जैसी कम पानी वाली फसलें लगाने की अपील की है। जिला क्रिटिकल श्रेणी से निकलकर सेमी-क्रिटिकल में आया है और अब लक्ष्य सामान्य श्रेणी का है।"
-   },
-   "en": {
-    "title": "Bemetara got 19% less rain, collector appeals to farmers: skip summer paddy, save groundwater",
-    "summary": "Bemetara collector Pratishtha Mamgain has urged farmers to replace summer paddy with wheat, mustard and gram. The district has moved from the groundwater critical category to semi-critical and now aims for the normal category."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kokrajhar-assam-first-horn-free-city-january-2027-no-exception-ministers-vips-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kokrajhar-assam-first-horn-free-city-january-2027-no-exception-ministers-vips-december-14-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "kokrajhar-assam-first-horn-free-city-january-2027-no-exception-ministers-vips-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kokrajhar-assam-first-horn-free-city-january-2027-no-exception-ministers-vips-december-14.jpg",
-   "publishedAt": "2026-12-14T14:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": true,
-   "district": "Kokrajhar",
-   "state": "Assam",
-   "hi": {
-    "title": "कोकराझार बनेगा असम का पहला हॉर्न-फ्री शहर, मंत्री और वीआईपी को भी छूट नहीं",
-    "summary": "जनवरी 2027 से कोकराझार में हॉर्न बजाने पर रोक लागू होगी और यह नियम मंत्रियों, विधायकों और वीआईपी पर भी बिना किसी छूट के लागू होगा। ई-रिक्शा पंजीकरण की अंतिम तारीख 15 दिसंबर रखी गई है।"
-   },
-   "en": {
-    "title": "Kokrajhar to become Assam first horn-free city, no exception even for ministers and VIPs",
-    "summary": "From January 2027, honking will be barred in Kokrajhar and the rule will apply to ministers, MLAs and VIPs without exception. E-rickshaws in the municipal area must complete registration by December 15."
    }
   }
  ]
