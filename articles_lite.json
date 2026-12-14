@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T03:35:42+05:30",
+ "updatedAt": "2026-12-15T03:45:49+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jangaon-collector-to-appear-telangana-high-court-today-ai-land-orders-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jangaon-collector-to-appear-telangana-high-court-today-ai-land-orders-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "jangaon-collector-to-appear-telangana-high-court-today-ai-land-orders-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jangaon-collector-to-appear-telangana-high-court-today-ai-land-orders-december-15.jpg",
+   "publishedAt": "2026-12-15T03:45:49+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": true,
+   "district": "Jangaon",
+   "state": "Telangana",
+   "hi": {
+    "title": "जनगांव: एआई से आदेश लिखने के सवाल पर कलेक्टर को आज हाई कोर्ट में पेश होना है, जमीन का आदेश रोका गया",
+    "summary": "तेलंगाना हाई कोर्ट ने जनगांव के जिला कलेक्टर को आज 15 दिसंबर को खुद पेश होकर यह बताने को कहा है कि उनके आदेश किस प्रक्रिया से पास होते हैं। कोर्ट ने कहा था कि कलेक्टर के कई आदेश पूरी तरह एआई से बनाए गए लगते हैं। वाडलाकोंडा गांव की कृषि भूमि से जुड़ा कलेक्टर का 23 अगस्त का आदेश कोर्ट ने आज तक के लिए रोक दिया है।"
+   },
+   "en": {
+    "title": "Jangaon: Collector to appear in Telangana High Court today over AI-drafted land orders, order suspended",
+    "summary": "The Telangana High Court has directed the Jangaon District Collector to appear in person today, December 15, and explain the procedure he follows while passing orders. The court had said the Collector's orders in several cases appeared to have been produced entirely using AI. His August 23 order on agricultural land at Wadlakonda village stands suspended till today's hearing."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/samba-bsf-special-dg-inspects-150-metre-cross-border-tunnel-search-operation-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/samba-bsf-special-dg-inspects-150-metre-cross-border-tunnel-search-operation-december-14-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "samba-bsf-special-dg-inspects-150-metre-cross-border-tunnel-search-operation-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/samba-bsf-special-dg-inspects-150-metre-cross-border-tunnel-search-operation-december-14.jpg",
+   "publishedAt": "2026-12-15T03:45:49+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Defence",
+   "trending": true,
+   "district": "Samba",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "सांबा: 150 मीटर लंबी सीमा पार सुरंग का बीएसएफ के स्पेशल डीजी ने किया निरीक्षण, जंगलों में 5 घंटे चला तलाशी अभियान",
+    "summary": "जम्मू-कश्मीर के सांबा जिले में अंतरराष्ट्रीय सीमा के पास मिली 150 मीटर लंबी सीमा पार सुरंग का सोमवार को बीएसएफ के स्पेशल डीजी सतीश एस खंडारे ने निरीक्षण किया। यह सुरंग रविवार को घगवाल सेक्टर के सद्दे चक इलाके में घुसपैठ की कोशिश के बाद चलाए गए तलाशी अभियान में मिली थी। सोमवार को बीएसएफ और पुलिस के विशेष अभियान दल ने आसपास के जंगलों में 5 घंटे तलाशी ली, लेकिन कोई संदिग्ध गतिविधि नहीं मिली।"
+   },
+   "en": {
+    "title": "Samba: BSF Special DG inspects 150-metre cross-border tunnel, 5-hour search in forest areas",
+    "summary": "BSF Special DG Satish S Khandare on Monday inspected the 150-metre-long cross-border tunnel unearthed near the International Border in Jammu and Kashmir's Samba district. The tunnel was found on Sunday in the Sadde Chak area of the Gaghwal sector during a search that followed an infiltration attempt. A joint BSF and police search of nearby forests on Monday lasted 5 hours, with no suspicious activity noticed."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-meena-sahu-found-dead-day-before-second-wedding-sarkanda-police-investigation-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-meena-sahu-found-dead-day-before-second-wedding-sarkanda-police-investigation-december-14-hi.mp3",
@@ -3335,52 +3381,6 @@
    "en": {
     "title": "No relief for Anand Mohan: Supreme Court rejects 8-week extension, orders surrender first",
     "summary": "The Supreme Court refused former Bihar MP Anand Mohan eight more weeks to surrender in the 1994 G Krishnaiah murder case. Surrender within the one month already granted, the court said, and only then apply for any further relief."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/doda-bhaderwah-thanthera-car-accident-aman-34-killed-four-injured-guldanda-road-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/doda-bhaderwah-thanthera-car-accident-aman-34-killed-four-injured-guldanda-road-december-14-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "doda-bhaderwah-thanthera-car-accident-aman-34-killed-four-injured-guldanda-road-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/doda-bhaderwah-thanthera-car-accident-aman-34-killed-four-injured-guldanda-road-december-14.jpg",
-   "publishedAt": "2026-12-14T13:00:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Doda",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "भदेरवाह में कार हादसा: 34 साल के अमन की मौत, 4 लोग घायल",
-    "summary": "डोडा जिले के भदेरवाह इलाके में गुलडंडा रोड पर थनथेरा के पास रविवार शाम कार दुर्घटनाग्रस्त हो गई। 34 वर्षीय अमन को अस्पताल पहुंचाने पर मृत घोषित किया गया, जबकि 4 घायलों का इलाज चल रहा है।"
-   },
-   "en": {
-    "title": "Bhaderwah car crash kills 34-year-old Aman, four others injured in Doda",
-    "summary": "A car crashed near Thanthera on Guldanda Road in Bhaderwah on Sunday evening. Aman, 34, was declared brought dead at the sub-district hospital, while four injured men are under treatment."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurdaspur-dera-baba-nanak-two-class-11-students-held-two-grenades-foreign-handler-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurdaspur-dera-baba-nanak-two-class-11-students-held-two-grenades-foreign-handler-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "gurdaspur-dera-baba-nanak-two-class-11-students-held-two-grenades-foreign-handler-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gurdaspur-dera-baba-nanak-two-class-11-students-held-two-grenades-foreign-handler-december-14.jpg",
-   "publishedAt": "2026-12-14T13:00:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Gurdaspur",
-   "state": "Punjab",
-   "hi": {
-    "title": "गुरदासपुर में 2 ग्रेनेड के साथ 11वीं के 2 छात्र पकड़े गए, विदेशी हैंडलर के इशारे पर साजिश का आरोप",
-    "summary": "डेरा बाबा नानक पुलिस ने 2 युवकों को 2 ग्रेनेड के साथ गिरफ्तार किया है। दोनों 11वीं के छात्र बताए जा रहे हैं। पुलिस विदेश में बैठे एक युवक के इशारे पर वारदात की साजिश के आरोप की जांच कर रही है।"
-   },
-   "en": {
-    "title": "Two Class 11 students held with two grenades in Gurdaspur, foreign handler link alleged",
-    "summary": "Dera Baba Nanak police arrested two youths with two grenades in Punjab's Gurdaspur district. Both are said to be Class 11 students, and police are probing an alleged plot at the behest of a man abroad."
    }
   }
  ]
