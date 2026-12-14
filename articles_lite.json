@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T01:38:48+05:30",
+ "updatedAt": "2026-12-15T01:47:32+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kaushambi-temple-priest-accused-axe-killing-former-bdc-chhote-lal-land-dispute-surrenders-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kaushambi-temple-priest-accused-axe-killing-former-bdc-chhote-lal-land-dispute-surrenders-december-14-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "kaushambi-temple-priest-accused-axe-killing-former-bdc-chhote-lal-land-dispute-surrenders-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kaushambi-temple-priest-accused-axe-killing-former-bdc-chhote-lal-land-dispute-surrenders-december-14.jpg",
+   "publishedAt": "2026-12-15T01:47:32+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Kaushambi",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "कौशांबी में जमीन विवाद में पूर्व बीडीसी सदस्य छोटे लाल की हत्या का आरोप, मंदिर का पुजारी कुल्हाड़ी लेकर थाने पहुंचा",
+    "summary": "कौशांबी के सेलरहा पश्चिम गांव में सोमवार रात मसूरिया माता मंदिर के बाहर 60 वर्षीय पूर्व बीडीसी सदस्य छोटे लाल यादव पर कुल्हाड़ी से हमला हुआ और उनकी मौके पर मौत हो गई। आरोपी पुजारी मानसिंह यादव ने थाने पहुंचकर आत्मसमर्पण कर दिया।"
+   },
+   "en": {
+    "title": "Kaushambi temple priest accused of axe killing of former BDC member Chhote Lal over land dispute, surrenders",
+    "summary": "Chhote Lal Yadav, a 60-year-old former BDC member, was attacked with an axe outside the Masuriya Mata temple in Kaushambi's Selaraha Paschim village on Monday night and died on the spot. The accused priest, Mansingh Yadav, surrendered at the police station."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shravasti-woman-shopkeeper-vandana-beaten-death-rs-500-grocery-debt-couple-arrested-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shravasti-woman-shopkeeper-vandana-beaten-death-rs-500-grocery-debt-couple-arrested-december-14-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "shravasti-woman-shopkeeper-vandana-beaten-death-rs-500-grocery-debt-couple-arrested-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/shravasti-woman-shopkeeper-vandana-beaten-death-rs-500-grocery-debt-couple-arrested-december-14.jpg",
+   "publishedAt": "2026-12-15T01:47:32+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Shravasti",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "श्रावस्ती में 500 रुपये के उधार पर महिला दुकानदार वंदना की पीट-पीटकर हत्या का आरोप, आरोपी दंपती गिरफ्तार",
+    "summary": "श्रावस्ती के सिरसिया क्षेत्र के लोनियनपुरवा गांव में घर से किराना दुकान चलाने वाली 41 वर्षीय वंदना देवी निषाद की 500 रुपये का बकाया मांगने पर पिटाई से मौत हो गई। पति की तहरीर पर हत्या का मुकदमा दर्ज कर आरोपी दंपती को गिरफ्तार कर लिया गया है।"
+   },
+   "en": {
+    "title": "Shravasti woman shopkeeper Vandana beaten to death over Rs 500 grocery debt, accused couple arrested",
+    "summary": "Vandana Devi Nishad, 41, who ran a grocery shop from her home in Lonianpurwa village in Shravasti's Sirsiya area, died after being beaten when she asked for Rs 500 in dues. A murder case has been registered on her husband's complaint and the accused couple arrested."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ratlam-anil-pandit-63-dies-after-completing-10-km-goa-river-marathon-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ratlam-anil-pandit-63-dies-after-completing-10-km-goa-river-marathon-december-14-hi.mp3",
@@ -3323,50 +3369,6 @@
    "en": {
     "title": "Electric car hits tree and catches fire in Pilibhit, five youths including two PAC jawans killed",
     "summary": "A speeding electric car hit a tree and burst into flames in the Madhotanda area of Pilibhit on Sunday night. Five youths, including two PAC jawans, were killed, one of them trapped inside the burning car."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kotak-mahindra-bank-outage-upi-net-banking-apps-atm-services-hit-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kotak-mahindra-bank-outage-upi-net-banking-apps-atm-services-hit-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "featured": false,
-   "id": "kotak-mahindra-bank-outage-upi-net-banking-apps-atm-services-hit-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kotak-mahindra-bank-outage-upi-net-banking-apps-atm-services-hit-december-14.jpg",
-   "publishedAt": "2026-12-14T09:40:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Banking & Finance",
-   "trending": true,
-   "hi": {
-    "title": "कोटक महिंद्रा बैंक का सिस्टम ठप, यूपीआई, नेट बैंकिंग, ऐप और एटीएम सेवाएं प्रभावित",
-    "summary": "कोटक महिंद्रा बैंक के ग्राहकों को सोमवार सुबह यूपीआई, नेट बैंकिंग, मोबाइल ऐप और एटीएम सेवाओं में दिक्कत का सामना करना पड़ा। बैंक ने आउटेज की पुष्टि करते हुए कहा है कि उसके इंजीनियर सेवाएं जल्द बहाल करने में जुटे हैं, लेकिन बहाली का कोई समय नहीं बताया गया है।"
-   },
-   "en": {
-    "title": "Kotak Mahindra Bank outage hits UPI, net banking, apps and ATM services",
-    "summary": "Kotak Mahindra Bank customers faced trouble with UPI, net banking, mobile apps and ATM services on Monday morning. The bank has confirmed the outage and says its engineers are working to restore services, but has given no timeline."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhopal-minor-case-eighth-accused-ajay-odh-arrested-one-still-absconding-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhopal-minor-case-eighth-accused-ajay-odh-arrested-one-still-absconding-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "bhopal-minor-case-eighth-accused-ajay-odh-arrested-one-still-absconding-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhopal-minor-case-eighth-accused-ajay-odh-arrested-one-still-absconding-december-14.jpg",
-   "publishedAt": "2026-12-14T09:30:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Bhopal",
-   "state": "Madhya Pradesh",
-   "hi": {
-    "title": "भोपाल नाबालिग मामले में 8वां आरोपी अजय ओढ़ गिरफ्तार, 1 आरोपी अब भी फरार",
-    "summary": "भोपाल पुलिस ने 14 साल की नाबालिग से जुड़े मामले में फरार चल रहे 8वें आरोपी अजय ओढ़ को गिरफ्तार किया है। पुलिस उससे पूछताछ कर रही है, जबकि मामले का 1 आरोपी अब भी फरार बताया जा रहा है।"
-   },
-   "en": {
-    "title": "Eighth accused Ajay Odh arrested in Bhopal minor case, one still absconding",
-    "summary": "Bhopal Police have arrested Ajay Odh, the eighth accused in the case involving a 14-year-old girl. He is being questioned, while one accused in the case is still absconding."
    }
   }
  ]
