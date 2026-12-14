@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-14T10:00:00+05:30",
+ "updatedAt": "2026-12-14T10:20:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sonamarg-minus-11-7-gulmarg-minus-9-kashmir-cold-wave-tightens-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sonamarg-minus-11-7-gulmarg-minus-9-kashmir-cold-wave-tightens-december-14-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "sonamarg-minus-11-7-gulmarg-minus-9-kashmir-cold-wave-tightens-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sonamarg-minus-11-7-gulmarg-minus-9-kashmir-cold-wave-tightens-december-14.jpg",
+   "publishedAt": "2026-12-14T10:20:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "IMD Alerts",
+   "trending": true,
+   "district": "Ganderbal",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "सोनमर्ग में पारा -11.7 डिग्री, गुलमर्ग -9 पर जमा; कश्मीर में ठंड और कड़ी हुई",
+    "summary": "गांदरबल जिले के सोनमर्ग में न्यूनतम तापमान -11.7 डिग्री दर्ज हुआ और गुलमर्ग -9 डिग्री पर रहा। मैदानी इलाकों में घना कोहरा छाया है और मौसम विभाग ने 18 दिसंबर तक मुख्यतः शुष्क मौसम का अनुमान दिया है।"
+   },
+   "en": {
+    "title": "Sonamarg freezes at -11.7 degrees, Gulmarg at -9 as Kashmir cold wave tightens",
+    "summary": "Sonamarg in Ganderbal district recorded a minimum of -11.7 degrees Celsius and Gulmarg -9 degrees, with thick fog over the plains and mainly dry weather forecast till December 18."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rupee-opens-21-paise-higher-92-22-sensex-starts-week-in-green-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rupee-opens-21-paise-higher-92-22-sensex-starts-week-in-green-december-14-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "featured": false,
+   "id": "rupee-opens-21-paise-higher-92-22-sensex-starts-week-in-green-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rupee-opens-21-paise-higher-92-22-sensex-starts-week-in-green-december-14.jpg",
+   "publishedAt": "2026-12-14T10:20:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Share Market",
+   "trending": true,
+   "hi": {
+    "title": "रुपया 21 पैसे मजबूत होकर 92.22 पर खुला, सेंसेक्स ने भी हफ्ते की शुरुआत हरे निशान में की",
+    "summary": "कच्चे तेल की नरमी से रुपये को सहारा मिला और यह डॉलर के मुकाबले 92.22 पर खुला। सेंसेक्स सुबह के कारोबार में करीब 281 अंक चढ़कर 84,886 के आसपास पहुंचा, निफ्टी भी बढ़त में रहा।"
+   },
+   "en": {
+    "title": "Rupee opens 21 paise higher at 92.22 as Sensex starts the week in the green",
+    "summary": "Softer crude prices supported the rupee, which opened at 92.22 against the dollar, while the Sensex rose about 281 points to 84,886 in early trade and the Nifty also gained."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/navi-mumbai-metro-line-1-crosses-2-crore-journeys-ridership-doubles-15-months-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/navi-mumbai-metro-line-1-crosses-2-crore-journeys-ridership-doubles-15-months-december-14-hi.mp3",
@@ -3263,50 +3307,6 @@
    "en": {
     "title": "Bir Lachit Sena gives ultimatum to Muslim vendors at Sivasagar farmers' market, ABMSU vows court fight and statewide protests",
     "summary": "Bir Lachit Sena leader Shrinkhal Chaliha confronted Muslim vegetable vendors at the Sunday farmers' market in Assam's Sivasagar and ordered them to shut their stalls and leave, linking the drive to the December 8 Nellie violence. The All Assam Minority Students' Union condemned the threats and announced statewide protests and legal action."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kusal-mendis-century-sri-lanka-253-2-chasing-341-india-visakhapatnam-odi-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kusal-mendis-century-sri-lanka-253-2-chasing-341-india-visakhapatnam-odi-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "kusal-mendis-century-sri-lanka-253-2-chasing-341-india-visakhapatnam-odi-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kusal-mendis-century-sri-lanka-253-2-chasing-341-india-visakhapatnam-odi-december-13.jpg",
-   "publishedAt": "2026-12-13T21:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cricket",
-   "trending": true,
-   "hi": {
-    "title": "कुसल मेंडिस का शतक, रत्नायके के साथ 202 रन की साझेदारी; श्रीलंका 253/2, भारत के 341 के जवाब में जीत से 88 रन दूर",
-    "summary": "विशाखापत्तनम वनडे में कप्तान कुसल मेंडिस ने 81 गेंदों में शतक जड़कर श्रीलंका को भारत के 341 रन के लक्ष्य के करीब पहुंचा दिया है। पवन रत्नायके 89 रन पर नाबाद हैं और दोनों तीसरे विकेट के लिए 202 रन जोड़ चुके हैं। श्रीलंका को जीत के लिए 106 गेंदों में 88 रन चाहिए।"
-   },
-   "en": {
-    "title": "Kusal Mendis century and 202-run stand with Rathnayake take Sri Lanka to 253/2, 88 away from India's 341 in Visakhapatnam ODI",
-    "summary": "Sri Lanka captain Kusal Mendis struck a century off 81 balls and shared an unbroken 202-run third-wicket stand with Pavan Rathnayake (89 not out) to take the visitors to 253/2 chasing India's 341 in the first ODI in Visakhapatnam. Sri Lanka need 88 runs from 106 balls with eight wickets in hand."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sirohi-cyber-fraud-six-arrested-e-mitra-operator-hitesh-rawal-police-raids-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sirohi-cyber-fraud-six-arrested-e-mitra-operator-hitesh-rawal-police-raids-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "sirohi-cyber-fraud-six-arrested-e-mitra-operator-hitesh-rawal-police-raids-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sirohi-cyber-fraud-six-arrested-e-mitra-operator-hitesh-rawal-police-raids-december-13.jpg",
-   "publishedAt": "2026-12-13T21:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cyber Crime",
-   "trending": false,
-   "district": "Sirohi",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "सिरोही में साइबर ठगी पर पुलिस की दबिश, ई-मित्र संचालक हितेश रावल समेत 6 गिरफ्तार; लैपटॉप और दस्तावेज़ जब्त",
-    "summary": "सिरोही पुलिस ने साइबर ठगी के मामले में कई ठिकानों पर दबिश देकर ई-मित्र संचालक हितेश रावल समेत 6 लोगों को गिरफ्तार किया है। कार्रवाई में दस्तावेज़, लैपटॉप और इलेक्ट्रॉनिक उपकरण जब्त किए गए हैं और सदर व साइबर थाना पुलिस मिलकर जांच कर रही है।"
-   },
-   "en": {
-    "title": "Six arrested in Sirohi cyber fraud raids, e-Mitra operator Hitesh Rawal among them; laptop and documents seized",
-    "summary": "Sirohi police raided several places in a cyber fraud case and arrested six people, including e-Mitra operator Hitesh Rawal. Documents, a laptop and electronic gadgets were seized, and the Sadar and Cyber police stations are investigating jointly."
    }
   }
  ]
