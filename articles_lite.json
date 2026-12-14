@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-14T08:25:00+05:30",
+ "updatedAt": "2026-12-14T08:40:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/fazilka-police-bsf-seize-5-978-kg-heroin-muhammad-pira-drone-thara-singh-wala-december-13-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/fazilka-police-bsf-seize-5-978-kg-heroin-muhammad-pira-drone-thara-singh-wala-december-13-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "fazilka-police-bsf-seize-5-978-kg-heroin-muhammad-pira-drone-thara-singh-wala-december-13",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/fazilka-police-bsf-seize-5-978-kg-heroin-muhammad-pira-drone-thara-singh-wala-december-13.jpg",
+   "publishedAt": "2026-12-14T08:40:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Fazilka",
+   "state": "Punjab",
+   "hi": {
+    "title": "फ़ाज़िलका के सरहदी गांव से 5.978 किलो हेरोइन बरामद, अलग अभियान में ड्रोन भी मिला",
+    "summary": "फ़ाज़िलका पुलिस और बीएसएफ ने मुहम्मद पीरा गांव के पास हेरोइन बरामद की और थाना सदर फ़ाज़िलका में एनडीपीएस एक्ट के तहत मामला दर्ज किया। एक अन्य अभियान में थारा सिंह वाला गांव के खेतों से ड्रोन मिला।"
+   },
+   "en": {
+    "title": "5.978 kg heroin seized near Fazilka border village, drone recovered in separate joint operation",
+    "summary": "Fazilka Police and the BSF recovered the heroin near Muhammad Pira village and registered an NDPS Act case at Sadar Fazilka police station. In another operation, a drone was found in fields near Thara Singh Wala village."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/china-gansu-earthquake-death-toll-rises-39-88-injured-41-trapped-huining-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/china-gansu-earthquake-death-toll-rises-39-88-injured-41-trapped-huining-december-14-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "china-gansu-earthquake-death-toll-rises-39-88-injured-41-trapped-huining-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/china-gansu-earthquake-death-toll-rises-39-88-injured-41-trapped-huining-december-14.jpg",
+   "publishedAt": "2026-12-14T08:40:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "China",
+   "trending": true,
+   "hi": {
+    "title": "चीन भूकंप में मौतें बढ़कर 39, गांसू में 88 घायल और 41 लोग अब भी मलबे में फंसे",
+    "summary": "सोमवार तड़के हुईनिंग काउंटी में आए 5.8 तीव्रता के भूकंप से गांसू में 37 और पड़ोसी निंगशिया में 2 लोगों की मौत हो गई। बचाव दल बर्फ़बारी के बीच गिरी इमारतों में तलाश कर रहे हैं।"
+   },
+   "en": {
+    "title": "China quake toll rises to 39, 88 injured and 41 still trapped under rubble in Gansu",
+    "summary": "The 5.8-magnitude earthquake that struck Huining county before dawn on Monday has killed 37 people in Gansu and 2 in neighbouring Ningxia. Rescue teams are searching collapsed buildings in snowy weather."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vandalur-zoo-reopens-december-14-tiger-t37-recaptured-eight-day-search-chengalpattu-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vandalur-zoo-reopens-december-14-tiger-t37-recaptured-eight-day-search-chengalpattu-hi.mp3",
@@ -3257,50 +3301,6 @@
    "en": {
     "title": "4 Nipah cases in Jagtial, 3 dead; 216 contacts in home quarantine as Health Minister reviews containment",
     "summary": "Four people have tested positive for Nipah in Jagtial district so far, three of whom have died, while one patient is being treated in Hyderabad. As many as 216 contacts are in home quarantine and 57 close contacts in institutional quarantine."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ballari-kampli-three-youths-killed-motorcycle-wedding-ramasagara-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ballari-kampli-three-youths-killed-motorcycle-wedding-ramasagara-december-13-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "ballari-kampli-three-youths-killed-motorcycle-wedding-ramasagara-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ballari-kampli-three-youths-killed-motorcycle-wedding-ramasagara-december-13.jpg",
-   "publishedAt": "2026-12-13T19:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "South India",
-   "trending": false,
-   "district": "Ballari",
-   "state": "Karnataka",
-   "hi": {
-    "title": "शादी में जा रहे 3 दोस्तों की सड़क हादसे में मौत, बल्लारी के कम्पली में 1 ही बाइक पर सवार थे तीनों",
-    "summary": "कर्नाटक के बल्लारी जिले के कम्पली तालुक में शनिवार रात रामासागर गांव के पास सामने से आ रहे वाहन ने एक बाइक को टक्कर मार दी। बाइक पर सवार 3 युवकों की मौत हो गई, जिनमें 17 साल का एक नाबालिग भी था। तीनों दोस्त की शादी में शामिल होने हुलिगी जा रहे थे।"
-   },
-   "en": {
-    "title": "Three friends riding to a wedding killed as vehicle rams their motorcycle near Kampli in Ballari",
-    "summary": "Three young men, including a 17-year-old, were killed on Saturday night when an oncoming vehicle rammed the motorcycle they were riding near Ramasagara village in Kampli taluk of Ballari district. The three friends were travelling to Huligi to attend a friend's wedding."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/serbia-baric-blast-death-toll-13-three-days-mourning-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/serbia-baric-blast-death-toll-13-three-days-mourning-december-13-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "serbia-baric-blast-death-toll-13-three-days-mourning-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/serbia-baric-blast-death-toll-13-three-days-mourning-december-13.jpg",
-   "publishedAt": "2026-12-13T19:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Europe",
-   "trending": true,
-   "hi": {
-    "title": "सर्बिया विस्फोट में मरने वालों की संख्या 13 हुई, 1,772 घायल, देश में 3 दिन का राष्ट्रीय शोक",
-    "summary": "बेलग्रेड के पास बारिच स्थित विस्फोटक फैक्ट्री में हुए धमाकों के बाद रविवार को बचाव दल को मलबे से 2 और शव मिले, जिससे मरने वालों की संख्या 13 हो गई। धमाकों में कम से कम 1,772 लोग घायल हुए हैं और सर्बिया में 3 दिन का राष्ट्रीय शोक घोषित किया गया है।"
-   },
-   "en": {
-    "title": "Serbia factory blast death toll rises to 13, 1,772 injured as three days of mourning begin",
-    "summary": "Rescue teams recovered two more bodies on Sunday from houses near the Prva Iskra explosives plant in Baric, raising the death toll from Saturday's blasts to 13. At least 1,772 people were injured, and Serbia has begun three days of national mourning."
    }
   }
  ]
