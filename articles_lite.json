@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-15T01:06:17+05:30",
+ "updatedAt": "2026-12-15T01:16:22+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mulugu-seethakka-nipah-vigilance-toddy-tappers-banjarupalli-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mulugu-seethakka-nipah-vigilance-toddy-tappers-banjarupalli-december-14-hi.mp3",
+   "breaking": false,
+   "category": "Health",
+   "featured": false,
+   "id": "mulugu-seethakka-nipah-vigilance-toddy-tappers-banjarupalli-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mulugu-seethakka-nipah-vigilance-toddy-tappers-banjarupalli-december-14.jpg",
+   "publishedAt": "2026-12-15T01:16:22+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Diseases",
+   "trending": false,
+   "district": "Mulugu",
+   "state": "Telangana",
+   "hi": {
+    "title": "मुलुगु में निपाह पर मंत्री सीतक्का की अपील: घबराएं नहीं, सतर्क रहें; ताड़ी निकालने वालों की रोज़ी पर असर न पड़े",
+    "summary": "महिला एवं बाल कल्याण मंत्री दानासरी अनसूया सीतक्का ने मुलुगु के बंजारुपल्ली में ताड़ी केंद्र जाकर कामगारों से बात की और निपाह को लेकर अफवाहों से बचने, साफ-सफाई रखने और लक्षण दिखने पर तुरंत डॉक्टर से मिलने की सलाह दी।"
+   },
+   "en": {
+    "title": "In Mulugu, Minister Seethakka appeals on Nipah: do not panic, stay vigilant; toddy tappers' livelihood must not suffer",
+    "summary": "Women and Child Welfare Minister Danasari Anasuya Seethakka visited a toddy tapping centre at Banjarupalli in Mulugu, met the workers and advised people to avoid rumours, maintain hygiene and see a doctor at once if symptoms appear."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mahisagar-newborn-found-abandoned-nani-palli-forest-lunawada-hospital-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mahisagar-newborn-found-abandoned-nani-palli-forest-lunawada-hospital-december-14-hi.mp3",
@@ -3344,29 +3367,6 @@
    "en": {
     "title": "No invite to his own district meeting: Congress MP Prashant Padole kept out of Bhandara party review after delimitation vote row",
     "summary": "Congress MP Dr Prashant Padole of Bhandara-Gondia, who could not vote on the delimitation bill after a car accident on voting day, has not been invited to Monday organisational review meeting of the Bhandara district Congress, the first such meeting of the party in the district since the vote."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhaderwah-chenab-valley-first-adventure-motor-fest-jaie-ghati-60-cars-motorcycles-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhaderwah-chenab-valley-first-adventure-motor-fest-jaie-ghati-60-cars-motorcycles-december-13-hi.mp3",
-   "breaking": false,
-   "category": "Lifestyle",
-   "featured": false,
-   "id": "bhaderwah-chenab-valley-first-adventure-motor-fest-jaie-ghati-60-cars-motorcycles-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhaderwah-chenab-valley-first-adventure-motor-fest-jaie-ghati-60-cars-motorcycles-december-13.jpg",
-   "publishedAt": "2026-12-14T09:10:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Travel",
-   "trending": false,
-   "district": "Doda",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "7850 फीट की ऊंचाई पर 60 गाड़ियों की रेस: भद्रवाह में चिनाब घाटी का पहला एडवेंचर मोटर फेस्ट",
-    "summary": "जम्मू-कश्मीर के भद्रवाह में रविवार को चिनाब घाटी का पहला एडवेंचर मोटर फेस्ट हुआ। जाई घाटी में करीब 7850 फीट की ऊंचाई पर बने 4 किलोमीटर के कच्चे ट्रैक पर करीब 60 कारों और मोटरसाइकिलों ने समय के खिलाफ दौड़ लगाई।"
-   },
-   "en": {
-    "title": "60 cars and bikes race at 7,850 feet: Bhaderwah hosts Chenab valley first adventure motor fest",
-    "summary": "Bhaderwah in Jammu and Kashmir hosted the Chenab valley first adventure motor fest on Sunday. Around 60 cars and motorcycles raced against the clock on a 4-kilometre dirt track at Jaie Ghati, situated at an altitude of about 7,850 feet."
    }
   }
  ]
