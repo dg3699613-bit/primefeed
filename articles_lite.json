@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-14T12:30:00+05:30",
+ "updatedAt": "2026-12-14T12:45:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/angul-picnic-bus-hits-truck-nh55-woman-17-year-old-girl-killed-over-20-injured-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/angul-picnic-bus-hits-truck-nh55-woman-17-year-old-girl-killed-over-20-injured-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "angul-picnic-bus-hits-truck-nh55-woman-17-year-old-girl-killed-over-20-injured-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/angul-picnic-bus-hits-truck-nh55-woman-17-year-old-girl-killed-over-20-injured-december-14.jpg",
+   "publishedAt": "2026-12-14T12:45:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Angul",
+   "state": "Odisha",
+   "hi": {
+    "title": "अंगुल में पिकनिक बस ट्रक से टकराकर पलटी, महिला और 17 साल की लड़की की मौत, 20 से ज़्यादा घायल",
+    "summary": "संबलपुर से पिकनिक मनाकर लौट रही छात्रों और अभिभावकों की बस सोमवार तड़के अंगुल में एनएच-55 पर एक ट्रक के पीछे से टकराकर पलट गई। 36 साल की महिला और 17 साल की लड़की की मौत हो गई, जबकि 20 से ज़्यादा लोग घायल हैं।"
+   },
+   "en": {
+    "title": "Picnic bus hits truck and overturns in Angul, woman and 17-year-old girl killed, over 20 injured",
+    "summary": "A bus carrying students and guardians back from a picnic in Sambalpur rammed into the rear of a truck and overturned on NH-55 in Angul early on Monday. A 36-year-old woman and a 17-year-old girl died, and more than 20 people were injured."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/coimbatore-three-19-year-olds-killed-bus-motorcycle-lt-bypass-chettipalayam-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/coimbatore-three-19-year-olds-killed-bus-motorcycle-lt-bypass-chettipalayam-december-14-hi.mp3",
@@ -3288,29 +3311,6 @@
    "en": {
     "title": "Maharashtra tighten grip on Khelo India tally with 14 gold, win 5 of 9 swimming titles on Day 3",
     "summary": "Maharashtra finished Day 3 of the Khelo India Youth Games in Telangana with 14 gold, 4 silver and 15 bronze after winning 5 of the 9 swimming titles on Sunday, plus 2 gold in yogasana and 1 each in gymnastics and weightlifting. Karnataka are second with 5 gold."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nellore-tractor-hits-scooter-jonnawada-two-women-boy-killed-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nellore-tractor-hits-scooter-jonnawada-two-women-boy-killed-december-13-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "nellore-tractor-hits-scooter-jonnawada-two-women-boy-killed-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nellore-tractor-hits-scooter-jonnawada-two-women-boy-killed-december-13.jpg",
-   "publishedAt": "2026-12-13T22:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "South India",
-   "trending": false,
-   "district": "Nellore",
-   "state": "Andhra Pradesh",
-   "hi": {
-    "title": "नेल्लोर के जोंनावाडा के पास ट्रैक्टर ने स्कूटी को मारी टक्कर, 2 महिलाओं और 1 बच्चे की मौत",
-    "summary": "बुच्चिरेड्डिपालेम मंडल के जोंनावाडा के पास रविवार को सामने से आ रहे तेज़ रफ़्तार ट्रैक्टर ने स्कूटी को टक्कर मार दी। नारायणम्मा, लता और 1 बच्चे की नेल्लोर के अस्पताल में इलाज के दौरान मौत हो गई; पुलिस ने ट्रैक्टर चालक को हिरासत में लेकर मामला दर्ज किया है।"
-   },
-   "en": {
-    "title": "Tractor rams scooter near Jonnawada in Nellore, two women and a boy killed",
-    "summary": "A speeding tractor coming from the opposite direction hit a scooter near Jonnawada in Buchireddypalem mandal on Sunday. Narayanamma, Latha and a boy died during treatment at a Nellore hospital; police have detained the tractor driver and registered a case."
    }
   }
  ]
