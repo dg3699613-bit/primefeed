@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T03:24:57+05:30",
+ "updatedAt": "2026-12-15T03:35:42+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-meena-sahu-found-dead-day-before-second-wedding-sarkanda-police-investigation-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-meena-sahu-found-dead-day-before-second-wedding-sarkanda-police-investigation-december-14-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "bilaspur-meena-sahu-found-dead-day-before-second-wedding-sarkanda-police-investigation-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bilaspur-meena-sahu-found-dead-day-before-second-wedding-sarkanda-police-investigation-december-14.jpg",
+   "publishedAt": "2026-12-15T03:35:42+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Bilaspur",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "बिलासपुर: दूसरी शादी से 1 दिन पहले 22 साल की मीना साहू घर में मृत मिलीं, पुलिस जांच में जुटी",
+    "summary": "छत्तीसगढ़ के बिलासपुर के सरकंडा क्षेत्र में रहने वाली 22 वर्षीय मीना साहू की दूसरी शादी 14 दिसंबर को तय थी, लेकिन उससे 1 दिन पहले वह अपने घर के कमरे में मृत मिलीं। पुलिस के मुताबिक कोई सुसाइड नोट नहीं मिला है और परिजनों से पूछताछ में सामने आया है कि वह दूसरी शादी नहीं करना चाहती थीं। मौत की वजह पोस्टमार्टम रिपोर्ट और जांच के बाद ही साफ होगी।"
+   },
+   "en": {
+    "title": "Bilaspur: Meena Sahu, 22, found dead at home a day before her second wedding, police investigating",
+    "summary": "Meena Sahu, 22, who lived in the Sarkanda area of Bilaspur in Chhattisgarh, was to be married for the second time on December 14, but was found dead in a room at her home a day earlier. Police say no suicide note was found and questioning of the family has suggested she did not want the second marriage. The cause of death will be clear only after the post-mortem report and investigation."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nadia-ranaghat-court-bangladeshi-woman-statement-accused-asi-two-civic-volunteers-seek-bail-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nadia-ranaghat-court-bangladeshi-woman-statement-accused-asi-two-civic-volunteers-seek-bail-december-14-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "nadia-ranaghat-court-bangladeshi-woman-statement-accused-asi-two-civic-volunteers-seek-bail-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nadia-ranaghat-court-bangladeshi-woman-statement-accused-asi-two-civic-volunteers-seek-bail-december-14.jpg",
+   "publishedAt": "2026-12-15T03:35:42+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": true,
+   "district": "Nadia",
+   "state": "West Bengal",
+   "hi": {
+    "title": "नदिया: राणाघाट कोर्ट में बांग्लादेशी युवती का बयान जारी, आरोपी पूर्व एएसआई समेत 3 ने मांगी जमानत",
+    "summary": "पश्चिम बंगाल के नदिया जिले में पुलिस हिरासत में कथित दुष्कर्म की शिकार 19 वर्षीय बांग्लादेशी युवती सोमवार को फिर राणाघाट कोर्ट में पेश हुईं, जहां बचाव पक्ष ने उनसे जिरह की। मामले के 3 आरोपी, तत्कालीन एएसआई और 2 नागरिक स्वयंसेवक, ने जमानत मांगी है, जिसका अभियोजन पक्ष ने कड़ा विरोध किया है। युवती का बयान 9 दिसंबर को दर्ज होना शुरू हुआ था।"
+   },
+   "en": {
+    "title": "Nadia: Bangladeshi woman's statement continues in Ranaghat court, accused former ASI and 2 civic volunteers seek bail",
+    "summary": "A 19-year-old Bangladeshi woman, allegedly raped in police custody in West Bengal's Nadia district, was brought to the Ranaghat court again on Monday, where the defence cross-examined her. The three accused, a then ASI and two civic volunteers, have sought bail, which the prosecution has strongly opposed. The woman's statement had begun to be recorded on December 9."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/prakasam-kandukur-bus-stand-633-gram-gold-rs-75-lakh-theft-two-arrested-three-absconding-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/prakasam-kandukur-bus-stand-633-gram-gold-rs-75-lakh-theft-two-arrested-three-absconding-december-14-hi.mp3",
@@ -3335,52 +3381,6 @@
    "en": {
     "title": "Two Class 11 students held with two grenades in Gurdaspur, foreign handler link alleged",
     "summary": "Dera Baba Nanak police arrested two youths with two grenades in Punjab's Gurdaspur district. Both are said to be Class 11 students, and police are probing an alleged plot at the behest of a man abroad."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/angul-picnic-bus-hits-truck-nh55-woman-17-year-old-girl-killed-over-20-injured-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/angul-picnic-bus-hits-truck-nh55-woman-17-year-old-girl-killed-over-20-injured-december-14-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "angul-picnic-bus-hits-truck-nh55-woman-17-year-old-girl-killed-over-20-injured-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/angul-picnic-bus-hits-truck-nh55-woman-17-year-old-girl-killed-over-20-injured-december-14.jpg",
-   "publishedAt": "2026-12-14T12:45:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Angul",
-   "state": "Odisha",
-   "hi": {
-    "title": "अंगुल में पिकनिक बस ट्रक से टकराकर पलटी, महिला और 17 साल की लड़की की मौत, 20 से ज़्यादा घायल",
-    "summary": "संबलपुर से पिकनिक मनाकर लौट रही छात्रों और अभिभावकों की बस सोमवार तड़के अंगुल में एनएच-55 पर एक ट्रक के पीछे से टकराकर पलट गई। 36 साल की महिला और 17 साल की लड़की की मौत हो गई, जबकि 20 से ज़्यादा लोग घायल हैं।"
-   },
-   "en": {
-    "title": "Picnic bus hits truck and overturns in Angul, woman and 17-year-old girl killed, over 20 injured",
-    "summary": "A bus carrying students and guardians back from a picnic in Sambalpur rammed into the rear of a truck and overturned on NH-55 in Angul early on Monday. A 36-year-old woman and a 17-year-old girl died, and more than 20 people were injured."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/coimbatore-three-19-year-olds-killed-bus-motorcycle-lt-bypass-chettipalayam-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/coimbatore-three-19-year-olds-killed-bus-motorcycle-lt-bypass-chettipalayam-december-14-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "coimbatore-three-19-year-olds-killed-bus-motorcycle-lt-bypass-chettipalayam-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/coimbatore-three-19-year-olds-killed-bus-motorcycle-lt-bypass-chettipalayam-december-14.jpg",
-   "publishedAt": "2026-12-14T12:30:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "South India",
-   "trending": false,
-   "district": "Coimbatore",
-   "state": "Tamil Nadu",
-   "hi": {
-    "title": "कोयंबटूर में बस की टक्कर से बाइक सवार 3 युवकों की मौत, तीनों की उम्र 19 साल थी",
-    "summary": "कोयंबटूर के चेट्टिपलायम इलाके में एलएंडटी बाईपास पर रविवार तड़के एक निजी बस ने मोटरसाइकिल को टक्कर मार दी। पोल्लाची के रहने वाले 19-19 साल के 3 युवकों की मौके पर ही मौत हो गई।"
-   },
-   "en": {
-    "title": "Three 19-year-olds killed as bus hits motorcycle on Coimbatore L&T Bypass",
-    "summary": "A private bus rammed a motorcycle on the L&T Bypass in Coimbatore's Chettipalayam area early on Sunday. The three riders, all aged 19 and from Pollachi, died on the spot."
    }
   }
  ]
