@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-14T19:45:00+05:30",
+ "updatedAt": "2026-12-14T20:00:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/agra-blo-lakshmi-rani-killed-metro-lifter-mg-road-dm-residence-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/agra-blo-lakshmi-rani-killed-metro-lifter-mg-road-dm-residence-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "agra-blo-lakshmi-rani-killed-metro-lifter-mg-road-dm-residence-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/agra-blo-lakshmi-rani-killed-metro-lifter-mg-road-dm-residence-december-14.jpg",
+   "publishedAt": "2026-12-14T20:00:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Uttar Pradesh",
+   "trending": false,
+   "district": "Agra",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "आगरा में डीएम आवास के पास मेट्रो लिफ्टर ने महिला बीएलओ को कुचला, मौके पर मौत",
+    "summary": "एमजी रोड पर रविवार दोपहर ड्यूटी से घर लौट रही आंगनवाड़ी कार्यकर्ता और बीएलओ लक्ष्मी रानी मेट्रो निर्माण में लगी लिफ्टर गाड़ी के पहिए के नीचे आ गईं। चालक हिरासत में है, परिवार मुआवजे की मांग कर रहा है।"
+   },
+   "en": {
+    "title": "Woman BLO crushed by metro lifter vehicle near DM residence in Agra",
+    "summary": "Lakshmi Rani, an anganwadi worker serving as a booth level officer, was run over by a metro construction lifter vehicle on MG Road on Sunday afternoon while walking home from duty. The driver is in custody and her family is demanding compensation."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indian-coast-guard-assistant-commandant-170-posts-apply-december-27-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indian-coast-guard-assistant-commandant-170-posts-apply-december-27-december-14-hi.mp3",
+   "breaking": false,
+   "category": "Rozgar",
+   "featured": false,
+   "id": "indian-coast-guard-assistant-commandant-170-posts-apply-december-27-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/indian-coast-guard-assistant-commandant-170-posts-apply-december-27-december-14.jpg",
+   "publishedAt": "2026-12-14T20:00:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Sarkari Naukri",
+   "trending": true,
+   "hi": {
+    "title": "तटरक्षक बल में असिस्टेंट कमांडेंट के 170 पद, आवेदन शुरू, 27 दिसंबर आखिरी तारीख",
+    "summary": "भारतीय तटरक्षक बल के 2028 कोर्स के लिए जनरल ड्यूटी और टेक्निकल शाखा में 170 पदों पर आवेदन सोमवार से शुरू हो गए हैं। आवेदन की आखिरी तारीख 27 दिसंबर रात 11:30 बजे है।"
+   },
+   "en": {
+    "title": "Coast Guard opens 170 Assistant Commandant posts, apply by December 27",
+    "summary": "Applications opened on Monday for 170 Assistant Commandant posts in the General Duty and Technical branches for the Indian Coast Guard's 2028 course. The last date to apply online is 11:30 pm on December 27."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-families-protest-lathicharge-section-163-kulti-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-families-protest-lathicharge-section-163-kulti-december-14-hi.mp3",
@@ -3279,52 +3323,6 @@
    "en": {
     "title": "Karnal cleanliness brings Haryana excellence award at Municipalika 2026 in Delhi",
     "summary": "Haryana Urban Local Bodies Department won the Excellence Award in Urban Transformation and Smart City Development at the Municipalika 2026 conference at Bharat Mandapam, with Karnal officials also honoured for the city retaining its cleanest-city crown."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanpur-iaf-an32-overhauled-mku-private-partner-rajnath-singh-december-13-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanpur-iaf-an32-overhauled-mku-private-partner-rajnath-singh-december-13-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "featured": false,
-   "id": "kanpur-iaf-an32-overhauled-mku-private-partner-rajnath-singh-december-13",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kanpur-iaf-an32-overhauled-mku-private-partner-rajnath-singh-december-13.jpg",
-   "publishedAt": "2026-12-14T03:35:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Defence",
-   "trending": true,
-   "district": "Kanpur Nagar",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "कानपुर में निजी कंपनी के हाथों ओवरहॉल हुआ एएन-32 वायुसेना को सौंपा गया, राजनाथ सिंह रहे मौजूद",
-    "summary": "वायुसेना ने कानपुर के 1 बेस रिपेयर डिपो में ओवरहॉल किया गया एएन-32 परिवहन विमान औपचारिक रूप से अपने बेड़े में शामिल किया। विमान का ओवरहॉल कानपुर की निजी रक्षा कंपनी एमकेयू की भागीदारी से हुआ, जो परिचालन सैन्य विमानों के रखरखाव में निजी क्षेत्र की पहली ऐसी साझेदारी है।"
-   },
-   "en": {
-    "title": "IAF receives AN-32 overhauled with private partner MKU in Kanpur, Rajnath Singh present",
-    "summary": "The Indian Air Force formally took delivery of an overhauled AN-32 transport aircraft at 1 Base Repair Depot in Kanpur in the presence of Defence Minister Rajnath Singh, the first such overhaul carried out with a private-sector partner."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/asansol-chinakuri-mine-blast-two-dead-five-rescued-48-feared-trapped-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/asansol-chinakuri-mine-blast-two-dead-five-rescued-48-feared-trapped-december-14-hi.mp3",
-   "breaking": true,
-   "category": "State & Local",
-   "featured": false,
-   "id": "asansol-chinakuri-mine-blast-two-dead-five-rescued-48-feared-trapped-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/asansol-chinakuri-mine-blast-two-dead-five-rescued-48-feared-trapped-december-14.jpg",
-   "publishedAt": "2026-12-14T03:25:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "West Bengal",
-   "trending": true,
-   "district": "Paschim Bardhaman",
-   "state": "West Bengal",
-   "hi": {
-    "title": "आसनसोल खदान धमाका: 2 मजदूरों की मौत, 5 बाहर निकाले गए, 48 अब भी फंसे होने की आशंका",
-    "summary": "कुल्टी की चिनाकुरी नंबर 3 खदान में धमाके के बाद बचाव दल 6 पिलर तक उतर चुका है और 32 पिलर तक जाएगा। वेंटिलेटर फैन बंद होने से अंदर की हालत और मुश्किल हो गई है, मुख्यमंत्री ने रात भर बचाव चलाने के निर्देश दिए हैं।"
-   },
-   "en": {
-    "title": "Asansol mine blast: 2 workers dead, 5 rescued, 48 still feared trapped",
-    "summary": "Rescue teams at the Chinakuri No. 3 colliery in Kulti have descended up to six pillars and will go down to 32, with the ventilator fan knocked out by the blast. The chief minister has directed that the rescue run through the night."
    }
   }
  ]
