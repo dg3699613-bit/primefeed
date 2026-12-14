@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-14T23:20:14+05:30",
+ "updatedAt": "2026-12-14T23:30:18+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/latur-women-seek-loan-instalment-relief-collector-drought-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/latur-women-seek-loan-instalment-relief-collector-drought-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "latur-women-seek-loan-instalment-relief-collector-drought-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/latur-women-seek-loan-instalment-relief-collector-drought-december-14.jpg",
+   "publishedAt": "2026-12-14T23:30:18+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Maharashtra",
+   "trending": false,
+   "district": "Latur",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "दुष्काळ में कर्ज़ की किस्तों से परेशान लातूर की महिलाएं कलेक्टर के पास पहुंचीं, मोहलत मांगी",
+    "summary": "लातूर जिले के वडवळ नागनाथ गांव की करीब 40 महिलाएं सोमवार को जिलाधिकारी कार्यालय पहुंचीं और बचत समूहों के कर्ज़ की किस्तों पर मोहलत मांगी। महिलाओं का कहना है कि दुष्काळ में खेती की आमदनी खत्म हो गई है, फिर भी वसूली के लिए अधिकारी बार-बार घर आ रहे हैं।"
+   },
+   "en": {
+    "title": "Drought-hit Latur women ask collector for relief from loan instalments",
+    "summary": "About 40 women from Vadval Nagnath village in Latur district reached the collector's office on Monday seeking more time to repay self-help group loans. They say farm income has dried up in the drought, yet recovery agents keep turning up at their homes."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chhindwara-brother-sister-drown-kanhan-river-bodies-recovered-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chhindwara-brother-sister-drown-kanhan-river-bodies-recovered-december-14-hi.mp3",
@@ -3338,27 +3361,6 @@
    "en": {
     "title": "NEET-UG on computer screen? Task force weighs big change in Guwahati meet chaired by Himanta Sarma",
     "summary": "The Centre high-powered task force on examination reforms met at Lok Sewa Bhawan in Guwahati on Sunday, with NEET-UG at the centre of the discussion — computer-based testing, centralised versus decentralised models and question paper security were all on the table."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/national-lok-adalat-224-crore-cases-settled-6171-crore-december-12-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/national-lok-adalat-224-crore-cases-settled-6171-crore-december-12-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "national-lok-adalat-224-crore-cases-settled-6171-crore-december-12",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/national-lok-adalat-224-crore-cases-settled-6171-crore-december-12.jpg",
-   "publishedAt": "2026-12-14T07:50:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "hi": {
-    "title": "1 दिन में 2.24 करोड़ मामले निपटे: राष्ट्रीय लोक अदालत में 6,171 करोड़ रुपये के विवाद सुलझे",
-    "summary": "2026 की चौथी राष्ट्रीय लोक अदालत में 12 दिसंबर शाम 7 बजे तक 26 राज्यों और 7 केंद्र शासित प्रदेशों में 2,24,37,247 मामले निपटाए गए और 6,171.19 करोड़ रुपये के विवाद आपसी समझौते से सुलझे, नालसा ने बताया।"
-   },
-   "en": {
-    "title": "2.24 crore cases settled in one day: National Lok Adalat resolves disputes worth Rs 6,171 crore",
-    "summary": "The fourth National Lok Adalat of 2026 settled 2,24,37,247 cases by 7 pm on December 12 across 26 states and 7 Union Territories, with disputes worth Rs 6,171.19 crore resolved through amicable settlement, NALSA said."
    }
   }
  ]
