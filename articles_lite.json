@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-16T03:22:53+05:30",
+ "updatedAt": "2026-12-16T03:32:34+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-eu-mother-of-all-deals-fta-signing-brussels-december-16-modi-von-der-leyen-costa-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-eu-mother-of-all-deals-fta-signing-brussels-december-16-modi-von-der-leyen-costa-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "featured": true,
+   "id": "india-eu-mother-of-all-deals-fta-signing-brussels-december-16-modi-von-der-leyen-costa-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-eu-mother-of-all-deals-fta-signing-brussels-december-16-modi-von-der-leyen-costa-december-15.jpg",
+   "publishedAt": "2026-12-16T03:32:34+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Economy",
+   "trending": true,
+   "hi": {
+    "title": "आज ब्रसेल्स में भारत-यूरोपीय संघ की 'मदर ऑफ ऑल डील्स' पर दस्तखत, 2 अरब लोगों का बाजार बनेगा",
+    "summary": "भारत और 27 देशों का यूरोपीय संघ आज ब्रसेल्स में प्रधानमंत्री नरेंद्र मोदी की मौजूदगी में मुक्त व्यापार समझौते पर दस्तखत करेंगे। इससे भारतीय निर्यात के 99 प्रतिशत से अधिक हिस्से को यूरोपीय बाजार में तरजीही पहुंच मिलेगी, जबकि भारत यूरोपीय आयात के 96.6 प्रतिशत पर शुल्क घटाएगा या खत्म करेगा।"
+   },
+   "en": {
+    "title": "India-EU 'mother of all deals' to be signed in Brussels today, creating a 2-billion-people market",
+    "summary": "India and the 27-nation European Union will sign their free trade agreement in Brussels today in Prime Minister Narendra Modi's presence. Over 99 per cent of Indian exports by value will get preferential access to the EU market, while India will cut or eliminate tariffs on 96.6 per cent of EU imports."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jammu-kashmir-lg-manoj-sinha-nominates-five-members-assembly-strength-95-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jammu-kashmir-lg-manoj-sinha-nominates-five-members-assembly-strength-95-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Politics",
+   "featured": false,
+   "id": "jammu-kashmir-lg-manoj-sinha-nominates-five-members-assembly-strength-95-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jammu-kashmir-lg-manoj-sinha-nominates-five-members-assembly-strength-95-december-15.jpg",
+   "publishedAt": "2026-12-16T03:32:34+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Regional Parties",
+   "trending": true,
+   "hi": {
+    "title": "जम्मू-कश्मीर विधानसभा में उपराज्यपाल ने 5 सदस्य मनोनीत किए, सदन की ताकत 95 हुई",
+    "summary": "उपराज्यपाल मनोज सिन्हा ने मंगलवार रात जम्मू-कश्मीर विधानसभा के लिए 5 सदस्य मनोनीत किए, जिनमें आतंकवाद में परिजन खोने वाले 4 लोग शामिल हैं। इससे सदन की प्रभावी ताकत 90 से बढ़कर 95 हो गई है, जबकि सत्तारूढ़ नेशनल कॉन्फ्रेंस ने इसे असंवैधानिक बताते हुए सुप्रीम कोर्ट जाने की बात कही है।"
+   },
+   "en": {
+    "title": "J&K L-G Manoj Sinha nominates five members to Assembly, House strength rises to 95",
+    "summary": "Lieutenant Governor Manoj Sinha on Tuesday night nominated five members to the Jammu and Kashmir Assembly, including four who lost family members to militancy. The House's effective strength rises from 90 to 95, while the ruling National Conference called the move unconstitutional and said it would approach the Supreme Court."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-ips-officer-doctor-clash-minor-survivor-admission-women-hospital-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-ips-officer-doctor-clash-minor-survivor-admission-women-hospital-december-15-hi.mp3",
@@ -1178,7 +1220,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-ndrf-finds-four-more-bodies-toll-five-army-australian-team-december-15-hi.mp3",
    "breaking": true,
    "category": "State & Local",
-   "featured": true,
+   "featured": false,
    "id": "chinakuri-mine-ndrf-finds-four-more-bodies-toll-five-army-australian-team-december-15",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-ndrf-finds-four-more-bodies-toll-five-army-australian-team-december-15.jpg",
    "publishedAt": "2026-12-15T22:07:33+05:30",
@@ -3341,52 +3383,6 @@
    "en": {
     "title": "EOU raids Purnia transport inspector Shailendra Kumar, alleges assets 128.64% above income",
     "summary": "Bihar's Economic Offences Unit, the EOU, has searched 3 premises linked to Transport Department enforcement inspector Shailendra Kumar, posted in Purnia, in Patna, Begusarai and Purnia. The agency says preliminary findings point to assets worth Rs 1,93,50,727 beyond his known income."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cooch-behar-kuchlibari-indian-sim-cards-bangladesh-pakistan-whatsapp-stf-three-arrested-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cooch-behar-kuchlibari-indian-sim-cards-bangladesh-pakistan-whatsapp-stf-three-arrested-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "cooch-behar-kuchlibari-indian-sim-cards-bangladesh-pakistan-whatsapp-stf-three-arrested-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cooch-behar-kuchlibari-indian-sim-cards-bangladesh-pakistan-whatsapp-stf-three-arrested-december-15.jpg",
-   "publishedAt": "2026-12-15T12:41:28+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cyber Crime",
-   "trending": true,
-   "district": "Cooch Behar",
-   "state": "West Bengal",
-   "hi": {
-    "title": "कूचबिहार से बांग्लादेश भेजे जा रहे थे भारतीय सिम, पाकिस्तान से बन रहे थे व्हाट्सएप अकाउंट, एसटीएफ ने 3 को पकड़ा",
-    "summary": "पश्चिम बंगाल एसटीएफ ने कूचबिहार के कुचलीबाड़ी इलाके से भारतीय सिम कार्ड बांग्लादेश भेजकर पाकिस्तान स्थित खुफिया ऑपरेटिवों के लिए व्हाट्सएप अकाउंट बनाने वाले नेटवर्क का खुलासा किया है। इस मामले में 2 भारतीयों और 1 बांग्लादेशी नागरिक को गिरफ्तार किया गया है।"
-   },
-   "en": {
-    "title": "Indian SIM cards sent to Bangladesh from Cooch Behar for Pakistan WhatsApp accounts, STF arrests 3",
-    "summary": "The West Bengal STF has busted a network that sent Indian SIM cards from the Kuchlibari area of Cooch Behar to Bangladesh so Pakistan-based intelligence operatives could open WhatsApp accounts on Indian numbers. Two Indians and a Bangladeshi national have been arrested."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajouri-moughla-tempo-traveller-overturns-11-passengers-injured-eight-referred-gmc-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajouri-moughla-tempo-traveller-overturns-11-passengers-injured-eight-referred-gmc-december-15-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "rajouri-moughla-tempo-traveller-overturns-11-passengers-injured-eight-referred-gmc-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajouri-moughla-tempo-traveller-overturns-11-passengers-injured-eight-referred-gmc-december-15.jpg",
-   "publishedAt": "2026-12-15T12:41:28+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Rajouri",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "राजौरी के मोगला में टेंपो ट्रैवलर पलटा, महिलाओं और बच्चों समेत 11 यात्री घायल, 8 जीएमसी रेफर",
-    "summary": "जम्मू-कश्मीर के राजौरी जिले के कालाकोट इलाके के मोगला में मंगलवार को एक टेंपो ट्रैवलर सड़क पर पलट गया। हादसे में महिलाओं और नाबालिगों समेत 11 यात्री घायल हुए, जिनमें से 8 को बेहतर इलाज के लिए जीएमसी राजौरी रेफर किया गया।"
-   },
-   "en": {
-    "title": "Tempo traveller overturns at Moughla in Rajouri, 11 passengers injured, 8 referred to GMC",
-    "summary": "A tempo traveller overturned at Moughla in the Kalakote area of Jammu and Kashmir's Rajouri district on Tuesday. Eleven passengers, including women and minors, were injured, and 8 of them were referred to GMC Rajouri for further treatment."
    }
   }
  ]
