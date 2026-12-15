@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T21:09:39+05:30",
+ "updatedAt": "2026-12-15T21:31:12+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmednagar-ceigall-23-mw-solar-plants-shrigonda-dahigaon-bolka-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmednagar-ceigall-23-mw-solar-plants-shrigonda-dahigaon-bolka-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Business",
+   "featured": false,
+   "id": "ahmednagar-ceigall-23-mw-solar-plants-shrigonda-dahigaon-bolka-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ahmednagar-ceigall-23-mw-solar-plants-shrigonda-dahigaon-bolka-december-15.jpg",
+   "publishedAt": "2026-12-15T21:31:12+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Economy",
+   "trending": false,
+   "district": "Ahmednagar",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "अहमदनगर में 23 मेगावाट के 2 सौर संयंत्र समय से पहले शुरू, श्रीगोंदा में 10 और दहिगांव बोलका में 13 मेगावाट",
+    "summary": "सीगॉल इंडिया ने अहमदनगर जिले में 23 मेगावाट सौर क्षमता के 2 संयंत्र चालू कर दिए हैं। श्रीगोंदा में 10 मेगावाट और कोपरगांव तालुका के दहिगांव बोलका में 13 मेगावाट का संयंत्र तय समय से पहले पूरा हुआ है।"
+   },
+   "en": {
+    "title": "Two solar plants of 23 MW commissioned ahead of schedule in Ahmednagar, 10 MW at Shrigonda and 13 MW at Dahigaon Bolka",
+    "summary": "Ceigall India has commissioned two solar plants with a combined capacity of 23 MW in Ahmednagar district. The 10 MW plant at Shrigonda and the 13 MW plant at Dahigaon Bolka in Kopargaon taluka were completed ahead of schedule."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sri-muktsar-sahib-isi-module-four-held-tiffin-ied-1-026-kg-heroin-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sri-muktsar-sahib-isi-module-four-held-tiffin-ied-1-026-kg-heroin-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "sri-muktsar-sahib-isi-module-four-held-tiffin-ied-1-026-kg-heroin-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sri-muktsar-sahib-isi-module-four-held-tiffin-ied-1-026-kg-heroin-december-15.jpg",
+   "publishedAt": "2026-12-15T21:31:12+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Sri Muktsar Sahib",
+   "state": "Punjab",
+   "hi": {
+    "title": "श्री मुक्तसर साहिब में आईएसआई से जुड़ा संदिग्ध मॉड्यूल पकड़ा गया, नाबालिग समेत 4 आरोपी गिरफ्तार, टिफ़िन बम और 1.026 किलो हेरोइन बरामद",
+    "summary": "पंजाब पुलिस ने श्री मुक्तसर साहिब में पाकिस्तान की आईएसआई से जुड़े संदिग्ध आतंकी और नशा तस्करी मॉड्यूल का भंडाफोड़ करने का दावा किया है। नाबालिग समेत 4 आरोपी पकड़े गए हैं और 1.4 किलो विस्फोटक वाला टिफ़िन बम तथा 1.026 किलो हेरोइन बरामद हुई है।"
+   },
+   "en": {
+    "title": "Suspected ISI-linked module busted in Sri Muktsar Sahib, four held including minor, tiffin IED and 1.026 kg heroin seized",
+    "summary": "Punjab Police say they have busted a suspected Pakistan ISI-linked terror and drug-smuggling module in Sri Muktsar Sahib. Four accused, including a minor, have been held, and a tiffin-box IED with 1.4 kg of explosives and 1.026 kg of heroin have been seized."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhalai-rs-315-crore-assistance-self-help-groups-forest-minister-animesh-debbarma-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhalai-rs-315-crore-assistance-self-help-groups-forest-minister-animesh-debbarma-december-15-hi.mp3",
@@ -3357,52 +3403,6 @@
    "en": {
     "title": "Rajsamand protests Rahul Gayari murder: effigy burnt, memorandum to Collector, Rs 50 lakh demand",
     "summary": "Anger over the murder of 20-year-old Rahul Gayari in Udaipur reached Rajsamand and Railmagra on Monday, where Hindu organisations and social groups held protests and handed memoranda to the Collector and the SDM demanding strict action against the accused, Rs 50 lakh assistance and a government job for one family member."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ratnagiri-khedshi-three-cars-collide-mahalakshmi-temple-no-serious-injury-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ratnagiri-khedshi-three-cars-collide-mahalakshmi-temple-no-serious-injury-december-14-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "ratnagiri-khedshi-three-cars-collide-mahalakshmi-temple-no-serious-injury-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ratnagiri-khedshi-three-cars-collide-mahalakshmi-temple-no-serious-injury-december-14.jpg",
-   "publishedAt": "2026-12-15T07:31:41+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Ratnagiri",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "रत्नागिरी के खेडशी में महालक्ष्मी मंदिर के पास 3 कारों की भिड़ंत, एक डिवाइडर पर जा टकराई; कोई गंभीर घायल नहीं",
-    "summary": "रत्नागिरी शहर के पास खेडशी में महालक्ष्मी मंदिर के नजदीक रविवार शाम 3 चारपहिया वाहन आपस में टकरा गए। एक चालक के वाहन से नियंत्रण खोने के बाद पीछे आ रही 2 गाड़ियां भी भिड़ गईं और एक कार डिवाइडर पर जा टकराई। तीनों वाहनों को भारी नुकसान हुआ, लेकिन कोई गंभीर रूप से घायल नहीं हुआ।"
-   },
-   "en": {
-    "title": "Three cars collide near Mahalaxmi temple at Khedshi in Ratnagiri, one hits divider; no serious injury",
-    "summary": "Three four-wheelers collided near the Mahalaxmi temple at Khedshi, close to Ratnagiri city, on Sunday evening. After one driver lost control, the two vehicles behind also crashed and one car rammed into the road divider. All three vehicles were heavily damaged, but nobody was seriously injured."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nalanda-rajgir-earthodum-infra-gifts-35-cars-top-employees-first-anniversary-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nalanda-rajgir-earthodum-infra-gifts-35-cars-top-employees-first-anniversary-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Viral & Trending",
-   "featured": false,
-   "id": "nalanda-rajgir-earthodum-infra-gifts-35-cars-top-employees-first-anniversary-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nalanda-rajgir-earthodum-infra-gifts-35-cars-top-employees-first-anniversary-december-15.jpg",
-   "publishedAt": "2026-12-15T07:15:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Trending Now",
-   "trending": true,
-   "district": "Nalanda",
-   "state": "Bihar",
-   "hi": {
-    "title": "राजगीर में कंपनी ने 35 कर्मचारियों को गिफ्ट कीं नई कारें, पहली सालगिरह पर बांटा इनाम",
-    "summary": "नालंदा जिले के राजगीर में रियल एस्टेट कंपनी अर्थोडम इंफ्रा ने अपनी पहली सालगिरह पर 35 बेहतरीन कर्मचारियों को नई कारें दीं। कंपनी का दावा है कि उसने 20 लाख रुपये से शुरुआत कर 1 साल में 80 करोड़ रुपये का टर्नओवर किया।"
-   },
-   "en": {
-    "title": "Rajgir company gifts 35 new cars to top employees on first anniversary",
-    "summary": "Earthodum Infra, a real estate company, gifted new cars to 35 of its best-performing employees at its first anniversary event in Rajgir, Nalanda district. The company claims it began with Rs 20 lakh and reached Rs 80 crore turnover in a year."
    }
   }
  ]
