@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-15T05:46:16+05:30",
+ "updatedAt": "2026-12-15T06:00:21+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-us-substantial-conclusion-interim-trade-deal-miami-g20-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-us-substantial-conclusion-interim-trade-deal-miami-g20-december-15-hi.mp3",
+   "breaking": true,
+   "category": "Business",
+   "featured": true,
+   "id": "india-us-substantial-conclusion-interim-trade-deal-miami-g20-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-us-substantial-conclusion-interim-trade-deal-miami-g20-december-15.jpg",
+   "publishedAt": "2026-12-15T06:00:21+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Economy",
+   "trending": true,
+   "hi": {
+    "title": "मियामी जी20 में भारत-अमेरिका अंतरिम ट्रेड डील पर बड़ी सहमति, ट्रंप बोले 500 अरब डॉलर से ज़्यादा का सौदा",
+    "summary": "मोदी और ट्रंप की मौजूदगी में पीयूष गोयल और जैमीसन ग्रीर ने संयुक्त बयान पर दस्तख़त किए। दोनों देशों ने अंतरिम व्यापार समझौते की बातचीत के बड़े हिस्से के पूरा होने की घोषणा की, हालांकि अंतिम पाठ पर दस्तख़त और कानूनी प्रक्रिया अभी बाकी है।"
+   },
+   "en": {
+    "title": "India, US announce substantial conclusion of interim trade deal at Miami G20; Trump calls it worth over $500 billion",
+    "summary": "Piyush Goyal and Jamieson Greer signed a joint statement in the presence of PM Modi and President Trump. The two countries announced substantial conclusion of interim trade negotiations, though signature of the final text and domestic legal procedures are still pending."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/islampur-sdo-raid-paddy-procurement-centre-deduction-officer-transferred-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/islampur-sdo-raid-paddy-procurement-centre-deduction-officer-transferred-december-14-hi.mp3",
+   "breaking": false,
+   "category": "Agriculture",
+   "featured": false,
+   "id": "islampur-sdo-raid-paddy-procurement-centre-deduction-officer-transferred-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/islampur-sdo-raid-paddy-procurement-centre-deduction-officer-transferred-december-14.jpg",
+   "publishedAt": "2026-12-15T06:00:21+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "MSP",
+   "trending": false,
+   "district": "Uttar Dinajpur",
+   "state": "West Bengal",
+   "hi": {
+    "title": "इस्लामपुर: किसानों से 4% धान कटौती की शिकायत पर एसडीओ का छापा, खरीद अधिकारी का तबादला",
+    "summary": "उत्तर दिनाजपुर के इस्लामपुर में न्याय मूल्य धान खरीद केंद्र पर किसानों से 4% अतिरिक्त धान काटने की शिकायत के बाद एसडीओ रुशेला क्लेर ने अचानक निरीक्षण किया और खरीद अधिकारी शैलेन किस्कू के तबादले का आदेश दिया।"
+   },
+   "en": {
+    "title": "Islampur: SDO raids paddy procurement centre over 4% deduction from farmers, purchasing officer transferred",
+    "summary": "After complaints that 4% extra paddy was being deducted from farmers at the fair-price procurement centre in Islampur, Uttar Dinajpur, SDO Rushela Cler made a surprise inspection and ordered the transfer of purchasing officer Shailen Kisku."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guna-woman-stops-maize-tractor-bhullanpura-crossing-45-minute-ruckus-leaves-with-driver-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guna-woman-stops-maize-tractor-bhullanpura-crossing-45-minute-ruckus-leaves-with-driver-december-14-hi.mp3",
@@ -2003,7 +2047,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-rescue-teams-reach-level-19-need-10-to-14-more-hours-to-reach-trapped-miners-hi.mp3",
    "breaking": false,
    "category": "State & Local",
-   "featured": true,
+   "featured": false,
    "id": "chinakuri-rescue-teams-reach-level-19-need-10-to-14-more-hours-to-reach-trapped-miners",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-rescue-teams-reach-level-19-need-10-to-14-more-hours-to-reach-trapped-miners.jpg",
    "publishedAt": "2026-12-14T20:56:38+05:30",
@@ -3351,50 +3395,6 @@
    "en": {
     "title": "Big reshuffle in UP Police: 29 IPS officers transferred, 9 districts get new police chiefs, KS Pratap Kumar made DG PAC",
     "summary": "The Uttar Pradesh government has carried out a major administrative reshuffle in the police department, transferring 29 IPS officers. Police chiefs of nine districts including Kheri, Siddharthnagar and Sonbhadra have been changed, while Dr KS Pratap Kumar has been made Director General of the PAC."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kochi-amrita-ragging-case-counter-complaint-20-female-students-father-alleges-whatsapp-threat-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kochi-amrita-ragging-case-counter-complaint-20-female-students-father-alleges-whatsapp-threat-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "kochi-amrita-ragging-case-counter-complaint-20-female-students-father-alleges-whatsapp-threat-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kochi-amrita-ragging-case-counter-complaint-20-female-students-father-alleges-whatsapp-threat-december-14.jpg",
-   "publishedAt": "2026-12-14T16:00:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Ernakulam",
-   "state": "Kerala",
-   "hi": {
-    "title": "कोच्चि रैगिंग केस में नया मोड़: 20 छात्राओं की उलटी शिकायत, पिता ने शिकायत वापस लेने की धमकी का आरोप लगाया",
-    "summary": "कोच्चि के अमृता स्कूल ऑफ मेडिसिन में जूनियर छात्र से कथित मारपीट के मामले में करीब 20 छात्राओं ने पुलिस को उलटी शिकायत दी है। पीड़ित छात्र के पिता ने आरोप लगाया है कि एक आरोपी वरिष्ठ छात्र ने व्हाट्सएप संदेश भेजकर पुलिस शिकायत वापस लेने का दबाव बनाया।"
-   },
-   "en": {
-    "title": "Kochi ragging case takes new turn: 20 female students file counter-complaint, father alleges WhatsApp threat",
-    "summary": "Around 20 female students have lodged a counter-complaint with police in the alleged ragging and assault of a junior student at Amrita School of Medicine in Kochi. The student's father has alleged that an accused senior sent a WhatsApp message pressuring the family to withdraw the police complaint."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/abhishek-banerjee-security-downgrade-supreme-court-declines-urgent-hearing-calcutta-high-court-restraint-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/abhishek-banerjee-security-downgrade-supreme-court-declines-urgent-hearing-calcutta-high-court-restraint-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "abhishek-banerjee-security-downgrade-supreme-court-declines-urgent-hearing-calcutta-high-court-restraint-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/abhishek-banerjee-security-downgrade-supreme-court-declines-urgent-hearing-calcutta-high-court-restraint-december-14.jpg",
-   "publishedAt": "2026-12-14T16:00:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Regional Parties",
-   "trending": true,
-   "hi": {
-    "title": "अभिषेक बनर्जी की सुरक्षा याचिका पर सुप्रीम कोर्ट ने तत्काल सुनवाई से इनकार किया, हाई कोर्ट ने संयम बरतने को कहा",
-    "summary": "तृणमूल कांग्रेस सांसद अभिषेक बनर्जी की सुरक्षा जेड प्लस से घटाकर एक्स श्रेणी किए जाने के खिलाफ याचिका पर सुप्रीम कोर्ट ने मंगलवार को तत्काल सुनवाई से इनकार कर दिया। कलकत्ता हाई कोर्ट ने अलग अवमानना कार्यवाही में उनसे संयम और परिपक्वता दिखाने को कहा।"
-   },
-   "en": {
-    "title": "Supreme Court declines urgent hearing on Abhishek Banerjee security plea, Calcutta High Court asks for restraint",
-    "summary": "The Supreme Court declined an urgent Tuesday hearing on Trinamool Congress MP Abhishek Banerjee's plea against his security cover being downgraded from Z-plus to X category. In separate contempt proceedings, the Calcutta High Court asked him to show restraint and maturity."
    }
   }
  ]
