@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T21:46:35+05:30",
+ "updatedAt": "2026-12-15T21:58:44+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balaji-telefilms-office-firing-andheri-ekta-kapoor-bishnoi-gang-claim-ritik-boxer-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balaji-telefilms-office-firing-andheri-ekta-kapoor-bishnoi-gang-claim-ritik-boxer-december-15-hi.mp3",
+   "breaking": true,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "balaji-telefilms-office-firing-andheri-ekta-kapoor-bishnoi-gang-claim-ritik-boxer-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/balaji-telefilms-office-firing-andheri-ekta-kapoor-bishnoi-gang-claim-ritik-boxer-december-15.jpg",
+   "publishedAt": "2026-12-15T21:58:44+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Mumbai Suburban",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "मुंबई में एकता कपूर के बालाजी टेलीफिल्म्स दफ्तर के गेट पर फायरिंग, बिश्नोई गैंग के नाम से जिम्मेदारी का दावा",
+    "summary": "मुंबई के अंधेरी पश्चिम में मंगलवार रात बालाजी टेलीफिल्म्स के दफ्तर के गेट पर बाइक सवार 2 अज्ञात हमलावरों ने गोलियां चलाईं और फरार हो गए। कोई घायल नहीं हुआ। सोशल मीडिया पर ऋतिक बॉक्सर के नाम से आए पोस्ट में लॉरेंस बिश्नोई गैंग की ओर से जिम्मेदारी का दावा किया गया है, जिसकी पुलिस जांच कर रही है।"
+   },
+   "en": {
+    "title": "Firing outside Ekta Kapoor's Balaji Telefilms office in Mumbai, post in Bishnoi gang name claims responsibility",
+    "summary": "Two unidentified men on a motorcycle opened fire outside the gate of Balaji Telefilms office in Mumbai's Andheri West on Tuesday night and fled. No one was injured. A social media post in the name of Ritik Boxer has claimed responsibility on behalf of the Lawrence Bishnoi gang, and police are verifying it."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-collector-gaurav-kumar-singh-removed-pushpendra-meena-intelligence-chief-amit-kumar-assembly-vandalism-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-collector-gaurav-kumar-singh-removed-pushpendra-meena-intelligence-chief-amit-kumar-assembly-vandalism-december-15-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "raipur-collector-gaurav-kumar-singh-removed-pushpendra-meena-intelligence-chief-amit-kumar-assembly-vandalism-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/raipur-collector-gaurav-kumar-singh-removed-pushpendra-meena-intelligence-chief-amit-kumar-assembly-vandalism-december-15.jpg",
+   "publishedAt": "2026-12-15T21:58:44+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true,
+   "district": "Raipur",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "विधानसभा में तोड़फोड़ के बाद रायपुर कलेक्टर और इंटेलिजेंस चीफ हटाए गए, पुष्पेंद्र मीणा बने नए कलेक्टर",
+    "summary": "छत्तीसगढ़ विधानसभा परिसर में सर्व आदिवासी समाज के प्रदर्शन और तोड़फोड़ के कुछ घंटों बाद सरकार ने रायपुर कलेक्टर गौरव कुमार सिंह, एडीजी इंटेलिजेंस अमित कुमार और रायपुर ग्रामीण एसपी श्वेता सिन्हा को उनके पदों से हटा दिया। पुष्पेंद्र कुमार मीणा रायपुर के नए कलेक्टर बनाए गए हैं।"
+   },
+   "en": {
+    "title": "Raipur Collector and intelligence chief removed after Assembly vandalism, Pushpendra Meena is new Collector",
+    "summary": "Hours after the Sarva Adivasi Samaj protest and vandalism inside the Chhattisgarh Assembly premises, the government removed Raipur Collector Gaurav Kumar Singh, ADG Intelligence Amit Kumar and Raipur Rural SP Shweta Sinha from their posts. Pushpendra Kumar Meena has been made the new Raipur Collector."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/haveri-hangal-tumarikoppa-hori-habba-two-youths-killed-raghavendra-fakkiresh-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/haveri-hangal-tumarikoppa-hori-habba-two-youths-killed-raghavendra-fakkiresh-december-15-hi.mp3",
@@ -3357,52 +3403,6 @@
    "en": {
     "title": "Nikhil Kumaraswamy hands cricket trophies in Channapatna, attacks Congress government over cow protection and conversion laws",
     "summary": "Prizes were given away for the three-day Yuvaraj Nikhil Cup tennis-ball cricket tournament at Belakere Gate. Nikhil Kumaraswamy said the government is amending laws as it pleases on the strength of its majority and that the people will teach the Congress a lesson."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karur-thogaimalai-melaveliyur-sand-gravel-smuggling-residents-demand-action-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karur-thogaimalai-melaveliyur-sand-gravel-smuggling-residents-demand-action-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "karur-thogaimalai-melaveliyur-sand-gravel-smuggling-residents-demand-action-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/karur-thogaimalai-melaveliyur-sand-gravel-smuggling-residents-demand-action-december-15.jpg",
-   "publishedAt": "2026-12-15T07:57:48+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Karur",
-   "state": "Tamil Nadu",
-   "hi": {
-    "title": "करूर के थोगैमलै में रात को रेत-ग्रेवल तस्करी का आरोप, मेलवेलियूर के लोगों ने कार्रवाई की मांग की",
-    "summary": "करूर जिले के थोगैमलै के पास मेलवेलियूर इलाके के लोगों का आरोप है कि रात के समय रेत और ग्रेवल की तस्करी जारी है और राजस्व विभाग को सूचना देने के बावजूद कार्रवाई नहीं हुई। इससे पहले करूर में पुलिस और खनन विभाग ने करीब 15 यूनिट रेत और 1 अर्थमूवर जब्त किया था।"
-   },
-   "en": {
-    "title": "Karur's Thogaimalai residents allege night-time sand and gravel smuggling, demand action in Melaveliyur",
-    "summary": "Residents of the Melaveliyur area near Thogaimalai in Karur district allege that sand and gravel smuggling continues at night and that no action followed despite informing the revenue department. Earlier, police and mines officials in Karur seized around 15 units of sand and an earthmover."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/churu-temperature-falls-55-degrees-to-4-cold-wave-alert-shekhawati-frost-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/churu-temperature-falls-55-degrees-to-4-cold-wave-alert-shekhawati-frost-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Weather",
-   "featured": false,
-   "id": "churu-temperature-falls-55-degrees-to-4-cold-wave-alert-shekhawati-frost-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/churu-temperature-falls-55-degrees-to-4-cold-wave-alert-shekhawati-frost-december-15.jpg",
-   "publishedAt": "2026-12-15T07:43:59+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "IMD Alerts",
-   "trending": false,
-   "district": "Churu",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "चूरू में पारा 5.5 डिग्री लुढ़ककर 4 डिग्री पर, सीजन की सबसे ठंडी रात; शीतलहर और पाले का अलर्ट",
-    "summary": "चूरू में सोमवार को न्यूनतम तापमान 5.5 डिग्री गिरकर 4 डिग्री सेल्सियस पर पहुंच गया, जो इस सीजन का सबसे कम है। मौसम विभाग ने चूरू, सीकर, झुंझुनूं और डीडवाना-कुचामन में 15 और 16 दिसंबर को शीतलहर की चेतावनी दी है और शेखावाटी में सुबह पाला पड़ने की आशंका जताई है।"
-   },
-   "en": {
-    "title": "Churu mercury plunges 5.5 degrees to 4, season's coldest night; cold wave and frost alert for Shekhawati",
-    "summary": "The minimum temperature in Churu fell 5.5 degrees to 4 degrees Celsius on Monday, the lowest of this season. The weather department has warned of cold wave conditions in Churu, Sikar, Jhunjhunu and Didwana-Kuchaman on 15 and 16 December, with ground frost likely in Shekhawati in the mornings."
    }
   }
  ]
