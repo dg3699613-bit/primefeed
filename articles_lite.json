@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T09:19:07+05:30",
+ "updatedAt": "2026-12-15T09:33:38+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ambala-manisha-chatterjee-first-woman-drm-northern-railway-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ambala-manisha-chatterjee-first-woman-drm-northern-railway-december-15-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "ambala-manisha-chatterjee-first-woman-drm-northern-railway-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ambala-manisha-chatterjee-first-woman-drm-northern-railway-december-15.jpg",
+   "publishedAt": "2026-12-15T09:33:38+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Railways",
+   "trending": true,
+   "district": "Ambala",
+   "state": "Haryana",
+   "hi": {
+    "title": "अंबाला डिवीजन को मिली पहली महिला डीआरएम, मनीषा चटर्जी ने संभाला कार्यभार",
+    "summary": "1999 बैच की आईआरटीएस अधिकारी मनीषा चटर्जी ने सोमवार को अंबाला छावनी में कार्यभार संभाला। वह इस पद पर पहुंचने वाली पहली महिला अधिकारी हैं और उन्होंने विनोद भाटिया की जगह ली है।"
+   },
+   "en": {
+    "title": "Manisha Chatterjee takes charge as first woman DRM of Ambala division",
+    "summary": "The 1999-batch IRTS officer assumed charge at Ambala Cantonment on Monday, succeeding Vinod Bhatia. She is the first woman officer to hold the post in the division."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shahdol-kalyanpur-coldest-madhya-pradesh-4-8-degrees-damoh-5-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shahdol-kalyanpur-coldest-madhya-pradesh-4-8-degrees-damoh-5-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "shahdol-kalyanpur-coldest-madhya-pradesh-4-8-degrees-damoh-5-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/shahdol-kalyanpur-coldest-madhya-pradesh-4-8-degrees-damoh-5-december-15.jpg",
+   "publishedAt": "2026-12-15T09:33:38+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "IMD Alerts",
+   "trending": true,
+   "district": "Shahdol",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "शहडोल का कल्याणपुर 4.8 डिग्री के साथ मध्य प्रदेश में सबसे ठंडा, दमोह में पारा 5 डिग्री",
+    "summary": "इस सीजन में पहली बार मध्य प्रदेश में न्यूनतम तापमान 5 डिग्री से नीचे गया है। मौसम विभाग ने अगले 2 दिन में पारा 2 से 4 डिग्री और गिरने का अनुमान जताया है, सुबह घना कोहरा भी रहेगा।"
+   },
+   "en": {
+    "title": "Shahdol's Kalyanpur coldest in Madhya Pradesh at 4.8 degrees, Damoh records 5",
+    "summary": "Minimum temperatures in Madhya Pradesh have fallen below 5 degrees Celsius for the first time this season. The IMD expects a further drop of 2 to 4 degrees over the next two days, with dense morning fog."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bijapur-two-women-maoist-cadres-rs-1-lakh-reward-each-surrender-police-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bijapur-two-women-maoist-cadres-rs-1-lakh-reward-each-surrender-police-december-13-hi.mp3",
@@ -153,7 +199,7 @@
    "state": "Karnataka",
    "hi": {
     "title": "चामराजनगर में हिरण के शिकार के आरोप में 2 गिरफ्तार, 5 किलो मांस और दांव बरामद",
-    "summary": "बिलिगिरि रंगनाथस्वामी टाइगर रिज़र्व के पुनाजंगुरु रेंज में वन विभाग ने हिरण का शिकार कर मांस बांटने के आरोप में मूखनपाल्या के 2 लोगों को गिरफ्तार किया। उनके पास से करीब 5 किलो हिरण का मांस, एक दांव और दोपहिया वाहन बरामद हुआ है, जबकि मामले से जुड़े अन्य आरोपियों की तलाश जारी है।"
+    "summary": "बिलिगिरि रंगनाथस्वामी टाइगर रिज़र्व के पुनाजंगुरु रेंज में वन विभाग ने हिरण का शिकार कर मांस बांटने के आरोप में मूखनपाल्या के 2 लोगों को गिरफ्तार किया। उनके पास से करीब 5 किलो हिरण का मांस, 1 दांव और दोपहिया वाहन बरामद हुआ है, जबकि मामले से जुड़े अन्य आरोपियों की तलाश जारी है।"
    },
    "en": {
     "title": "Two arrested for deer poaching in Chamarajanagar, 5 kg meat and machete seized",
@@ -3365,52 +3411,6 @@
    "en": {
     "title": "Khandwa farmer, 36, found dead; family blames irrigation water shortage and debt as farmers block road",
     "summary": "Arjun Patidar of Badgaon Mali was found dead in a field on Monday morning. His family and fellow farmers blocked the main road at noon demanding a fair inquiry and adequate canal water, while the administration cited a family dispute in its preliminary information."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajouri-dhera-gali-bolero-accident-five-injured-gmc-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajouri-dhera-gali-bolero-accident-five-injured-gmc-december-14-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "rajouri-dhera-gali-bolero-accident-five-injured-gmc-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajouri-dhera-gali-bolero-accident-five-injured-gmc-december-14.jpg",
-   "publishedAt": "2026-12-14T17:26:58+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Rajouri",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "राजौरी के ढेरा गली में बोलेरो दुर्घटनाग्रस्त, 5 लोग घायल, जीएमसी राजौरी में भर्ती",
-    "summary": "पूंछ-राजौरी सीमा के पास पहाड़ी सड़क पर सोमवार को एक महिंद्रा बोलेरो दुर्घटनाग्रस्त हो गई। वाहन में सवार 5 लोग घायल हुए, जिन्हें स्थानीय लोगों और पुलिस की मदद से सरकारी मेडिकल कॉलेज राजौरी पहुंचाया गया।"
-   },
-   "en": {
-    "title": "Bolero crashes at Dhera Gali in Rajouri, 5 injured and shifted to GMC Rajouri",
-    "summary": "A Mahindra Bolero met with an accident on a mountainous road near the Poonch-Rajouri border on Monday. Five people travelling in it were injured and were shifted to Government Medical College Rajouri with the help of locals and police."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surendranagar-sayla-kgbv-hostel-fire-150-girls-safe-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surendranagar-sayla-kgbv-hostel-fire-150-girls-safe-december-14-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "surendranagar-sayla-kgbv-hostel-fire-150-girls-safe-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/surendranagar-sayla-kgbv-hostel-fire-150-girls-safe-december-14.jpg",
-   "publishedAt": "2026-12-14T17:20:06+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Surendranagar",
-   "state": "Gujarat",
-   "hi": {
-    "title": "सुरेंद्रनगर के सायला केजीबीवी हॉस्टल में आग, 150 से ज़्यादा छात्राएँ सुरक्षित, सामान जलकर खाक",
-    "summary": "सुरेंद्रनगर ज़िले के सायला में नेशनल हाईवे पर स्थित सापर कस्तूरबा गांधी बालिका विद्यालय के हॉस्टल में सोमवार को आग लग गई। हॉस्टल में रहने वाली 150 से ज़्यादा छात्राएँ सुरक्षित हैं, लेकिन अंदर रखा सामान जलकर खाक हो गया।"
-   },
-   "en": {
-    "title": "Fire at Sayla KGBV hostel in Surendranagar, over 150 girls safe, belongings gutted",
-    "summary": "A fire broke out on Monday at the Sapar Kasturba Gandhi Balika Vidyalaya hostel on the national highway at Sayla in Surendranagar district. More than 150 girl students living in the hostel are safe, but belongings kept inside were gutted."
    }
   }
  ]
