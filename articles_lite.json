@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-15T16:06:42+05:30",
+ "updatedAt": "2026-12-15T16:20:37+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/munger-bata-chowk-leather-bag-shop-fire-short-circuit-four-fire-tenders-cm-event-300-metres-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/munger-bata-chowk-leather-bag-shop-fire-short-circuit-four-fire-tenders-cm-event-300-metres-december-15-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "munger-bata-chowk-leather-bag-shop-fire-short-circuit-four-fire-tenders-cm-event-300-metres-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/munger-bata-chowk-leather-bag-shop-fire-short-circuit-four-fire-tenders-cm-event-300-metres-december-15.jpg",
+   "publishedAt": "2026-12-15T16:20:37+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Bihar",
+   "trending": true,
+   "district": "Munger",
+   "state": "Bihar",
+   "hi": {
+    "title": "मुंगेर के बाटा चौक पर लेदर बैग की दुकान में भीषण आग, मुख्यमंत्री के कार्यक्रम स्थल से सिर्फ 300 मीटर दूर थी घटना",
+    "summary": "मुंगेर के बाटा चौक के पास मंगलवार को लेदर बैग की एक दुकान में शॉर्ट सर्किट से भीषण आग लग गई। दुकान के साथ आवासीय परिसर होने से इलाके में अफरातफरी मच गई, 4 दमकल गाड़ियां आग बुझाने में जुटीं और एहतियातन बिजली काट दी गई। किसी के हताहत होने की सूचना नहीं है।"
+   },
+   "en": {
+    "title": "Fire guts leather bag shop at Munger Bata Chowk, 300 metres from chief minister event venue",
+    "summary": "A leather bag shop near Bata Chowk in Munger caught fire after a short circuit on Tuesday, sending flames towards neighbouring shops and the residential premises attached to it. Four fire tenders were deployed, power supply to the area was cut as a precaution, and no casualty has been reported."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balod-third-eastern-zone-national-water-awards-2025-president-murmu-december-28-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balod-third-eastern-zone-national-water-awards-2025-president-murmu-december-28-december-15-hi.mp3",
@@ -3386,29 +3409,6 @@
    "en": {
     "title": "Chandigarh farmers' dharna today without permission: 4,800 police, 24 CRPF companies to seal city borders",
     "summary": "The Chandigarh administration has not given permission for the Kisan Mazdoor Morcha dharna on December 15. Police say about 4,800 personnel along with 24 CRPF companies will be deployed and trucks placed at entry points. Traffic on border roads will be regulated from 9 am to 5 pm."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/murshidabad-berhampore-five-sir-campaigners-detained-released-bail-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/murshidabad-berhampore-five-sir-campaigners-detained-released-bail-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "murshidabad-berhampore-five-sir-campaigners-detained-released-bail-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/murshidabad-berhampore-five-sir-campaigners-detained-released-bail-december-14.jpg",
-   "publishedAt": "2026-12-15T02:32:35+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Elections",
-   "trending": false,
-   "district": "Murshidabad",
-   "state": "West Bengal",
-   "hi": {
-    "title": "मुर्शिदाबाद में मतदाता सूची से कटे नामों पर काम कर रहे 5 कार्यकर्ता हिरासत में, शाम को जमानत पर छूटे",
-    "summary": "बहरमपुर में पुलिस ने एसआईआर में नाम कटे मतदाताओं की मदद कर रहे 5 कार्यकर्ताओं को बिना अनुमति रैली की योजना के आरोप में हिरासत में लिया। कार्यकर्ताओं ने मारपीट और बदसलूकी का आरोप लगाया, जबकि पुलिस ने शांति भंग की आशंका बताई। पांचों शाम को जमानत पर रिहा हो गए।"
-   },
-   "en": {
-    "title": "Murshidabad: 5 campaigners helping voters deleted in SIR detained in Berhampore, released on bail by evening",
-    "summary": "Police in Berhampore detained five campaigners who were helping voters whose names were deleted during the SIR, accusing them of planning a rally without permission. The campaigners alleged assault and mistreatment, while police cited fears of a breach of peace. All five were released on bail by evening."
    }
   }
  ]
