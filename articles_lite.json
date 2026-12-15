@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T10:29:43+05:30",
+ "updatedAt": "2026-12-15T10:40:58+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-salt-truck-falls-off-culvert-muhana-ring-road-three-killed-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-salt-truck-falls-off-culvert-muhana-ring-road-three-killed-december-15-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "jaipur-salt-truck-falls-off-culvert-muhana-ring-road-three-killed-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jaipur-salt-truck-falls-off-culvert-muhana-ring-road-three-killed-december-15.jpg",
+   "publishedAt": "2026-12-15T10:40:58+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Rajasthan",
+   "trending": true,
+   "district": "Jaipur",
+   "state": "Rajasthan",
+   "hi": {
+    "title": "जयपुर: मुहाना रिंग रोड पर पुलिया से गिरा नमक से भरा ट्रक, कट्टों के नीचे दबकर 3 की मौत",
+    "summary": "जयपुर की मुहाना रिंग रोड पर मंगलवार तड़के करीब 4 बजे नमक के कट्टों से भरा ट्रक अनियंत्रित होकर पुलिया से नीचे गिर गया और दूसरे ट्रक से जा टकराया। नमक के कट्टों के नीचे दबने से दूसरे ट्रक के ड्राइवर-खलासी समेत 3 लोगों की मौत हो गई।"
+   },
+   "en": {
+    "title": "Jaipur: Salt-loaded truck falls off culvert on Muhana Ring Road, 3 killed under sacks",
+    "summary": "A truck loaded with salt sacks went out of control, fell off a culvert on Jaipur's Muhana Ring Road around 4 am on Tuesday and hit another truck. Three people, including the other truck's driver and helper, were crushed to death under the salt sacks."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ajmer-trailer-hits-jamnagar-pilgrims-bus-mangaliyawas-three-killed-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ajmer-trailer-hits-jamnagar-pilgrims-bus-mangaliyawas-three-killed-december-15-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "ajmer-trailer-hits-jamnagar-pilgrims-bus-mangaliyawas-three-killed-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ajmer-trailer-hits-jamnagar-pilgrims-bus-mangaliyawas-three-killed-december-15.jpg",
+   "publishedAt": "2026-12-15T10:40:58+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Rajasthan",
+   "trending": true,
+   "district": "Ajmer",
+   "state": "Rajasthan",
+   "hi": {
+    "title": "अजमेर: मांगलियावास में ट्रेलर ने जायरीनों की बस को मारी टक्कर, जामनगर से आए 3 यात्रियों की मौत",
+    "summary": "अजमेर के मांगलियावास इलाके में मंगलवार को रॉन्ग साइड से आए अनियंत्रित ट्रेलर ने जामनगर से अजमेर दरगाह जियारत के लिए आ रही बस को टक्कर मार दी। हादसे में 3 जायरीनों की मौत हो गई, जबकि घायलों को जेएलएन अस्पताल में भर्ती कराया गया है।"
+   },
+   "en": {
+    "title": "Ajmer: Trailer rams bus carrying Jamnagar pilgrims at Mangaliyawas, 3 killed",
+    "summary": "An out-of-control trailer coming from the wrong side hit a bus carrying pilgrims from Jamnagar to the Ajmer dargah at Mangaliyawas on Tuesday. Three pilgrims were killed, while the injured have been admitted to JLN Hospital."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandel-tuikong-95-acres-illegal-poppy-destroyed-two-huts-burnt-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandel-tuikong-95-acres-illegal-poppy-destroyed-two-huts-burnt-december-14-hi.mp3",
@@ -3373,50 +3419,6 @@
    "en": {
     "title": "Ballia: Massive Fire Guts Cloth Shop in Ratsar Kalan, Goods Worth Rs 50 Lakh Destroyed",
     "summary": "Goods worth around Rs 50 lakh were destroyed after a massive fire broke out at the Fashion Zone garment shop in Ratsar Kalan market of Ballia district."
-   }
-  },
-  {
-   "id": "sensex-ends-flat-84602-nifty-settles-25931-psu-banks-fmcg-drag-december-14",
-   "category": "Business",
-   "sub": "Share Market",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-14T18:59:43+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sensex-ends-flat-84602-nifty-settles-25931-psu-banks-fmcg-drag-december-14.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sensex-ends-flat-84602-nifty-settles-25931-psu-banks-fmcg-drag-december-14-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sensex-ends-flat-84602-nifty-settles-25931-psu-banks-fmcg-drag-december-14-en.mp3",
-   "hi": {
-    "title": "शेयर बाजार में सपाट क्लोजिंग: सेंसेक्स 2.64 अंक फिसलकर 84,602.55 और निफ्टी 9.70 अंक चढ़कर 25,931.50 पर बंद",
-    "summary": "सप्ताह के पहले कारोबारी दिन सोमवार को भारतीय शेयर बाजार लगभग सपाट बंद हुआ। पीएसयू बैंक, एफएमसीजी और आईटी शेयरों में दबाव रहा, जबकि फार्मा और रियल्टी इंडेक्स करीब 1 प्रतिशत मजबूत हुए।"
-   },
-   "en": {
-    "title": "Sensex ends flat at 84,602.55, Nifty settles at 25,931.50; PSU banks, FMCG drag while pharma and realty gain",
-    "summary": "Domestic equity benchmarks closed nearly flat on Monday in cautious trading ahead of retail inflation data and higher crude prices. Nifty PSU Bank dropped 2.6 percent, whereas Pharma, Healthcare, and Realty indices rose around 1 percent each."
-   }
-  },
-  {
-   "id": "mathura-vrindavan-delhi-mother-son-die-suspicious-circumstances-guest-house-december-14",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-14T18:59:43+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mathura-vrindavan-delhi-mother-son-die-suspicious-circumstances-guest-house-december-14.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mathura-vrindavan-delhi-mother-son-die-suspicious-circumstances-guest-house-december-14-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mathura-vrindavan-delhi-mother-son-die-suspicious-circumstances-guest-house-december-14-en.mp3",
-   "district": "Mathura",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "मथुरा: वृंदावन के गेस्ट हाउस में दिल्ली से आए मां-बेटे की संदिग्ध परिस्थितियों में मौत, 10 दिन से थे ठहरे",
-    "summary": "दिल्ली के मॉडल टाउन आजादपुर मंडी से वृंदावन दर्शन के लिए आए 70 वर्षीय मां विद्या शर्मा और उनके 44 वर्षीय बेटे मयंक शर्मा की सोमवार को संदिग्ध परिस्थितियों में मौत हो गई। दोनों 4 दिसंबर से दर्शिका गेस्ट हाउस में ठहरे थे।"
-   },
-   "en": {
-    "title": "Mathura: Mother and son from Delhi die under suspicious circumstances at Vrindavan guest house after 10-day stay",
-    "summary": "A 70-year-old woman, Vidya Sharma, and her 44-year-old son, Mayank Sharma, from Delhi died under suspicious circumstances in Vrindavan on Monday. They had been staying at Darshika Guest House since December 4 and were due to check out."
    }
   }
  ]
