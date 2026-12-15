@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-15T06:10:43+05:30",
+ "updatedAt": "2026-12-15T06:19:22+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/morocco-first-ambassador-israel-zineb-bentahila-liaison-office-embassy-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/morocco-first-ambassador-israel-zineb-bentahila-liaison-office-embassy-december-14-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "morocco-first-ambassador-israel-zineb-bentahila-liaison-office-embassy-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/morocco-first-ambassador-israel-zineb-bentahila-liaison-office-embassy-december-14.jpg",
+   "publishedAt": "2026-12-15T06:19:22+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Middle East",
+   "trending": true,
+   "hi": {
+    "title": "मोरक्को ने इज़रायल के लिए पहली बार राजदूत नियुक्त किया, संपर्क कार्यालय अब दूतावास बनेगा",
+    "summary": "मोरक्को के राजा मोहम्मद 6 ने ज़िनेब बेनतहिला को इज़रायल में देश का पहला राजदूत नियुक्त किया है। इस नियुक्ति से इज़रायल में मोरक्को का संपर्क कार्यालय अब पूरे दूतावास का दर्जा पाएगा।"
+   },
+   "en": {
+    "title": "Morocco appoints first-ever ambassador to Israel, liaison office to become embassy",
+    "summary": "Morocco's King Mohammed VI has appointed Zineb Bentahila as the country's first ambassador to Israel. The appointment raises Morocco's representation there from a liaison office to a full embassy."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bidar-drinking-water-no-fund-shortage-14-crore-77-villages-tanker-borewell-khandre-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bidar-drinking-water-no-fund-shortage-14-crore-77-villages-tanker-borewell-khandre-december-14-hi.mp3",
@@ -3374,27 +3395,6 @@
    "en": {
     "title": "Car hits tree, falls into water-filled drain in Ahmedabad; 4 youths from Kunvar village drown",
     "summary": "A car hit a tree and plunged into a water-filled open drain on Nalsarovar Road in Sanand taluka of Ahmedabad district around 4 am on Monday. All four youths from Kunvar village inside the car could not get out and drowned."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/congress-56-cities-press-conferences-delimitation-jairam-ramesh-patriarchy-bachao-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/congress-56-cities-press-conferences-delimitation-jairam-ramesh-patriarchy-bachao-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "congress-56-cities-press-conferences-delimitation-jairam-ramesh-patriarchy-bachao",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/congress-56-cities-press-conferences-delimitation-jairam-ramesh-patriarchy-bachao.jpg",
-   "publishedAt": "2026-12-14T16:30:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Congress",
-   "trending": true,
-   "hi": {
-    "title": "परिसीमन पर कांग्रेस का 56 शहरों में अभियान, जयराम रमेश बोले: यह नारी शक्ति नहीं, पैट्रिआर्की बचाओ है",
-    "summary": "कांग्रेस नेता जयराम रमेश ने सोमवार को कहा कि परिसीमन से जुड़ा कानून महिला सशक्तिकरण के लिए नहीं, बल्कि 2029 के चुनाव के लिए सरकार का हथियार है। पार्टी अगले 3 से 4 दिनों में देश के 56 शहरों में प्रेस कॉन्फ्रेंस करके अपना पक्ष रखेगी।"
-   },
-   "en": {
-    "title": "Congress to take delimitation fight to 56 cities, Jairam Ramesh calls law patriarchy bachao, not nari shakti",
-    "summary": "Congress leader Jairam Ramesh said on Monday that the delimitation-linked law is not about women empowerment but a weapon for the 2029 elections. The party will hold press conferences in 56 cities over the next three to four days to put its case before the people."
    }
   }
  ]
