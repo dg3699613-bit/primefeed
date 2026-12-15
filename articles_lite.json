@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-15T07:31:41+05:30",
+ "updatedAt": "2026-12-15T07:43:59+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/churu-temperature-falls-55-degrees-to-4-cold-wave-alert-shekhawati-frost-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/churu-temperature-falls-55-degrees-to-4-cold-wave-alert-shekhawati-frost-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Weather",
+   "featured": false,
+   "id": "churu-temperature-falls-55-degrees-to-4-cold-wave-alert-shekhawati-frost-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/churu-temperature-falls-55-degrees-to-4-cold-wave-alert-shekhawati-frost-december-15.jpg",
+   "publishedAt": "2026-12-15T07:43:59+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "IMD Alerts",
+   "trending": false,
+   "district": "Churu",
+   "state": "Rajasthan",
+   "hi": {
+    "title": "चूरू में पारा 5.5 डिग्री लुढ़ककर 4 डिग्री पर, सीजन की सबसे ठंडी रात; शीतलहर और पाले का अलर्ट",
+    "summary": "चूरू में सोमवार को न्यूनतम तापमान 5.5 डिग्री गिरकर 4 डिग्री सेल्सियस पर पहुंच गया, जो इस सीजन का सबसे कम है। मौसम विभाग ने चूरू, सीकर, झुंझुनूं और डीडवाना-कुचामन में 15 और 16 दिसंबर को शीतलहर की चेतावनी दी है और शेखावाटी में सुबह पाला पड़ने की आशंका जताई है।"
+   },
+   "en": {
+    "title": "Churu mercury plunges 5.5 degrees to 4, season's coldest night; cold wave and frost alert for Shekhawati",
+    "summary": "The minimum temperature in Churu fell 5.5 degrees to 4 degrees Celsius on Monday, the lowest of this season. The weather department has warned of cold wave conditions in Churu, Sikar, Jhunjhunu and Didwana-Kuchaman on 15 and 16 December, with ground frost likely in Shekhawati in the mornings."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-announces-christmas-ceasefire-russia-ukraine-december-24-to-26-g20-prisoner-exchange-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-announces-christmas-ceasefire-russia-ukraine-december-24-to-26-g20-prisoner-exchange-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "trump-announces-christmas-ceasefire-russia-ukraine-december-24-to-26-g20-prisoner-exchange",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/trump-announces-christmas-ceasefire-russia-ukraine-december-24-to-26-g20-prisoner-exchange.jpg",
+   "publishedAt": "2026-12-15T07:43:59+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Europe",
+   "trending": true,
+   "hi": {
+    "title": "ट्रंप का बड़ा ऐलान: रूस और यूक्रेन 24 से 26 दिसंबर तक क्रिसमस युद्धविराम पर राजी, 3400 कैदियों की अदला-बदली की भी तैयारी",
+    "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने मियामी में जी20 शिखर सम्मेलन के उद्घाटन पर कहा कि रूस और यूक्रेन पश्चिमी क्रिसमस पर 24 से 26 दिसंबर तक लड़ाई रोकने पर राजी हो गए हैं। यह नया विराम नए साल और ऑर्थोडॉक्स क्रिसमस के पहले से घोषित दो विरामों के साथ जुड़ेगा और करीब 3400 कैदियों की अदला-बदली की भी तैयारी है।"
+   },
+   "en": {
+    "title": "Trump announces Christmas ceasefire: Russia and Ukraine agree to halt fighting from December 24 to 26, 3,400 prisoner exchange planned",
+    "summary": "US President Donald Trump told the opening of the G20 summit in Miami that Russia and Ukraine have agreed to suspend fighting over Western Christmas from December 24 to 26. The new pause joins two previously announced holiday truces for New Year and Orthodox Christmas, with an exchange of about 3,400 prisoners also being arranged."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajsamand-rahul-gayari-protest-effigy-memorandum-collector-50-lakh-demand-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajsamand-rahul-gayari-protest-effigy-memorandum-collector-50-lakh-demand-december-14-hi.mp3",
@@ -3359,52 +3403,6 @@
    "en": {
     "title": "Man allegedly kills elder brother and sister-in-law over land dispute in Sundargarh, detained",
     "summary": "In Ghogia village of Odisha's Sundargarh district, a man allegedly attacked his elder brother and sister-in-law with an iron rod over a land and property dispute on Sunday evening. Both died on the spot. Police have detained the accused and begun questioning him."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/angul-coaching-centre-over-20-students-fall-ill-diarrhoea-vomiting-eight-shifted-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/angul-coaching-centre-over-20-students-fall-ill-diarrhoea-vomiting-eight-shifted-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Health",
-   "featured": false,
-   "id": "angul-coaching-centre-over-20-students-fall-ill-diarrhoea-vomiting-eight-shifted-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/angul-coaching-centre-over-20-students-fall-ill-diarrhoea-vomiting-eight-shifted-december-14.jpg",
-   "publishedAt": "2026-12-14T16:59:58+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Diseases",
-   "trending": true,
-   "district": "Angul",
-   "state": "Odisha",
-   "hi": {
-    "title": "अंगुल में कोचिंग के 20 से ज़्यादा छात्र बीमार, दस्त-उल्टी के बाद 8 गंभीर हालत में अंगुल भेजे गए",
-    "summary": "छेंदिपाड़ा ब्लॉक के एक निजी कोचिंग सेंटर के 20 से ज़्यादा छात्र सोमवार तड़के दस्त और उल्टी से बीमार पड़ गए। 8 छात्र गंभीर हालत में अंगुल भेजे गए, बाकी का इलाज छेंदिपाड़ा सामुदायिक स्वास्थ्य केंद्र में चल रहा है। खाने से संक्रमण की आशंका है, पक्की वजह अभी सामने नहीं आई है।"
-   },
-   "en": {
-    "title": "Over 20 coaching students fall ill in Angul, 8 shifted in serious condition after diarrhoea and vomiting",
-    "summary": "More than 20 students of a private coaching centre in Chhendipada block of Angul district fell ill with diarrhoea and vomiting early on Monday. Eight students in serious condition were shifted to Angul, while the rest are being treated at the Chhendipada Community Health Centre. Food contamination is suspected, but the exact cause is yet to be confirmed."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanpur-three-youths-bike-enter-rajnath-singh-convoy-harsh-nagar-detained-challaned-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanpur-three-youths-bike-enter-rajnath-singh-convoy-harsh-nagar-detained-challaned-december-14-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "kanpur-three-youths-bike-enter-rajnath-singh-convoy-harsh-nagar-detained-challaned-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kanpur-three-youths-bike-enter-rajnath-singh-convoy-harsh-nagar-detained-challaned-december-14.jpg",
-   "publishedAt": "2026-12-14T16:59:58+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Uttar Pradesh",
-   "trending": true,
-   "district": "Kanpur Nagar",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "कानपुर में राजनाथ सिंह की फ्लीट में घुसी बाइक, 3 युवक हिरासत में, चालान कटा",
-    "summary": "कानपुर के हर्ष नगर में रविवार दोपहर रक्षा मंत्री राजनाथ सिंह की फ्लीट के बीच बाइक सवार 3 युवक घुस गए। सिपाही ने रोकने की कोशिश की, लेकिन युवक आगे निकल गए। बाद में तीनों को पकड़कर हिरासत में लिया गया और मोटर वाहन अधिनियम के तहत उनका चालान किया गया।"
-   },
-   "en": {
-    "title": "Bike enters Rajnath Singh's convoy in Kanpur, 3 youths detained and challaned",
-    "summary": "Three youths on a bike entered Defence Minister Rajnath Singh's convoy in Kanpur's Harsh Nagar on Sunday afternoon. A constable tried to stop them, but they rode ahead. The three were later caught, detained and challaned under the Motor Vehicles Act."
    }
   }
  ]
