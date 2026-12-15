@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T22:58:43+05:30",
+ "updatedAt": "2026-12-15T23:07:39+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/peren-sweeps-all-three-top-spots-nagaland-youth-parliament-haikusapbo-nsanglung-first-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/peren-sweeps-all-three-top-spots-nagaland-youth-parliament-haikusapbo-nsanglung-first-december-15-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "peren-sweeps-all-three-top-spots-nagaland-youth-parliament-haikusapbo-nsanglung-first-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/peren-sweeps-all-three-top-spots-nagaland-youth-parliament-haikusapbo-nsanglung-first-december-15.jpg",
+   "publishedAt": "2026-12-15T23:07:39+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Peren",
+   "state": "Nagaland",
+   "hi": {
+    "title": "नागालैंड यूथ पार्लियामेंट के 3 शीर्ष स्थान पेरेन के नाम, हाइकुसाप्बो न्सांगलुंग पहले स्थान पर",
+    "summary": "कोहिमा में हुए राज्य स्तरीय विकसित भारत यूथ पार्लियामेंट में पेरेन जिले के प्रतिभागियों ने 3 शीर्ष स्थान अपने नाम किए। हाइकुसाप्बो न्सांगलुंग पहले, विमासिनलिउ दूसरे और चागालिउ पामाई तीसरे स्थान पर रहीं। 3 प्रतिभागी 9 और 10 जनवरी 2027 को नई दिल्ली में होने वाले राष्ट्रीय दौर में नागालैंड का प्रतिनिधित्व करेंगे।"
+   },
+   "en": {
+    "title": "Peren sweeps all three top spots at Nagaland Youth Parliament, Haikusapbo Nsanglung finishes first",
+    "summary": "Participants from Peren district secured all three top positions at the State-Level Viksit Bharat Youth Parliament in Kohima. Haikusapbo Nsanglung finished first, followed by Wimasinliu and Chagaliu Pamai. The three will represent Nagaland at the national round in New Delhi on January 9 and 10, 2027."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chumoukedima-niapa-futsal-facility-inaugurated-40x25-metre-fifa-quality-turf-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chumoukedima-niapa-futsal-facility-inaugurated-40x25-metre-fifa-quality-turf-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": false,
+   "id": "chumoukedima-niapa-futsal-facility-inaugurated-40x25-metre-fifa-quality-turf-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chumoukedima-niapa-futsal-facility-inaugurated-40x25-metre-fifa-quality-turf-december-15.jpg",
+   "publishedAt": "2026-12-15T23:07:39+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Football",
+   "trending": false,
+   "district": "Chumoukedima",
+   "state": "Nagaland",
+   "hi": {
+    "title": "चुमौकेदिमा में एनआईएपीए फुटसल सुविधा शुरू, 40 गुणा 25 मीटर मैदान में फीफा गुणवत्ता वाली कृत्रिम टर्फ लगी",
+    "summary": "नागालैंड के चुमौकेदिमा में नॉर्थ ईस्ट इंडिया एकेडमी ऑफ परफॉर्मिंग आर्ट्स परिसर में नई फुटसल सुविधा का उद्घाटन हुआ। 40 गुणा 25 मीटर का मैदान 7 खिलाड़ियों वाली फुटबॉल के लिए उपयुक्त है और इसमें फीफा गुणवत्ता वाली कृत्रिम टर्फ लगाई गयी है। उद्घाटन के बाद पर्यटन विभाग और युवा संसाधन एवं खेल विभाग की टीमों के बीच प्रदर्शनी मैच भी खेला गया।"
+   },
+   "en": {
+    "title": "NIAPA futsal facility inaugurated in Chumoukedima with 40x25 metre FIFA-quality artificial turf",
+    "summary": "A new futsal facility was inaugurated at the North East India Academy of Performing Arts premises in Nagaland's Chumoukedima. The 40 metre by 25 metre ground is suitable for seven-a-side football and has FIFA-quality artificial turf. An exhibition match between Team Tourism and Team Youth Resources and Sports was held after the inauguration."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shivpuri-nursing-officer-sucheta-bhagat-murdered-home-cctv-youth-fled-roof-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shivpuri-nursing-officer-sucheta-bhagat-murdered-home-cctv-youth-fled-roof-december-15-hi.mp3",
@@ -3359,52 +3405,6 @@
    "en": {
     "title": "Bigg Boss 20: Amrapali Dubey out in mid-week eviction before finale, top five finalists decided",
     "summary": "Bhojpuri actor Amrapali Dubey has been eliminated from Bigg Boss 20 in a mid-week eviction in finale week. With her exit, the show has its top five finalists, Qazi Touqeer, Arishfa Khan, Gullu, Yung DSA and Scout OP. The grand finale is on 20 December, though the makers have not yet officially confirmed the eviction."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/latehar-bhediganjhar-primary-school-55-children-study-thatch-shed-dilapidated-building-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/latehar-bhediganjhar-primary-school-55-children-study-thatch-shed-dilapidated-building-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Education",
-   "featured": false,
-   "id": "latehar-bhediganjhar-primary-school-55-children-study-thatch-shed-dilapidated-building-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/latehar-bhediganjhar-primary-school-55-children-study-thatch-shed-dilapidated-building-december-14.jpg",
-   "publishedAt": "2026-12-15T08:54:05+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Latehar",
-   "state": "Jharkhand",
-   "hi": {
-    "title": "लातेहार में 55 बच्चे लकड़ी और घास-फूस के शेड में पढ़ने को मजबूर, 34 साल पुराना स्कूल भवन जर्जर",
-    "summary": "लातेहार जिले के महुआडांड़ प्रखंड के भेड़ीगंझार प्राथमिक विद्यालय में 55 बच्चे जर्जर भवन की वजह से लकड़ी और घास-फूस से बने शेड में पढ़ रहे हैं। शिक्षकों ने अपने स्तर से शेड बनाकर पढ़ाई जारी रखी है, जबकि फंड न मिलने से स्कूल की पोषण वाटिका भी बंद पड़ी है।"
-   },
-   "en": {
-    "title": "55 children study in a thatch shed in Latehar as 34-year-old school building lies dilapidated",
-    "summary": "At the Bhediganjhar primary school in Mahuadanr block of Latehar district, 55 children are studying in a shed made of wood and thatch because the school building is dilapidated. Teachers built the shed themselves to keep classes going, while the school's nutrition garden has also shut for want of funds."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-first-east-zone-seventh-national-water-awards-water-resource-management-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-first-east-zone-seventh-national-water-awards-water-resource-management-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Science",
-   "featured": false,
-   "id": "ganjam-first-east-zone-seventh-national-water-awards-water-resource-management-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ganjam-first-east-zone-seventh-national-water-awards-water-resource-management-december-14.jpg",
-   "publishedAt": "2026-12-15T08:54:05+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Environment",
-   "trending": false,
-   "district": "Ganjam",
-   "state": "Odisha",
-   "hi": {
-    "title": "गंजाम को राष्ट्रीय जल पुरस्कार में पूर्वी क्षेत्र में पहला स्थान, जल संसाधन प्रबंधन में मिला सम्मान",
-    "summary": "सातवें राष्ट्रीय जल पुरस्कार 2025 में ओडिशा के गंजाम जिले को जल संसाधन प्रबंधन श्रेणी में पूर्वी क्षेत्र में पहला स्थान मिला है। इसी श्रेणी में ढेनकानाल तीसरे स्थान पर रहा, नुआपाड़ा को जल जीवन मिशन श्रेणी में पूर्वी क्षेत्र में तीसरा स्थान मिला और हीराकुंड बांध बांध सुरक्षा में देश में दूसरे स्थान पर रहा।"
-   },
-   "en": {
-    "title": "Ganjam tops East Zone in National Water Awards for water resource management",
-    "summary": "Odisha's Ganjam district has secured first place in the East Zone under the Water Resource Management category at the seventh National Water Awards 2025. Dhenkanal stood third in the same category, Nuapada got third place in the East Zone under the Jal Jeevan Mission category, and Hirakud Dam ranked second nationally in dam safety."
    }
   }
  ]
