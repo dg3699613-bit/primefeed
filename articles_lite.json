@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T21:58:44+05:30",
+ "updatedAt": "2026-12-15T22:07:33+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-ndrf-finds-four-more-bodies-toll-five-army-australian-team-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-ndrf-finds-four-more-bodies-toll-five-army-australian-team-december-15-hi.mp3",
+   "breaking": true,
+   "category": "State & Local",
+   "featured": true,
+   "id": "chinakuri-mine-ndrf-finds-four-more-bodies-toll-five-army-australian-team-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-ndrf-finds-four-more-bodies-toll-five-army-australian-team-december-15.jpg",
+   "publishedAt": "2026-12-15T22:07:33+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "West Bengal",
+   "trending": true,
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "चिनाकुड़ी खदान में एनडीआरएफ को 4 और शव मिले, मौत का आंकड़ा 5; सेना और ऑस्ट्रेलिया की टीम भी बुलायी गयी",
+    "summary": "पश्चिम बंगाल के कुल्टी स्थित चिनाकुड़ी कोयला खदान में बचाव दल को 4 और शव मिले हैं, जिससे धमाके में मरने वालों की संख्या 5 हो गयी है। मुख्यमंत्री सुवेंदु अधिकारी ने कहा कि बचाव में सेना की टीम भी लगायी जायेगी और ऑस्ट्रेलिया की विशेषज्ञ टीम बुधवार सुबह तक पहुंचेगी।"
+   },
+   "en": {
+    "title": "Chinakuri mine: NDRF finds four more bodies, toll rises to 5; Army and Australian team called in",
+    "summary": "Rescue teams have found four more bodies inside the Chinakuri coal mine in West Bengal's Kulti, taking the death toll in the explosion to five. Chief Minister Suvendu Adhikari said an Army team will join the rescue and a specialised team from Australia is expected by Wednesday morning."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shekhe-zhimomi-zunheboto-wins-miss-global-model-international-2026-sri-lanka-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shekhe-zhimomi-zunheboto-wins-miss-global-model-international-2026-sri-lanka-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Entertainment",
+   "featured": false,
+   "id": "shekhe-zhimomi-zunheboto-wins-miss-global-model-international-2026-sri-lanka-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/shekhe-zhimomi-zunheboto-wins-miss-global-model-international-2026-sri-lanka-december-15.jpg",
+   "publishedAt": "2026-12-15T22:07:33+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Celebrity",
+   "trending": false,
+   "district": "Zunheboto",
+   "state": "Nagaland",
+   "hi": {
+    "title": "जुन्हेबोटो की शेखे झिमोमी श्रीलंका में मिस ग्लोबल मॉडल इंटरनेशनल 2026 की ग्रैंड विनर बनीं",
+    "summary": "नागालैंड के जुन्हेबोटो जिले के लिज़ू न्यू गांव की शेखे झिमोमी ने श्रीलंका में हुए अंतरराष्ट्रीय सौंदर्य मुकाबले में मिस ग्लोबल मॉडल इंटरनेशनल 2026 का ग्रैंड विनर खिताब जीता है। इससे पहले उन्होंने पुणे में राष्ट्रीय स्तर पर जीएमआई मिस टीन इंडिया मॉडल ऑफ द ईयर 2026 का खिताब जीता था।"
+   },
+   "en": {
+    "title": "Zunheboto's Shekhe Zhimomi wins Miss Global Model International 2026 Grand Winner title in Sri Lanka",
+    "summary": "Shekhe Zhimomi of Lizu New village in Nagaland's Zunheboto district has won the Miss Global Model International 2026 Grand Winner title at an international pageant in Sri Lanka. She had earlier won the GMI Miss Teen India Model of the Year 2026 title at the national pageant in Pune."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balaji-telefilms-office-firing-andheri-ekta-kapoor-bishnoi-gang-claim-ritik-boxer-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balaji-telefilms-office-firing-andheri-ekta-kapoor-bishnoi-gang-claim-ritik-boxer-december-15-hi.mp3",
@@ -416,7 +462,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/paschim-bardhaman-chinakuri-mine-union-warned-danger-december-11-57-miners-trapped-december-15-hi.mp3",
    "breaking": false,
    "category": "State & Local",
-   "featured": true,
+   "featured": false,
    "id": "paschim-bardhaman-chinakuri-mine-union-warned-danger-december-11-57-miners-trapped-december-15",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/paschim-bardhaman-chinakuri-mine-union-warned-danger-december-11-57-miners-trapped-december-15.jpg",
    "publishedAt": "2026-12-15T20:04:42+05:30",
@@ -3357,52 +3403,6 @@
    "en": {
     "title": "Only 188 of 468 needed drug-case courts set up, Supreme Court told; Centre and states asked to act",
     "summary": "The Supreme Court on Monday asked the Centre and state governments to speed up exclusive courts for cases under special laws such as the NDPS and NIA Acts. It was told that only 188 NDPS courts have been set up against the 468 states say they need."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijayanagara-kakubalu-25-couples-free-mass-marriage-jadeshivayogishwara-rathotsava-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijayanagara-kakubalu-25-couples-free-mass-marriage-jadeshivayogishwara-rathotsava-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Dharm-Astrology",
-   "featured": false,
-   "id": "vijayanagara-kakubalu-25-couples-free-mass-marriage-jadeshivayogishwara-rathotsava-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vijayanagara-kakubalu-25-couples-free-mass-marriage-jadeshivayogishwara-rathotsava-december-14.jpg",
-   "publishedAt": "2026-12-15T08:05:40+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Katha & Dharm News",
-   "trending": false,
-   "district": "Vijayanagara",
-   "state": "Karnataka",
-   "hi": {
-    "title": "विजयनगर के काकुबाळु में 25 जोड़ों का मुफ्त सामूहिक विवाह, रथोत्सव में उमड़े 20 हज़ार से ज़्यादा श्रद्धालु",
-    "summary": "होसपेटे तालुक के काकुबाळु गांव में श्री जडेशिवयोगीश्वर के 64वें रथोत्सव के मौके पर 25 जोड़ों का मुफ्त सामूहिक विवाह हुआ। विधायक एच.आर. गवियप्पा ने कल्याण मंडप के लिए 5 करोड़ रुपये देने का वादा किया।"
-   },
-   "en": {
-    "title": "25 couples tie the knot at free mass marriage in Vijayanagara's Kakubalu, over 20,000 devotees at Rathotsava",
-    "summary": "Twenty-five couples married at a free mass wedding held during the 64th Rathotsava of Shri Jadeshivayogishwara at Kakubalu village in Hospet taluk. MLA H. R. Gaviyappa promised Rs 5 crore for a kalyana mantapa."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ramanagara-channapatna-nikhil-kumaraswamy-yuvaraj-nikhil-cup-cricket-prizes-congress-attack-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ramanagara-channapatna-nikhil-kumaraswamy-yuvaraj-nikhil-cup-cricket-prizes-congress-attack-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "ramanagara-channapatna-nikhil-kumaraswamy-yuvaraj-nikhil-cup-cricket-prizes-congress-attack-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ramanagara-channapatna-nikhil-kumaraswamy-yuvaraj-nikhil-cup-cricket-prizes-congress-attack-december-14.jpg",
-   "publishedAt": "2026-12-15T08:05:40+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Regional Parties",
-   "trending": false,
-   "district": "Ramanagara",
-   "state": "Karnataka",
-   "hi": {
-    "title": "चन्नपटणा में निखिल कुमारस्वामी ने क्रिकेट विजेताओं को ट्रॉफी दी, गोरक्षा-धर्मांतरण कानून पर कांग्रेस सरकार पर बोला हमला",
-    "summary": "बेळकेरे गेट पर 3 दिन के युवराज निखिल कप टेनिस बॉल क्रिकेट टूर्नामेंट का पुरस्कार वितरण हुआ। निखिल कुमारस्वामी ने कहा कि बहुमत के दम पर सरकार मनमाने ढंग से कानून बदल रही है, जनता ही कांग्रेस को सबक सिखाएगी।"
-   },
-   "en": {
-    "title": "Nikhil Kumaraswamy hands cricket trophies in Channapatna, attacks Congress government over cow protection and conversion laws",
-    "summary": "Prizes were given away for the three-day Yuvaraj Nikhil Cup tennis-ball cricket tournament at Belakere Gate. Nikhil Kumaraswamy said the government is amending laws as it pleases on the strength of its majority and that the people will teach the Congress a lesson."
    }
   }
  ]
