@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-15T13:03:41+05:30",
+ "updatedAt": "2026-12-15T13:15:35+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-parel-best-bus-brake-failure-metro-pillar-five-injured-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-parel-best-bus-brake-failure-metro-pillar-five-injured-december-15-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "mumbai-parel-best-bus-brake-failure-metro-pillar-five-injured-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mumbai-parel-best-bus-brake-failure-metro-pillar-five-injured-december-15.jpg",
+   "publishedAt": "2026-12-15T13:15:35+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Maharashtra",
+   "trending": true,
+   "district": "Mumbai City",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "मुंबई में ब्रेक फेल हुई बेस्ट बस खंभे से टकराई, 5 यात्री घायल",
+    "summary": "दक्षिण मुंबई के परेल में मंगलवार सुबह बेस्ट बस के ब्रेक फेल होने का शक है। चालक ने बड़ा हादसा टालने के लिए बस को मेट्रो के खंभे की ओर मोड़ दिया, जिसमें 2 महिलाओं समेत 5 यात्री घायल हो गए। सभी की हालत स्थिर बताई गई है।"
+   },
+   "en": {
+    "title": "BEST bus rams into pillar after suspected brake failure in Mumbai, 5 passengers injured",
+    "summary": "A BEST bus crashed into a Metro pillar in Parel, south Mumbai, on Tuesday morning after a suspected brake failure. The driver steered the bus towards the pillar to avoid a bigger accident; 5 passengers, including 2 women, were injured and are stable."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-erase-madras-high-court-christianity-remarks-article-142-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-erase-madras-high-court-christianity-remarks-article-142-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "supreme-court-erase-madras-high-court-christianity-remarks-article-142-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/supreme-court-erase-madras-high-court-christianity-remarks-article-142-december-15.jpg",
+   "publishedAt": "2026-12-15T13:15:35+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": true,
+   "hi": {
+    "title": "ईसाई समुदाय पर मद्रास हाई कोर्ट की टिप्पणियां मिटाएंगे: सुप्रीम कोर्ट ने जजों को धर्म पर सामान्य टिप्पणी से रोका",
+    "summary": "सुप्रीम कोर्ट ने मंगलवार को कहा कि वह मद्रास हाई कोर्ट के फैसले में ईसाई समुदाय पर की गई सामान्य टिप्पणियों को अनुच्छेद 142 के तहत हटाएगा। कोर्ट ने कहा कि धर्म, संस्थाओं और समुदायों पर सामान्य टिप्पणियों से बचना चाहिए, जब तक वे मामले के लिए जरूरी न हों।"
+   },
+   "en": {
+    "title": "We will erase Madras High Court remarks on Christianity: Supreme Court tells judges to avoid sweeping comments on religion",
+    "summary": "The Supreme Court said on Tuesday it will use Article 142 to expunge the general comments on the Christian community in a Madras High Court judgment. General observations on religions, institutions and communities must be eschewed unless central to the case, the court said."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sonia-gandhi-1980-voter-list-delhi-court-why-no-fir-police-order-reserved-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sonia-gandhi-1980-voter-list-delhi-court-why-no-fir-police-order-reserved-december-15-hi.mp3",
@@ -3379,52 +3423,6 @@
    "en": {
     "title": "Over 50,000 students to get tablets at Yogi's Bareilly event on December 16",
     "summary": "Chief Minister Yogi Adityanath will distribute tablets to over 50,000 students at the IVRI ground in Bareilly on December 16. Development projects worth over Rs 5,158 crore will also be launched and inaugurated at the event, for which a huge pandal is being readied."
-   }
-  },
-  {
-   "id": "sabarkantha-sabar-dairy-tender-app-allegations-cattle-rearers-demand-cbi-probe-december-14",
-   "category": "Agriculture",
-   "sub": "Livestock",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-14T23:10:02+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sabarkantha-sabar-dairy-tender-app-allegations-cattle-rearers-demand-cbi-probe-december-14.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sabarkantha-sabar-dairy-tender-app-allegations-cattle-rearers-demand-cbi-probe-december-14-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sabarkantha-sabar-dairy-tender-app-allegations-cattle-rearers-demand-cbi-probe-december-14-en.mp3",
-   "district": "Sabarkantha",
-   "state": "Gujarat",
-   "hi": {
-    "title": "साबर डेयरी पर टेंडर और ऐप को लेकर सवाल, पशुपालकों ने सीबीआई जांच मांगी",
-    "summary": "पशुपालक संगठन ने गुजरात की साबर डेयरी में कथित गड़बड़ियों की सीबीआई जांच मांगी है, वहीं प्रबंध निदेशक का कहना है कि टेंडर खुली प्रक्रिया से होते हैं और कर्मचारियों का डेटा सुरक्षित है।"
-   },
-   "en": {
-    "title": "Sabar Dairy faces tender and app questions as cattle rearers demand CBI probe",
-    "summary": "A cattle rearers' association has demanded a CBI inquiry into alleged irregularities at Gujarat's Sabar Dairy, while its MD says tenders follow an open process and employee data is secure."
-   }
-  },
-  {
-   "id": "buldhana-illegal-moneylender-raids-blank-cheques-stamp-papers-seized-december-14",
-   "category": "Crime & Law",
-   "sub": "Scams & Fraud",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-14T23:10:02+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/buldhana-illegal-moneylender-raids-blank-cheques-stamp-papers-seized-december-14.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/buldhana-illegal-moneylender-raids-blank-cheques-stamp-papers-seized-december-14-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/buldhana-illegal-moneylender-raids-blank-cheques-stamp-papers-seized-december-14-en.mp3",
-   "district": "Buldhana",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "बुलढाणा में 2 संदिग्ध अवैध साहूकारों के यहां छापे, कोरे चेक और स्टांप पेपर जब्त",
-    "summary": "एक महिला की शिकायत पर सहकार विभाग ने 2014 के साहूकारी कानून के तहत चिखली और बुलढाणा में घरों की तलाशी लेकर कोरे चेक, स्टांप पेपर और बहियां जब्त कीं।"
-   },
-   "en": {
-    "title": "Raids on 2 suspected illegal moneylenders in Buldhana, blank cheques and stamp papers seized",
-    "summary": "Acting on a woman's complaint, the cooperation department searched homes in Chikhli and Buldhana under the 2014 money-lending law and seized blank cheques, stamp papers and ledgers."
    }
   }
  ]
