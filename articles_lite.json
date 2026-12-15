@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T19:32:16+05:30",
+ "updatedAt": "2026-12-15T19:42:20+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-872-agniveers-jak-li-passing-out-parade-batch-0926-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-872-agniveers-jak-li-passing-out-parade-batch-0926-december-15-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "srinagar-872-agniveers-jak-li-passing-out-parade-batch-0926-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/srinagar-872-agniveers-jak-li-passing-out-parade-batch-0926-december-15.jpg",
+   "publishedAt": "2026-12-15T19:42:20+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Defence",
+   "trending": false,
+   "district": "Srinagar",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "श्रीनगर में 872 अग्निवीर सेना में शामिल, पासिंग आउट परेड में ली शपथ",
+    "summary": "श्रीनगर के जम्मू-कश्मीर लाइट इन्फैंट्री रेजिमेंटल सेंटर में 872 अग्निवीरों ने प्रशिक्षण पूरा कर पासिंग आउट परेड में शपथ ली। सभी जवान जम्मू-कश्मीर से हैं और अब रेजिमेंट का हिस्सा बन गए हैं।"
+   },
+   "en": {
+    "title": "872 Agniveers join Army after passing out parade in Srinagar",
+    "summary": "A batch of 872 Agniveers completed training and took the oath at a passing out parade at the Jammu and Kashmir Light Infantry Regimental Centre in Srinagar. All the recruits are from Jammu and Kashmir and have now joined the regiment."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/belagavi-road-accident-death-toll-rises-10-sahana-jayavva-die-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/belagavi-road-accident-death-toll-rises-10-sahana-jayavva-die-december-15-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "belagavi-road-accident-death-toll-rises-10-sahana-jayavva-die-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/belagavi-road-accident-death-toll-rises-10-sahana-jayavva-die-december-15.jpg",
+   "publishedAt": "2026-12-15T19:42:20+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": true,
+   "district": "Belagavi",
+   "state": "Karnataka",
+   "hi": {
+    "title": "बेलगावी सड़क हादसे में मौतों का आंकड़ा 10 हुआ, 10 साल की बच्ची समेत 2 और ने दम तोड़ा",
+    "summary": "बेलगावी जिले में नामकरण समारोह से लौटते समय हुए सड़क हादसे में मरने वालों की संख्या 10 हो गई है। इलाज के दौरान 10 साल की साहना और 33 साल की जयव्वा ने मंगलवार को दम तोड़ दिया।"
+   },
+   "en": {
+    "title": "Belagavi road accident toll rises to 10 as 10-year-old girl and woman die",
+    "summary": "The death toll in the Belagavi district road accident, involving people returning from a naming ceremony, has risen to 10. Ten-year-old Sahana and 33-year-old Jayavva died during treatment on Tuesday."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-ration-card-ekyc-2-lakh-beneficiaries-pending-95000-suspect-cards-verification-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-ration-card-ekyc-2-lakh-beneficiaries-pending-95000-suspect-cards-verification-december-15-hi.mp3",
@@ -3353,52 +3399,6 @@
    "en": {
     "title": "Fatehabad: 3.026 kg more opium recovered at main supplier's instance in Ratia, total seizure reaches 8.122 kg",
     "summary": "Fatehabad Police's CIA Ratia team has recovered 3.026 kg of opium hidden near the Ghaggar river in Kalotha at the instance of arrested main supplier Baljeet Singh alias Patwari. Police say the two recoveries together total 8.122 kg, worth around Rs 42 lakh."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vikarabad-hieset-27-free-scholarship-test-class-10-boys-december-15-january-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vikarabad-hieset-27-free-scholarship-test-class-10-boys-december-15-january-15-hi.mp3",
-   "breaking": false,
-   "category": "Education",
-   "featured": false,
-   "id": "vikarabad-hieset-27-free-scholarship-test-class-10-boys-december-15-january-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vikarabad-hieset-27-free-scholarship-test-class-10-boys-december-15-january-15.jpg",
-   "publishedAt": "2026-12-15T05:38:31+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Scholarships",
-   "trending": false,
-   "district": "Vikarabad",
-   "state": "Telangana",
-   "hi": {
-    "title": "विकाराबाद: 10वीं के छात्रों के लिए एचआईईएसईटी-27 शुरू, 2 साल की पूरी छात्रवृत्ति के लिए मुफ्त ऑनलाइन टेस्ट",
-    "summary": "हैदराबाद इंस्टीट्यूट ऑफ एक्सीलेंस, विकाराबाद में इंटरमीडिएट पढ़ने वाले मेधावी और आर्थिक रूप से कमजोर छात्रों के लिए एचआईईएसईटी-27 छात्रवृत्ति परीक्षा शुरू हो गई है। 10वीं में पढ़ रहे छात्र 15 दिसंबर 2026 से 15 जनवरी 2027 तक मुफ्त ऑनलाइन पंजीकरण कर टेस्ट दे सकते हैं।"
-   },
-   "en": {
-    "title": "Vikarabad: HIESET-27 free scholarship test opens for Class 10 boys, 2-year full scholarship on offer",
-    "summary": "The HIESET-27 scholarship eligibility test has opened for meritorious and economically deserving boys seeking Intermediate education at Hyderabad Institute of Excellence, Vikarabad. Class 10 students can register and take the free online test between 15 December 2026 and 15 January 2027."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sangli-court-20-years-rigorous-imprisonment-man-raping-13-year-old-relative-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sangli-court-20-years-rigorous-imprisonment-man-raping-13-year-old-relative-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "sangli-court-20-years-rigorous-imprisonment-man-raping-13-year-old-relative",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sangli-court-20-years-rigorous-imprisonment-man-raping-13-year-old-relative.jpg",
-   "publishedAt": "2026-12-15T05:24:07+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "district": "Sangli",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "सांगली: 13 साल की बच्ची से दुष्कर्म के दोषी को 20 साल की कठोर कैद, 60,000 रुपये जुर्माना पीड़िता को मिलेगा",
-    "summary": "सांगली जिला एवं सत्र न्यायालय ने 50 साल के संतोष उर्फ काका मारुती देसाई को दोषी ठहराते हुए 20 साल की कठोर कैद और 60,000 रुपये जुर्माने की सजा सुनाई है। अदालत ने जुर्माने की पूरी रकम पीड़िता को मुआवजे के रूप में देने का आदेश दिया है।"
-   },
-   "en": {
-    "title": "Sangli court gives 20 years' rigorous imprisonment to man who raped 13-year-old relative, Rs 60,000 fine to go to victim",
-    "summary": "A Sangli district and sessions court has sentenced 50-year-old Santosh alias Kaka Maruti Desai to 20 years' rigorous imprisonment and a Rs 60,000 fine for raping a 13-year-old girl, directing that the fine be paid to the victim as compensation."
    }
   }
  ]
