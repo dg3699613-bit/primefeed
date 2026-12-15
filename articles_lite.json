@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-15T17:04:21+05:30",
+ "updatedAt": "2026-12-15T17:15:22+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajouri-dm-two-month-ban-attached-properties-drug-peddlers-terror-handlers-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajouri-dm-two-month-ban-attached-properties-drug-peddlers-terror-handlers-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "rajouri-dm-two-month-ban-attached-properties-drug-peddlers-terror-handlers-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajouri-dm-two-month-ban-attached-properties-drug-peddlers-terror-handlers-december-15.jpg",
+   "publishedAt": "2026-12-15T17:15:22+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Rajouri",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "राजौरी में नशा तस्करों और आतंकी हैंडलरों की कुर्क संपत्तियों पर 2 महीने की सख्त पाबंदी",
+    "summary": "राजौरी के जिला मजिस्ट्रेट डॉ. देवांश यादव ने पुलिस द्वारा कुर्क की गई संपत्तियों में बिना अनुमति घुसने, कब्जा करने या उन्हें बेचने-हस्तांतरित करने पर 2 महीने के लिए रोक लगा दी है। आदेश तोड़ने पर भारतीय न्याय संहिता की धारा 223 के तहत कार्रवाई होगी।"
+   },
+   "en": {
+    "title": "Rajouri DM imposes 2-month ban on entry, transfer of attached properties of drug peddlers, terror handlers",
+    "summary": "Rajouri District Magistrate Dr Devansh Yadav has barred unauthorised entry, occupation or transfer of properties attached by police in drug and terror-handler cases for 2 months. Violators face action under Section 223 of the Bharatiya Nyaya Sanhita."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/banswara-pocso-court-govind-20-years-rigorous-imprisonment-minor-kidnapping-rape-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/banswara-pocso-court-govind-20-years-rigorous-imprisonment-minor-kidnapping-rape-december-15-hi.mp3",
@@ -3384,29 +3407,6 @@
    "en": {
     "title": "Ukhrul: 60 Haofa dogs die in Phungcham, suspected parvovirus — veterinary team reaches village",
     "summary": "Around 60 indigenous Haofa dogs have died in Phungcham village of Manipur's Ukhrul district over the past few weeks. The veterinary department suspects canine parvovirus infection. Its team visited the village on Sunday, treated sick dogs and vaccinated healthy ones."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-chhamunda-leopard-cub-found-dead-villagers-beating-allegation-forest-department-stray-dogs-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-chhamunda-leopard-cub-found-dead-villagers-beating-allegation-forest-department-stray-dogs-december-14-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "ganjam-chhamunda-leopard-cub-found-dead-villagers-beating-allegation-forest-department-stray-dogs-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ganjam-chhamunda-leopard-cub-found-dead-villagers-beating-allegation-forest-department-stray-dogs-december-14.jpg",
-   "publishedAt": "2026-12-15T03:13:04+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Ganjam",
-   "state": "Odisha",
-   "hi": {
-    "title": "गंजाम में तेंदुए के शावक का शव मिला, ग्रामीणों पर पीटने का आरोप — वन विभाग बोला, आवारा कुत्तों ने किया हमला",
-    "summary": "ओडिशा के गंजाम जिले के छामुंडा गांव में सोमवार को 5 महीने की मादा तेंदुआ शावक का शव मिला। कुछ रिपोर्टों में ग्रामीणों पर घर में घुसे शावक को लाठियों से पीटकर मारने का आरोप है, जबकि वन विभाग का कहना है कि शावक पर आवारा कुत्तों ने हमला किया था। मौत की असली वजह जानने के लिए विसरा जांच के लिए भेजा जाएगा।"
-   },
-   "en": {
-    "title": "Ganjam: leopard cub found dead, villagers accused of beating it — forest department says stray dogs attacked it",
-    "summary": "The carcass of a five-month-old female leopard cub was found on Monday at Chhamunda village in Odisha's Ganjam district. Some reports accuse villagers of beating to death the cub that had entered a house, while the forest department says stray dogs attacked it. Its viscera will be sent for tests to ascertain the exact cause of death."
    }
   }
  ]
