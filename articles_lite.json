@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-16T03:50:51+05:30",
+ "updatedAt": "2026-12-16T04:00:00+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamui-sono-truck-auto-head-on-collision-three-killed-two-injured-nh333-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamui-sono-truck-auto-head-on-collision-three-killed-two-injured-nh333-december-15-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "jamui-sono-truck-auto-head-on-collision-three-killed-two-injured-nh333-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jamui-sono-truck-auto-head-on-collision-three-killed-two-injured-nh333-december-15.jpg",
+   "publishedAt": "2026-12-16T04:00:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Bihar",
+   "trending": false,
+   "district": "Jamui",
+   "state": "Bihar",
+   "hi": {
+    "title": "जमुई में ट्रक और ऑटो की आमने-सामने टक्कर, चालक समेत 3 की मौत, 2 घायल",
+    "summary": "बिहार के जमुई जिले में मंगलवार को सोनो थाना क्षेत्र में राष्ट्रीय राजमार्ग 333 पर एक ट्रक और ऑटो रिक्शा की आमने-सामने टक्कर में ऑटो चालक समेत 3 लोगों की मौत हो गई और 2 अन्य घायल हो गए। हादसा भीठरा पेट्रोल पंप के पास हुआ।"
+   },
+   "en": {
+    "title": "Truck and auto collide head-on in Jamui, three killed including driver, two injured",
+    "summary": "Three people, including the auto-rickshaw driver, were killed and two others injured when a truck and an auto-rickshaw collided head-on on National Highway 333 in Bihar's Jamui district on Tuesday. The crash took place near a petrol pump at Bhithra in the Sono police station area."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-australia-canada-aciti-action-plan-ai-semiconductor-design-miami-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-australia-canada-aciti-action-plan-ai-semiconductor-design-miami-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Technology",
+   "featured": false,
+   "id": "india-australia-canada-aciti-action-plan-ai-semiconductor-design-miami-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-australia-canada-aciti-action-plan-ai-semiconductor-design-miami-december-15.jpg",
+   "publishedAt": "2026-12-16T04:00:00+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "AI",
+   "trending": true,
+   "hi": {
+    "title": "भारत, ऑस्ट्रेलिया और कनाडा एआई और चिप डिजाइन के कार्ययोजना पर सहमत, मोदी ने रखा नया मंच का प्रस्ताव",
+    "summary": "भारत ने मंगलवार को मियामी में ऑस्ट्रेलिया-कनाडा-भारत प्रौद्योगिकी और नवाचार साझेदारी की पहली नेताओं की बैठक की मेजबानी की। तीनों देशों ने एआई, सेमीकंडक्टर डिजाइन और नवाचार सहयोग के लिए ठोस कार्ययोजना पर सहमति जताई। प्रधानमंत्री मोदी ने युवाओं और स्टार्टअप के लिए एसीआईटीआई इनोवेट्स मंच का प्रस्ताव रखा।"
+   },
+   "en": {
+    "title": "India, Australia and Canada agree on AI and chip design action plan, Modi proposes innovation platform",
+    "summary": "India on Tuesday hosted the first Leaders' Summit of the Australia-Canada-India Technology and Innovation Partnership in Miami. The three countries agreed on a concrete action plan for AI, semiconductor design and innovation support. Prime Minister Modi proposed an ACITI Innovates platform for young innovators and start-ups."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kyiv-russian-ballistic-missile-attack-seven-killed-12-injured-obolonskyi-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kyiv-russian-ballistic-missile-attack-seven-killed-12-injured-obolonskyi-december-15-hi.mp3",
@@ -393,27 +437,6 @@
    "en": {
     "title": "Samastipur's Muktapur Moin lake to become Bihar tourism hub with Rs 40 crore Mithila Haat-style development",
     "summary": "The Muktapur Moin lake at Kalyanpur will be developed as a major tourism centre with a sanctioned amount of about Rs 40 crore. Bihar State Tourism Corporation managing director Nandkishore inspected the lake on Tuesday, with District Magistrate Roshan Kushwaha present."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-australia-canada-aciti-action-plan-ai-semiconductor-design-miami-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-australia-canada-aciti-action-plan-ai-semiconductor-design-miami-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Technology",
-   "featured": false,
-   "id": "india-australia-canada-aciti-action-plan-ai-semiconductor-design-miami-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-australia-canada-aciti-action-plan-ai-semiconductor-design-miami-december-15.jpg",
-   "publishedAt": "2026-12-16T02:11:25+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "AI",
-   "trending": true,
-   "hi": {
-    "title": "भारत, ऑस्ट्रेलिया और कनाडा का एआई और सेमीकंडक्टर डिज़ाइन पर एक्शन प्लान तय, मियामी में मोदी ने रखा नया मंच",
-    "summary": "प्रधानमंत्री नरेंद्र मोदी, ऑस्ट्रेलियाई प्रधानमंत्री एंथनी अल्बनीज़ और कनाडाई प्रधानमंत्री मार्क कार्नी ने मियामी में एसीआईटीआई साझेदारी के पहले नेताओं के शिखर सम्मेलन में एआई, सेमीकंडक्टर आपूर्ति श्रृंखला और नवाचार पर ठोस कार्य योजना पर सहमति जताई।"
-   },
-   "en": {
-    "title": "India, Australia and Canada agree action plan on AI and semiconductor design, Modi proposes new platform in Miami",
-    "summary": "Prime Minister Narendra Modi, Australian PM Anthony Albanese and Canadian PM Mark Carney agreed on a concrete action plan on AI, semiconductor supply chains and innovation at the first ACITI leaders' summit in Miami."
    }
   },
   {
@@ -3360,27 +3383,6 @@
    "en": {
     "title": "We will erase Madras High Court remarks on Christianity: Supreme Court tells judges to avoid sweeping comments on religion",
     "summary": "The Supreme Court said on Tuesday it will use Article 142 to expunge the general comments on the Christian community in a Madras High Court judgment. General observations on religions, institutions and communities must be eschewed unless central to the case, the court said."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sonia-gandhi-1980-voter-list-delhi-court-why-no-fir-police-order-reserved-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sonia-gandhi-1980-voter-list-delhi-court-why-no-fir-police-order-reserved-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "sonia-gandhi-1980-voter-list-delhi-court-why-no-fir-police-order-reserved-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sonia-gandhi-1980-voter-list-delhi-court-why-no-fir-police-order-reserved-december-15.jpg",
-   "publishedAt": "2026-12-15T13:03:41+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "hi": {
-    "title": "सोनिया गांधी का नाम 1980 की वोटर लिस्ट में कैसे? कोर्ट ने पुलिस से पूछा- अपराध बनता है तो एफआईआर क्यों नहीं",
-    "summary": "दिल्ली की राउज एवेन्यू कोर्ट ने सोनिया गांधी के खिलाफ एफआईआर की मांग वाली शिकायत पर आदेश सुरक्षित रख लिया है। पुलिस ने कोर्ट को बताया कि उनका नाम 1980 और 1983 की मतदाता सूची में था, जबकि भारतीय नागरिकता उन्हें 30 अप्रैल 1983 को मिली थी।"
-   },
-   "en": {
-    "title": "How was Sonia Gandhi on the 1980 voter list? Court asks police why no FIR if an offence is made out",
-    "summary": "A Delhi court has reserved its order on a plea seeking an FIR against Sonia Gandhi. Police told the court her name figured in the 1980 and 1983 electoral rolls, while she was granted Indian citizenship only on 30 April 1983."
    }
   }
  ]
