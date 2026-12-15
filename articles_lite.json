@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-16T03:06:38+05:30",
+ "updatedAt": "2026-12-16T03:14:46+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/iraq-pm-ali-al-zaidi-disbands-three-kataib-hezbollah-brigades-72-hours-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/iraq-pm-ali-al-zaidi-disbands-three-kataib-hezbollah-brigades-72-hours-december-15-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "iraq-pm-ali-al-zaidi-disbands-three-kataib-hezbollah-brigades-72-hours-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/iraq-pm-ali-al-zaidi-disbands-three-kataib-hezbollah-brigades-72-hours-december-15.jpg",
+   "publishedAt": "2026-12-16T03:14:46+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Middle East",
+   "trending": true,
+   "hi": {
+    "title": "इराक के प्रधानमंत्री का बड़ा आदेश: कताइब हिज़्बुल्लाह की 3 ब्रिगेड भंग, लड़ाकों को 72 घंटे में रिपोर्ट करना होगा",
+    "summary": "इराक के प्रधानमंत्री अली अल-ज़ैदी ने पॉपुलर मोबिलाइजेशन फोर्सेज़ में शामिल कताइब हिज़्बुल्लाह से जुड़ी 45वीं, 46वीं और 47वीं ब्रिगेड भंग करने का आदेश दिया है। हथियार, वाहन और इमारतें आयोग को सौंपनी होंगी और रिपोर्ट न करने वालों पर गिरफ्तारी वारंट की चेतावनी दी गई है।"
+   },
+   "en": {
+    "title": "Iraq PM disbands 3 Kataib Hezbollah brigades, fighters get 72 hours to report",
+    "summary": "Iraqi Prime Minister Ali al-Zaidi has ordered the disbandment of the 45th, 46th and 47th brigades linked to Kataib Hezbollah within the Popular Mobilization Forces. Their weapons, vehicles and buildings must be handed over, and fighters who keep carrying arms face arrest warrants."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-dal-lake-shalimar-hundreds-small-fish-dead-pollution-laundry-waste-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-dal-lake-shalimar-hundreds-small-fish-dead-pollution-laundry-waste-december-15-hi.mp3",
@@ -3368,29 +3389,6 @@
    "en": {
     "title": "Meghalaya High Court orders further probe into 16-year-old’s drug-related death under DIG supervision",
     "summary": "The Meghalaya High Court has directed further investigation into the death of a 16-year-old allegedly from a drug overdose. The investigating officer will work under the supervision of the DIG and a status report must be submitted by January 28, 2027."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolhapur-murlidhar-mohol-chartered-plane-emergency-landing-ac-glitch-pune-bengaluru-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolhapur-murlidhar-mohol-chartered-plane-emergency-landing-ac-glitch-pune-bengaluru-december-15-hi.mp3",
-   "breaking": false,
-   "category": "India",
-   "featured": false,
-   "id": "kolhapur-murlidhar-mohol-chartered-plane-emergency-landing-ac-glitch-pune-bengaluru-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kolhapur-murlidhar-mohol-chartered-plane-emergency-landing-ac-glitch-pune-bengaluru-december-15.jpg",
-   "publishedAt": "2026-12-15T12:18:52+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "National",
-   "trending": true,
-   "district": "Kolhapur",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "कोल्हापुर में केंद्रीय मंत्री मुरलीधर मोहोल के विमान की आपात लैंडिंग, हवा में गर्म हुआ सिस्टम",
-    "summary": "पुणे से बेंगलुरु जा रहे नागरिक उड्डयन राज्य मंत्री मुरलीधर मोहोल के चार्टर्ड विमान में तकनीकी खराबी आ गई। पायलट ने कोल्हापुर एयरपोर्ट पर सुरक्षित आपात लैंडिंग कराई, मंत्री समेत सभी लोग सुरक्षित हैं।"
-   },
-   "en": {
-    "title": "Union Minister Murlidhar Mohol’s chartered plane makes emergency landing in Kolhapur after system overheats",
-    "summary": "The chartered aircraft carrying Minister of State for Civil Aviation Murlidhar Mohol from Pune to Bengaluru developed a technical glitch mid-air. The pilot landed safely at Kolhapur Airport and everyone on board is safe."
    }
   }
  ]
