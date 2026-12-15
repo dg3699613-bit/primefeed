@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-16T00:23:14+05:30",
+ "updatedAt": "2026-12-16T00:34:30+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chennai-music-academy-100th-annual-conference-vijay-jayanthi-kumaresh-award-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chennai-music-academy-100th-annual-conference-vijay-jayanthi-kumaresh-award-december-16-hi.mp3",
+   "breaking": false,
+   "category": "Entertainment",
+   "featured": false,
+   "id": "chennai-music-academy-100th-annual-conference-vijay-jayanthi-kumaresh-award-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chennai-music-academy-100th-annual-conference-vijay-jayanthi-kumaresh-award-december-16.jpg",
+   "publishedAt": "2026-12-16T00:34:30+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Music",
+   "trending": true,
+   "district": "Chennai",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "चेन्नई में म्यूजिक एकेडमी का 100वां वार्षिक सम्मेलन शुरू, विजय ने जयंती कुमारेश को दिया सम्मान",
+    "summary": "तमिलनाडु के मुख्यमंत्री सी. जोसेफ विजय ने चेन्नई में म्यूजिक एकेडमी के 100वें वार्षिक सम्मेलन और संगीत समारोहों का उद्घाटन किया। उन्होंने वीणा वादक जयंती कुमारेश को एम.एस. सुब्बुलक्ष्मी पुरस्कार दिया। 34 साल बाद किसी वीणा वादक को संगीत कलानिधि सम्मान के लिए चुना गया है।"
+   },
+   "en": {
+    "title": "Chennai Music Academy's 100th annual conference begins, Vijay honours Jayanthi Kumaresh",
+    "summary": "Tamil Nadu Chief Minister C. Joseph Vijay inaugurated the Music Academy's 100th Annual Conference and Concerts in Chennai and presented the M.S. Subbulakshmi Award to veena exponent Jayanthi Kumaresh. A veena artiste has been chosen for the Sangita Kalanidhi honour after a gap of 34 years."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/suryapet-thungathurthi-mla-mandula-samuel-hits-back-senior-congress-leaders-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/suryapet-thungathurthi-mla-mandula-samuel-hits-back-senior-congress-leaders-december-16-hi.mp3",
@@ -3382,29 +3405,6 @@
    "en": {
     "title": "Hailakandi MLA Milon Das citizenship row rocks Assam Assembly, Akhil Gogoi suspended, Congress walks out",
     "summary": "The Assam Assembly witnessed stormy scenes on Monday over questions raised on the citizenship of Hailakandi BJP MLA Milon Das. The Speaker suspended Raijor Dal legislator Akhil Gogoi for the day, while Congress members staged a walkout after being denied a discussion. The government asserted Das is an Indian citizen."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nashik-fda-suspends-licences-8-hotels-restaurants-cockroaches-expired-food-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nashik-fda-suspends-licences-8-hotels-restaurants-cockroaches-expired-food-december-14-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "nashik-fda-suspends-licences-8-hotels-restaurants-cockroaches-expired-food-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nashik-fda-suspends-licences-8-hotels-restaurants-cockroaches-expired-food-december-14.jpg",
-   "publishedAt": "2026-12-15T10:21:56+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Maharashtra",
-   "trending": true,
-   "district": "Nashik",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "नाशिक: किचन में तिलचट्टे, बुरशी और काला तेल, एफडीए ने 8 नामी होटल-रेस्टोरेंट के लाइसेंस निलंबित किए",
-    "summary": "महाराष्ट्र खाद्य एवं औषधि प्रशासन ने नाशिक शहर और आसपास के 8 नामी होटल व रेस्टोरेंट के लाइसेंस और पंजीकरण प्रमाणपत्र निलंबित कर दिए हैं। 11 से 13 दिसंबर के बीच हुई जांच में किचन में गंदगी, तिलचट्टों का प्रकोप, समय-सीमा खत्म हो चुका कच्चा माल और बार-बार इस्तेमाल से काला पड़ा तलने का तेल मिला।"
-   },
-   "en": {
-    "title": "Nashik: Cockroaches, fungus and blackened oil in kitchens, FDA suspends licences of 8 well-known hotels and restaurants",
-    "summary": "The Maharashtra Food and Drug Administration has suspended the licences and registration certificates of eight well-known hotels and restaurants in Nashik city and its surroundings. Inspections between December 11 and 13 found dirty kitchens, cockroach infestation, expired raw material and frying oil turned black from repeated use."
    }
   }
  ]
