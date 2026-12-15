@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T19:53:55+05:30",
+ "updatedAt": "2026-12-15T20:04:42+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/paschim-bardhaman-chinakuri-mine-union-warned-danger-december-11-57-miners-trapped-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/paschim-bardhaman-chinakuri-mine-union-warned-danger-december-11-57-miners-trapped-december-15-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": true,
+   "id": "paschim-bardhaman-chinakuri-mine-union-warned-danger-december-11-57-miners-trapped-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/paschim-bardhaman-chinakuri-mine-union-warned-danger-december-11-57-miners-trapped-december-15.jpg",
+   "publishedAt": "2026-12-15T20:04:42+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "West Bengal",
+   "trending": true,
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "चिनाकुड़ी खदान: यूनियन का दावा, 11 दिसंबर को ही खतरे की चेतावनी दी थी, 44 घंटे से ज़्यादा समय से 57 खनिक फंसे",
+    "summary": "पश्चिम बर्धमान की चिनाकुड़ी खदान में फंसे खनिकों तक बचाव दल अब तक नहीं पहुंच सका है। यूनियन का कहना है कि धमाके से 2 दिन पहले ही सुरक्षा खतरों की लिखित चेतावनी दी गई थी, जबकि फंसे खनिकों की संख्या पर सरकार और ईसीएल के आंकड़े अलग-अलग हैं।"
+   },
+   "en": {
+    "title": "Chinakuri mine union says it warned of grave danger on December 11, as 57 miners stay trapped past 44 hours",
+    "summary": "Rescue teams have still not reached the miners trapped in the Chinakuri colliery in Paschim Bardhaman. The workers union says it flagged serious safety hazards in writing two days before the blast, while the state government and ECL differ on how many miners are trapped."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamnagar-gulabnagar-11-shops-sealed-property-tax-dues-8-paid-on-spot-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamnagar-gulabnagar-11-shops-sealed-property-tax-dues-8-paid-on-spot-december-15-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "jamnagar-gulabnagar-11-shops-sealed-property-tax-dues-8-paid-on-spot-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jamnagar-gulabnagar-11-shops-sealed-property-tax-dues-8-paid-on-spot-december-15.jpg",
+   "publishedAt": "2026-12-15T20:04:42+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Jamnagar",
+   "state": "Gujarat",
+   "hi": {
+    "title": "जामनगर में बकाया संपत्ति कर पर मनपा सख्त: गुलाबनगर की 11 दुकानें सील, 8 ने मौके पर भरा कर",
+    "summary": "जामनगर महानगरपालिका की संपत्ति कर शाखा ने गुलाबनगर के 2 कॉम्प्लेक्स में कार्रवाई करते हुए 11 दुकानें सील कर दीं। 8 दुकानदारों ने मौके पर ही बकाया कर भर दिया और मनपा ने कहा है कि अभियान आगे भी जारी रहेगा।"
+   },
+   "en": {
+    "title": "Jamnagar civic body seals 11 shops in Gulabnagar over property tax dues, 8 owners pay on the spot",
+    "summary": "The Jamnagar Municipal Corporation property tax branch sealed 11 shops in two Gulabnagar complexes during its recovery drive. Eight shop owners paid their dues on the spot, and the civic body says the drive will continue."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shimla-high-court-orders-1200-hrtc-buses-return-depots-sujanpur-celebration-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shimla-high-court-orders-1200-hrtc-buses-return-depots-sujanpur-celebration-december-15-hi.mp3",
@@ -688,7 +734,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maharashtra-rs-57757-crore-drought-relief-farmers-rs-2000-month-january-may-fadnavis-december-15-hi.mp3",
    "breaking": false,
    "category": "Government Schemes",
-   "featured": true,
+   "featured": false,
    "id": "maharashtra-rs-57757-crore-drought-relief-farmers-rs-2000-month-january-may-fadnavis-december-15",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/maharashtra-rs-57757-crore-drought-relief-farmers-rs-2000-month-january-may-fadnavis-december-15.jpg",
    "publishedAt": "2026-12-15T17:04:21+05:30",
@@ -3353,52 +3399,6 @@
    "en": {
     "title": "India, US announce substantial conclusion of interim trade deal at Miami G20; Trump calls it worth over $500 billion",
     "summary": "Piyush Goyal and Jamieson Greer signed a joint statement in the presence of PM Modi and President Trump. The two countries announced substantial conclusion of interim trade negotiations, though signature of the final text and domestic legal procedures are still pending."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/islampur-sdo-raid-paddy-procurement-centre-deduction-officer-transferred-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/islampur-sdo-raid-paddy-procurement-centre-deduction-officer-transferred-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Agriculture",
-   "featured": false,
-   "id": "islampur-sdo-raid-paddy-procurement-centre-deduction-officer-transferred-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/islampur-sdo-raid-paddy-procurement-centre-deduction-officer-transferred-december-14.jpg",
-   "publishedAt": "2026-12-15T06:00:21+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "MSP",
-   "trending": false,
-   "district": "Uttar Dinajpur",
-   "state": "West Bengal",
-   "hi": {
-    "title": "इस्लामपुर: किसानों से 4% धान कटौती की शिकायत पर एसडीओ का छापा, खरीद अधिकारी का तबादला",
-    "summary": "उत्तर दिनाजपुर के इस्लामपुर में न्याय मूल्य धान खरीद केंद्र पर किसानों से 4% अतिरिक्त धान काटने की शिकायत के बाद एसडीओ रुशेला क्लेर ने अचानक निरीक्षण किया और खरीद अधिकारी शैलेन किस्कू के तबादले का आदेश दिया।"
-   },
-   "en": {
-    "title": "Islampur: SDO raids paddy procurement centre over 4% deduction from farmers, purchasing officer transferred",
-    "summary": "After complaints that 4% extra paddy was being deducted from farmers at the fair-price procurement centre in Islampur, Uttar Dinajpur, SDO Rushela Cler made a surprise inspection and ordered the transfer of purchasing officer Shailen Kisku."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guna-woman-stops-maize-tractor-bhullanpura-crossing-45-minute-ruckus-leaves-with-driver-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guna-woman-stops-maize-tractor-bhullanpura-crossing-45-minute-ruckus-leaves-with-driver-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Viral & Trending",
-   "featured": false,
-   "id": "guna-woman-stops-maize-tractor-bhullanpura-crossing-45-minute-ruckus-leaves-with-driver-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/guna-woman-stops-maize-tractor-bhullanpura-crossing-45-minute-ruckus-leaves-with-driver-december-14.jpg",
-   "publishedAt": "2026-12-15T05:46:16+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Videos",
-   "trending": false,
-   "district": "Guna",
-   "state": "Madhya Pradesh",
-   "hi": {
-    "title": "गुना: भुल्लनपुरा चौराहे पर महिला ने मक्का लदा ट्रैक्टर रोका, 45 मिनट हंगामे के बाद उसी चालक के साथ रवाना",
-    "summary": "गुना के एबी रोड स्थित भुल्लनपुरा चौराहे पर सोमवार दोपहर एक महिला मक्का लेकर जा रही ट्रैक्टर-ट्रॉली के आगे लेट गई और चालक से मारपीट की। करीब 30 से 45 मिनट तक चले हंगामे से यातायात बाधित रहा। पुलिस के पहुंचने पर दोनों ने इसे निजी मामला बताया और महिला उसी चालक के साथ ट्रैक्टर पर बैठकर चली गई।"
-   },
-   "en": {
-    "title": "Guna: Woman stops maize-laden tractor at Bhullanpura crossing, leaves with same driver after 45-minute ruckus",
-    "summary": "A woman lay down in front of a maize-laden tractor-trolley at Bhullanpura crossing on AB Road in Guna on Monday afternoon and scuffled with the driver. Traffic was disrupted during the 30 to 45 minute ruckus. When police arrived, both called it a private matter and the woman left sitting on the tractor with the same driver."
    }
   }
  ]
