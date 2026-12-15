@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-16T05:05:31+05:30",
+ "updatedAt": "2026-12-16T05:17:58+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-delimitation-women-reservation-plea-january-6-not-third-chamber-parliament-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-delimitation-women-reservation-plea-january-6-not-third-chamber-parliament-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "supreme-court-delimitation-women-reservation-plea-january-6-not-third-chamber-parliament-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/supreme-court-delimitation-women-reservation-plea-january-6-not-third-chamber-parliament-december-15.jpg",
+   "publishedAt": "2026-12-16T05:17:58+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Courts",
+   "trending": true,
+   "hi": {
+    "title": "हम संसद का तीसरा सदन नहीं: परिसीमन कानून के खिलाफ याचिका पर सुप्रीम कोर्ट 6 जनवरी को करेगा सुनवाई",
+    "summary": "सुप्रीम कोर्ट ने महिला आरक्षण से जुड़े परिसीमन कानून को चुनौती देने वाली याचिका पर 6 जनवरी को सुनवाई तय की है। कोर्ट ने कहा कि वह संसद का तीसरा सदन नहीं है और संवैधानिक संशोधन के मामलों में उसकी भूमिका सीमित है।"
+   },
+   "en": {
+    "title": "We are not Parliament's third chamber: Supreme Court to hear delimitation plea on January 6",
+    "summary": "The Supreme Court will hear on January 6 a plea challenging the delimitation law linked to women's reservation. The court said it is not the third chamber of Parliament and its role in constitutional amendment matters is limited."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/russia-ukraine-largest-prisoner-swap-500-each-first-stage-3404-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/russia-ukraine-largest-prisoner-swap-500-each-first-stage-3404-december-15-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "russia-ukraine-largest-prisoner-swap-500-each-first-stage-3404-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/russia-ukraine-largest-prisoner-swap-500-each-first-stage-3404-december-15.jpg",
+   "publishedAt": "2026-12-16T05:17:58+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Europe",
+   "trending": true,
+   "hi": {
+    "title": "रूस और यूक्रेन ने युद्ध का सबसे बड़ा कैदी आदान-प्रदान शुरू किया, पहले चरण में दोनों ओर से 500-500 कैदी घर लौटे",
+    "summary": "रूस और यूक्रेन ने मंगलवार को बेलारूस में 1000 युद्धबंदियों का आदान-प्रदान किया, जो लगभग 5 साल के युद्ध का सबसे बड़ा आदान-प्रदान बताया जा रहा है। कुल 3404 कैदियों के घर लौटने की व्यवस्था है, हर ओर से 1702।"
+   },
+   "en": {
+    "title": "Russia and Ukraine begin largest prisoner swap of the war, 500 from each side return home",
+    "summary": "Russia and Ukraine exchanged 1,000 prisoners of war in Belarus on Tuesday in the largest swap of the nearly five-year war. Arrangements cover 3,404 prisoners returning home, 1,702 from each side."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anantnag-taskeen-ahmad-dar-wheelchair-466-of-500-class-10-teachers-carried-him-school-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anantnag-taskeen-ahmad-dar-wheelchair-466-of-500-class-10-teachers-carried-him-school-december-15-hi.mp3",
@@ -3333,48 +3375,6 @@
    "en": {
     "title": "Puri Jagannath temple Ratna Bhandar inventory to run into next year, one ornament takes an hour to document",
     "summary": "Shree Jagannath Temple Administration chief administrator Arabinda Padhee has said the Ratna Bhandar inventory will continue into January and February next year. Weighing and identifying diamonds and precious stones in a single ornament takes about an hour. The exercise has run for 21 days so far."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/piyush-goyal-500-billion-us-purchases-intention-not-commitment-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/piyush-goyal-500-billion-us-purchases-intention-not-commitment-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Business",
-   "featured": false,
-   "id": "piyush-goyal-500-billion-us-purchases-intention-not-commitment-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/piyush-goyal-500-billion-us-purchases-intention-not-commitment-december-15.jpg",
-   "publishedAt": "2026-12-15T14:27:39+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Economy",
-   "trending": true,
-   "hi": {
-    "title": "500 अरब डॉलर की अमेरिकी खरीद बाध्यकारी वादा नहीं, सिर्फ इरादा है: पीयूष गोयल बोले, आंकड़ा इससे आगे जाएगा",
-    "summary": "वाणिज्य मंत्री पीयूष गोयल ने कहा है कि भारत-अमेरिका व्यापार समझौते में 5 साल में 500 अरब डॉलर की खरीद कोई कानूनी प्रतिबद्धता नहीं है। यह उपलब्धता और व्यावसायिक शर्तों पर निर्भर इरादा है, फिर भी सभी क्षेत्र मिलाकर यह आंकड़ा पार हो जाएगा।"
-   },
-   "en": {
-    "title": "No commitment on $500 billion US purchases, only an intention, says Piyush Goyal, figure will be exceeded",
-    "summary": "Commerce Minister Piyush Goyal has said the $500 billion in US purchases over five years under the India-US trade deal is not a legally binding commitment. It is an intention subject to availability and commercial terms, though he expects the figure to be exceeded across sectors."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-rejects-kerala-congress-apology-cji-post-contempt-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-rejects-kerala-congress-apology-cji-post-contempt-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "supreme-court-rejects-kerala-congress-apology-cji-post-contempt-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/supreme-court-rejects-kerala-congress-apology-cji-post-contempt-december-15.jpg",
-   "publishedAt": "2026-12-15T14:27:39+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "hi": {
-    "title": "माफी दिल से नहीं, कलम से आई है: सीजेआई पर पोस्ट के मामले में सुप्रीम कोर्ट ने केरल कांग्रेस का हलफनामा ठुकराया",
-    "summary": "सुप्रीम कोर्ट ने मुख्य न्यायाधीश सूर्यकांत के इस्तीफे की मांग वाली पोस्ट पर केरल कांग्रेस की बिना शर्त माफी को अपर्याप्त बताया। कोर्ट ने पोस्ट करने वाले का नाम, उसके खिलाफ कार्रवाई और परिस्थितियों का ब्योरा नए हलफनामे में मांगा है। अगली सुनवाई 20 जनवरी को होगी।"
-   },
-   "en": {
-    "title": "Remorse not from the heart but from the pen: Supreme Court rejects Kerala Congress apology over post on CJI",
-    "summary": "The Supreme Court has called Kerala Congress unconditional apology over a post seeking Chief Justice Surya Kant resignation insufficient. It has sought a fresh affidavit naming who made the post, the action taken and the circumstances. The matter will be heard next on January 20."
    }
   }
  ]
