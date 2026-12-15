@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-15T10:11:37+05:30",
+ "updatedAt": "2026-12-15T10:21:56+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nashik-fda-suspends-licences-8-hotels-restaurants-cockroaches-expired-food-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nashik-fda-suspends-licences-8-hotels-restaurants-cockroaches-expired-food-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "nashik-fda-suspends-licences-8-hotels-restaurants-cockroaches-expired-food-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nashik-fda-suspends-licences-8-hotels-restaurants-cockroaches-expired-food-december-14.jpg",
+   "publishedAt": "2026-12-15T10:21:56+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Maharashtra",
+   "trending": true,
+   "district": "Nashik",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "नाशिक: किचन में तिलचट्टे, बुरशी और काला तेल, एफडीए ने 8 नामी होटल-रेस्टोरेंट के लाइसेंस निलंबित किए",
+    "summary": "महाराष्ट्र खाद्य एवं औषधि प्रशासन ने नाशिक शहर और आसपास के 8 नामी होटल व रेस्टोरेंट के लाइसेंस और पंजीकरण प्रमाणपत्र निलंबित कर दिए हैं। 11 से 13 दिसंबर के बीच हुई जांच में किचन में गंदगी, तिलचट्टों का प्रकोप, समय-सीमा खत्म हो चुका कच्चा माल और बार-बार इस्तेमाल से काला पड़ा तलने का तेल मिला।"
+   },
+   "en": {
+    "title": "Nashik: Cockroaches, fungus and blackened oil in kitchens, FDA suspends licences of 8 well-known hotels and restaurants",
+    "summary": "The Maharashtra Food and Drug Administration has suspended the licences and registration certificates of eight well-known hotels and restaurants in Nashik city and its surroundings. Inspections between December 11 and 13 found dirty kitchens, cockroach infestation, expired raw material and frying oil turned black from repeated use."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/new-noida-authority-office-opens-sanwali-bulandshahr-80-villages-209-sq-km-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/new-noida-authority-office-opens-sanwali-bulandshahr-80-villages-209-sq-km-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "new-noida-authority-office-opens-sanwali-bulandshahr-80-villages-209-sq-km-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/new-noida-authority-office-opens-sanwali-bulandshahr-80-villages-209-sq-km-december-14.jpg",
+   "publishedAt": "2026-12-15T10:21:56+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Uttar Pradesh",
+   "trending": true,
+   "hi": {
+    "title": "नया नोएडा: सांवली गांव में प्राधिकरण का दफ्तर शुरू, 80 गांवों की जमीन पर 209.11 वर्ग किलोमीटर में बसेगा शहर",
+    "summary": "दादरी-नोएडा-गाजियाबाद निवेश क्षेत्र यानी नए नोएडा के लिए बुलंदशहर जिले के सांवली गांव के पास प्राधिकरण का कार्यालय सोमवार को हवन-पूजन के साथ शुरू हो गया। 209.11 वर्ग किलोमीटर में बसने वाले इस शहर के पहले चरण में 37 गांवों की करीब 3,165 हेक्टेयर जमीन विकसित की जाएगी।"
+   },
+   "en": {
+    "title": "New Noida: Authority office opens at Sanwali village, city to come up across 209.11 sq km on land of 80 villages",
+    "summary": "The authority office for New Noida, the Dadri-Noida-Ghaziabad Investment Region, opened on Monday with a havan-pujan at Sanwali village in Bulandshahr district. In the first phase of the city, planned across 209.11 square kilometres, about 3,165 hectares in 37 villages will be developed."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/medak-papannapet-kgbv-over-40-girl-students-fall-ill-suspected-food-poisoning-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/medak-papannapet-kgbv-over-40-girl-students-fall-ill-suspected-food-poisoning-december-15-hi.mp3",
@@ -3373,50 +3417,6 @@
    "en": {
     "title": "Two accused arrested after 10-year-old Govind dies in superstition-linked assault in Nagaur",
     "summary": "A 10-year-old boy, Govind, died after he was assaulted in the name of removing an evil spirit in Rajasthan's Nagaur district. Shri Balaji police have arrested both named accused, Hadmanram and Kojaram, who are from the child's own village, Sinjguru. Questioning of the two accused is under way."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/odisha-illicit-liquor-crackdown-4176-cases-1595-arrested-11-days-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/odisha-illicit-liquor-crackdown-4176-cases-1595-arrested-11-days-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "odisha-illicit-liquor-crackdown-4176-cases-1595-arrested-11-days-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/odisha-illicit-liquor-crackdown-4176-cases-1595-arrested-11-days-december-14.jpg",
-   "publishedAt": "2026-12-14T18:06:57+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "hi": {
-    "title": "ओडिशा में अवैध शराब पर 11 दिन की कार्रवाई: 4,176 मामले दर्ज, 1,595 लोग गिरफ्तार",
-    "summary": "बालेश्वर जिले में संदिग्ध अवैध शराब से मौतों के बाद ओडिशा आबकारी विभाग की राज्यव्यापी कार्रवाई में 3 से 13 दिसंबर के बीच 4,176 मामले दर्ज हुए और 1,595 लोग गिरफ्तार किए गए। टीमों ने 2,64,847 बल्क लीटर अवैध शराब जब्त की और 75 वाहन भी पकड़े। कार्रवाई आगे भी जारी रहेगी, विभाग ने कहा है।"
-   },
-   "en": {
-    "title": "Odisha illicit liquor crackdown: 4,176 cases detected, 1,595 arrested in 11 days",
-    "summary": "In the statewide drive launched after the suspected illicit liquor deaths in Baleshwar district, the Odisha Excise Department detected 4,176 cases and arrested 1,595 people between December 3 and 13. Teams seized 2,64,847 bulk litres of illicit liquor and 75 vehicles. The department says the drive will continue."
-   }
-  },
-  {
-   "id": "yogi-adityanath-agra-vijay-sankalp-sammelan-chunavi-hindu-attack-sp-congress-december-14",
-   "category": "Politics",
-   "sub": "BJP",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-14T18:06:02+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/yogi-adityanath-agra-vijay-sankalp-sammelan-chunavi-hindu-attack-sp-congress-december-14.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/yogi-adityanath-agra-vijay-sankalp-sammelan-chunavi-hindu-attack-sp-congress-december-14-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/yogi-adityanath-agra-vijay-sankalp-sammelan-chunavi-hindu-attack-sp-congress-december-14-en.mp3",
-   "district": "Agra",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "आगरा में विजय संकल्प सम्मेलन में सीएम योगी का विपक्ष पर हमला, अयोध्या-मथुरा दौरों को लेकर सपा-कांग्रेस को बताया 'चुनावी हिंदू'",
-    "summary": "आगरा में भाजपा के विजय संकल्प सम्मेलन में मुख्यमंत्री योगी आदित्यनाथ ने सपा और कांग्रेस पर निशाना साधते हुए विपक्षी नेताओं के मंदिर दौरों को चुनावी राजनीति बताया। उन्होंने प्रदेश के बदलाव का श्रेय प्रधानमंत्री मोदी और गृह मंत्री अमित शाह को दिया।"
-   },
-   "en": {
-    "title": "CM Yogi targets SP, Congress at Agra Vijay Sankalp Sammelan, calls opposition leaders 'election-time Hindus' over temple visits",
-    "summary": "Addressing the BJP's Vijay Sankalp Sammelan in Agra in Amit Shah's presence, Uttar Pradesh CM Yogi Adityanath accused opposition leaders of visiting Ayodhya and Mathura temples for 2027 poll gains, while crediting PM Modi and Shah for transforming the state."
    }
   }
  ]
