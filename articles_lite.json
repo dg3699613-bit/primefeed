@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-15T11:01:53+05:30",
+ "updatedAt": "2026-12-15T11:12:07+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/haveri-shiggavi-bommai-namdev-simpi-corporation-board-sabha-bhavan-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/haveri-shiggavi-bommai-namdev-simpi-corporation-board-sabha-bhavan-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "haveri-shiggavi-bommai-namdev-simpi-corporation-board-sabha-bhavan-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/haveri-shiggavi-bommai-namdev-simpi-corporation-board-sabha-bhavan-december-14.jpg",
+   "publishedAt": "2026-12-15T11:12:07+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": false,
+   "district": "Haveri",
+   "state": "Karnataka",
+   "hi": {
+    "title": "हावेरी: शिग्गावी में बोम्मई ने नामदेव सिंपी समाज के लिए अलग निगम मंडल का प्रयास करने का वादा किया, नए सभा भवन के लिए 10 लाख रुपये",
+    "summary": "शिग्गावी में विट्ठल रुक्माई सभा भवन के भूमि पूजन पर सांसद बसवराज बोम्मई ने नामदेव सिंपी समाज के लिए अलग निगम मंडल बनवाने का प्रयास करने की बात कही और भवन के लिए 10 लाख रुपये की मदद का भरोसा दिया, जबकि विधायक यासिर अहमद खान पठान ने 25 लाख रुपये अनुदान की घोषणा की।"
+   },
+   "en": {
+    "title": "Haveri: Bommai promises effort for separate corporation board for Namdev Simpi Samaj in Shiggavi, Rs 10 lakh for new hall",
+    "summary": "At the bhoomi puja of the Vitthal Rukhmayi community hall in Shiggavi, MP Basavaraj Bommai said he would try to get a separate corporation board formed for the Namdev Simpi Samaj and assured Rs 10 lakh help for the building, while MLA Yasir Ahmed Khan Pathan announced a Rs 25 lakh grant."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanker-dudhawa-leopard-caged-villagers-standoff-five-hours-december-14-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanker-dudhawa-leopard-caged-villagers-standoff-five-hours-december-14-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "kanker-dudhawa-leopard-caged-villagers-standoff-five-hours-december-14",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kanker-dudhawa-leopard-caged-villagers-standoff-five-hours-december-14.jpg",
+   "publishedAt": "2026-12-15T11:12:07+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Kanker",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "कांकेर: दुधावा में 18 महीने में 2 बच्चों की जान लेने वाला तेंदुआ पिंजरे में कैद, ग्रामीणों ने उसे मारने की मांग पर वन विभाग की टीम को 5 घंटे रोका",
+    "summary": "कांकेर जिले के दुधावा इलाके में 2 मासूम बच्चों की जान लेने और 15 लोगों को घायल करने का आरोप झेल रहा तेंदुआ सोमवार शाम पिंजरे में कैद हो गया, लेकिन गुस्साए ग्रामीणों ने वन विभाग को उसे ले जाने से करीब 5 घंटे तक रोके रखा और टीम रात 12:15 बजे रवाना हो सकी।"
+   },
+   "en": {
+    "title": "Kanker: Leopard that killed 2 children in 18 months caged in Dudhawa, villagers block forest team for 5 hours demanding it be killed",
+    "summary": "The leopard blamed for killing two small children and injuring 15 people around Dudhawa in Kanker district was trapped in a cage on Monday evening, but angry villagers stopped the forest department from taking it away for about 5 hours before the team could leave at 12:15 at night."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandrapur-saoli-elephants-eat-paddy-heap-overturn-thresher-meha-buj-december-13-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandrapur-saoli-elephants-eat-paddy-heap-overturn-thresher-meha-buj-december-13-hi.mp3",
@@ -3379,50 +3425,6 @@
    "en": {
     "title": "Railways to run six special trains for passengers stranded by IndiGo cancellations on Delhi-Mumbai-Patna routes",
     "summary": "After a Microsoft Azure outage forced IndiGo to cancel nearly 282 flights and affected about 51,000 passengers, Indian Railways has announced six special train services linking Delhi, Mumbai and Patna. Three trains leave late on Monday night, with return services on December 15 and 16."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-rishika-sharma-homecoming-road-show-after-world-school-wrestling-gold-brazil-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-rishika-sharma-homecoming-road-show-after-world-school-wrestling-gold-brazil-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "bilaspur-rishika-sharma-homecoming-road-show-after-world-school-wrestling-gold-brazil-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bilaspur-rishika-sharma-homecoming-road-show-after-world-school-wrestling-gold-brazil-december-14.jpg",
-   "publishedAt": "2026-12-14T20:27:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Wrestling",
-   "trending": true,
-   "district": "Bilaspur",
-   "state": "Himachal Pradesh",
-   "hi": {
-    "title": "ट्रक चालक की बेटी रिषिका विश्व चैंपियन बनकर घर लौटीं, बिलासपुर में रोड शो और फूलों की बारिश",
-    "summary": "ब्राजील में अंडर-18 विश्व स्कूल खेलों की कुश्ती में 53 किलोग्राम वर्ग का स्वर्ण जीतने वाली बिलासपुर की रिषिका शर्मा के घर लौटने पर नाहर सिंह मंदिर से कंदरौर तक भव्य रोड शो निकाला गया।"
-   },
-   "en": {
-    "title": "Truck driver's daughter Rishika returns home a world champion, Bilaspur welcomes her with road show",
-    "summary": "Bilaspur's Rishika Sharma, who won wrestling gold in the 53 kg class at the Under-18 World School Games in Brazil, was welcomed home with a road show from Nahar Singh Temple to Kandrour."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rishabh-pant-out-for-4-goa-stun-delhi-by-24-runs-vijay-hazare-trophy-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rishabh-pant-out-for-4-goa-stun-delhi-by-24-runs-vijay-hazare-trophy-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "rishabh-pant-out-for-4-goa-stun-delhi-by-24-runs-vijay-hazare-trophy-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rishabh-pant-out-for-4-goa-stun-delhi-by-24-runs-vijay-hazare-trophy-december-14.jpg",
-   "publishedAt": "2026-12-14T20:27:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cricket",
-   "trending": true,
-   "hi": {
-    "title": "पंत 6 गेंदों में 4 रन बनाकर आउट, गोवा ने दिल्ली को 24 रन से हराकर विजय हजारे ट्रॉफी में किया उलटफेर",
-    "summary": "नडियाड में विजय हजारे ट्रॉफी के ग्रुप सी मुकाबले में कप्तान ऋषभ पंत सिर्फ 4 रन बना सके और मनथन खुटकर के 94 रनों की बदौलत गोवा ने दिल्ली को 24 रन से हरा दिया।"
-   },
-   "en": {
-    "title": "Pant out for 4 off 6 balls as Goa stun Delhi by 24 runs in Vijay Hazare Trophy",
-    "summary": "Delhi captain Rishabh Pant lasted just six deliveries in Nadiad as Manthan Khutkar's 94 powered Goa to a 24-run upset win in the Vijay Hazare Trophy Group C match."
    }
   }
  ]
