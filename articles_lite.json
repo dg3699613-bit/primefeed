@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-16T02:57:51+05:30",
+ "updatedAt": "2026-12-16T03:06:38+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-dal-lake-shalimar-hundreds-small-fish-dead-pollution-laundry-waste-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-dal-lake-shalimar-hundreds-small-fish-dead-pollution-laundry-waste-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Science",
+   "featured": false,
+   "id": "srinagar-dal-lake-shalimar-hundreds-small-fish-dead-pollution-laundry-waste-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/srinagar-dal-lake-shalimar-hundreds-small-fish-dead-pollution-laundry-waste-december-15.jpg",
+   "publishedAt": "2026-12-16T03:06:38+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Environment",
+   "trending": false,
+   "district": "Srinagar",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "डल झील में सैकड़ों छोटी मछलियाँ मरीं, शालीमार के पास प्रदूषण पर उठे सवाल",
+    "summary": "श्रीनगर में डल झील से जुड़ी शालीमार की धारा में सैकड़ों छोटी मछलियाँ मरी मिलीं। मत्स्य विभाग ने कपड़े धोने के गंदे पानी और प्रदूषण को वजह बताया, जबकि स्थानीय लोगों ने बिना साफ किए छोड़े जा रहे घरेलू गंदे पानी पर भी सवाल उठाए।"
+   },
+   "en": {
+    "title": "Hundreds of small fish found dead near Shalimar in Dal Lake, pollution blamed",
+    "summary": "Hundreds of small fish were found dead in a stream feeding Dal Lake near Shalimar in Srinagar. The Fisheries Department blamed laundry waste and pollution, while residents also pointed to untreated household wastewater entering the channel."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ipl-2027-auction-mayank-agarwal-conway-gurbaz-added-daryl-mitchell-bracewell-wiese-out-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ipl-2027-auction-mayank-agarwal-conway-gurbaz-added-daryl-mitchell-bracewell-wiese-out-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": false,
+   "id": "ipl-2027-auction-mayank-agarwal-conway-gurbaz-added-daryl-mitchell-bracewell-wiese-out-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ipl-2027-auction-mayank-agarwal-conway-gurbaz-added-daryl-mitchell-bracewell-wiese-out-december-15.jpg",
+   "publishedAt": "2026-12-16T03:06:38+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cricket",
+   "trending": true,
+   "hi": {
+    "title": "आईपीएल नीलामी से पहले बड़ा उलटफेर: मयंक, कॉनवे और गुरबाज़ जुड़े, 3 विदेशी खिलाड़ी हटे",
+    "summary": "गोवा में 16 दिसंबर को होने वाली आईपीएल 2027 मिनी नीलामी से ठीक पहले डेरिल मिचेल, माइकल ब्रेसवेल और डेविड वीज़े हट गए। उनकी जगह मयंक अग्रवाल, डेवन कॉनवे और रहमानुल्लाह गुरबाज़ को नीलामी सूची में जोड़ा गया है।"
+   },
+   "en": {
+    "title": "IPL auction eve shake-up: Mayank Agarwal, Conway and Gurbaz added as three overseas players pull out",
+    "summary": "A day before the IPL 2027 mini-auction in Goa on December 16, Daryl Mitchell, Michael Bracewell and David Wiese pulled out. Mayank Agarwal, Devon Conway and Rahmanullah Gurbaz have been added to the auction pool in their place."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-calcutta-high-court-speaker-rathindra-bose-conduct-unfortunate-ritabrata-banerjee-lop-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-calcutta-high-court-speaker-rathindra-bose-conduct-unfortunate-ritabrata-banerjee-lop-december-15-hi.mp3",
@@ -3347,52 +3391,6 @@
    "en": {
     "title": "Union Minister Murlidhar Mohol’s chartered plane makes emergency landing in Kolhapur after system overheats",
     "summary": "The chartered aircraft carrying Minister of State for Civil Aviation Murlidhar Mohol from Pune to Bengaluru developed a technical glitch mid-air. The pilot landed safely at Kolhapur Airport and everyone on board is safe."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tirupati-mejari-mallikarjuna-62-78-km-heart-gps-walk-fourth-guinness-world-record-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tirupati-mejari-mallikarjuna-62-78-km-heart-gps-walk-fourth-guinness-world-record-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Viral & Trending",
-   "featured": false,
-   "id": "tirupati-mejari-mallikarjuna-62-78-km-heart-gps-walk-fourth-guinness-world-record-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tirupati-mejari-mallikarjuna-62-78-km-heart-gps-walk-fourth-guinness-world-record-december-15.jpg",
-   "publishedAt": "2026-12-15T12:18:52+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Trending Now",
-   "trending": true,
-   "district": "Tirupati",
-   "state": "Andhra Pradesh",
-   "hi": {
-    "title": "तिरुपति में 62.78 किलोमीटर चलकर नक्शे पर बनाया दिल, प्रोफेसर का चौथा गिनीज़ वर्ल्ड रिकॉर्ड",
-    "summary": "अर्थशास्त्र के सहायक प्रोफेसर मेजारी मल्लिकार्जुन ने तिरुपति के आसपास 11 घंटे 41 मिनट में 62.78 किलोमीटर पैदल चलकर दिल के आकार की जीपीएस ड्रॉइंग बनाई। यह उनका चौथा गिनीज़ वर्ल्ड रिकॉर्ड है।"
-   },
-   "en": {
-    "title": "Professor walks 62.78 km near Tirupati to draw a heart on the map, sets fourth Guinness World Record",
-    "summary": "Assistant professor of economics Mejari Mallikarjuna walked 62.78 km in 11 hours and 41 minutes around Tirupati, tracing a heart-shaped GPS drawing. It is his fourth Guinness World Record."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhadohi-nakatapur-11-year-old-girl-killed-prasad-dispute-minor-friend-custody-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhadohi-nakatapur-11-year-old-girl-killed-prasad-dispute-minor-friend-custody-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "bhadohi-nakatapur-11-year-old-girl-killed-prasad-dispute-minor-friend-custody-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhadohi-nakatapur-11-year-old-girl-killed-prasad-dispute-minor-friend-custody-december-15.jpg",
-   "publishedAt": "2026-12-15T12:06:29+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Bhadohi",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "भदोही: मंदिर के प्रसाद के विवाद में 11 साल की बच्ची की हत्या, नाबालिग सहेली अभिरक्षा में",
-    "summary": "भदोही जिले के नकटापुर गांव में ब्रह्म बाबा मंदिर के प्रसाद और रुपये के विवाद में 11 साल की श्रद्धा यादव की मौत हो गई। आरोप है कि उसकी नाबालिग सहेली ने उसके सिर पर ईंट से वार किया और उसे तालाब में फेंक दिया। पुलिस ने हत्या का मुकदमा दर्ज कर आरोपी किशोरी को अभिरक्षा में ले लिया है।"
-   },
-   "en": {
-    "title": "Bhadohi: 11-year-old girl killed over temple prasad, minor friend taken into custody",
-    "summary": "An 11-year-old girl, Shraddha Yadav, died after she was allegedly hit on the head with a brick and thrown into a pond following a dispute over prasad and money at the Brahm Baba temple in Nakatapur village of Bhadohi district. Police have registered a murder case and taken her minor friend into custody."
    }
   }
  ]
