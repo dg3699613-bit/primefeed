@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-16T04:00:00+05:30",
+ "updatedAt": "2026-12-16T04:12:23+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lunglei-dc-live-24-schools-anti-tobacco-6000-students-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lunglei-dc-live-24-schools-anti-tobacco-6000-students-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Health",
+   "featured": false,
+   "id": "lunglei-dc-live-24-schools-anti-tobacco-6000-students-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lunglei-dc-live-24-schools-anti-tobacco-6000-students-december-15.jpg",
+   "publishedAt": "2026-12-16T04:12:23+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Diseases",
+   "trending": false,
+   "district": "Lunglei",
+   "state": "Mizoram",
+   "hi": {
+    "title": "लुंगलेई में 24 स्कूलों के छात्र तंबाकू के खिलाफ जुड़े, 6000 छात्रों तक पहुंचेगा अभियान",
+    "summary": "मिज़ोरम के लुंगलेई जिले में नशा मुक्त भारत अभियान के तहत डीसी लाइव कार्यक्रम शुरू हुआ, जिसमें 24 स्कूलों के छात्र वीडियो कॉन्फ्रेंस से जुड़े। जिला प्रशासन का लक्ष्य करीब 100 स्कूलों और 6000 छात्रों तक पहुंचना है।"
+   },
+   "en": {
+    "title": "24 schools join Lunglei anti-tobacco drive, campaign to reach 6,000 students",
+    "summary": "The Lunglei district administration in Mizoram launched the DC LIVE anti-tobacco programme for students under the Nasha Mukt Bharat Abhiyaan, with 24 schools joining by video conference. The campaign aims to reach about 100 schools and 6,000 students."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vinesh-phogat-delhi-high-court-suspension-suspended-january-20-haryana-trials-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vinesh-phogat-delhi-high-court-suspension-suspended-january-20-haryana-trials-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": false,
+   "id": "vinesh-phogat-delhi-high-court-suspension-suspended-january-20-haryana-trials-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vinesh-phogat-delhi-high-court-suspension-suspended-january-20-haryana-trials-december-15.jpg",
+   "publishedAt": "2026-12-16T04:12:23+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Wrestling",
+   "trending": true,
+   "hi": {
+    "title": "विनेश फोगाट को राहत: कोर्ट ने कहा, सस्पेंशन सस्पेंडेड है, आज हरियाणा ट्रायल का रास्ता साफ",
+    "summary": "दिल्ली हाई कोर्ट ने मंगलवार को दोहराया कि भारतीय कुश्ती महासंघ का विनेश फोगाट पर लगाया 6 महीने का प्रतिबंध 20 जनवरी तक लागू नहीं होगा। इससे आज होने वाले हरियाणा राज्य ट्रायल में उनके उतरने का रास्ता साफ हो गया है।"
+   },
+   "en": {
+    "title": "'Suspension is suspended': Court clears Vinesh Phogat for today's Haryana trials",
+    "summary": "The Delhi High Court on Tuesday reiterated that the Wrestling Federation of India's six-month ban on Vinesh Phogat will remain in abeyance till January 20, clearing her way to compete in the Haryana State trials today."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamui-sono-truck-auto-head-on-collision-three-killed-two-injured-nh333-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamui-sono-truck-auto-head-on-collision-three-killed-two-injured-nh333-december-15-hi.mp3",
@@ -3339,50 +3383,6 @@
    "en": {
     "title": "At Lakhisarai kisan mela, minister Vijay Sinha pushes natural farming, promises 50 to 80 percent subsidy on farm machines",
     "summary": "The two-day district-level farmers fair at KRK High School ground entered its second day on Tuesday, with Agriculture Minister Vijay Kumar Sinha speaking on natural farming, machinery subsidy and fertiliser supply."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-parel-best-bus-brake-failure-metro-pillar-five-injured-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-parel-best-bus-brake-failure-metro-pillar-five-injured-december-15-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "mumbai-parel-best-bus-brake-failure-metro-pillar-five-injured-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mumbai-parel-best-bus-brake-failure-metro-pillar-five-injured-december-15.jpg",
-   "publishedAt": "2026-12-15T13:15:35+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Maharashtra",
-   "trending": true,
-   "district": "Mumbai City",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "मुंबई में ब्रेक फेल हुई बेस्ट बस खंभे से टकराई, 5 यात्री घायल",
-    "summary": "दक्षिण मुंबई के परेल में मंगलवार सुबह बेस्ट बस के ब्रेक फेल होने का शक है। चालक ने बड़ा हादसा टालने के लिए बस को मेट्रो के खंभे की ओर मोड़ दिया, जिसमें 2 महिलाओं समेत 5 यात्री घायल हो गए। सभी की हालत स्थिर बताई गई है।"
-   },
-   "en": {
-    "title": "BEST bus rams into pillar after suspected brake failure in Mumbai, 5 passengers injured",
-    "summary": "A BEST bus crashed into a Metro pillar in Parel, south Mumbai, on Tuesday morning after a suspected brake failure. The driver steered the bus towards the pillar to avoid a bigger accident; 5 passengers, including 2 women, were injured and are stable."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-erase-madras-high-court-christianity-remarks-article-142-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-erase-madras-high-court-christianity-remarks-article-142-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "supreme-court-erase-madras-high-court-christianity-remarks-article-142-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/supreme-court-erase-madras-high-court-christianity-remarks-article-142-december-15.jpg",
-   "publishedAt": "2026-12-15T13:15:35+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "hi": {
-    "title": "ईसाई समुदाय पर मद्रास हाई कोर्ट की टिप्पणियां मिटाएंगे: सुप्रीम कोर्ट ने जजों को धर्म पर सामान्य टिप्पणी से रोका",
-    "summary": "सुप्रीम कोर्ट ने मंगलवार को कहा कि वह मद्रास हाई कोर्ट के फैसले में ईसाई समुदाय पर की गई सामान्य टिप्पणियों को अनुच्छेद 142 के तहत हटाएगा। कोर्ट ने कहा कि धर्म, संस्थाओं और समुदायों पर सामान्य टिप्पणियों से बचना चाहिए, जब तक वे मामले के लिए जरूरी न हों।"
-   },
-   "en": {
-    "title": "We will erase Madras High Court remarks on Christianity: Supreme Court tells judges to avoid sweeping comments on religion",
-    "summary": "The Supreme Court said on Tuesday it will use Article 142 to expunge the general comments on the Christian community in a Madras High Court judgment. General observations on religions, institutions and communities must be eschewed unless central to the case, the court said."
    }
   }
  ]
