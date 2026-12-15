@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-16T00:34:30+05:30",
+ "updatedAt": "2026-12-16T00:43:53+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jangaon-leopard-crosses-nh-163-station-ghanpur-dashcam-forest-alert-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jangaon-leopard-crosses-nh-163-station-ghanpur-dashcam-forest-alert-december-15-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "jangaon-leopard-crosses-nh-163-station-ghanpur-dashcam-forest-alert-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jangaon-leopard-crosses-nh-163-station-ghanpur-dashcam-forest-alert-december-15.jpg",
+   "publishedAt": "2026-12-16T00:43:53+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": false,
+   "district": "Jangaon",
+   "state": "Telangana",
+   "hi": {
+    "title": "जनगांव में राष्ट्रीय राजमार्ग पर तेंदुआ सड़क पार करता दिखा, डैशकैम वीडियो वायरल; 3 गांवों में अलर्ट",
+    "summary": "स्टेशन घनपुर मंडल में राघवापुर चौराहे के पास तेंदुआ राष्ट्रीय राजमार्ग 163 पार करता कैमरे में कैद हुआ। पुलिस और वन विभाग ने इप्पागुडेम, राघवापुर और मीडिगोंडा के लोगों को रात में अकेले न निकलने की सलाह दी है।"
+   },
+   "en": {
+    "title": "Leopard crosses NH-163 in Jangaon, dashcam video goes viral; alert in 3 villages",
+    "summary": "A leopard was caught on a car dashcam crossing National Highway 163 near Raghavapur crossroad in Station Ghanpur mandal. Police and forest officials have told residents of Ippagudem, Raghavapur and Meedigonda not to venture out alone at night."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chennai-music-academy-100th-annual-conference-vijay-jayanthi-kumaresh-award-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chennai-music-academy-100th-annual-conference-vijay-jayanthi-kumaresh-award-december-16-hi.mp3",
@@ -3382,29 +3405,6 @@
    "en": {
     "title": "Chandel: 95 acres of illegal poppy destroyed in Tuikong hills, 2 huts burnt",
     "summary": "A joint team of security forces and officials destroyed around 95 acres of illicit poppy cultivation in the hills of Tuikong village under Khengjoy sub-division in Manipur's Chandel district on Monday. Two huts at the site were also burnt down."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hailakandi-mla-milon-das-citizenship-row-assam-assembly-akhil-gogoi-suspended-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hailakandi-mla-milon-das-citizenship-row-assam-assembly-akhil-gogoi-suspended-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "hailakandi-mla-milon-das-citizenship-row-assam-assembly-akhil-gogoi-suspended-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hailakandi-mla-milon-das-citizenship-row-assam-assembly-akhil-gogoi-suspended-december-14.jpg",
-   "publishedAt": "2026-12-15T10:29:43+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Regional Parties",
-   "trending": true,
-   "district": "Hailakandi",
-   "state": "Assam",
-   "hi": {
-    "title": "हैलाकांडी विधायक मिलोन दास की नागरिकता पर असम विधानसभा में हंगामा, अखिल गोगोई निलंबित, कांग्रेस का वॉकआउट",
-    "summary": "हैलाकांडी से भाजपा विधायक मिलोन दास की नागरिकता पर उठे सवालों को लेकर सोमवार को असम विधानसभा में जमकर हंगामा हुआ। स्पीकर ने रायजोर दल के अखिल गोगोई को दिन भर के लिए निलंबित कर दिया, वहीं चर्चा न मिलने पर कांग्रेस विधायक सदन से वॉकआउट कर गए। सरकार ने कहा कि दास भारतीय नागरिक हैं।"
-   },
-   "en": {
-    "title": "Hailakandi MLA Milon Das citizenship row rocks Assam Assembly, Akhil Gogoi suspended, Congress walks out",
-    "summary": "The Assam Assembly witnessed stormy scenes on Monday over questions raised on the citizenship of Hailakandi BJP MLA Milon Das. The Speaker suspended Raijor Dal legislator Akhil Gogoi for the day, while Congress members staged a walkout after being denied a discussion. The government asserted Das is an Indian citizen."
    }
   }
  ]
