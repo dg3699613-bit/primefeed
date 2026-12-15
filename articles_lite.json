@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-15T08:54:05+05:30",
+ "updatedAt": "2026-12-15T09:08:33+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sindhudurg-shiv-sena-district-chief-sanju-parab-attacked-insuli-dhaba-revolver-allegation-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sindhudurg-shiv-sena-district-chief-sanju-parab-attacked-insuli-dhaba-revolver-allegation-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "sindhudurg-shiv-sena-district-chief-sanju-parab-attacked-insuli-dhaba-revolver-allegation-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sindhudurg-shiv-sena-district-chief-sanju-parab-attacked-insuli-dhaba-revolver-allegation-december-15.jpg",
+   "publishedAt": "2026-12-15T09:08:33+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Sindhudurg",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "सिंधुदुर्ग में शिवसेना जिल्हाप्रमुख संजू परब पर ढाबे पर हमला, सिर पर रिवॉल्वर रखने का आरोप",
+    "summary": "सिंधुदुर्ग में शिवसेना (शिंदे गुट) के जिल्हाप्रमुख और सावंतवाडी के पूर्व नगराध्यक्ष संजू परब और उनके साथियों पर बांदा-इन्सुली के एक ढाबे पर देर रात हमला हुआ। परब ने आरोप लगाया कि भाजपा प्रदेश अध्यक्ष रवींद्र चव्हाण के बहनोई ने उनके सिर पर रिवॉल्वर रखकर मारपीट की। गुस्साए कार्यकर्ताओं ने मुंबई-गोवा महामार्ग रोक दिया और पुलिस ने ढाबा बंद करा दिया।"
+   },
+   "en": {
+    "title": "Shiv Sena district chief Sanju Parab attacked at Sindhudurg dhaba, alleges revolver was held to his head",
+    "summary": "Shiv Sena (Shinde faction) district chief and former Sawantwadi municipal council president Sanju Parab and his associates were attacked late at night at a dhaba in Banda-Insuli in Sindhudurg. Parab alleged that BJP state president Ravindra Chavan's brother-in-law held a revolver to his head and beat him. Angry workers blocked the Mumbai-Goa highway and police shut the dhaba."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bigg-boss-20-amrapali-dubey-midweek-eviction-top-five-finalists-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bigg-boss-20-amrapali-dubey-midweek-eviction-top-five-finalists-december-15-hi.mp3",
+   "breaking": false,
+   "category": "Entertainment",
+   "featured": false,
+   "id": "bigg-boss-20-amrapali-dubey-midweek-eviction-top-five-finalists-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bigg-boss-20-amrapali-dubey-midweek-eviction-top-five-finalists-december-15.jpg",
+   "publishedAt": "2026-12-15T09:08:33+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "TV",
+   "trending": true,
+   "hi": {
+    "title": "बिग बॉस 20: फिनाले से पहले आम्रपाली दुबे मिड-वीक एविक्शन में बाहर, टॉप 5 फाइनलिस्ट तय",
+    "summary": "बिग बॉस 20 के फिनाले वीक में भोजपुरी अभिनेत्री आम्रपाली दुबे मिड-वीक एविक्शन में घर से बाहर हो गई हैं। उनके बाहर होने के बाद शो को टॉप 5 फाइनलिस्ट मिल गए हैं, काजी तौकीर, अरिशफा खान, गुल्लू, यंग डीएसए और स्काउट ओपी। ग्रैंड फिनाले 20 दिसंबर को होगा, हालांकि मेकर्स ने एविक्शन की आधिकारिक पुष्टि अभी नहीं की है।"
+   },
+   "en": {
+    "title": "Bigg Boss 20: Amrapali Dubey out in mid-week eviction before finale, top five finalists decided",
+    "summary": "Bhojpuri actor Amrapali Dubey has been eliminated from Bigg Boss 20 in a mid-week eviction in finale week. With her exit, the show has its top five finalists, Qazi Touqeer, Arishfa Khan, Gullu, Yung DSA and Scout OP. The grand finale is on 20 December, though the makers have not yet officially confirmed the eviction."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/latehar-bhediganjhar-primary-school-55-children-study-thatch-shed-dilapidated-building-december-14-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/latehar-bhediganjhar-primary-school-55-children-study-thatch-shed-dilapidated-building-december-14-hi.mp3",
@@ -3367,50 +3411,6 @@
    "en": {
     "title": "Woman BLO crushed by metro lifter vehicle near DM residence in Agra",
     "summary": "Lakshmi Rani, an anganwadi worker serving as a booth level officer, was run over by a metro construction lifter vehicle on MG Road on Sunday afternoon while walking home from duty. The driver is in custody and her family is demanding compensation."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indian-coast-guard-assistant-commandant-170-posts-apply-december-27-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indian-coast-guard-assistant-commandant-170-posts-apply-december-27-december-14-hi.mp3",
-   "breaking": false,
-   "category": "Rozgar",
-   "featured": false,
-   "id": "indian-coast-guard-assistant-commandant-170-posts-apply-december-27-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/indian-coast-guard-assistant-commandant-170-posts-apply-december-27-december-14.jpg",
-   "publishedAt": "2026-12-14T17:15:58+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Sarkari Naukri",
-   "trending": true,
-   "hi": {
-    "title": "तटरक्षक बल में असिस्टेंट कमांडेंट के 170 पद, आवेदन शुरू, 27 दिसंबर आखिरी तारीख",
-    "summary": "भारतीय तटरक्षक बल के 2028 कोर्स के लिए जनरल ड्यूटी और टेक्निकल शाखा में 170 पदों पर आवेदन सोमवार से शुरू हो गए हैं। आवेदन की आखिरी तारीख 27 दिसंबर रात 11:30 बजे है।"
-   },
-   "en": {
-    "title": "Coast Guard opens 170 Assistant Commandant posts, apply by December 27",
-    "summary": "Applications opened on Monday for 170 Assistant Commandant posts in the General Duty and Technical branches for the Indian Coast Guard's 2028 course. The last date to apply online is 11:30 pm on December 27."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-families-protest-lathicharge-section-163-kulti-december-14-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-families-protest-lathicharge-section-163-kulti-december-14-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "chinakuri-mine-families-protest-lathicharge-section-163-kulti-december-14",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-families-protest-lathicharge-section-163-kulti-december-14.jpg",
-   "publishedAt": "2026-12-14T17:13:58+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "West Bengal",
-   "trending": true,
-   "district": "Paschim Bardhaman",
-   "state": "West Bengal",
-   "hi": {
-    "title": "चिनाकुरी खदान के बाहर फंसे मजदूरों के परिजनों का प्रदर्शन, पुलिस का लाठीचार्ज, धारा 163 लागू",
-    "summary": "आसनसोल की चिनाकुरी नंबर 3 खदान के बाहर सोमवार को परिजनों ने बचाव में देरी और जानकारी न मिलने पर प्रदर्शन किया। पुलिस ने लाठीचार्ज किया, कुछ लोगों को हिरासत में लिया और इलाके में धारा 163 के तहत प्रतिबंध लगा दिए।"
-   },
-   "en": {
-    "title": "Families of trapped Chinakuri miners protest outside colliery, police lathicharge, Section 163 imposed",
-    "summary": "Relatives of miners trapped in the Chinakuri No. 3 colliery near Asansol protested on Monday over rescue delays and lack of information. Police resorted to a lathicharge, detained a few protesters and imposed Section 163 restrictions."
    }
   }
  ]
