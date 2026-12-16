@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-16T23:17:10+05:30",
+ "updatedAt": "2026-12-16T23:29:17+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajnandgaon-kaurinbhatha-illegal-plotting-jcb-roads-drains-demolished-rs-20-22-crore-land-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajnandgaon-kaurinbhatha-illegal-plotting-jcb-roads-drains-demolished-rs-20-22-crore-land-december-16-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "rajnandgaon-kaurinbhatha-illegal-plotting-jcb-roads-drains-demolished-rs-20-22-crore-land-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajnandgaon-kaurinbhatha-illegal-plotting-jcb-roads-drains-demolished-rs-20-22-crore-land-december-16.jpg",
+   "publishedAt": "2026-12-16T23:29:17+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Rajnandgaon",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "राजनांदगांव में 20 से 22 करोड़ की भूमि पर अवैध प्लॉटिंग पर जेसीबी चली, सड़कें और नालियां तोड़ीं",
+    "summary": "राजनांदगांव के कौरिनभाठा में नगर तथा ग्राम निवेश और राजस्व विभाग की संयुक्त टीम ने अवैध प्लॉटिंग के खिलाफ कार्रवाई करते हुए जेसीबी से अवैध रूप से बनी आंतरिक सड़कों और पक्की नालियों को हटा दिया। प्रशासन ने लोगों से प्लॉट खरीदने से पहले वैध अनुमतियों की जांच कराने की अपील की है।"
+   },
+   "en": {
+    "title": "JCBs raze illegal plotting roads and drains on Rs 20-22 crore land in Rajnandgaon's Kaurinbhatha",
+    "summary": "A joint team of the Town and Country Planning and Revenue departments acted against illegal plotting in Rajnandgaon's Kaurinbhatha area on Wednesday, using JCB machines to remove illegally built internal roads and paved drains. The administration has appealed to people to verify legal approvals before buying any plot."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karimnagar-bandi-sanjay-nhm-recruitment-probe-rs-1-3-lakh-bribe-allegations-rajanna-sircilla-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karimnagar-bandi-sanjay-nhm-recruitment-probe-rs-1-3-lakh-bribe-allegations-rajanna-sircilla-december-16-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "karimnagar-bandi-sanjay-nhm-recruitment-probe-rs-1-3-lakh-bribe-allegations-rajanna-sircilla-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/karimnagar-bandi-sanjay-nhm-recruitment-probe-rs-1-3-lakh-bribe-allegations-rajanna-sircilla-december-16.jpg",
+   "publishedAt": "2026-12-16T23:29:17+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": true,
+   "district": "Karimnagar",
+   "state": "Telangana",
+   "hi": {
+    "title": "एनएचएम भर्ती में 1 से 3 लाख रुपये लेने के आरोप, करीमनगर और राजन्ना सिरसिला में जांच के आदेश",
+    "summary": "केंद्रीय गृह राज्य मंत्री बंदी संजय कुमार ने करीमनगर में दिशा बैठक में पिछले 6 साल की राष्ट्रीय स्वास्थ्य मिशन (एनएचएम) भर्ती में गड़बड़ी की शिकायतों पर दोनों जिलों के कलेक्टरों को व्यापक जांच के निर्देश दिए। उन्होंने कहा कि आरोप साबित हुए तो नियुक्तियां रद्द होंगी और जरूरत पड़ी तो वह भ्रष्टाचार निरोधक ब्यूरो (एसीबी) से जांच की मांग करेंगे।"
+   },
+   "en": {
+    "title": "Rs 1-3 lakh bribe allegations in NHM recruitment, probe ordered in Karimnagar and Rajanna Sircilla",
+    "summary": "Union Minister of State for Home Affairs Bandi Sanjay Kumar directed the Collectors of Karimnagar and Rajanna Sircilla to order a comprehensive inquiry into complaints of irregularities in National Health Mission (NHM) recruitment over the past 6 years. He said appointments would be cancelled if the allegations are proved and warned he would seek an Anti-Corruption Bureau (ACB) probe if needed."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/botad-barwala-assam-rifles-jawan-rahul-thakor-guard-of-honour-last-rites-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/botad-barwala-assam-rifles-jawan-rahul-thakor-guard-of-honour-last-rites-december-16-hi.mp3",
@@ -131,8 +177,8 @@
    "district": "Paschim Bardhaman",
    "state": "West Bengal",
    "hi": {
-    "title": "चिनाकुरी खदान हादसा: हर मृतक मजदूर के परिवार को 97 लाख रुपये, एक सदस्य को नौकरी और घर का ऐलान",
-    "summary": "पश्चिम बंगाल के मुख्यमंत्री सुवेंदु अधिकारी ने चिनाकुरी खदान धमाके में मारे गए हर मजदूर के परिवार को 97 लाख रुपये मुआवजे का ऐलान किया है। इसमें 77 लाख रुपये कोल इंडिया और 20 लाख रुपये राज्य सरकार देगी। परिवार के एक सदस्य को पास की खदान में नौकरी, बच्चों की पढ़ाई और स्थायी घर की मदद भी दी जाएगी।"
+    "title": "चिनाकुरी खदान हादसा: हर मृतक मजदूर के परिवार को 97 लाख रुपये, 1 सदस्य को नौकरी और घर का ऐलान",
+    "summary": "पश्चिम बंगाल के मुख्यमंत्री सुवेंदु अधिकारी ने चिनाकुरी खदान धमाके में मारे गए हर मजदूर के परिवार को 97 लाख रुपये मुआवजे का ऐलान किया है। इसमें 77 लाख रुपये कोल इंडिया और 20 लाख रुपये राज्य सरकार देगी। परिवार के 1 सदस्य को पास की खदान में नौकरी, बच्चों की पढ़ाई और स्थायी घर की मदद भी दी जाएगी।"
    },
    "en": {
     "title": "Chinakuri mine blast: Rs 97 lakh for each dead worker's family, plus a job and a home",
@@ -3349,50 +3395,6 @@
    "en": {
     "title": "Paddy sacks on the highway: Bargarh farmers block NH-53, nearly 100 detained",
     "summary": "Hundreds of farmers blocked National Highway 53 at Debahal in Odisha's Bargarh district on Tuesday over delayed paddy procurement tokens. Police detained nearly 100 protesters, including women, and released them in the evening."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuba-pardons-709-prisoners-before-christmas-pope-leo-december-16-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuba-pardons-709-prisoners-before-christmas-pope-leo-december-16-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "cuba-pardons-709-prisoners-before-christmas-pope-leo-december-16",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cuba-pardons-709-prisoners-before-christmas-pope-leo-december-16.jpg",
-   "publishedAt": "2026-12-16T10:15:13+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": true,
-   "hi": {
-    "title": "क्रिसमस से पहले क्यूबा में बड़ी रिहाई: 709 कैदियों को राष्ट्रपति माफी, पोप लियो को दी गई जानकारी",
-    "summary": "क्यूबा ने क्रिसमस से पहले 709 कैदियों को राष्ट्रपति माफी देने का ऐलान किया है। यह इस साल रिहाई का तीसरा दौर है। सरकार ने कहा कि उसने यह फैसला पोप लियो तक पहुंचा दिया है, लेकिन लाभ पाने वालों के नाम नहीं बताए।"
-   },
-   "en": {
-    "title": "Christmas pardon in Cuba: 709 prisoners to walk free, Pope Leo informed",
-    "summary": "Cuba has announced presidential pardons for 709 prisoners ahead of Christmas, its third round of releases this year. The government said it had conveyed the decision to Pope Leo, but did not name those who will benefit."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-death-toll-18-ten-bodies-still-inside-40-trapped-december-16-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-death-toll-18-ten-bodies-still-inside-40-trapped-december-16-hi.mp3",
-   "breaking": true,
-   "category": "State & Local",
-   "featured": false,
-   "id": "chinakuri-mine-death-toll-18-ten-bodies-still-inside-40-trapped-december-16",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-death-toll-18-ten-bodies-still-inside-40-trapped-december-16.jpg",
-   "publishedAt": "2026-12-16T10:05:21+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "West Bengal",
-   "trending": true,
-   "district": "Paschim Bardhaman",
-   "state": "West Bengal",
-   "hi": {
-    "title": "चिनाकुड़ी खदान में मौत का आंकड़ा 18, 10 शव अब भी अंदर, करीब 40 मजदूर फंसे",
-    "summary": "पश्चिम बर्दवान की चिनाकुड़ी नंबर 3 खदान में विस्फोट के बाद मौत का आंकड़ा बढ़कर 18 हो गया है। 8 शव बाहर लाए जा चुके हैं, 10 अंदर ही मिले हैं और करीब 40 मजदूरों के अब भी फंसे होने की आशंका है।"
-   },
-   "en": {
-    "title": "Chinakuri mine death toll rises to 18, 10 bodies still inside, around 40 workers feared trapped",
-    "summary": "The death toll in the Chinakuri No. 3 coal mine explosion in Paschim Bardhaman has risen to 18. Eight bodies have been brought out, 10 more have been located inside, and around 40 workers are still feared trapped."
    }
   }
  ]
