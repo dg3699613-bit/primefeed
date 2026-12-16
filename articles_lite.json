@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-16T09:58:01+05:30",
+ "updatedAt": "2026-12-16T10:05:21+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-death-toll-18-ten-bodies-still-inside-40-trapped-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-death-toll-18-ten-bodies-still-inside-40-trapped-december-16-hi.mp3",
+   "breaking": true,
+   "category": "State & Local",
+   "featured": true,
+   "id": "chinakuri-mine-death-toll-18-ten-bodies-still-inside-40-trapped-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-death-toll-18-ten-bodies-still-inside-40-trapped-december-16.jpg",
+   "publishedAt": "2026-12-16T10:05:21+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "West Bengal",
+   "trending": true,
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "चिनाकुड़ी खदान में मौत का आंकड़ा 18, 10 शव अब भी अंदर, करीब 40 मजदूर फंसे",
+    "summary": "पश्चिम बर्दवान की चिनाकुड़ी नंबर 3 खदान में विस्फोट के बाद मौत का आंकड़ा बढ़कर 18 हो गया है। 8 शव बाहर लाए जा चुके हैं, 10 अंदर ही मिले हैं और करीब 40 मजदूरों के अब भी फंसे होने की आशंका है।"
+   },
+   "en": {
+    "title": "Chinakuri mine death toll rises to 18, 10 bodies still inside, around 40 workers feared trapped",
+    "summary": "The death toll in the Chinakuri No. 3 coal mine explosion in Paschim Bardhaman has risen to 18. Eight bodies have been brought out, 10 more have been located inside, and around 40 workers are still feared trapped."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bastar-438-panchayat-sarpanchs-indefinite-strike-jagdalpur-seven-demands-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bastar-438-panchayat-sarpanchs-indefinite-strike-jagdalpur-seven-demands-december-16-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "bastar-438-panchayat-sarpanchs-indefinite-strike-jagdalpur-seven-demands-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bastar-438-panchayat-sarpanchs-indefinite-strike-jagdalpur-seven-demands-december-16.jpg",
+   "publishedAt": "2026-12-16T10:05:21+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Bastar",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "बस्तर की 438 पंचायतों के सरपंच अनिश्चितकालीन हड़ताल पर, 10 लाख की सरपंच निधि समेत 7 मांगें",
+    "summary": "बस्तर जिले की 438 ग्राम पंचायतों के सरपंचों ने जगदलपुर के मंडी प्रांगण से अनिश्चितकालीन हड़ताल शुरू कर दी है। मनरेगा का लंबित भुगतान, मानदेय, बीमा और हर सरपंच के लिए 10 लाख रुपये की निधि उनकी प्रमुख मांगों में है।"
+   },
+   "en": {
+    "title": "Sarpanchs of 438 Bastar panchayats on indefinite strike in Jagdalpur over seven demands, including Rs 10 lakh fund",
+    "summary": "Sarpanchs of 438 gram panchayats in Bastar district have begun an indefinite strike at Jagdalpur's mandi premises. Pending MGNREGA payments, honorarium, insurance and a Rs 10 lakh fund for every sarpanch are among their main demands."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-minor-rape-accused-rohit-verma-shot-arrested-police-encounter-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-minor-rape-accused-rohit-verma-shot-arrested-police-encounter-december-16-hi.mp3",
@@ -96,7 +142,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-toll-rises-eight-three-more-bodies-recovered-50-trapped-december-16-hi.mp3",
    "breaking": true,
    "category": "State & Local",
-   "featured": true,
+   "featured": false,
    "id": "chinakuri-mine-toll-rises-eight-three-more-bodies-recovered-50-trapped-december-16",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-toll-rises-eight-three-more-bodies-recovered-50-trapped-december-16.jpg",
    "publishedAt": "2026-12-16T09:39:25+05:30",
@@ -3311,52 +3357,6 @@
    "en": {
     "title": "'I will not spare anyone': Supreme Court issues contempt notice to Noida Bar over Lok Adalat attack",
     "summary": "The Supreme Court has initiated criminal contempt proceedings against the Gautam Buddha Nagar Bar Association over the alleged beating of litigants during the National Lok Adalat at Surajpur court complex on December 12."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijayapura-app-syed-asifulla-qadri-murder-six-arrested-revenge-2023-hyder-nadaf-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijayapura-app-syed-asifulla-qadri-murder-six-arrested-revenge-2023-hyder-nadaf-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "vijayapura-app-syed-asifulla-qadri-murder-six-arrested-revenge-2023-hyder-nadaf-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vijayapura-app-syed-asifulla-qadri-murder-six-arrested-revenge-2023-hyder-nadaf-december-15.jpg",
-   "publishedAt": "2026-12-15T19:01:30+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Vijayapura",
-   "state": "Karnataka",
-   "hi": {
-    "title": "विजयपुरा में सरकारी वकील की हत्या में 6 आरोपी गिरफ्तार, पुलिस बोली- 2023 के कत्ल का बदला था मकसद",
-    "summary": "विजयपुरा पुलिस ने सहायक लोक अभियोजक सैयद आसिफुल्ला कादरी की हत्या में 6 आरोपियों को गिरफ्तार किया है। पुलिस के मुताबिक हत्या 2023 में हैदर नदाफ की हत्या का बदला लेने के लिए की गई, जिसमें कादरी दूसरे आरोपी थे।"
-   },
-   "en": {
-    "title": "Six arrested in Vijayapura prosecutor's murder; police say it was revenge for 2023 killing",
-    "summary": "Vijayapura police have arrested six accused in the murder of Assistant Public Prosecutor Syed Asifulla Qadri. Police say the killing was revenge for the 2023 murder of Hyder Nadaf, in which Qadri was the second accused."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amritsar-rahul-gandhi-golden-temple-black-flags-protest-visnagar-gurdwara-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amritsar-rahul-gandhi-golden-temple-black-flags-protest-visnagar-gurdwara-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "amritsar-rahul-gandhi-golden-temple-black-flags-protest-visnagar-gurdwara-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amritsar-rahul-gandhi-golden-temple-black-flags-protest-visnagar-gurdwara-december-15.jpg",
-   "publishedAt": "2026-12-15T19:01:30+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Congress",
-   "trending": true,
-   "district": "Amritsar",
-   "state": "Punjab",
-   "hi": {
-    "title": "स्वर्ण मंदिर पहुंचे राहुल गांधी को दिखाए गए काले झंडे, विसनगर गुरुद्वारा तोड़ने पर फगवाड़ा रैली से मोदी पर हमला",
-    "summary": "अमृतसर में श्री हरमंदिर साहिब के पास प्रदर्शनकारियों ने राहुल गांधी के खिलाफ काले झंडे दिखाए और नारे लगाए। इससे पहले फगवाड़ा की इंसाफ रैली में राहुल ने गुजरात के विसनगर में गुरुद्वारा तोड़े जाने पर भाजपा सरकार को घेरा था।"
-   },
-   "en": {
-    "title": "Black flags shown to Rahul Gandhi near Golden Temple after he attacks Modi over Visnagar gurdwara demolition",
-    "summary": "Protesters waved black flags and raised slogans against Rahul Gandhi near Sri Harmandir Sahib in Amritsar. Earlier at the Phagwara Insaaf Rally, he had attacked the BJP government over the demolition of a gurdwara in Visnagar, Gujarat."
    }
   }
  ]
