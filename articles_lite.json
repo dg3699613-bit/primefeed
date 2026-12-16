@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-16T17:40:14+05:30",
+ "updatedAt": "2026-12-16T17:49:36+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-gangasagar-mela-fare-halved-70-rupees-16-volvo-buses-11-routes-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-gangasagar-mela-fare-halved-70-rupees-16-volvo-buses-11-routes-december-16-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "kolkata-gangasagar-mela-fare-halved-70-rupees-16-volvo-buses-11-routes-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kolkata-gangasagar-mela-fare-halved-70-rupees-16-volvo-buses-11-routes-december-16.jpg",
+   "publishedAt": "2026-12-16T17:49:36+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "West Bengal",
+   "trending": true,
+   "district": "Kolkata",
+   "state": "West Bengal",
+   "hi": {
+    "title": "गंगासागर जाने का खर्च आधा, 145 रुपये की जगह अब 70 रुपये; 11 रूटों पर 16 वोल्वो बसें भी शुरू",
+    "summary": "मुख्यमंत्री शुभेंदु अधिकारी ने करुणामयी बस टर्मिनस से 11 रूटों पर 16 सरकारी वोल्वो बसों को हरी झंडी दिखाई। इसी कार्यक्रम में उन्होंने गंगासागर मेले के लिए बस और वेसल का किराया 145 रुपये से घटाकर 70 रुपये करने की घोषणा की।"
+   },
+   "en": {
+    "title": "Gangasagar travel cost halved to Rs 70 from Rs 145, 16 Volvo buses launched on 11 routes",
+    "summary": "Chief Minister Suvendu Adhikari flagged off 16 state Volvo buses on 11 routes from Karunamoyee bus terminus. At the same event he announced that the bus and vessel fare for the Gangasagar Mela has been cut from Rs 145 to Rs 70."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rohit-sharma-179-off-122-ninth-150-plus-odi-score-india-sri-lanka-bengaluru-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rohit-sharma-179-off-122-ninth-150-plus-odi-score-india-sri-lanka-bengaluru-december-16-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": false,
+   "id": "rohit-sharma-179-off-122-ninth-150-plus-odi-score-india-sri-lanka-bengaluru-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rohit-sharma-179-off-122-ninth-150-plus-odi-score-india-sri-lanka-bengaluru-december-16.jpg",
+   "publishedAt": "2026-12-16T17:49:36+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cricket",
+   "trending": true,
+   "hi": {
+    "title": "रोहित शर्मा का 122 गेंदों में 179 रन का तूफान, दोहरे शतक से 21 रन दूर रह गए",
+    "summary": "बेंगलुरु में श्रीलंका के खिलाफ दूसरे वनडे में रोहित शर्मा ने 16 चौकों और 11 छक्कों से 179 रन बनाए। यह उनके वनडे करियर का नौवां 150 से ज्यादा का स्कोर है।"
+   },
+   "en": {
+    "title": "Rohit Sharma smashes 179 off 122 balls, falls 21 short of fourth ODI double century",
+    "summary": "Rohit Sharma hit 16 fours and 11 sixes in his 179 against Sri Lanka in the second ODI in Bengaluru. It is the ninth 150-plus score of his ODI career."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-berhampur-police-rescue-50-missing-minor-girls-operation-homecoming-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-berhampur-police-rescue-50-missing-minor-girls-operation-homecoming-december-16-hi.mp3",
@@ -3315,50 +3359,6 @@
    "en": {
     "title": "Man City rout 10-man Bradford 5-0 to reach Carabao Cup semi-finals",
     "summary": "Defending champions Manchester City thrashed 10-man Bradford City 5-0 at the Etihad Stadium on Tuesday night to cruise into the League Cup semi-finals, with Rayan Cherki setting up three goals and scoring one himself."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lunglei-dc-live-24-schools-anti-tobacco-6000-students-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lunglei-dc-live-24-schools-anti-tobacco-6000-students-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Health",
-   "featured": false,
-   "id": "lunglei-dc-live-24-schools-anti-tobacco-6000-students-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lunglei-dc-live-24-schools-anti-tobacco-6000-students-december-15.jpg",
-   "publishedAt": "2026-12-16T04:12:23+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Diseases",
-   "trending": false,
-   "district": "Lunglei",
-   "state": "Mizoram",
-   "hi": {
-    "title": "लुंगलेई में 24 स्कूलों के छात्र तंबाकू के खिलाफ जुड़े, 6000 छात्रों तक पहुंचेगा अभियान",
-    "summary": "मिज़ोरम के लुंगलेई जिले में नशा मुक्त भारत अभियान के तहत डीसी लाइव कार्यक्रम शुरू हुआ, जिसमें 24 स्कूलों के छात्र वीडियो कॉन्फ्रेंस से जुड़े। जिला प्रशासन का लक्ष्य करीब 100 स्कूलों और 6000 छात्रों तक पहुंचना है।"
-   },
-   "en": {
-    "title": "24 schools join Lunglei anti-tobacco drive, campaign to reach 6,000 students",
-    "summary": "The Lunglei district administration in Mizoram launched the DC LIVE anti-tobacco programme for students under the Nasha Mukt Bharat Abhiyaan, with 24 schools joining by video conference. The campaign aims to reach about 100 schools and 6,000 students."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vinesh-phogat-delhi-high-court-suspension-suspended-january-20-haryana-trials-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vinesh-phogat-delhi-high-court-suspension-suspended-january-20-haryana-trials-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "vinesh-phogat-delhi-high-court-suspension-suspended-january-20-haryana-trials-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vinesh-phogat-delhi-high-court-suspension-suspended-january-20-haryana-trials-december-15.jpg",
-   "publishedAt": "2026-12-16T04:12:23+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Wrestling",
-   "trending": true,
-   "hi": {
-    "title": "विनेश फोगाट को राहत: कोर्ट ने कहा, सस्पेंशन सस्पेंडेड है, आज हरियाणा ट्रायल का रास्ता साफ",
-    "summary": "दिल्ली हाई कोर्ट ने मंगलवार को दोहराया कि भारतीय कुश्ती महासंघ का विनेश फोगाट पर लगाया 6 महीने का प्रतिबंध 20 जनवरी तक लागू नहीं होगा। इससे आज होने वाले हरियाणा राज्य ट्रायल में उनके उतरने का रास्ता साफ हो गया है।"
-   },
-   "en": {
-    "title": "'Suspension is suspended': Court clears Vinesh Phogat for today's Haryana trials",
-    "summary": "The Delhi High Court on Tuesday reiterated that the Wrestling Federation of India's six-month ban on Vinesh Phogat will remain in abeyance till January 20, clearing her way to compete in the Haryana State trials today."
    }
   }
  ]
