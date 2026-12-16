@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-16T18:03:35+05:30",
+ "updatedAt": "2026-12-16T18:11:30+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/muzaffarnagar-minor-girl-murder-delhi-four-arrested-1000-cctv-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/muzaffarnagar-minor-girl-murder-delhi-four-arrested-1000-cctv-december-16-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "muzaffarnagar-minor-girl-murder-delhi-four-arrested-1000-cctv-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/muzaffarnagar-minor-girl-murder-delhi-four-arrested-1000-cctv-december-16.jpg",
+   "publishedAt": "2026-12-16T18:11:30+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Muzaffarnagar",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "दिल्ली में नाबालिग की हत्या, मुजफ्फरनगर में जलाया शव; 1000 से ज़्यादा CCTV खंगालकर 4 आरोपी गिरफ्तार",
+    "summary": "मुजफ्फरनगर पुलिस ने 2 दिसंबर को हाईवे के पास मिले जले शव का रहस्य सुलझाने का दावा किया है। पुलिस के मुताबिक दिल्ली के विकासपुरी में नाबालिग से ज़बरदस्ती की कोशिश और विरोध के बाद उसकी हत्या की गई, फिर शव मुजफ्फरनगर लाकर जला दिया गया। तीन भाइयों समेत 4 आरोपी गिरफ्तार हैं।"
+   },
+   "en": {
+    "title": "Minor killed in Delhi, body burnt in Muzaffarnagar; four arrested after 1,000 CCTV cameras scanned",
+    "summary": "Muzaffarnagar police say they have cracked the case of the burnt body found near the highway on December 2. The minor, who worked as a domestic help in Delhi's Vikaspuri, was allegedly killed after resisting an attempted sexual assault, and her body was brought to Muzaffarnagar and set on fire. Three brothers and an associate have been arrested."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-397-for-8-rohit-179-ishan-64-sri-lanka-second-odi-bengaluru-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-397-for-8-rohit-179-ishan-64-sri-lanka-second-odi-bengaluru-december-16-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": true,
+   "id": "india-397-for-8-rohit-179-ishan-64-sri-lanka-second-odi-bengaluru-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-397-for-8-rohit-179-ishan-64-sri-lanka-second-odi-bengaluru-december-16.jpg",
+   "publishedAt": "2026-12-16T18:11:30+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cricket",
+   "trending": true,
+   "hi": {
+    "title": "रोहित के 179 के बाद भी भारत 400 से चूका, श्रीलंका के सामने 397/8 का पहाड़",
+    "summary": "बेंगलुरु में दूसरे वनडे में भारत ने 50 ओवर में 397/8 बनाए। रोहित शर्मा ने 122 गेंदों में 179 रन ठोके, ईशान किशन ने 64 और शुभमन गिल ने 52 रन बनाए। आखिरी ओवरों में विकेट गिरने से भारत 400 का आंकड़ा नहीं छू सका। श्रीलंका को सीरीज़ जीतने के लिए 398 रन चाहिए।"
+   },
+   "en": {
+    "title": "Rohit's 179 lifts India to 397/8, but 400 slips away against Sri Lanka",
+    "summary": "India made 397/8 in 50 overs in the second ODI in Bengaluru. Rohit Sharma smashed 179 off 122 balls, Ishan Kishan made 64 and Shubman Gill 52. Late wickets kept India short of 400. Sri Lanka need 398 to win the match and seal the series."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mayurbhanj-woman-killed-witchcraft-suspicion-relative-arrested-jashipur-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mayurbhanj-woman-killed-witchcraft-suspicion-relative-arrested-jashipur-december-16-hi.mp3",
@@ -2084,7 +2128,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-death-toll-18-ten-bodies-still-inside-40-trapped-december-16-hi.mp3",
    "breaking": true,
    "category": "State & Local",
-   "featured": true,
+   "featured": false,
    "id": "chinakuri-mine-death-toll-18-ten-bodies-still-inside-40-trapped-december-16",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-death-toll-18-ten-bodies-still-inside-40-trapped-december-16.jpg",
    "publishedAt": "2026-12-16T10:05:21+05:30",
@@ -3321,48 +3365,6 @@
    "en": {
     "title": "Edwards' 15-ball fifty and Philippe's 94 power Sydney Sixers to 56-run win over Brisbane Heat",
     "summary": "Captain Jack Edwards smashed 55 off 18 balls and took three wickets, while Josh Philippe finished unbeaten on 94 off 50, as Sydney Sixers posted 225 for 4 and bowled Brisbane Heat out for 169 to win their Big Bash League opener by 56 runs."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-rejects-global-ai-regulation-g20-guardrails-talks-china-xi-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-rejects-global-ai-regulation-g20-guardrails-talks-china-xi-december-15-hi.mp3",
-   "breaking": false,
-   "category": "World",
-   "featured": false,
-   "id": "trump-rejects-global-ai-regulation-g20-guardrails-talks-china-xi-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/trump-rejects-global-ai-regulation-g20-guardrails-talks-china-xi-december-15.jpg",
-   "publishedAt": "2026-12-16T04:36:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "USA",
-   "trending": true,
-   "hi": {
-    "title": "ट्रंप ने जी20 में वैश्विक एआई नियमों को ठुकराया, चीन से गार्डरेल पर बात को तैयार",
-    "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने जी20 शिखर सम्मेलन में एआई पर वैश्विक नियम बनाने की कोशिशों को सिरे से खारिज कर दिया, लेकिन कहा कि वह चीन के राष्ट्रपति शी जिनपिंग से एआई गार्डरेल पर बात करेंगे। कई अन्य नेताओं ने चेताया कि नियमों के बिना खतरा बढ़ रहा है।"
-   },
-   "en": {
-    "title": "Trump rejects global AI rules at G20, open to guardrails talks with China",
-    "summary": "US President Donald Trump rebuffed attempts to create global rules for artificial intelligence at the G20 summit, but said he would talk to China's President Xi Jinping about possible AI guardrails, as other leaders warned of the risks of going unregulated."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barcelona-real-zaragoza-3-0-copa-del-rey-cancelo-three-assists-red-card-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barcelona-real-zaragoza-3-0-copa-del-rey-cancelo-three-assists-red-card-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "barcelona-real-zaragoza-3-0-copa-del-rey-cancelo-three-assists-red-card-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/barcelona-real-zaragoza-3-0-copa-del-rey-cancelo-three-assists-red-card-december-15.jpg",
-   "publishedAt": "2026-12-16T04:36:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Football",
-   "trending": false,
-   "hi": {
-    "title": "कैंसेलो के 3 असिस्ट, फिर रेड कार्ड: बार्सिलोना ने ज़रागोज़ा को 3-0 से हराकर कोपा डेल रे के अंतिम 16 में जगह बनाई",
-    "summary": "बार्सिलोना ने मंगलवार रात कोपा डेल रे के अंतिम 32 के मुकाबले में रियल ज़रागोज़ा को उसके घर में 3-0 से हराया। जोआओ कैंसेलो ने तीनों गोल में मदद की, लेकिन 66वें मिनट में उन्हें रेड कार्ड मिल गया। गैब्रियल जीसस ने 2 गोल किए।"
-   },
-   "en": {
-    "title": "Cancelo's three assists and a red card as Barcelona beat Zaragoza 3-0 in Copa del Rey",
-    "summary": "Barcelona reached the last 16 of the Copa del Rey with a 3-0 win away at Real Zaragoza on Tuesday night, as Joao Cancelo set up all three goals before being sent off in the 66th minute. Gabriel Jesus scored twice."
    }
   }
  ]
