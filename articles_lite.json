@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-16T14:30:02+05:30",
+ "updatedAt": "2026-12-16T14:39:10+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangpokpi-nia-chargesheets-five-including-two-assam-rifles-personnel-biren-singh-convoy-ambush-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangpokpi-nia-chargesheets-five-including-two-assam-rifles-personnel-biren-singh-convoy-ambush-december-16-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "kangpokpi-nia-chargesheets-five-including-two-assam-rifles-personnel-biren-singh-convoy-ambush-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kangpokpi-nia-chargesheets-five-including-two-assam-rifles-personnel-biren-singh-convoy-ambush-december-16.jpg",
+   "publishedAt": "2026-12-16T14:39:10+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Kangpokpi",
+   "state": "Manipur",
+   "hi": {
+    "title": "बिरेन सिंह के काफिले पर हमले में एनआईए की चार्जशीट, असम राइफल्स के 2 कर्मियों समेत 5 आरोपी",
+    "summary": "राष्ट्रीय अन्वेषण अभिकरण ने मणिपुर के पूर्व मुख्यमंत्री एन बिरेन सिंह के अग्रिम काफिले पर जून 2024 में कांगपोकपी ज़िले में हुए हमले के मामले में 5 आरोपियों के खिलाफ चार्जशीट दाखिल की है। आरोपियों में असम राइफल्स के 2 कर्मी भी हैं, जिन पर एक कुकी सशस्त्र संगठन के लिए काम करने का आरोप है। सभी 5 आरोपी न्यायिक हिरासत में हैं।"
+   },
+   "en": {
+    "title": "NIA chargesheets 5, including 2 Assam Rifles personnel, in Biren Singh convoy ambush case",
+    "summary": "The National Investigation Agency has filed a chargesheet against 5 accused, including 2 Assam Rifles personnel, in the June 2024 ambush on the advance convoy of former Manipur Chief Minister N Biren Singh in Kangpokpi district. The other 3 accused are said to be armed cadres of a Kuki group. All 5 accused are in judicial custody."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-cbi-arrests-regional-controller-mines-prem-prakash-rs-2-crore-cash-1-kg-gold-recovered-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-cbi-arrests-regional-controller-mines-prem-prakash-rs-2-crore-cash-1-kg-gold-recovered-december-16-hi.mp3",
@@ -3318,29 +3341,6 @@
    "en": {
     "title": "Kochi's Rs 523 crore water treatment plant to be expedited, minister assures amid tender favouritism row",
     "summary": "The Kerala government will expedite the proposed 190 million litres per day water treatment plant in Kochi. Water Resources Minister Mons Joseph has said the tender process will be fully transparent and complaints will not be allowed to delay the project."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhule-shirpur-ganja-four-more-policemen-suspended-total-12-december-16-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhule-shirpur-ganja-four-more-policemen-suspended-total-12-december-16-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "dhule-shirpur-ganja-four-more-policemen-suspended-total-12-december-16",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dhule-shirpur-ganja-four-more-policemen-suspended-total-12-december-16.jpg",
-   "publishedAt": "2026-12-16T00:12:42+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Dhule",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "धुले गांजा शेती मामले में 4 और पुलिसकर्मी निलंबित, कुल संख्या 12 हुई",
-    "summary": "महाराष्ट्र के धुले जिले के शिरपुर तालुका में गांजे की खेती के मामले में थालनेर पुलिस थाने के प्रभारी सहायक पुलिस निरीक्षक हेमंत पाटील समेत 4 और पुलिसकर्मियों को निलंबित किया गया है। इससे मामले में निलंबित पुलिस अधिकारियों और कर्मचारियों की कुल संख्या 12 हो गई है।"
-   },
-   "en": {
-    "title": "Four more policemen suspended in Dhule ganja cultivation case, total rises to 12",
-    "summary": "Four more policemen, including Thalner police station in-charge Assistant Police Inspector Hemant Patil, have been suspended in the ganja cultivation case in Shirpur taluka of Maharashtra's Dhule district. The total number of suspended police officers and personnel in the case has risen to 12."
    }
   }
  ]
