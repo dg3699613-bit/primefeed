@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-16T08:10:43+05:30",
+ "updatedAt": "2026-12-16T08:21:26+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pulwama-illegal-mining-five-boats-30-dumpers-sand-seized-dc-ssp-crackdown-december-15-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pulwama-illegal-mining-five-boats-30-dumpers-sand-seized-dc-ssp-crackdown-december-15-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "pulwama-illegal-mining-five-boats-30-dumpers-sand-seized-dc-ssp-crackdown-december-15",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pulwama-illegal-mining-five-boats-30-dumpers-sand-seized-dc-ssp-crackdown-december-15.jpg",
+   "publishedAt": "2026-12-16T08:21:26+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Pulwama",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "पुलवामा में अवैध खनन पर बड़ी कार्रवाई, झेलम से रेत निकालने वाली 5 नावें और 30 डंपर से ज़्यादा रेत ज़ब्त",
+    "summary": "पुलवामा के डीसी कुलदीप कृष्ण सिधा और अवंतीपोरा के एसएसपी इरशाद हुसैन राथर ने मंगलवार को पटलबाग, मलंगपोरा और लाजुराह में संयुक्त कार्रवाई की। खनन स्थल बंद करने, खनिज उठाने पर पूरी रोक और बैरिकेड लगाने के आदेश दिए गए।"
+   },
+   "en": {
+    "title": "Pulwama crackdown on illegal mining: 5 boats and sand equal to over 30 dumpers seized from Jhelum",
+    "summary": "Pulwama DC Kuldeep Krishan Sidha and Awantipora SSP Irshad Hussain Rather led joint drives at Patalbagh, Malangpora and Lajurah on Tuesday. Mining sites were ordered shut, mineral lifting banned and barricades ordered."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/explorer-tiger-crosses-krishna-dindi-enters-nagarkurnool-amrabad-alert-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/explorer-tiger-crosses-krishna-dindi-enters-nagarkurnool-amrabad-alert-december-16-hi.mp3",
+   "breaking": false,
+   "category": "Science",
+   "featured": false,
+   "id": "explorer-tiger-crosses-krishna-dindi-enters-nagarkurnool-amrabad-alert-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/explorer-tiger-crosses-krishna-dindi-enters-nagarkurnool-amrabad-alert-december-16.jpg",
+   "publishedAt": "2026-12-16T08:21:26+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Environment",
+   "trending": true,
+   "district": "Nagarkurnool",
+   "state": "Telangana",
+   "hi": {
+    "title": "कृष्णा और डिंडी नदी पार कर नागरकुरनूल पहुंचा 'एक्सप्लोरर' बाघ, अमराबाद की ओर बढ़ने पर गांवों में अलर्ट",
+    "summary": "आंध्र प्रदेश से तेलंगाना लौटा जीपीएस कॉलर वाला बाघ मंगलवार को नागरकुरनूल ज़िले में घुस गया। वन विभाग ने पडारा मंडल के उडिमिल्ला, इप्पलपल्ले और मराडुगु गांवों में अलर्ट जारी किया है।"
+   },
+   "en": {
+    "title": "Explorer tiger crosses Krishna and Dindi rivers into Nagarkurnool, villages alerted as it heads towards Amrabad",
+    "summary": "The GPS-collared tiger that returned to Telangana from Andhra Pradesh entered Nagarkurnool district on Tuesday. Forest officials have alerted Udimilla, Ippalapalle and Maradugu villages in Padara mandal."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-jammu-nh44-two-way-traffic-open-december-16-ramban-banihal-caution-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-jammu-nh44-two-way-traffic-open-december-16-ramban-banihal-caution-hi.mp3",
@@ -3317,52 +3363,6 @@
    "en": {
     "title": "Jaipur Rajasthan International Centre gets India first 5-star digital connectivity rating from TRAI",
     "summary": "TRAI has issued the country's first Digital Connectivity Rating certificates. The Rajasthan International Centre in Jaipur received 5 stars in the public building category, while My Home Raka in Hyderabad got 4.5 stars as a residential complex."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajouri-dm-two-month-ban-attached-properties-drug-peddlers-terror-handlers-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajouri-dm-two-month-ban-attached-properties-drug-peddlers-terror-handlers-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "rajouri-dm-two-month-ban-attached-properties-drug-peddlers-terror-handlers-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajouri-dm-two-month-ban-attached-properties-drug-peddlers-terror-handlers-december-15.jpg",
-   "publishedAt": "2026-12-15T17:15:22+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Rajouri",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "राजौरी में नशा तस्करों और आतंकी हैंडलरों की कुर्क संपत्तियों पर 2 महीने की सख्त पाबंदी",
-    "summary": "राजौरी के जिला मजिस्ट्रेट डॉ. देवांश यादव ने पुलिस द्वारा कुर्क की गई संपत्तियों में बिना अनुमति घुसने, कब्जा करने या उन्हें बेचने-हस्तांतरित करने पर 2 महीने के लिए रोक लगा दी है। आदेश तोड़ने पर भारतीय न्याय संहिता की धारा 223 के तहत कार्रवाई होगी।"
-   },
-   "en": {
-    "title": "Rajouri DM imposes 2-month ban on entry, transfer of attached properties of drug peddlers, terror handlers",
-    "summary": "Rajouri District Magistrate Dr Devansh Yadav has barred unauthorised entry, occupation or transfer of properties attached by police in drug and terror-handler cases for 2 months. Violators face action under Section 223 of the Bharatiya Nyaya Sanhita."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/banswara-pocso-court-govind-20-years-rigorous-imprisonment-minor-kidnapping-rape-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/banswara-pocso-court-govind-20-years-rigorous-imprisonment-minor-kidnapping-rape-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "banswara-pocso-court-govind-20-years-rigorous-imprisonment-minor-kidnapping-rape-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/banswara-pocso-court-govind-20-years-rigorous-imprisonment-minor-kidnapping-rape-december-15.jpg",
-   "publishedAt": "2026-12-15T17:04:21+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "district": "Banswara",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "बांसवाड़ा में नाबालिग से अपहरण-दुष्कर्म के दोषी गोविंद को 20 साल का कठोर कारावास",
-    "summary": "बांसवाड़ा की विशेष पोक्सो अदालत ने गोविंद को नाबालिग के अपहरण और दुष्कर्म का दोषी मानते हुए 20 साल के कठोर कारावास और 20,000 रुपये जुर्माने की सजा सुनाई।"
-   },
-   "en": {
-    "title": "Banswara POCSO court gives Govind 20 years rigorous imprisonment for kidnapping, raping minor",
-    "summary": "A special POCSO court in Banswara convicted Govind of kidnapping and raping a minor and sentenced him to 20 years rigorous imprisonment with a Rs 20,000 fine."
    }
   }
  ]
