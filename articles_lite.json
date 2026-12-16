@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-16T06:43:17+05:30",
+ "updatedAt": "2026-12-16T06:51:57+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-seven-bodies-recovered-85-army-personnel-deployed-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-seven-bodies-recovered-85-army-personnel-deployed-december-16-hi.mp3",
+   "breaking": true,
+   "category": "State & Local",
+   "featured": false,
+   "id": "chinakuri-mine-seven-bodies-recovered-85-army-personnel-deployed-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-seven-bodies-recovered-85-army-personnel-deployed-december-16.jpg",
+   "publishedAt": "2026-12-16T06:51:57+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "West Bengal",
+   "trending": true,
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "चिनाकुरी खदान से 7 शव बरामद, फंसे मजदूरों तक पहुंचने के लिए 85 सेना के जवान तैनात",
+    "summary": "पश्चिम बंगाल के आसनसोल की चिनाकुरी नंबर 3 कोयला खदान से 7 शव बरामद किए गए हैं। जिला मजिस्ट्रेट पोन्नंबलम एस ने बताया कि शवों को पहचान और पोस्टमॉर्टम के लिए बर्धमान मेडिकल कॉलेज भेजा गया है, जबकि केंद्र ने बचाव अभियान के लिए 85 सेना के जवान तैनात किए हैं।"
+   },
+   "en": {
+    "title": "Seven bodies recovered from Chinakuri mine, 85 Army personnel deployed to reach trapped workers",
+    "summary": "Seven bodies have been recovered from the Chinakuri No. 3 coal mine in Asansol, West Bengal. District Magistrate Ponnambalam S said the remains have been sent to Bardhaman Medical College for identification and post-mortem, while the Centre has deployed 85 Army personnel for the rescue operation."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/odisha-asha-workers-suspend-strike-resume-duty-december-16-december-15-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/odisha-asha-workers-suspend-strike-resume-duty-december-16-december-15-hi.mp3",
@@ -3350,29 +3373,6 @@
    "en": {
     "title": "Dibrugarh Class 11 student dies after bike hits her on school trip, family alleges hospital and school negligence",
     "summary": "Jyotismrita Hazarika, a Class 11 student of a Dibrugarh girls school, died on Tuesday morning at Assam Medical College and Hospital after a speeding motorcycle hit her during a school educational trip to Maguri-Motapung Beel in Tinsukia district. Her family has alleged she was denied an ICU bed and proper treatment, and has demanded a high-level inquiry."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anand-sojitra-gidc-chemical-factory-fire-one-worker-dead-two-injured-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anand-sojitra-gidc-chemical-factory-fire-one-worker-dead-two-injured-december-15-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "anand-sojitra-gidc-chemical-factory-fire-one-worker-dead-two-injured-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/anand-sojitra-gidc-chemical-factory-fire-one-worker-dead-two-injured-december-15.jpg",
-   "publishedAt": "2026-12-15T15:37:22+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Anand",
-   "state": "Gujarat",
-   "hi": {
-    "title": "आणंद के सोजीत्रा जीआईडीसी की केमिकल फैक्टरी में आग, 1 कर्मचारी की मौत, 2 घायल",
-    "summary": "आणंद जिले के सोजीत्रा जीआईडीसी इलाके की एक केमिकल फैक्टरी में मंगलवार को आग लग गई, जिसमें 1 कर्मचारी की मौत हो गई और 2 अन्य घायल हो गए। सोजीत्रा में अपनी फायर सेवा न होने से पेटलाद से फायर ब्रिगेड बुलानी पड़ी, जिसने करीब 1 घंटे की मशक्कत के बाद आग पर काबू पाया। मृतक के परिजनों ने कंपनी के खिलाफ विरोध प्रदर्शन किया।"
-   },
-   "en": {
-    "title": "Fire at chemical factory in Anand Sojitra GIDC kills one worker, two injured",
-    "summary": "A fire broke out on Tuesday at a chemical factory in the Sojitra GIDC area of Anand district, killing one worker and injuring two others. With Sojitra having no fire service of its own, firefighters had to be called from Petlad and took about an hour to bring the blaze under control. The dead worker family protested against the company."
    }
   }
  ]
