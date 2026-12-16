@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-16T21:19:40+05:30",
+ "updatedAt": "2026-12-16T21:30:34+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anuppur-chia-seed-farming-40-acres-atma-rs-138-lakh-per-acre-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anuppur-chia-seed-farming-40-acres-atma-rs-138-lakh-per-acre-december-16-hi.mp3",
+   "breaking": false,
+   "category": "Agriculture",
+   "featured": false,
+   "id": "anuppur-chia-seed-farming-40-acres-atma-rs-138-lakh-per-acre-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/anuppur-chia-seed-farming-40-acres-atma-rs-138-lakh-per-acre-december-16.jpg",
+   "publishedAt": "2026-12-16T21:30:34+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Crops",
+   "trending": true,
+   "district": "Anuppur",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "अनूपपुर में 40 एकड़ में चिया सीड की खेती, प्रति एकड़ 1.38 लाख रुपये तक की सकल आय की संभावना",
+    "summary": "अनूपपुर जिले में कृषि विभाग आत्मा परियोजना के तहत इस रबी सीजन में करीब 40 एकड़ में चिया सीड की खेती करा रहा है। कम पानी और कम लागत वाली इस फसल से किसानों को प्रति एकड़ 1.38 लाख रुपये तक की सकल आय मिलने की संभावना जताई गई है।"
+   },
+   "en": {
+    "title": "Chia seed farming on 40 acres in Anuppur, gross income of up to Rs 1.38 lakh an acre possible",
+    "summary": "In Anuppur district, the agriculture department is getting chia seeds cultivated on about 40 acres this rabi season under the ATMA project. The low-water, low-cost crop could give farmers a gross income of up to Rs 1.38 lakh an acre."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-eu-fta-signed-brussels-modi-mother-of-all-deals-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-eu-fta-signed-brussels-modi-mother-of-all-deals-december-16-hi.mp3",
+   "breaking": true,
+   "category": "Business",
+   "featured": true,
+   "id": "india-eu-fta-signed-brussels-modi-mother-of-all-deals-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-eu-fta-signed-brussels-modi-mother-of-all-deals-december-16.jpg",
+   "publishedAt": "2026-12-16T21:30:34+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Economy",
+   "trending": true,
+   "hi": {
+    "title": "भारत-यूरोपीय संघ मुक्त व्यापार समझौते पर ब्रुसेल्स में हस्ताक्षर, 2 अरब लोगों का बाजार जुड़ा",
+    "summary": "भारत और यूरोपीय संघ ने ब्रुसेल्स में मुक्त व्यापार समझौते पर हस्ताक्षर किए। प्रधानमंत्री नरेंद्र मोदी, यूरोपीय आयोग की अध्यक्ष उर्सुला वॉन डेर लेयेन और यूरोपीय परिषद के अध्यक्ष एंटोनियो कोस्टा की मौजूदगी में हुए इस समझौते से भारत के 90.7 प्रतिशत निर्यात को पहले दिन से शुल्क-मुक्त पहुंच मिलेगी।"
+   },
+   "en": {
+    "title": "India-EU free trade agreement signed in Brussels, linking a market of 2 billion people",
+    "summary": "India and the European Union signed a free trade agreement in Brussels in the presence of Prime Minister Narendra Modi, European Commission President Ursula von der Leyen and European Council President Antonio Costa. From day one, 90.7 percent of India's exports by value will get duty-free access."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/purulia-floating-restaurants-4-reservoirs-tribal-handicraft-market-approved-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/purulia-floating-restaurants-4-reservoirs-tribal-handicraft-market-approved-december-16-hi.mp3",
@@ -780,7 +824,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-397-for-8-rohit-179-ishan-64-sri-lanka-second-odi-bengaluru-december-16-hi.mp3",
    "breaking": false,
    "category": "Cricket & Sports",
-   "featured": true,
+   "featured": false,
    "id": "india-397-for-8-rohit-179-ishan-64-sri-lanka-second-odi-bengaluru-december-16",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-397-for-8-rohit-179-ishan-64-sri-lanka-second-odi-bengaluru-december-16.jpg",
    "publishedAt": "2026-12-16T18:11:30+05:30",
@@ -3343,52 +3387,6 @@
    "en": {
     "title": "Pulwama crackdown on illegal mining: 5 boats and sand equal to over 30 dumpers seized from Jhelum",
     "summary": "Pulwama DC Kuldeep Krishan Sidha and Awantipora SSP Irshad Hussain Rather led joint drives at Patalbagh, Malangpora and Lajurah on Tuesday. Mining sites were ordered shut, mineral lifting banned and barricades ordered."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/explorer-tiger-crosses-krishna-dindi-enters-nagarkurnool-amrabad-alert-december-16-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/explorer-tiger-crosses-krishna-dindi-enters-nagarkurnool-amrabad-alert-december-16-hi.mp3",
-   "breaking": false,
-   "category": "Science",
-   "featured": false,
-   "id": "explorer-tiger-crosses-krishna-dindi-enters-nagarkurnool-amrabad-alert-december-16",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/explorer-tiger-crosses-krishna-dindi-enters-nagarkurnool-amrabad-alert-december-16.jpg",
-   "publishedAt": "2026-12-16T08:21:26+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Environment",
-   "trending": true,
-   "district": "Nagarkurnool",
-   "state": "Telangana",
-   "hi": {
-    "title": "कृष्णा और डिंडी नदी पार कर नागरकुरनूल पहुंचा 'एक्सप्लोरर' बाघ, अमराबाद की ओर बढ़ने पर गांवों में अलर्ट",
-    "summary": "आंध्र प्रदेश से तेलंगाना लौटा जीपीएस कॉलर वाला बाघ मंगलवार को नागरकुरनूल ज़िले में घुस गया। वन विभाग ने पडारा मंडल के उडिमिल्ला, इप्पलपल्ले और मराडुगु गांवों में अलर्ट जारी किया है।"
-   },
-   "en": {
-    "title": "Explorer tiger crosses Krishna and Dindi rivers into Nagarkurnool, villages alerted as it heads towards Amrabad",
-    "summary": "The GPS-collared tiger that returned to Telangana from Andhra Pradesh entered Nagarkurnool district on Tuesday. Forest officials have alerted Udimilla, Ippalapalle and Maradugu villages in Padara mandal."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-jammu-nh44-two-way-traffic-open-december-16-ramban-banihal-caution-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-jammu-nh44-two-way-traffic-open-december-16-ramban-banihal-caution-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "srinagar-jammu-nh44-two-way-traffic-open-december-16-ramban-banihal-caution",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/srinagar-jammu-nh44-two-way-traffic-open-december-16-ramban-banihal-caution.jpg",
-   "publishedAt": "2026-12-16T08:10:43+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Ramban",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "श्रीनगर-जम्मू हाईवे आज दोनों तरफ से खुला रहेगा, रामबन-बनिहाल में पत्थर गिरने का खतरा, दिन में ही सफर की सलाह",
-    "summary": "जम्मू-कश्मीर ट्रैफिक पुलिस की एडवाइजरी के मुताबिक 16 दिसंबर को एनएच-44 पर मौसम और सड़क की हालत ठीक रहने पर दोनों तरफ से गाड़ियां चल सकेंगी। मारोग-किश्तवाड़ी पाथर के बीच सड़क चौड़ीकरण की वजह से रफ्तार धीमी रहेगी, इसलिए यात्रियों को दिन में सफर करने और रात की यात्रा टालने को कहा गया है।"
-   },
-   "en": {
-    "title": "Srinagar-Jammu highway open for two-way traffic today, police advise daytime travel on Ramban-Banihal stretch",
-    "summary": "The Jammu-Srinagar National Highway (NH-44) will remain open for two-way traffic on December 16, subject to fair weather and road conditions. Traffic is expected to move slowly between Marog and Kishtwari Pather because of road-widening work, and commuters have been advised to travel during the day and avoid night journeys."
    }
   }
  ]
