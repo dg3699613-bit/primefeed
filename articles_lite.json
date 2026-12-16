@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-16T20:01:39+05:30",
+ "updatedAt": "2026-12-16T20:10:32+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-khasi-hills-sohpian-nongstoin-road-closed-both-ways-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-khasi-hills-sohpian-nongstoin-road-closed-both-ways-december-16-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "west-khasi-hills-sohpian-nongstoin-road-closed-both-ways-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/west-khasi-hills-sohpian-nongstoin-road-closed-both-ways-december-16.jpg",
+   "publishedAt": "2026-12-16T20:10:32+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "West Khasi Hills",
+   "state": "Meghalaya",
+   "hi": {
+    "title": "वेस्ट खासी हिल्स में सोहपियन-नॉन्गस्टोइन सड़क दोनों तरफ से बंद, वाहन वैकल्पिक रास्ते से जाएंगे",
+    "summary": "सड़क निर्माण कार्य के चलते पुलिस ने सोहपियन-नॉन्गस्टोइन सड़क पर दोनों दिशाओं में वाहनों की आवाजाही रोक दी है। सभी वाहनों को नोनबाह-तिएहसाव-मावरुसियार-नॉन्गस्टोइन बाईपास रोड से जाने को कहा गया है।"
+   },
+   "en": {
+    "title": "Sohpian-Nongstoin road in West Khasi Hills closed both ways, vehicles diverted via bypass",
+    "summary": "Police have stopped traffic in both directions on the Sohpian-Nongstoin road because of ongoing construction work. All vehicles have been directed to use the Nonbah-Tiehsaw-Mawrusyiar-Nongstoin Bypass Road."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/darjeeling-bikramadi-rai-withdraws-indefinite-gorkhaland-bandh-high-court-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/darjeeling-bikramadi-rai-withdraws-indefinite-gorkhaland-bandh-high-court-december-16-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "darjeeling-bikramadi-rai-withdraws-indefinite-gorkhaland-bandh-high-court-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/darjeeling-bikramadi-rai-withdraws-indefinite-gorkhaland-bandh-high-court-december-16.jpg",
+   "publishedAt": "2026-12-16T20:10:32+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "West Bengal",
+   "trending": true,
+   "district": "Darjeeling",
+   "state": "West Bengal",
+   "hi": {
+    "title": "दार्जिलिंग पहाड़ियों में अनिश्चितकालीन बंद वापस, बिक्रमादी राय बोले- गोरखालैंड आंदोलन जारी रहेगा",
+    "summary": "कलकत्ता हाई कोर्ट के निर्देश के बाद गोरखालैंड नौलो संघर्ष समिति के नेता बिक्रमादी राय ने बुधवार देर दोपहर पहाड़ियों में अनिश्चितकालीन बंद वापस लेने की घोषणा की। उन्होंने साफ किया कि अलग गोरखालैंड राज्य की मांग और आंदोलन जारी रहेगा।"
+   },
+   "en": {
+    "title": "Bikramadi Rai withdraws indefinite bandh in Darjeeling hills after High Court order, says Gorkhaland movement will continue",
+    "summary": "Following the Calcutta High Court directive, Gorkhaland Naulo Sangharsha Samiti leader Bikramadi Rai announced the withdrawal of the indefinite bandh in the hills on Wednesday late afternoon. He made it clear that the demand for a separate Gorkhaland state and the movement will continue."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/namsai-escaped-captive-elephant-kills-man-golden-pagoda-nh15-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/namsai-escaped-captive-elephant-kills-man-golden-pagoda-nh15-december-16-hi.mp3",
@@ -3333,52 +3379,6 @@
    "en": {
     "title": "Odisha ASHA workers call off strike, to resume duty today after talks with government",
     "summary": "ASHA workers in Odisha have withdrawn their indefinite strike and decided to return to work from Wednesday. Health Minister Mukesh Mahaling said the government will take a positive decision on their nine-point demands and Chief Minister Mohan Charan Majhi will announce it soon."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mohammed-siraj-in-contention-second-odi-sri-lanka-bengaluru-morkel-december-16-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mohammed-siraj-in-contention-second-odi-sri-lanka-bengaluru-morkel-december-16-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "mohammed-siraj-in-contention-second-odi-sri-lanka-bengaluru-morkel-december-16",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mohammed-siraj-in-contention-second-odi-sri-lanka-bengaluru-morkel-december-16.jpg",
-   "publishedAt": "2026-12-16T06:43:17+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Cricket",
-   "trending": true,
-   "district": "Bengaluru Urban",
-   "state": "Karnataka",
-   "hi": {
-    "title": "आज दूसरे वनडे में सिराज की वापसी के संकेत, मॉर्कल बोले, नाम निश्चित रूप से विचार में है",
-    "summary": "श्रीलंका के खिलाफ बेंगलुरु में आज खेले जाने वाले दूसरे वनडे से पहले भारत के गेंदबाजी कोच मोर्ने मॉर्कल ने कहा है कि मोहम्मद सिराज का नाम प्लेइंग 11 के लिए निश्चित रूप से विचार में है। भारत 3 मैचों की सीरीज में 0-1 से पीछे है, क्योंकि श्रीलंका ने विशाखापत्तनम में 341 रन का लक्ष्य हासिल कर लिया था।"
-   },
-   "en": {
-    "title": "Siraj in contention for second ODI against Sri Lanka today, says bowling coach Morkel",
-    "summary": "India bowling coach Morne Morkel has said Mohammed Siraj is definitely in contention for the playing XI for the second ODI against Sri Lanka in Bengaluru today. India trail 0-1 in the three-match series after Sri Lanka chased down 341 in Visakhapatnam."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-mansarovar-garment-factory-fire-five-workers-burnt-two-women-jumped-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-mansarovar-garment-factory-fire-five-workers-burnt-two-women-jumped-december-15-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "jaipur-mansarovar-garment-factory-fire-five-workers-burnt-two-women-jumped-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jaipur-mansarovar-garment-factory-fire-five-workers-burnt-two-women-jumped-december-15.jpg",
-   "publishedAt": "2026-12-16T06:25:32+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": true,
-   "district": "Jaipur",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "जयपुर की कपड़ा फैक्ट्री में आग, जान बचाने खिड़की से कूदीं 2 महिलाएं, 5 मजदूर झुलसे",
-    "summary": "जयपुर के मानसरोवर औद्योगिक क्षेत्र की एक कपड़ा फैक्ट्री में मंगलवार शाम आग लग गई। 5 मजदूर झुलस गए और जान बचाने के लिए 2 महिलाएं खिड़की से नीचे कूद गईं, जिनमें गंभीर घायल सुनीता को सवाई मानसिंह अस्पताल भेजा गया।"
-   },
-   "en": {
-    "title": "Two women jump from window as fire breaks out in Jaipur garment factory, five workers burnt",
-    "summary": "A fire broke out at a garment factory in Jaipur's Mansarovar industrial area on Tuesday evening. Five workers suffered burn injuries and two women jumped out of a window to escape, with the seriously injured Sunita referred to Sawai Man Singh Hospital."
    }
   }
  ]
