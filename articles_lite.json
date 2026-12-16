@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-16T07:59:19+05:30",
+ "updatedAt": "2026-12-16T08:10:43+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-jammu-nh44-two-way-traffic-open-december-16-ramban-banihal-caution-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-jammu-nh44-two-way-traffic-open-december-16-ramban-banihal-caution-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "srinagar-jammu-nh44-two-way-traffic-open-december-16-ramban-banihal-caution",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/srinagar-jammu-nh44-two-way-traffic-open-december-16-ramban-banihal-caution.jpg",
+   "publishedAt": "2026-12-16T08:10:43+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": false,
+   "district": "Ramban",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "श्रीनगर-जम्मू हाईवे आज दोनों तरफ से खुला रहेगा, रामबन-बनिहाल में पत्थर गिरने का खतरा, दिन में ही सफर की सलाह",
+    "summary": "जम्मू-कश्मीर ट्रैफिक पुलिस की एडवाइजरी के मुताबिक 16 दिसंबर को एनएच-44 पर मौसम और सड़क की हालत ठीक रहने पर दोनों तरफ से गाड़ियां चल सकेंगी। मारोग-किश्तवाड़ी पाथर के बीच सड़क चौड़ीकरण की वजह से रफ्तार धीमी रहेगी, इसलिए यात्रियों को दिन में सफर करने और रात की यात्रा टालने को कहा गया है।"
+   },
+   "en": {
+    "title": "Srinagar-Jammu highway open for two-way traffic today, police advise daytime travel on Ramban-Banihal stretch",
+    "summary": "The Jammu-Srinagar National Highway (NH-44) will remain open for two-way traffic on December 16, subject to fair weather and road conditions. Traffic is expected to move slowly between Marog and Kishtwari Pather because of road-widening work, and commuters have been advised to travel during the day and avoid night journeys."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-justice-report-56002-human-rights-complaints-pending-12-state-commissions-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-justice-report-56002-human-rights-complaints-pending-12-state-commissions-hi.mp3",
+   "breaking": false,
+   "category": "India",
+   "featured": false,
+   "id": "india-justice-report-56002-human-rights-complaints-pending-12-state-commissions",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-justice-report-56002-human-rights-complaints-pending-12-state-commissions.jpg",
+   "publishedAt": "2026-12-16T08:10:43+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "National",
+   "trending": true,
+   "hi": {
+    "title": "12 राज्यों के मानवाधिकार आयोगों में 56,002 शिकायतें अटकीं, 27 में से सिर्फ 10 आयोग पूरे सदस्यों के साथ काम कर रहे: रिपोर्ट",
+    "summary": "इंडिया जस्टिस रिपोर्ट के नए अध्ययन के मुताबिक मार्च 2026 तक 12 राज्य मानवाधिकार आयोगों में 56,002 शिकायतें लंबित थीं, जिनमें से 66% अकेले तमिलनाडु में हैं। रिपोर्ट कहती है कि 2025-26 में 27 आयोगों में से सिर्फ 10 के पास पूरे 3 सदस्य थे, 4 आयोगों में अध्यक्ष ही नहीं था और जांच शाखाओं में करीब 50% स्टाफ की कमी है।"
+   },
+   "en": {
+    "title": "56,002 complaints pending in 12 state human rights commissions, only 10 of 27 panels have full strength: report",
+    "summary": "An India Justice Report study found 56,002 human rights complaints pending across 12 State Human Rights Commissions as of March 2026, with Tamil Nadu alone accounting for 66% of the backlog. Only 10 of the 27 commissions had their full three members in 2025-26, four had no chairperson, and investigation wings faced a staff shortage of nearly 50%."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sonipat-encounter-rs-1-lakh-reward-aman-bihari-killed-head-constable-mandeep-injured-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sonipat-encounter-rs-1-lakh-reward-aman-bihari-killed-head-constable-mandeep-injured-december-16-hi.mp3",
@@ -3319,50 +3363,6 @@
    "en": {
     "title": "Banswara POCSO court gives Govind 20 years rigorous imprisonment for kidnapping, raping minor",
     "summary": "A special POCSO court in Banswara convicted Govind of kidnapping and raping a minor and sentenced him to 20 years rigorous imprisonment with a Rs 20,000 fine."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maharashtra-rs-57757-crore-drought-relief-farmers-rs-2000-month-january-may-fadnavis-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maharashtra-rs-57757-crore-drought-relief-farmers-rs-2000-month-january-may-fadnavis-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Government Schemes",
-   "featured": false,
-   "id": "maharashtra-rs-57757-crore-drought-relief-farmers-rs-2000-month-january-may-fadnavis-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/maharashtra-rs-57757-crore-drought-relief-farmers-rs-2000-month-january-may-fadnavis-december-15.jpg",
-   "publishedAt": "2026-12-15T17:04:21+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "State Schemes",
-   "trending": true,
-   "hi": {
-    "title": "महाराष्ट्र में 57,757 करोड़ का सूखा राहत पैकेज, किसानों को जनवरी से मई तक हर महीने 2,000 रुपये",
-    "summary": "मुख्यमंत्री देवेंद्र फडणवीस ने विधानसभा में 57,757 करोड़ रुपये के सूखा राहत पैकेज की घोषणा की, जिसके तहत किसानों को जनवरी से मई तक हर महीने 2,000 रुपये मिलेंगे।"
-   },
-   "en": {
-    "title": "Maharashtra announces Rs 57,757 crore drought relief package, farmers to get Rs 2,000 a month from January to May",
-    "summary": "Chief Minister Devendra Fadnavis announced a Rs 57,757 crore drought relief package in the Assembly, under which farmers will receive Rs 2,000 a month from January to May."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-sarva-adivasi-samaj-protesters-break-barricades-vandalise-chhattisgarh-assembly-15-demands-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-sarva-adivasi-samaj-protesters-break-barricades-vandalise-chhattisgarh-assembly-15-demands-december-15-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "raipur-sarva-adivasi-samaj-protesters-break-barricades-vandalise-chhattisgarh-assembly-15-demands-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/raipur-sarva-adivasi-samaj-protesters-break-barricades-vandalise-chhattisgarh-assembly-15-demands-december-15.jpg",
-   "publishedAt": "2026-12-15T16:55:46+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": true,
-   "district": "Raipur",
-   "state": "Chhattisgarh",
-   "hi": {
-    "title": "रायपुर में सर्व आदिवासी समाज के प्रदर्शनकारियों ने बैरिकेड तोड़कर विधानसभा परिसर में की तोड़फोड़, पुलिस ने छोड़े आंसू गैस के गोले, सरकार ने बनाई उच्चस्तरीय समिति",
-    "summary": "छत्तीसगढ़ की राजधानी रायपुर में मंगलवार को 15 सूत्रीय मांगों को लेकर विधानसभा घेराव के लिए निकले सर्व आदिवासी समाज के हजारों प्रदर्शनकारियों ने बैरिकेड तोड़ दिए और विधानसभा परिसर में घुसकर तोड़फोड़ की। पुलिस ने वाटर कैनन और आंसू गैस के गोले छोड़े, जबकि साय सरकार ने मांगों पर विचार के लिए मंत्री रामविचार नेताम की अध्यक्षता में उच्चस्तरीय समिति बना दी है।"
-   },
-   "en": {
-    "title": "Sarva Adivasi Samaj protesters break barricades, vandalise Chhattisgarh Assembly premises in Raipur; police fire tear gas, government forms high-level committee",
-    "summary": "Thousands of Sarva Adivasi Samaj protesters marching to gherao the Chhattisgarh Legislative Assembly in Raipur on Tuesday over their 15-point demands broke through barricades and vandalised property inside the Assembly premises. Police used water cannon and fired tear gas shells, while the Sai government formed a high-level committee headed by minister Ramvichar Netam to examine the demands."
    }
   }
  ]
