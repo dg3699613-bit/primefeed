@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-16T12:21:12+05:30",
+ "updatedAt": "2026-12-16T12:31:53+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ipl-2027-auction-avesh-khan-first-indian-sold-csk-rs-32-crore-shai-hope-hetmyer-srh-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ipl-2027-auction-avesh-khan-first-indian-sold-csk-rs-32-crore-shai-hope-hetmyer-srh-december-16-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": false,
+   "id": "ipl-2027-auction-avesh-khan-first-indian-sold-csk-rs-32-crore-shai-hope-hetmyer-srh-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ipl-2027-auction-avesh-khan-first-indian-sold-csk-rs-32-crore-shai-hope-hetmyer-srh-december-16.jpg",
+   "publishedAt": "2026-12-16T12:31:53+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cricket",
+   "trending": true,
+   "hi": {
+    "title": "IPL 2027 नीलामी में बिकने वाले पहले भारतीय बने आवेश खान, CSK ने 3.2 करोड़ में खरीदा",
+    "summary": "गोवा में चल रही IPL 2027 मिनी नीलामी में तेज़ गेंदबाज़ आवेश खान 2 करोड़ के बेस प्राइस से बढ़कर 3.2 करोड़ रुपये में चेन्नई सुपर किंग्स के हुए। सनराइजर्स हैदराबाद ने शाई होप को 3.8 करोड़ और शिमरॉन हेटमायर को 2 करोड़ में लिया है।"
+   },
+   "en": {
+    "title": "Avesh Khan becomes first Indian sold at IPL 2027 auction, CSK buy him for Rs 3.2 crore",
+    "summary": "Fast bowler Avesh Khan went from a Rs 2 crore base price to Rs 3.2 crore as Chennai Super Kings signed him at the IPL 2027 mini auction in Goa. Sunrisers Hyderabad have picked up Shai Hope for Rs 3.8 crore and Shimron Hetmyer for Rs 2 crore."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganderbal-srinagar-leh-highway-closed-fresh-snowfall-zojila-sonamarg-hundreds-vehicles-stranded-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganderbal-srinagar-leh-highway-closed-fresh-snowfall-zojila-sonamarg-hundreds-vehicles-stranded-december-16-hi.mp3",
@@ -3330,29 +3351,6 @@
    "en": {
     "title": "Zunheboto's Shekhe Zhimomi wins Miss Global Model International 2026 Grand Winner title in Sri Lanka",
     "summary": "Shekhe Zhimomi of Lizu New village in Nagaland's Zunheboto district has won the Miss Global Model International 2026 Grand Winner title at an international pageant in Sri Lanka. She had earlier won the GMI Miss Teen India Model of the Year 2026 title at the national pageant in Pune."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balaji-telefilms-office-firing-andheri-ekta-kapoor-bishnoi-gang-claim-ritik-boxer-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balaji-telefilms-office-firing-andheri-ekta-kapoor-bishnoi-gang-claim-ritik-boxer-december-15-hi.mp3",
-   "breaking": true,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "balaji-telefilms-office-firing-andheri-ekta-kapoor-bishnoi-gang-claim-ritik-boxer-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/balaji-telefilms-office-firing-andheri-ekta-kapoor-bishnoi-gang-claim-ritik-boxer-december-15.jpg",
-   "publishedAt": "2026-12-15T21:58:44+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Mumbai Suburban",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "मुंबई में एकता कपूर के बालाजी टेलीफिल्म्स दफ्तर के गेट पर फायरिंग, बिश्नोई गैंग के नाम से जिम्मेदारी का दावा",
-    "summary": "मुंबई के अंधेरी पश्चिम में मंगलवार रात बालाजी टेलीफिल्म्स के दफ्तर के गेट पर बाइक सवार 2 अज्ञात हमलावरों ने गोलियां चलाईं और फरार हो गए। कोई घायल नहीं हुआ। सोशल मीडिया पर ऋतिक बॉक्सर के नाम से आए पोस्ट में लॉरेंस बिश्नोई गैंग की ओर से जिम्मेदारी का दावा किया गया है, जिसकी पुलिस जांच कर रही है।"
-   },
-   "en": {
-    "title": "Firing outside Ekta Kapoor's Balaji Telefilms office in Mumbai, post in Bishnoi gang name claims responsibility",
-    "summary": "Two unidentified men on a motorcycle opened fire outside the gate of Balaji Telefilms office in Mumbai's Andheri West on Tuesday night and fled. No one was injured. A social media post in the name of Ritik Boxer has claimed responsibility on behalf of the Lawrence Bishnoi gang, and police are verifying it."
    }
   }
  ]
