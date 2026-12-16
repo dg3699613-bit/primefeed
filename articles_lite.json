@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-17T04:32:41+05:30",
+ "updatedAt": "2026-12-17T04:46:18+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/belagavi-hidkal-goods-vehicle-overturns-40-sugarcane-workers-injured-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/belagavi-hidkal-goods-vehicle-overturns-40-sugarcane-workers-injured-december-16-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "belagavi-hidkal-goods-vehicle-overturns-40-sugarcane-workers-injured-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/belagavi-hidkal-goods-vehicle-overturns-40-sugarcane-workers-injured-december-16.jpg",
+   "publishedAt": "2026-12-17T04:46:18+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": true,
+   "district": "Belagavi",
+   "state": "Karnataka",
+   "hi": {
+    "title": "बेलगावी में गन्ना मज़दूरों से भरा वाहन पलटा, 40 घायल, सभी खतरे से बाहर",
+    "summary": "हिडकल के पास बाइक सवार को बचाने में चालक ने नियंत्रण खोया और 43 मज़दूरों को ले जा रहा मालवाहक वाहन सड़क पर पलट गया। घायलों का बेलगावी के अस्पताल में इलाज चल रहा है।"
+   },
+   "en": {
+    "title": "Goods vehicle carrying 43 sugarcane workers overturns in Belagavi, 40 injured",
+    "summary": "The driver lost control while trying to avoid a motorcyclist near Hidkal. The injured workers are being treated at BIMS Hospital in Belagavi and are all out of danger."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/google-pay-1-billion-ftc-settlement-schools-turn-off-ai-search-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/google-pay-1-billion-ftc-settlement-schools-turn-off-ai-search-december-16-hi.mp3",
+   "breaking": false,
+   "category": "Technology",
+   "featured": false,
+   "id": "google-pay-1-billion-ftc-settlement-schools-turn-off-ai-search-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/google-pay-1-billion-ftc-settlement-schools-turn-off-ai-search-december-16.jpg",
+   "publishedAt": "2026-12-17T04:46:18+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "AI",
+   "trending": true,
+   "hi": {
+    "title": "गूगल देगा 1 अरब डॉलर, स्कूल अब सर्च से एआई बंद कर सकेंगे",
+    "summary": "अमेरिकी नियामक एफटीसी के साथ समझौते में गूगल ने बच्चों की निजता कानून के उल्लंघन पर रिकॉर्ड जुर्माना माना है। दुनिया भर के स्कूल और अभिभावक बिना एआई वाला सर्च चुन सकेंगे।"
+   },
+   "en": {
+    "title": "Google to pay $1 billion, let schools turn off AI in search",
+    "summary": "In a settlement with the US Federal Trade Commission, Google has agreed to a record penalty over child privacy claims and will let schools and parents choose search without AI features."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balaghat-5-women-forced-40-sit-ups-firewood-forest-committee-dissolved-cm-probe-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balaghat-5-women-forced-40-sit-ups-firewood-forest-committee-dissolved-cm-probe-december-16-hi.mp3",
@@ -3337,50 +3381,6 @@
    "en": {
     "title": "Hyderabad forgery racket used stamp papers from 1995 to grab properties, 790 papers seized, 4 arrested",
     "summary": "Hyderabad Police have arrested four accused for allegedly forging property documents on old blank stamp papers to grab disputed properties. Police seized 790 stamp papers and 36 rubber stamps resembling government seals, while nine accused are still absconding."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bsp-first-list-25-candidates-up-assembly-elections-2027-december-16-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bsp-first-list-25-candidates-up-assembly-elections-2027-december-16-hi.mp3",
-   "breaking": false,
-   "category": "Politics",
-   "featured": false,
-   "id": "bsp-first-list-25-candidates-up-assembly-elections-2027-december-16",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bsp-first-list-25-candidates-up-assembly-elections-2027-december-16.jpg",
-   "publishedAt": "2026-12-16T15:07:40+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Elections",
-   "trending": true,
-   "hi": {
-    "title": "बसपा ने 2027 यूपी चुनाव के लिए 25 उम्मीदवारों की पहली सूची जारी की, रसड़ा से युकेश सिंह को टिकट",
-    "summary": "बहुजन समाज पार्टी ने 2027 के उत्तर प्रदेश विधानसभा चुनाव के लिए 21 जिलों की 25 सीटों पर उम्मीदवारों और प्रभारीयों की पहली सूची जारी कर दी है। सूची में 3 महिलाएं शामिल हैं और पार्टी ने कहा है कि अगली सूची जल्द आएगी।"
-   },
-   "en": {
-    "title": "BSP releases first list of 25 candidates for 2027 UP Assembly elections, Yukesh Singh gets Rasra ticket",
-    "summary": "The Bahujan Samaj Party has released its first list of candidates and constituency in-charges for 25 seats across 21 districts for the 2027 Uttar Pradesh Assembly elections. The list includes three women, and the party said the next list will follow soon."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sivasagar-police-notices-groups-anti-miya-harassment-traders-workers-december-16-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sivasagar-police-notices-groups-anti-miya-harassment-traders-workers-december-16-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "sivasagar-police-notices-groups-anti-miya-harassment-traders-workers-december-16",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sivasagar-police-notices-groups-anti-miya-harassment-traders-workers-december-16.jpg",
-   "publishedAt": "2026-12-16T14:59:23+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Sivasagar",
-   "state": "Assam",
-   "hi": {
-    "title": "शिवसागर में सब्ज़ी विक्रेताओं को धमकाने के आरोपों पर पुलिस का नोटिस, संगठनों को चेतावनी",
-    "summary": "असम के शिवसागर में बंगाली भाषी मुस्लिम सब्ज़ी विक्रेताओं और दिहाड़ी मज़दूरों को परेशान करने के आरोपों के बाद पुलिस ने कई संगठनों के पदाधिकारियों को निवारक नोटिस जारी किए हैं। पुलिस ने साफ कहा है कि कोई संगठन कानून अपने हाथ में नहीं ले सकता।"
-   },
-   "en": {
-    "title": "Sivasagar police warn groups over alleged harassment of traders and workers",
-    "summary": "Police in Assam's Sivasagar district have issued preventive notices to office-bearers of several organisations after allegations that Bengali-speaking Muslim vegetable vendors and daily-wage workers were intimidated and stopped from working."
    }
   }
  ]
