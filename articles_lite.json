@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-16T09:24:55+05:30",
+ "updatedAt": "2026-12-16T09:39:25+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-toll-rises-eight-three-more-bodies-recovered-50-trapped-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-toll-rises-eight-three-more-bodies-recovered-50-trapped-december-16-hi.mp3",
+   "breaking": true,
+   "category": "State & Local",
+   "featured": true,
+   "id": "chinakuri-mine-toll-rises-eight-three-more-bodies-recovered-50-trapped-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-toll-rises-eight-three-more-bodies-recovered-50-trapped-december-16.jpg",
+   "publishedAt": "2026-12-16T09:39:25+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "West Bengal",
+   "trending": true,
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "चिनाकुरी खदान में मौत का आंकड़ा 8 हुआ, रात भर के अभियान में 3 और शव मिले, करीब 50 मजदूर अब भी फंसे",
+    "summary": "पश्चिम बंगाल के कुल्टी स्थित चिनाकुरी कोयला खदान में रात भर चले अभियान में 3 और शव बरामद हुए, जिससे मृतकों की संख्या 8 हो गई है। मंगलवार रात से अब तक 7 शव बाहर निकाले जा चुके हैं, जबकि करीब 50 मजदूर रविवार शाम के धमाके के बाद से भूमिगत फंसे हैं।"
+   },
+   "en": {
+    "title": "Chinakuri mine toll rises to 8 as 3 more bodies recovered, around 50 miners still trapped",
+    "summary": "Three more bodies were recovered in an overnight operation at West Bengal's Chinakuri coal mine in Kulti, taking the death toll to 8. Seven bodies have been brought out since Tuesday night, while around 50 workers remain trapped underground since Sunday evening's explosion."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chennai-1000-ac-electric-buses-traveltime-lowest-bidder-rs-67-50-per-km-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chennai-1000-ac-electric-buses-traveltime-lowest-bidder-rs-67-50-per-km-december-16-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "chennai-1000-ac-electric-buses-traveltime-lowest-bidder-rs-67-50-per-km-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chennai-1000-ac-electric-buses-traveltime-lowest-bidder-rs-67-50-per-km-december-16.jpg",
+   "publishedAt": "2026-12-16T09:39:25+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "South India",
+   "trending": false,
+   "district": "Chennai",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "चेन्नई में 1,000 एसी इलेक्ट्रिक बसों के लिए पुणे की कंपनी सबसे कम बोली वाली, 67.50 रुपये प्रति किलोमीटर की दर",
+    "summary": "मेट्रोपॉलिटन ट्रांसपोर्ट कॉरपोरेशन की 1,000 एसी इलेक्ट्रिक बसों के संचालन के लिए पुणे की ट्रैवलटाइम मोबिलिटी इंडिया 67.50 रुपये प्रति किलोमीटर की बोली के साथ सबसे आगे रही। यह दर मौजूदा अनुबंधों में एसी इलेक्ट्रिक बसों के लिए दिए जा रहे करीब 80.86 रुपये प्रति किलोमीटर से काफी कम है।"
+   },
+   "en": {
+    "title": "Pune firm lowest bidder to run 1,000 AC electric buses in Chennai at Rs 67.50 per km",
+    "summary": "Traveltime Mobility India of Pune has emerged as the lowest bidder to operate 1,000 AC electric buses for Chennai's Metropolitan Transport Corporation, quoting Rs 67.50 per km. The rate is well below the Rs 80.86 per km currently paid for AC electric buses under existing contracts."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-unemployment-rate-falls-4-7-percent-november-plfs-female-participation-36-1-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-unemployment-rate-falls-4-7-percent-november-plfs-female-participation-36-1-december-16-hi.mp3",
@@ -1326,7 +1372,7 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-eu-mother-of-all-deals-fta-signing-brussels-december-16-modi-von-der-leyen-costa-december-15-hi.mp3",
    "breaking": false,
    "category": "Business",
-   "featured": true,
+   "featured": false,
    "id": "india-eu-mother-of-all-deals-fta-signing-brussels-december-16-modi-von-der-leyen-costa-december-15",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-eu-mother-of-all-deals-fta-signing-brussels-december-16-modi-von-der-leyen-costa-december-15.jpg",
    "publishedAt": "2026-12-16T03:32:34+05:30",
@@ -3313,52 +3359,6 @@
    "en": {
     "title": "Sitapur shuts schools to degree colleges on December 16 as cold wave bites, DM issues order",
     "summary": "Amid the cold wave, all institutions in Sitapur from nursery to intermediate across boards, along with degree colleges, will remain closed on Wednesday, December 16, under the District Magistrate's order."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sehore-mahodiya-panchayat-phulera-village-tourists-water-tank-tea-stall-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sehore-mahodiya-panchayat-phulera-village-tourists-water-tank-tea-stall-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Lifestyle",
-   "featured": false,
-   "id": "sehore-mahodiya-panchayat-phulera-village-tourists-water-tank-tea-stall-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sehore-mahodiya-panchayat-phulera-village-tourists-water-tank-tea-stall-december-15.jpg",
-   "publishedAt": "2026-12-15T18:35:29+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Travel",
-   "trending": false,
-   "district": "Sehore",
-   "state": "Madhya Pradesh",
-   "hi": {
-    "title": "सीहोर का महोदिया गांव बना टूरिस्ट स्पॉट, 'पंचायत' के फुलेरा की पानी की टंकी और चाय की दुकान देखने पहुंच रहे लोग",
-    "summary": "'पंचायत' वेब सीरीज में दिखाया गया फुलेरा गांव असल में मध्य प्रदेश के सीहोर जिले का महोदिया गांव है। सीरीज की लोकप्रियता के बाद यहां पंचायत ऑफिस, पानी की टंकी और चाय की दुकान देखने पर्यटक पहुंचने लगे हैं।"
-   },
-   "en": {
-    "title": "Sehore's Mahodiya village turns tourist spot as Panchayat fans hunt for Phulera water tank, tea stall",
-    "summary": "The Phulera village shown in the web series Panchayat is actually Mahodiya village in Madhya Pradesh's Sehore district. After the show's popularity, tourists have started arriving to see its panchayat office, water tank and tea stall."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhadrak-basudevpur-school-bus-kills-3-year-old-tanish-mahalik-protest-road-blockade-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhadrak-basudevpur-school-bus-kills-3-year-old-tanish-mahalik-protest-road-blockade-december-15-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "bhadrak-basudevpur-school-bus-kills-3-year-old-tanish-mahalik-protest-road-blockade-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhadrak-basudevpur-school-bus-kills-3-year-old-tanish-mahalik-protest-road-blockade-december-15.jpg",
-   "publishedAt": "2026-12-15T18:35:29+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": true,
-   "district": "Bhadrak",
-   "state": "Odisha",
-   "hi": {
-    "title": "भद्रक में स्कूल बस की टक्कर से 3 साल के तनीष की मौत, गुस्साए लोगों ने सड़क जाम कर टायर जलाए",
-    "summary": "ओडिशा के भद्रक जिले के बसुदेवपुर में मंगलवार सुबह एक निजी स्कूल बस की टक्कर से 3 साल के तनीष माहलिक की मौत हो गई। घटना के बाद परिजनों और ग्रामीणों ने बसुदेवपुर-अनंतपुर सड़क जाम कर मुआवजे और कार्रवाई की मांग की।"
-   },
-   "en": {
-    "title": "School bus kills 3-year-old Tanish in Bhadrak, angry locals block road and burn tyres",
-    "summary": "A three-year-old boy, Tanish Mahalik, died after being hit by a private school bus at Basudevpur in Odisha's Bhadrak district on Tuesday morning. Family members and villagers blocked the Basudevpur-Anantapur road, demanding compensation and action."
    }
   }
  ]
