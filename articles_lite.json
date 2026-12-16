@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-16T13:22:34+05:30",
+ "updatedAt": "2026-12-16T13:33:18+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagpur-farmers-climb-bsnl-tower-near-vidhan-bhavan-demand-rs-2-lakh-aid-regular-loan-repayers-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagpur-farmers-climb-bsnl-tower-near-vidhan-bhavan-demand-rs-2-lakh-aid-regular-loan-repayers-december-16-hi.mp3",
+   "breaking": false,
+   "category": "Agriculture",
+   "featured": false,
+   "id": "nagpur-farmers-climb-bsnl-tower-near-vidhan-bhavan-demand-rs-2-lakh-aid-regular-loan-repayers-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nagpur-farmers-climb-bsnl-tower-near-vidhan-bhavan-demand-rs-2-lakh-aid-regular-loan-repayers-december-16.jpg",
+   "publishedAt": "2026-12-16T13:33:18+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Farming",
+   "trending": true,
+   "district": "Nagpur",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "नागपुर में विधानसभा के पास बीएसएनएल टावर पर चढ़े किसान, नियमित कर्ज चुकाने वालों को 2 लाख रुपये सहायता की मांग",
+    "summary": "महाराष्ट्र विधानमंडल के शीतकालीन सत्र के बीच नागपुर में एक महिला समेत 3 किसान बीएसएनएल टावर पर चढ़ गए। पुलिस, दमकल और आपात सेवाओं की टीमें उन्हें सुरक्षित नीचे उतारने की कोशिश में जुटीं, जबकि कृषि मंत्री दत्तात्रय भरने ने कहा कि सरकार किसानों के साथ मजबूती से खड़ी है।"
+   },
+   "en": {
+    "title": "Farmers climb BSNL tower near Vidhan Bhavan in Nagpur, demand Rs 2 lakh aid for regular loan repayers",
+    "summary": "Three farmers, including a woman, climbed a BSNL tower near Vidhan Bhavan in Nagpur during the Maharashtra legislature's winter session. Police, fire and emergency teams worked to bring them down safely, while Agriculture Minister Dattatray Bharne said the government stands firmly with farmers."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ipl-2027-auction-tushar-deshpande-returns-csk-rs-320-crore-nitish-rana-rs-50-lakh-four-spinners-unsold-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ipl-2027-auction-tushar-deshpande-returns-csk-rs-320-crore-nitish-rana-rs-50-lakh-four-spinners-unsold-december-16-hi.mp3",
+   "breaking": false,
+   "category": "Cricket & Sports",
+   "featured": false,
+   "id": "ipl-2027-auction-tushar-deshpande-returns-csk-rs-320-crore-nitish-rana-rs-50-lakh-four-spinners-unsold-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ipl-2027-auction-tushar-deshpande-returns-csk-rs-320-crore-nitish-rana-rs-50-lakh-four-spinners-unsold-december-16.jpg",
+   "publishedAt": "2026-12-16T13:33:18+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Cricket",
+   "trending": true,
+   "hi": {
+    "title": "आईपीएल नीलामी: तुषार देशपांडे 3.20 करोड़ रुपये में सीएसके लौटे, नीतीश राणा 50 लाख रुपये में बिके, 4 स्पिनर अनसोल्ड",
+    "summary": "गोवा में आईपीएल 2027 की नीलामी में चेन्नई सुपर किंग्स ने तुषार देशपांडे को 3.20 करोड़ रुपये में वापस खरीदा और नीतीश राणा को उनके बेस प्राइस 50 लाख रुपये में लिया। कैप्ड स्पिनरों के सेट में गजनफर, मुजीब, अरब गुल और थीक्षणा, चारों को कोई खरीदार नहीं मिला।"
+   },
+   "en": {
+    "title": "IPL auction: Tushar Deshpande returns to CSK for Rs 3.20 crore, Nitish Rana sold for Rs 50 lakh, four spinners unsold",
+    "summary": "At the IPL 2027 auction in Goa, Chennai Super Kings bought back Tushar Deshpande for Rs 3.20 crore and signed Nitish Rana at his base price of Rs 50 lakh. In the capped spinners set, Ghazanfar, Mujeeb, Arab Gul and Theekshana all went unsold."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/koraput-dav-college-students-struggle-government-bus-service-halt-three-buses-demand-restoration-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/koraput-dav-college-students-struggle-government-bus-service-halt-three-buses-demand-restoration-december-16-hi.mp3",
@@ -3301,52 +3345,6 @@
    "en": {
     "title": "Speeding Aura car hits two bike riders, rams Baleno and tree in Firozabad, two seriously injured",
     "summary": "A speeding Aura car hit two bike riders near Bamba crossing in the Thana Uttar area of Firozabad, then rammed a Baleno car and crashed into a tree. Two people were seriously injured and admitted to hospital. The entire incident was captured on a CCTV camera."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/peren-sweeps-all-three-top-spots-nagaland-youth-parliament-haikusapbo-nsanglung-first-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/peren-sweeps-all-three-top-spots-nagaland-youth-parliament-haikusapbo-nsanglung-first-december-15-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "peren-sweeps-all-three-top-spots-nagaland-youth-parliament-haikusapbo-nsanglung-first-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/peren-sweeps-all-three-top-spots-nagaland-youth-parliament-haikusapbo-nsanglung-first-december-15.jpg",
-   "publishedAt": "2026-12-15T23:07:39+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": false,
-   "district": "Peren",
-   "state": "Nagaland",
-   "hi": {
-    "title": "नागालैंड यूथ पार्लियामेंट के 3 शीर्ष स्थान पेरेन के नाम, हाइकुसाप्बो न्सांगलुंग पहले स्थान पर",
-    "summary": "कोहिमा में हुए राज्य स्तरीय विकसित भारत यूथ पार्लियामेंट में पेरेन जिले के प्रतिभागियों ने 3 शीर्ष स्थान अपने नाम किए। हाइकुसाप्बो न्सांगलुंग पहले, विमासिनलिउ दूसरे और चागालिउ पामाई तीसरे स्थान पर रहीं। 3 प्रतिभागी 9 और 10 जनवरी 2027 को नई दिल्ली में होने वाले राष्ट्रीय दौर में नागालैंड का प्रतिनिधित्व करेंगे।"
-   },
-   "en": {
-    "title": "Peren sweeps all three top spots at Nagaland Youth Parliament, Haikusapbo Nsanglung finishes first",
-    "summary": "Participants from Peren district secured all three top positions at the State-Level Viksit Bharat Youth Parliament in Kohima. Haikusapbo Nsanglung finished first, followed by Wimasinliu and Chagaliu Pamai. The three will represent Nagaland at the national round in New Delhi on January 9 and 10, 2027."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chumoukedima-niapa-futsal-facility-inaugurated-40x25-metre-fifa-quality-turf-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chumoukedima-niapa-futsal-facility-inaugurated-40x25-metre-fifa-quality-turf-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Cricket & Sports",
-   "featured": false,
-   "id": "chumoukedima-niapa-futsal-facility-inaugurated-40x25-metre-fifa-quality-turf-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chumoukedima-niapa-futsal-facility-inaugurated-40x25-metre-fifa-quality-turf-december-15.jpg",
-   "publishedAt": "2026-12-15T23:07:39+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Football",
-   "trending": false,
-   "district": "Chumoukedima",
-   "state": "Nagaland",
-   "hi": {
-    "title": "चुमौकेदिमा में एनआईएपीए फुटसल सुविधा शुरू, 40 गुणा 25 मीटर मैदान में फीफा गुणवत्ता वाली कृत्रिम टर्फ लगी",
-    "summary": "नागालैंड के चुमौकेदिमा में नॉर्थ ईस्ट इंडिया एकेडमी ऑफ परफॉर्मिंग आर्ट्स परिसर में नई फुटसल सुविधा का उद्घाटन हुआ। 40 गुणा 25 मीटर का मैदान 7 खिलाड़ियों वाली फुटबॉल के लिए उपयुक्त है और इसमें फीफा गुणवत्ता वाली कृत्रिम टर्फ लगाई गयी है। उद्घाटन के बाद पर्यटन विभाग और युवा संसाधन एवं खेल विभाग की टीमों के बीच प्रदर्शनी मैच भी खेला गया।"
-   },
-   "en": {
-    "title": "NIAPA futsal facility inaugurated in Chumoukedima with 40x25 metre FIFA-quality artificial turf",
-    "summary": "A new futsal facility was inaugurated at the North East India Academy of Performing Arts premises in Nagaland's Chumoukedima. The 40 metre by 25 metre ground is suitable for seven-a-side football and has FIFA-quality artificial turf. An exhibition match between Team Tourism and Team Youth Resources and Sports was held after the inauguration."
    }
   }
  ]
