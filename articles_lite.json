@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-16T19:20:42+05:30",
+ "updatedAt": "2026-12-16T19:33:53+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagaur-police-seize-md-worth-rs-615-lakh-arrest-three-scorpio-seized-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagaur-police-seize-md-worth-rs-615-lakh-arrest-three-scorpio-seized-december-16-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "nagaur-police-seize-md-worth-rs-615-lakh-arrest-three-scorpio-seized-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nagaur-police-seize-md-worth-rs-615-lakh-arrest-three-scorpio-seized-december-16.jpg",
+   "publishedAt": "2026-12-16T19:33:53+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": false,
+   "district": "Nagaur",
+   "state": "Rajasthan",
+   "hi": {
+    "title": "नागौर में स्कॉर्पियो से 6.15 लाख की MD बरामद, 3 आरोपी गिरफ्तार, SUV जब्त",
+    "summary": "रोल थाना पुलिस और डीएसटी टीम ने संयुक्त कार्रवाई में 61.45 ग्राम अवैध MD बरामद की है। तीन आरोपियों से पूछताछ जारी है और तस्करी में इस्तेमाल स्कॉर्पियो जब्त कर ली गई है।"
+   },
+   "en": {
+    "title": "MD worth Rs 6.15 lakh seized from Scorpio in Nagaur, 3 arrested, SUV impounded",
+    "summary": "Roll police and the DST team jointly recovered 61.45 grams of illegal MD in Nagaur. Three accused are being questioned and the Scorpio used in the smuggling has been seized."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakhimpur-kheri-yogi-303-projects-rs-1061-crore-kamal-yojana-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakhimpur-kheri-yogi-303-projects-rs-1061-crore-kamal-yojana-december-16-hi.mp3",
@@ -3354,29 +3377,6 @@
    "en": {
     "title": "230 sanitation workers get permanent appointment letters in Barnala, Meet Hayer hands them over",
     "summary": "As many as 230 sanitation workers of the Barnala Municipal Corporation received permanent appointment letters on Tuesday. MP Gurmeet Singh Meet Hayer handed over the letters at the corporation premises and called it the first time in Barnala's history that such a large number of outsourced employees were first brought on contract and then regularised."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bongaigaon-north-salmara-26-cattle-seized-truck-driver-flees-fog-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bongaigaon-north-salmara-26-cattle-seized-truck-driver-flees-fog-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "bongaigaon-north-salmara-26-cattle-seized-truck-driver-flees-fog-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bongaigaon-north-salmara-26-cattle-seized-truck-driver-flees-fog-december-15.jpg",
-   "publishedAt": "2026-12-16T06:07:03+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": false,
-   "district": "Bongaigaon",
-   "state": "Assam",
-   "hi": {
-    "title": "बोंगाईगांव में ट्रक से 26 मवेशी जब्त, घने कोहरे का फायदा उठाकर चालक फरार",
-    "summary": "असम के बोंगाईगांव जिले के नॉर्थ सालमारा में पुलिस ने मंगलवार तड़के कथित मवेशी तस्करी के खिलाफ कार्रवाई में 26 मवेशी और एक ट्रक जब्त किया। घने कोहरे का फायदा उठाकर ट्रक चालक और उसमें सवार अन्य लोग मौके से भाग गए।"
-   },
-   "en": {
-    "title": "26 cattle seized from truck in Bongaigaon, driver flees taking advantage of dense fog",
-    "summary": "Police seized 26 cattle and a truck during an operation against alleged cattle smuggling in North Salmara of Assam's Bongaigaon district in the early hours of Tuesday. The truck driver and others travelling in the vehicle fled the spot, taking advantage of dense fog."
    }
   }
  ]
