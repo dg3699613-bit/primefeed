@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-16T17:30:36+05:30",
+ "updatedAt": "2026-12-16T17:40:14+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-berhampur-police-rescue-50-missing-minor-girls-operation-homecoming-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganjam-berhampur-police-rescue-50-missing-minor-girls-operation-homecoming-december-16-hi.mp3",
+   "breaking": false,
+   "category": "Crime & Law",
+   "featured": false,
+   "id": "ganjam-berhampur-police-rescue-50-missing-minor-girls-operation-homecoming-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ganjam-berhampur-police-rescue-50-missing-minor-girls-operation-homecoming-december-16.jpg",
+   "publishedAt": "2026-12-16T17:40:14+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Police & Crime",
+   "trending": true,
+   "district": "Ganjam",
+   "state": "Odisha",
+   "hi": {
+    "title": "24 दिन के अभियान में 50 लापता नाबालिग लड़कियां मिलीं, बरहमपुर पुलिस ने 6 राज्यों तक तलाशा",
+    "summary": "ओडिशा के गंजाम जिले में बरहमपुर पुलिस ने 22 नवंबर से 15 दिसंबर तक चले विशेष अभियान में 50 लापता नाबालिग लड़कियों को खोज निकाला। लड़कियां ओडिशा समेत 6 अन्य राज्यों से मिलीं।"
+   },
+   "en": {
+    "title": "50 missing minor girls rescued in 24-day Berhampur Police operation across 6 other states",
+    "summary": "Berhampur Police in Odisha Ganjam district traced 50 missing minor girls in a special drive from November 22 to December 15. The girls were found in Odisha and 6 other states."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-khasi-hills-night-curfew-bangladesh-border-500-metres-six-months-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-khasi-hills-night-curfew-bangladesh-border-500-metres-six-months-december-16-hi.mp3",
+   "breaking": false,
+   "category": "State & Local",
+   "featured": false,
+   "id": "east-khasi-hills-night-curfew-bangladesh-border-500-metres-six-months-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/east-khasi-hills-night-curfew-bangladesh-border-500-metres-six-months-december-16.jpg",
+   "publishedAt": "2026-12-16T17:40:14+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true,
+   "district": "East Khasi Hills",
+   "state": "Meghalaya",
+   "hi": {
+    "title": "बांग्लादेश सीमा से 500 मीटर के अंदर रात 8 से सुबह 6 तक कर्फ्यू, पूर्वी खासी हिल्स में 6 महीने लागू",
+    "summary": "मेघालय के पूर्वी खासी हिल्स जिले में भारत-बांग्लादेश सीमा के पास रात का कर्फ्यू लगा दिया गया है। जिला मजिस्ट्रेट का यह आदेश 15 दिसंबर से 6 महीने तक लागू रहेगा।"
+   },
+   "en": {
+    "title": "Night curfew within 500 metres of Bangladesh border in East Khasi Hills for 6 months",
+    "summary": "A night curfew has been imposed near the India-Bangladesh border in Meghalaya East Khasi Hills district. The District Magistrate order will remain in force for 6 months from December 15."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhilwara-mother-killed-private-bus-hits-scooty-children-waiting-school-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhilwara-mother-killed-private-bus-hits-scooty-children-waiting-school-december-16-hi.mp3",
@@ -3313,50 +3359,6 @@
    "en": {
     "title": "'Suspension is suspended': Court clears Vinesh Phogat for today's Haryana trials",
     "summary": "The Delhi High Court on Tuesday reiterated that the Wrestling Federation of India's six-month ban on Vinesh Phogat will remain in abeyance till January 20, clearing her way to compete in the Haryana State trials today."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamui-sono-truck-auto-head-on-collision-three-killed-two-injured-nh333-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamui-sono-truck-auto-head-on-collision-three-killed-two-injured-nh333-december-15-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "jamui-sono-truck-auto-head-on-collision-three-killed-two-injured-nh333-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jamui-sono-truck-auto-head-on-collision-three-killed-two-injured-nh333-december-15.jpg",
-   "publishedAt": "2026-12-16T04:00:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Bihar",
-   "trending": false,
-   "district": "Jamui",
-   "state": "Bihar",
-   "hi": {
-    "title": "जमुई में ट्रक और ऑटो की आमने-सामने टक्कर, चालक समेत 3 की मौत, 2 घायल",
-    "summary": "बिहार के जमुई जिले में मंगलवार को सोनो थाना क्षेत्र में राष्ट्रीय राजमार्ग 333 पर एक ट्रक और ऑटो रिक्शा की आमने-सामने टक्कर में ऑटो चालक समेत 3 लोगों की मौत हो गई और 2 अन्य घायल हो गए। हादसा भीठरा पेट्रोल पंप के पास हुआ।"
-   },
-   "en": {
-    "title": "Truck and auto collide head-on in Jamui, three killed including driver, two injured",
-    "summary": "Three people, including the auto-rickshaw driver, were killed and two others injured when a truck and an auto-rickshaw collided head-on on National Highway 333 in Bihar's Jamui district on Tuesday. The crash took place near a petrol pump at Bhithra in the Sono police station area."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-australia-canada-aciti-action-plan-ai-semiconductor-design-miami-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-australia-canada-aciti-action-plan-ai-semiconductor-design-miami-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Technology",
-   "featured": false,
-   "id": "india-australia-canada-aciti-action-plan-ai-semiconductor-design-miami-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-australia-canada-aciti-action-plan-ai-semiconductor-design-miami-december-15.jpg",
-   "publishedAt": "2026-12-16T04:00:00+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "AI",
-   "trending": true,
-   "hi": {
-    "title": "भारत, ऑस्ट्रेलिया और कनाडा एआई और चिप डिजाइन के कार्ययोजना पर सहमत, मोदी ने रखा नया मंच का प्रस्ताव",
-    "summary": "भारत ने मंगलवार को मियामी में ऑस्ट्रेलिया-कनाडा-भारत प्रौद्योगिकी और नवाचार साझेदारी की पहली नेताओं की बैठक की मेजबानी की। तीनों देशों ने एआई, सेमीकंडक्टर डिजाइन और नवाचार सहयोग के लिए ठोस कार्ययोजना पर सहमति जताई। प्रधानमंत्री मोदी ने युवाओं और स्टार्टअप के लिए एसीआईटीआई इनोवेट्स मंच का प्रस्ताव रखा।"
-   },
-   "en": {
-    "title": "India, Australia and Canada agree on AI and chip design action plan, Modi proposes innovation platform",
-    "summary": "India on Tuesday hosted the first Leaders' Summit of the Australia-Canada-India Technology and Innovation Partnership in Miami. The three countries agreed on a concrete action plan for AI, semiconductor design and innovation support. Prime Minister Modi proposed an ACITI Innovates platform for young innovators and start-ups."
    }
   }
  ]
