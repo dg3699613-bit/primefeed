@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-16T10:05:21+05:30",
+ "updatedAt": "2026-12-16T10:15:13+05:30",
  "articles": [
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bargarh-farmers-block-nh-53-paddy-tokens-100-detained-released-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bargarh-farmers-block-nh-53-paddy-tokens-100-detained-released-december-16-hi.mp3",
+   "breaking": false,
+   "category": "Agriculture",
+   "featured": false,
+   "id": "bargarh-farmers-block-nh-53-paddy-tokens-100-detained-released-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bargarh-farmers-block-nh-53-paddy-tokens-100-detained-released-december-16.jpg",
+   "publishedAt": "2026-12-16T10:15:13+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Crops",
+   "trending": true,
+   "district": "Bargarh",
+   "state": "Odisha",
+   "hi": {
+    "title": "हाईवे पर धान की बोरियां रखकर बैठे किसान: बरगढ़ में एनएच-53 जाम, करीब 100 हिरासत में",
+    "summary": "ओडिशा के बरगढ़ जिले के देबाहाल में मंगलवार को सैकड़ों किसानों ने धान खरीद के टोकन में देरी के विरोध में राष्ट्रीय राजमार्ग 53 जाम कर दिया। पुलिस ने महिलाओं समेत करीब 100 प्रदर्शनकारियों को हिरासत में लिया और शाम को छोड़ दिया।"
+   },
+   "en": {
+    "title": "Paddy sacks on the highway: Bargarh farmers block NH-53, nearly 100 detained",
+    "summary": "Hundreds of farmers blocked National Highway 53 at Debahal in Odisha's Bargarh district on Tuesday over delayed paddy procurement tokens. Police detained nearly 100 protesters, including women, and released them in the evening."
+   }
+  },
+  {
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuba-pardons-709-prisoners-before-christmas-pope-leo-december-16-en.mp3",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuba-pardons-709-prisoners-before-christmas-pope-leo-december-16-hi.mp3",
+   "breaking": false,
+   "category": "World",
+   "featured": false,
+   "id": "cuba-pardons-709-prisoners-before-christmas-pope-leo-december-16",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cuba-pardons-709-prisoners-before-christmas-pope-leo-december-16.jpg",
+   "publishedAt": "2026-12-16T10:15:13+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Others",
+   "trending": true,
+   "hi": {
+    "title": "क्रिसमस से पहले क्यूबा में बड़ी रिहाई: 709 कैदियों को राष्ट्रपति माफी, पोप लियो को दी गई जानकारी",
+    "summary": "क्यूबा ने क्रिसमस से पहले 709 कैदियों को राष्ट्रपति माफी देने का ऐलान किया है। यह इस साल रिहाई का तीसरा दौर है। सरकार ने कहा कि उसने यह फैसला पोप लियो तक पहुंचा दिया है, लेकिन लाभ पाने वालों के नाम नहीं बताए।"
+   },
+   "en": {
+    "title": "Christmas pardon in Cuba: 709 prisoners to walk free, Pope Leo informed",
+    "summary": "Cuba has announced presidential pardons for 709 prisoners ahead of Christmas, its third round of releases this year. The government said it had conveyed the decision to Pope Leo, but did not name those who will benefit."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-death-toll-18-ten-bodies-still-inside-40-trapped-december-16-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-death-toll-18-ten-bodies-still-inside-40-trapped-december-16-hi.mp3",
@@ -3311,52 +3355,6 @@
    "en": {
     "title": "MP cabinet clears proposals worth Rs 45,300 crore, narcotics police stations in 8 districts",
     "summary": "The Madhya Pradesh cabinet chaired by Chief Minister Mohan Yadav approved proposals worth around Rs 45,300 crore. The Anti-Narcotics Task Force will be strengthened for a drug-free Madhya Pradesh, with narcotics police stations in 8 districts."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sabarkantha-himmatnagar-fake-voter-card-land-sale-four-arrested-berna-idar-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sabarkantha-himmatnagar-fake-voter-card-land-sale-four-arrested-berna-idar-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "sabarkantha-himmatnagar-fake-voter-card-land-sale-four-arrested-berna-idar-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sabarkantha-himmatnagar-fake-voter-card-land-sale-four-arrested-berna-idar-december-15.jpg",
-   "publishedAt": "2026-12-15T19:14:18+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Scams & Fraud",
-   "trending": false,
-   "district": "Sabarkantha",
-   "state": "Gujarat",
-   "hi": {
-    "title": "साबरकांठा में नकली मतदाता कार्ड से ज़मीन बेचने का खेल: मालिक को पता ही नहीं, 4 आरोपी गिरफ़्तार",
-    "summary": "हिम्मतनगर के बेरना गांव की ज़मीन असली मालिक की जानकारी के बिना नकली मतदाता कार्ड के सहारे बेचने का आरोप है। पुलिस ने 4 आरोपियों को पकड़ा है और ईडर में भी ऐसा ही मामला सामने आया है।"
-   },
-   "en": {
-    "title": "Fake voter card used to sell land in Sabarkantha without owner's knowledge, 4 arrested",
-    "summary": "Police say a plot in Berna village of Himmatnagar was sold using a forged voter ID card while the real owner knew nothing. Four accused have been arrested and a similar case has surfaced in Idar."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gautam-buddha-nagar-supreme-court-contempt-noida-bar-lok-adalat-attack-december-15-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gautam-buddha-nagar-supreme-court-contempt-noida-bar-lok-adalat-attack-december-15-hi.mp3",
-   "breaking": false,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "gautam-buddha-nagar-supreme-court-contempt-noida-bar-lok-adalat-attack-december-15",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gautam-buddha-nagar-supreme-court-contempt-noida-bar-lok-adalat-attack-december-15.jpg",
-   "publishedAt": "2026-12-15T19:14:18+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Courts",
-   "trending": true,
-   "district": "Gautam Buddha Nagar",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "'किसी को नहीं बख्शूंगा': लोक अदालत में मारपीट पर सुप्रीम कोर्ट सख्त, नोएडा बार एसोसिएशन को अवमानना नोटिस",
-    "summary": "ग्रेटर नोएडा के सूरजपुर कोर्ट परिसर में 12 दिसंबर को राष्ट्रीय लोक अदालत के दौरान वादियों से कथित मारपीट पर सुप्रीम कोर्ट ने गौतम बुद्ध नगर बार एसोसिएशन के खिलाफ आपराधिक अवमानना की कार्यवाही शुरू की है।"
-   },
-   "en": {
-    "title": "'I will not spare anyone': Supreme Court issues contempt notice to Noida Bar over Lok Adalat attack",
-    "summary": "The Supreme Court has initiated criminal contempt proceedings against the Gautam Buddha Nagar Bar Association over the alleged beating of litigants during the National Lok Adalat at Surajpur court complex on December 12."
    }
   }
  ]
