@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-17T20:45:17+05:30",
+ "updatedAt": "2026-12-17T20:58:15+05:30",
  "articles": [
+  {
+   "id": "kalaburagi-startup-ai-road-survey-16640-potholes-55-wards-882-km-december-17-2026",
+   "category": "Technology",
+   "sub": "AI",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-17T20:58:15+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kalaburagi-startup-ai-road-survey-16640-potholes-55-wards-882-km-december-17-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kalaburagi-startup-ai-road-survey-16640-potholes-55-wards-882-km-december-17-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kalaburagi-startup-ai-road-survey-16640-potholes-55-wards-882-km-december-17-2026-en.mp3",
+   "district": "Kalaburagi",
+   "state": "Karnataka",
+   "hi": {
+    "title": "कलबुरगी के स्टार्टअप ने एआई सर्वे से 55 वार्डों में 16,640 गड्ढे खोजे, 882 किलोमीटर सड़कें स्कैन कीं",
+    "summary": "कलबुरगी के दो युवाओं के स्टार्टअप एयर-एआई ने शहर के सभी 55 वार्डों में 882 किलोमीटर सड़कों का सर्वे कर 16,640 गड्ढे दर्ज किए हैं। कैमरा लगी गाड़ियों की तस्वीरों को एआई पढ़ता है और नक्शे पर बताता है कि मरम्मत कहां पहले होनी चाहिए।"
+   },
+   "en": {
+    "title": "Kalaburagi startup maps 16,640 potholes across 55 wards with AI road survey",
+    "summary": "AIR-Ai, a startup founded by two young entrepreneurs from Kalaburagi, has surveyed 882 km of roads across all 55 wards of the city and recorded 16,640 potholes. Its AI reads street-level photographs and shows officials on a map where repairs are needed first."
+   }
+  },
+  {
+   "id": "bengal-gi-tagged-tulaipanji-gobindabhog-rice-first-export-america-december-17-2026",
+   "category": "Agriculture",
+   "sub": "Crops",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-17T20:58:15+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bengal-gi-tagged-tulaipanji-gobindabhog-rice-first-export-america-december-17-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bengal-gi-tagged-tulaipanji-gobindabhog-rice-first-export-america-december-17-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bengal-gi-tagged-tulaipanji-gobindabhog-rice-first-export-america-december-17-2026-en.mp3",
+   "hi": {
+    "title": "बंगाल का जीआई-टैग वाला तुलाईपंजी और गोविंदभोग चावल पहली बार अमेरिका रवाना, 13 मीट्रिक टन की खेप",
+    "summary": "पश्चिम बंगाल की दो जीआई-टैग वाली सुगंधित चावल किस्मों, तुलाईपंजी और गोविंदभोग, का पहली बार अमेरिका को निर्यात हुआ है। एपीडा की मदद से 5 मीट्रिक टन तुलाईपंजी और 8 मीट्रिक टन गोविंदभोग की खेप वॉशिंगटन के टैकोमा बंदरगाह के लिए भेजी गई है।"
+   },
+   "en": {
+    "title": "Bengal's GI-tagged Tulaipanji and Gobindabhog rice head to America for the first time",
+    "summary": "Two GI-tagged aromatic rice varieties from West Bengal, Tulaipanji and Gobindabhog, have been exported to the United States for the first time. With APEDA's support, 5 metric tonnes of Tulaipanji and 8 metric tonnes of Gobindabhog have been shipped to Tacoma Port in Washington."
+   }
+  },
   {
    "id": "jangaon-telangana-high-court-sets-aside-nearly-30-ai-generated-collector-orders-december-17-2026",
    "category": "Crime & Law",
@@ -3343,50 +3387,6 @@
    "en": {
     "title": "Bhutan certified malaria-free by WHO after six decades, from nearly 40,000 cases in 1994 to zero local transmission since 2021",
     "summary": "The World Health Organization has certified Bhutan as malaria-free. The country recorded its last indigenous case in November 2021 and is now the fourth in WHO's South-East Asia Region and the 48th country worldwide to earn the status."
-   }
-  },
-  {
-   "id": "new-delhi-coldest-december-morning-two-years-5-2-degree-fog-aqi-287-december-16",
-   "category": "Weather",
-   "sub": "IMD Alerts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-17T07:10:03+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/new-delhi-coldest-december-morning-two-years-5-2-degree-fog-aqi-287-december-16.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/new-delhi-coldest-december-morning-two-years-5-2-degree-fog-aqi-287-december-16-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/new-delhi-coldest-december-morning-two-years-5-2-degree-fog-aqi-287-december-16-en.mp3",
-   "district": "New Delhi",
-   "state": "Delhi",
-   "hi": {
-    "title": "दिल्ली में 5.2 डिग्री के साथ दिसंबर की 2 साल में सबसे ठंडी सुबह, कोहरे के बीच हवा भी 'बहुत खराब' की ओर",
-    "summary": "बुधवार को सफदरजंग में न्यूनतम तापमान 5.2 डिग्री सेल्सियस दर्ज हुआ, जो सामान्य से 3.4 डिग्री कम और दिसंबर में पिछले 2 साल का सबसे कम है। शहर के 27 निगरानी केंद्रों पर हवा बहुत खराब रही और बृहस्पतिवार सुबह मध्यम कोहरे का अनुमान है।"
-   },
-   "en": {
-    "title": "Delhi records coldest December morning in two years at 5.2 degrees, fog and poor air add to chill",
-    "summary": "The minimum temperature at Safdarjung fell to 5.2 degrees Celsius on Wednesday, 3.4 degrees below normal and the lowest December reading in two years. Air quality was very poor at 27 monitoring stations, and moderate fog is expected on Thursday morning."
-   }
-  },
-  {
-   "id": "ghadc-elections-proposed-january-29-2027-conrad-sangma-notification-january-first-week",
-   "category": "Politics",
-   "sub": "Elections",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-17T07:10:03+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ghadc-elections-proposed-january-29-2027-conrad-sangma-notification-january-first-week.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ghadc-elections-proposed-january-29-2027-conrad-sangma-notification-january-first-week-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ghadc-elections-proposed-january-29-2027-conrad-sangma-notification-january-first-week-en.mp3",
-   "hi": {
-    "title": "गारो हिल्स परिषद के चुनाव 29 जनवरी 2027 को प्रस्तावित, मुख्यमंत्री संगमा ने कहा- अधिसूचना जनवरी के पहले हफ्ते में",
-    "summary": "मेघालय के मुख्यमंत्री कोनराड के. संगमा ने बताया कि गारो हिल्स स्वायत्त जिला परिषद के चुनाव 29 जनवरी 2027 को कराने का प्रस्ताव है। कैबिनेट की औपचारिक मंज़ूरी और चुनाव अधिसूचना जनवरी के पहले हफ्ते में आएगी, अंतिम मतदाता सूची 7 जनवरी को प्रकाशित होगी।"
-   },
-   "en": {
-    "title": "GHADC elections proposed for 29 January 2027, CM Sangma says notification in first week of January",
-    "summary": "Meghalaya Chief Minister Conrad K. Sangma has said elections to the Garo Hills Autonomous District Council are proposed for 29 January 2027. Formal Cabinet approval and the election notification will come in the first week of January, and the final electoral roll will be published on 7 January."
    }
   }
  ]
