@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-17T23:40:39+05:30",
+ "updatedAt": "2026-12-17T23:54:17+05:30",
  "articles": [
+  {
+   "id": "rangareddy-sixth-grader-goutham-1068-chalukya-inscription-metilla-december-17-2026",
+   "category": "Science",
+   "sub": "Research",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-17T23:54:17+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rangareddy-sixth-grader-goutham-1068-chalukya-inscription-metilla-december-17-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rangareddy-sixth-grader-goutham-1068-chalukya-inscription-metilla-december-17-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rangareddy-sixth-grader-goutham-1068-chalukya-inscription-metilla-december-17-2026-en.mp3",
+   "district": "Rangareddy",
+   "state": "Telangana",
+   "hi": {
+    "title": "रंगारेड्डी में 6वीं के छात्र गौतम ने शोधकर्ताओं को 1068 ईस्वी के चालुक्य शिलालेख तक पहुंचाया",
+    "summary": "मेटिल्ला के छात्र गौतम की बताई जगह पर 11 पंक्तियों का कल्याणी चालुक्य काल का शिलालेख मिला, जिसमें सूर्य ग्रहण पर स्वयंभूदेव को दिए गए दान का उल्लेख है।"
+   },
+   "en": {
+    "title": "Rangareddy sixth-grader Goutham leads researchers to 1068 CE Chalukya inscription in Metilla",
+    "summary": "The 11-line Kalyani Chalukya inscription found at a spot shown by student Goutham records a grant to deity Swayambhudeva on a solar eclipse."
+   }
+  },
   {
    "id": "lucknow-ats-court-life-imprisonment-three-cpi-maoist-members-2010-case-december-17-2026",
    "category": "Crime & Law",
@@ -3366,29 +3389,6 @@
    "en": {
     "title": "Car runs over balloon-seller family sleeping on Jamnagar footpath, 5 injured including 2.5-year-old girl",
     "summary": "A speeding car hit a balloon-seller family sleeping on the footpath near Bhujiya Kotha by the lake embankment in Jamnagar on Wednesday night. Five people were injured, including the couple, their daughters aged 2.5 and 5, and the balloon seller's sister. The 2.5-year-old girl has a serious head injury and is under intensive care, while the driver fled the spot."
-   }
-  },
-  {
-   "id": "jalgaon-om-medical-owner-employee-arrested-minors-tapentadol-injections-fda-stop-sale-december-17-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-17T10:08:28+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jalgaon-om-medical-owner-employee-arrested-minors-tapentadol-injections-fda-stop-sale-december-17-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jalgaon-om-medical-owner-employee-arrested-minors-tapentadol-injections-fda-stop-sale-december-17-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jalgaon-om-medical-owner-employee-arrested-minors-tapentadol-injections-fda-stop-sale-december-17-2026-en.mp3",
-   "district": "Jalgaon",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "जलगांव में बिना पर्ची के नाबालिगों को नशे की गोली बेचने पर मेडिकल मालिक और कर्मचारी गिरफ्तार, दुकान की बिक्री बंद",
-    "summary": "छत पर सिरिंज से नशा करते नाबालिगों का वीडियो सामने आने के बाद पुलिस और खाद्य एवं औषधि प्रशासन ने ओम मेडिकल पर कार्रवाई की। मालिक सचिन विलास गुप्ता और कर्मचारी यशवंत मनकुंबरे गिरफ्तार हुए, दुकान को कारण बताओ नोटिस देकर दवाओं की खरीद-बिक्री तत्काल बंद करने के निर्देश दिए गए।"
-   },
-   "en": {
-    "title": "Jalgaon medical store owner, employee arrested for selling Tapentadol to minors without prescription; FDA stops sale",
-    "summary": "After a video showed minors injecting themselves on a terrace, police and the FDA acted against Om Medical in Jalgaon. Owner Sachin Vilas Gupta and employee Yashwant Mankumbare were arrested, and the shop was issued a show-cause notice with directions to stop buying and selling medicines immediately."
    }
   }
  ]
