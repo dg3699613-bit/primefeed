@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-17T17:46:16+05:30",
+ "updatedAt": "2026-12-17T17:58:28+05:30",
  "articles": [
+  {
+   "id": "sirohi-sonaram-life-imprisonment-axe-murder-pintaram",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-17T17:58:28+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sirohi-sonaram-life-imprisonment-axe-murder-pintaram.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sirohi-sonaram-life-imprisonment-axe-murder-pintaram-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sirohi-sonaram-life-imprisonment-axe-murder-pintaram-en.mp3",
+   "district": "Sirohi",
+   "state": "Rajasthan",
+   "hi": {
+    "title": "सिरोही में सोते युवक की कुल्हाड़ी से हत्या के दोषी सोनाराम को उम्रकैद, सह-आरोपी बरी",
+    "summary": "अपर सेशन न्यायालय ने 2022 के तेलपीखेड़ा हत्याकांड में सोनाराम उर्फ सोनिया को आजीवन कारावास और कुल 15,000 रुपये जुर्माने की सजा सुनाई, जबकि सह-आरोपी जीवाराम को संदेह का लाभ देकर बरी कर दिया।"
+   },
+   "en": {
+    "title": "Sirohi court gives life term to Sonaram for axe murder of sleeping youth, co-accused acquitted",
+    "summary": "The additional sessions court sentenced Sonaram alias Sonia to life imprisonment and a total fine of Rs 15,000 in the 2022 Telpikheda murder case, while co-accused Jeevaram was acquitted on benefit of doubt."
+   }
+  },
+  {
+   "id": "kamrup-public-places-smoking-ban-rs-200-fine-cotpa",
+   "category": "Health",
+   "sub": "Diseases",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-17T17:58:28+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kamrup-public-places-smoking-ban-rs-200-fine-cotpa.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kamrup-public-places-smoking-ban-rs-200-fine-cotpa-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kamrup-public-places-smoking-ban-rs-200-fine-cotpa-en.mp3",
+   "district": "Kamrup",
+   "state": "Assam",
+   "hi": {
+    "title": "कामरूप में सार्वजनिक जगहों पर धूम्रपान पर सख्त रोक, पकड़े जाने पर 200 रुपये तक जुर्माना",
+    "summary": "जिला आयुक्त देब कुमार मिश्रा के आदेश के बाद कामरूप के सरकारी दफ्तरों, स्कूलों, अस्पतालों और थानों समेत सभी सार्वजनिक जगहों पर धूम्रपान और तंबाकू का इस्तेमाल तत्काल प्रभाव से बंद कर दिया गया है।"
+   },
+   "en": {
+    "title": "Kamrup bans smoking in public places, fine of up to Rs 200 for violators",
+    "summary": "Under District Commissioner Deba Kumar Mishra's order, smoking and tobacco use have been barred with immediate effect in government offices, schools, hospitals, police stations and all public places across Kamrup."
+   }
+  },
   {
    "id": "cyberabad-crime-down-87-percent-drug-seizures-nearly-double-493-road-deaths-december-17-2026",
    "category": "Crime & Law",
@@ -3331,50 +3377,6 @@
    "en": {
     "title": "ISRO drops 5.25-tonne platform from 2.5 km over Sheopur, tests Gaganyaan main parachute that opens in two stages for first time in India",
     "summary": "ISRO has successfully tested a new main parachute design for Gaganyaan at Sheopur in Madhya Pradesh, the first two-stage reefing parachute test in India, a key step for bringing astronauts back safely."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/himachal-snowfall-rain-71-roads-blocked-two-national-highways-lahaul-spiti-51-december-16-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/himachal-snowfall-rain-71-roads-blocked-two-national-highways-lahaul-spiti-51-december-16-hi.mp3",
-   "breaking": false,
-   "category": "Weather",
-   "featured": false,
-   "id": "himachal-snowfall-rain-71-roads-blocked-two-national-highways-lahaul-spiti-51-december-16",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/himachal-snowfall-rain-71-roads-blocked-two-national-highways-lahaul-spiti-51-december-16.jpg",
-   "publishedAt": "2026-12-17T04:20:46+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "IMD Alerts",
-   "trending": true,
-   "hi": {
-    "title": "हिमाचल में बर्फ़बारी से 71 सड़कें बंद, 2 राष्ट्रीय राजमार्ग भी ठप; लाहौल-स्पीति में सबसे ज़्यादा 51 सड़कें अवरुद्ध",
-    "summary": "हिमाचल प्रदेश में ताज़ा बर्फ़बारी और बारिश से 71 सड़कें बंद हो गईं, जिनमें 2 राष्ट्रीय राजमार्ग शामिल हैं। 98 वितरण ट्रांसफार्मर भी प्रभावित हुए, जबकि पानी की आपूर्ति सामान्य रही।"
-   },
-   "en": {
-    "title": "Snowfall blocks 71 roads in Himachal Pradesh including 2 national highways, Lahaul-Spiti worst hit with 51 closures",
-    "summary": "Fresh snowfall and rain blocked 71 roads in Himachal Pradesh, including two national highways, and affected 98 distribution transformers, while water supply schemes remained unaffected."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hubballi-dharwad-traffic-police-188-cases-overloaded-school-vehicles-rs-41600-fine-december-16-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hubballi-dharwad-traffic-police-188-cases-overloaded-school-vehicles-rs-41600-fine-december-16-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "hubballi-dharwad-traffic-police-188-cases-overloaded-school-vehicles-rs-41600-fine-december-16",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hubballi-dharwad-traffic-police-188-cases-overloaded-school-vehicles-rs-41600-fine-december-16.jpg",
-   "publishedAt": "2026-12-17T04:10:30+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "South India",
-   "trending": true,
-   "district": "Dharwad",
-   "state": "Karnataka",
-   "hi": {
-    "title": "हुबली-धारवाड़ में स्कूल वाहनों पर बड़ी कार्रवाई, क्षमता से ज़्यादा बच्चे बैठाने पर 188 केस और 41,600 रुपये जुर्माना",
-    "summary": "हुबली-धारवाड़ ट्रैफिक पुलिस ने स्कूल बच्चों को तय क्षमता से ज़्यादा बैठाकर ले जाने वाले वाहनों के खिलाफ विशेष अभियान चलाया। 15 दिसंबर की सुबह 7 बजे से 9 बजे तक चले अभियान में 188 केस दर्ज हुए और 41,600 रुपये जुर्माना वसूला गया। पुलिस ने चेतावनी दी है कि आगे ऐसा करने पर वाहन जब्त कर कानूनी कार्रवाई होगी।"
-   },
-   "en": {
-    "title": "Hubballi-Dharwad traffic police book 188 cases for overloaded school vehicles, collect Rs 41,600 fine",
-    "summary": "Hubballi-Dharwad traffic police ran a special drive against vehicles carrying schoolchildren beyond their permitted seating capacity. In the drive held on December 15 from 7 am to 9 am, police booked 188 cases and collected Rs 41,600 in fines, warning that vehicles caught overloading children again will be seized."
    }
   }
  ]
