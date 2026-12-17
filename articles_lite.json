@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-17T06:57:59+05:30",
+ "updatedAt": "2026-12-17T07:10:03+05:30",
  "articles": [
+  {
+   "id": "new-delhi-coldest-december-morning-two-years-5-2-degree-fog-aqi-287-december-16",
+   "category": "Weather",
+   "sub": "IMD Alerts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-17T07:10:03+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/new-delhi-coldest-december-morning-two-years-5-2-degree-fog-aqi-287-december-16.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/new-delhi-coldest-december-morning-two-years-5-2-degree-fog-aqi-287-december-16-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/new-delhi-coldest-december-morning-two-years-5-2-degree-fog-aqi-287-december-16-en.mp3",
+   "district": "New Delhi",
+   "state": "Delhi",
+   "hi": {
+    "title": "दिल्ली में 5.2 डिग्री के साथ दिसंबर की 2 साल में सबसे ठंडी सुबह, कोहरे के बीच हवा भी 'बहुत खराब' की ओर",
+    "summary": "बुधवार को सफदरजंग में न्यूनतम तापमान 5.2 डिग्री सेल्सियस दर्ज हुआ, जो सामान्य से 3.4 डिग्री कम और दिसंबर में पिछले 2 साल का सबसे कम है। शहर के 27 निगरानी केंद्रों पर हवा बहुत खराब रही और बृहस्पतिवार सुबह मध्यम कोहरे का अनुमान है।"
+   },
+   "en": {
+    "title": "Delhi records coldest December morning in two years at 5.2 degrees, fog and poor air add to chill",
+    "summary": "The minimum temperature at Safdarjung fell to 5.2 degrees Celsius on Wednesday, 3.4 degrees below normal and the lowest December reading in two years. Air quality was very poor at 27 monitoring stations, and moderate fog is expected on Thursday morning."
+   }
+  },
+  {
+   "id": "ghadc-elections-proposed-january-29-2027-conrad-sangma-notification-january-first-week",
+   "category": "Politics",
+   "sub": "Elections",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-17T07:10:03+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ghadc-elections-proposed-january-29-2027-conrad-sangma-notification-january-first-week.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ghadc-elections-proposed-january-29-2027-conrad-sangma-notification-january-first-week-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ghadc-elections-proposed-january-29-2027-conrad-sangma-notification-january-first-week-en.mp3",
+   "hi": {
+    "title": "गारो हिल्स परिषद के चुनाव 29 जनवरी 2027 को प्रस्तावित, मुख्यमंत्री संगमा ने कहा- अधिसूचना जनवरी के पहले हफ्ते में",
+    "summary": "मेघालय के मुख्यमंत्री कोनराड के. संगमा ने बताया कि गारो हिल्स स्वायत्त जिला परिषद के चुनाव 29 जनवरी 2027 को कराने का प्रस्ताव है। कैबिनेट की औपचारिक मंज़ूरी और चुनाव अधिसूचना जनवरी के पहले हफ्ते में आएगी, अंतिम मतदाता सूची 7 जनवरी को प्रकाशित होगी।"
+   },
+   "en": {
+    "title": "GHADC elections proposed for 29 January 2027, CM Sangma says notification in first week of January",
+    "summary": "Meghalaya Chief Minister Conrad K. Sangma has said elections to the Garo Hills Autonomous District Council are proposed for 29 January 2027. Formal Cabinet approval and the election notification will come in the first week of January, and the final electoral roll will be published on 7 January."
+   }
+  },
   {
    "id": "satara-karad-excise-constable-vinod-bansode-acb-trap-rs-2-lakh-bar-licence-bribe-december-15",
    "category": "Crime & Law",
@@ -3319,52 +3363,6 @@
    "en": {
     "title": "After Rahul Gayari murder, Udaipur police detain 140 in overnight crackdown, parade them to Collectorate",
     "summary": "Udaipur Police detained 140 people in an overnight crackdown after the murder of Rahul Gayari and marched them from Delhi Gate to the District Collectorate on Wednesday. Knives were recovered from two of those caught."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandigarh-mohali-congress-chief-kamal-kishore-sharma-shot-dead-december-16-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandigarh-mohali-congress-chief-kamal-kishore-sharma-shot-dead-december-16-hi.mp3",
-   "breaking": true,
-   "category": "Crime & Law",
-   "featured": false,
-   "id": "chandigarh-mohali-congress-chief-kamal-kishore-sharma-shot-dead-december-16",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chandigarh-mohali-congress-chief-kamal-kishore-sharma-shot-dead-december-16.jpg",
-   "publishedAt": "2026-12-16T17:08:34+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Police & Crime",
-   "trending": true,
-   "district": "Chandigarh",
-   "state": "Chandigarh",
-   "hi": {
-    "title": "चंडीगढ़ में कांग्रेस भवन के पास मोहाली कांग्रेस अध्यक्ष कमल किशोर शर्मा की गोली मारकर हत्या",
-    "summary": "मोहाली जिला कांग्रेस अध्यक्ष कमल किशोर शर्मा को बुधवार दोपहर पंजाब कांग्रेस भवन के पास ऑल्टो कार में आए 2 हमलावरों ने गोली मार दी। पीजीआई में डॉक्टरों ने उन्हें मृत घोषित कर दिया। हमलावर मौके से फरार हो गए।"
-   },
-   "en": {
-    "title": "Mohali Congress chief Kamal Kishore Sharma shot dead near party office in Chandigarh",
-    "summary": "Mohali District Congress president Kamal Kishore Sharma was shot by two assailants who came in an Alto car near the Punjab Congress Bhawan on Wednesday afternoon. Doctors at PGIMER declared him dead. The attackers fled the spot."
-   }
-  },
-  {
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/churachandpur-manipur-cm-khemchand-inspects-myanmar-border-fencing-kuki-zo-opposition-december-16-en.mp3",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/churachandpur-manipur-cm-khemchand-inspects-myanmar-border-fencing-kuki-zo-opposition-december-16-hi.mp3",
-   "breaking": false,
-   "category": "State & Local",
-   "featured": false,
-   "id": "churachandpur-manipur-cm-khemchand-inspects-myanmar-border-fencing-kuki-zo-opposition-december-16",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/churachandpur-manipur-cm-khemchand-inspects-myanmar-border-fencing-kuki-zo-opposition-december-16.jpg",
-   "publishedAt": "2026-12-16T17:00:29+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Others",
-   "trending": true,
-   "district": "Churachandpur",
-   "state": "Manipur",
-   "hi": {
-    "title": "कुकी-ज़ो संगठनों के विरोध के बीच चुराचांदपुर पहुंचे मणिपुर के मुख्यमंत्री, म्यांमार सीमा पर बाड़ का निरीक्षण किया",
-    "summary": "मुख्यमंत्री युमनाम खेमचंद सिंह ने सुंगदाई गांव में भारत-म्यांमार सीमा पर चल रहे बाड़ लगाने के काम को देखा। बाद में उन्होंने 50 बिस्तरों वाले बालिका विद्यालय और दो जल आपूर्ति योजनाओं का उद्घाटन भी किया, जबकि 6 कुकी संगठनों ने दौरे का विरोध जताया था।"
-   },
-   "en": {
-    "title": "Manipur CM inspects Myanmar border fencing in Churachandpur amid Kuki-Zo opposition",
-    "summary": "Chief Minister Yumnam Khemchand Singh reviewed the fencing work at Suangdai village and later inaugurated a 50-bed girls' school building and two water supply schemes, even as six Kuki organisations opposed his visit to the district."
    }
   }
  ]
