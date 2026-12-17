@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-17T23:00:43+05:30",
+ "updatedAt": "2026-12-17T23:09:06+05:30",
  "articles": [
+  {
+   "id": "khammam-khelo-india-youth-games-archery-begins-64-archers-five-telangana-december-17-2026",
+   "category": "Cricket & Sports",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-17T23:09:06+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/khammam-khelo-india-youth-games-archery-begins-64-archers-five-telangana-december-17-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khammam-khelo-india-youth-games-archery-begins-64-archers-five-telangana-december-17-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khammam-khelo-india-youth-games-archery-begins-64-archers-five-telangana-december-17-2026-en.mp3",
+   "district": "Khammam",
+   "state": "Telangana",
+   "hi": {
+    "title": "खम्मम में खेलो इंडिया तीरंदाजी शुरू: 64 युवा तीरंदाज मैदान में, तेलंगाना के 5 खिलाड़ी भी पदक की दौड़ में",
+    "summary": "खेलो इंडिया यूथ गेम्स के 8वें संस्करण की तीरंदाजी स्पर्धा गुरुवार को खम्मम के सरदार पटेल स्टेडियम में शुरू हुई। 20 दिसंबर तक चलने वाली इस स्पर्धा में देश भर के 64 युवा तीरंदाज रिकर्व और कंपाउंड वर्गों में हिस्सा ले रहे हैं, जिनमें तेलंगाना के 5 खिलाड़ी शामिल हैं।"
+   },
+   "en": {
+    "title": "Khelo India archery begins in Khammam: 64 young archers in action, five from Telangana chase medals",
+    "summary": "The archery competitions of the 8th Khelo India Youth Games began at Sardar Patel Stadium in Khammam on Thursday. Sixty-four young archers from across the country are competing in the Recurve and Compound events until December 20, including five from hosts Telangana."
+   }
+  },
   {
    "id": "saharanpur-rahul-priyanka-gandhi-haq-ki-ladai-rally-trump-janampatri-us-trade-deal-december-17-2026",
    "category": "Politics",
@@ -3366,27 +3389,6 @@
    "en": {
     "title": "Kushinagar police bury 19,234 litres of illegal liquor worth over Rs 1.25 crore from 582 cases",
     "summary": "Kushinagar police have destroyed illegal liquor that had been lying in the store rooms of 13 police stations for years, on court orders. Between November 30 and December 16, 19,234 litres seized in 582 cases was buried in pits dug by JCB, including stock from a 2017 case."
-   }
-  },
-  {
-   "id": "delhi-to-simplify-pm-uday-rules-free-registration-for-women-in-unauthorised-colonies-under-consideration-december-17-2026",
-   "category": "Government Schemes",
-   "sub": "Centre Schemes",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-17T09:40:05+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-to-simplify-pm-uday-rules-free-registration-for-women-in-unauthorised-colonies-under-consideration-december-17-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-to-simplify-pm-uday-rules-free-registration-for-women-in-unauthorised-colonies-under-consideration-december-17-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-to-simplify-pm-uday-rules-free-registration-for-women-in-unauthorised-colonies-under-consideration-december-17-2026-en.mp3",
-   "hi": {
-    "title": "दिल्ली की अनधिकृत कॉलोनियों में घर का मालिकाना हक आसान होगा, महिलाओं के नाम मुफ्त रजिस्ट्री पर विचार",
-    "summary": "दिल्ली सरकार पीएम-उदय योजना के नियम आसान करेगी ताकि अनधिकृत कॉलोनियों में रहने वाले लाखों परिवारों को घर का मालिकाना हक मिल सके। मुख्यमंत्री रेखा गुप्ता ने मंत्री कपिल मिश्रा की अध्यक्षता में विशेष कार्यदल बनाने के निर्देश दिए हैं और महिलाओं के नाम रजिस्ट्री पूरी तरह मुफ्त करने पर भी विचार हो रहा है।"
-   },
-   "en": {
-    "title": "Delhi to simplify PM-UDAY rules for unauthorised colonies, free registration for women under consideration",
-    "summary": "The Delhi government will simplify the PM-UDAY scheme rules so that lakhs of families living in unauthorised colonies can get ownership rights to their homes. Chief Minister Rekha Gupta has directed a special task force under minister Kapil Mishra, and making registration in women's names completely free is also under consideration."
    }
   }
  ]
