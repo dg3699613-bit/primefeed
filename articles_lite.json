@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-17T22:06:14+05:30",
+ "updatedAt": "2026-12-17T22:16:32+05:30",
  "articles": [
+  {
+   "id": "wardha-history-sheeter-yash-parate-shot-dead-gang-rivalry-throat-slit-december-17-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-17T22:16:32+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/wardha-history-sheeter-yash-parate-shot-dead-gang-rivalry-throat-slit-december-17-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/wardha-history-sheeter-yash-parate-shot-dead-gang-rivalry-throat-slit-december-17-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/wardha-history-sheeter-yash-parate-shot-dead-gang-rivalry-throat-slit-december-17-2026-en.mp3",
+   "district": "Wardha",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "वर्धा में गैंगवार में हिस्ट्रीशीटर यश पराते की हत्या, 4-5 राउंड गोलीबारी के बाद गला रेता गया",
+    "summary": "रामनगर इलाके में देवी मंदिर के पास 4 से 5 युवकों ने 27 साल के यश पराते पर गोलीबारी की। 2 गोलियां लगने के बाद हमलावरों ने चाकू से उसका गला रेत दिया और मौके से भाग निकले।"
+   },
+   "en": {
+    "title": "History-sheeter Yash Parate shot dead in Wardha gang rivalry, throat slit after 4-5 rounds fired",
+    "summary": "Four to five youths opened fire on 27-year-old Yash Parate near a Devi temple in the Ramnagar area. After 2 bullets hit him, the attackers slit his throat with a knife and fled the spot."
+   }
+  },
+  {
+   "id": "bigg-boss-20-scoutop-fir-alleged-casteist-remark-yung-dsa-sc-st-act-december-17-2026",
+   "category": "Entertainment",
+   "sub": "TV",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-17T22:16:32+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bigg-boss-20-scoutop-fir-alleged-casteist-remark-yung-dsa-sc-st-act-december-17-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bigg-boss-20-scoutop-fir-alleged-casteist-remark-yung-dsa-sc-st-act-december-17-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bigg-boss-20-scoutop-fir-alleged-casteist-remark-yung-dsa-sc-st-act-december-17-2026-en.mp3",
+   "hi": {
+    "title": "बिग बॉस 20 के फिनाले से पहले स्काउटओपी पर एफआईआर, यंग डीएसए पर कथित जातिसूचक टिप्पणी का आरोप",
+    "summary": "नवी मुंबई के खांदेश्वर थाने में तन्मय सिंह उर्फ स्काउटओपी के खिलाफ एससी/एसटी एक्ट की धारा 3(1)(यू) में मामला दर्ज हुआ है। शिकायत 4 दिसंबर के एपिसोड में यंग डीएसए से कही गई कथित टिप्पणी को लेकर है।"
+   },
+   "en": {
+    "title": "FIR against ScoutOP before Bigg Boss 20 finale over alleged casteist remark against Yung DSA",
+    "summary": "A case has been registered against Tanmay Singh, known as ScoutOP, at Khandeshwar police station in Navi Mumbai under Section 3(1)(u) of the SC/ST Act. The complaint concerns an alleged remark made to Yung DSA in the December 4 episode."
+   }
+  },
   {
    "id": "rajgarh-narsinghgarh-tanker-secret-partitions-56-sacks-ganja-three-detained-december-17-2026",
    "category": "Crime & Law",
@@ -107,7 +151,7 @@
    "state": "Andaman and Nicobar Islands",
    "hi": {
     "title": "चौरा द्वीप पर पहली बार मोबाइल सेवा शुरू, बीएसएनएल के 2जी टावर से चोंगामोंग और कुइतासुक गांव जुड़े",
-    "summary": "निकोबार जिले के दूर-दराज के चौरा द्वीप पर पहली बार मोबाइल कनेक्टिविटी पहुंची है। अलीहाट में लगे बीएसएनएल 2जी टावर से दो गांवों के लोग अब कॉल कर और ले सकेंगे, ओटीपी वाली सरकारी सेवाओं तक पहुंच भी आसान होगी।"
+    "summary": "निकोबार जिले के दूर-दराज के चौरा द्वीप पर पहली बार मोबाइल कनेक्टिविटी पहुंची है। अलीहाट में लगे बीएसएनएल 2जी टावर से 2 गांवों के लोग अब कॉल कर और ले सकेंगे, ओटीपी वाली सरकारी सेवाओं तक पहुंच भी आसान होगी।"
    },
    "en": {
     "title": "Chowra Island gets mobile connectivity for the first time, BSNL 2G tower links Chongamong and Kuitasuk villages",
@@ -3343,52 +3387,6 @@
    "en": {
     "title": "Carlsberg India IPO opens today: Rs 3,673 crore issue, price band Rs 404-425, anchors already in with Rs 1,102 crore",
     "summary": "Carlsberg India, the Indian arm of Denmark's Carlsberg Group, opened its IPO for public subscription on Thursday. Ahead of the Rs 404-425 price band issue, 98 anchor investors put in Rs 1,102 crore. The issue is entirely an offer for sale, so the company itself will receive no proceeds."
-   }
-  },
-  {
-   "id": "ranchi-jharkhand-assembly-winter-session-begins-today-delimitation-debate-december-22-2026",
-   "category": "Politics",
-   "sub": "Regional Parties",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-17T08:49:37+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ranchi-jharkhand-assembly-winter-session-begins-today-delimitation-debate-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ranchi-jharkhand-assembly-winter-session-begins-today-delimitation-debate-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ranchi-jharkhand-assembly-winter-session-begins-today-delimitation-debate-december-22-2026-en.mp3",
-   "district": "Ranchi",
-   "state": "Jharkhand",
-   "hi": {
-    "title": "झारखंड विधानसभा का शीतकालीन सत्र आज से, 22 दिसंबर को परिसीमन पर 2 घंटे की विशेष बहस",
-    "summary": "रांची में झारखंड विधानसभा का शीतकालीन सत्र गुरुवार से शुरू हो रहा है। सत्र 23 दिसंबर तक चलेगा, इसमें 5 कार्य दिवस होंगे। 18 दिसंबर को दूसरा अनुपूरक बजट पेश होगा और 22 दिसंबर को परिसीमन कानून पर विशेष बहस तय है।"
-   },
-   "en": {
-    "title": "Jharkhand Assembly winter session begins today in Ranchi, 2-hour delimitation debate set for December 22",
-    "summary": "The Jharkhand Assembly's winter session begins in Ranchi on Thursday and will run till December 23 with five working days. The second supplementary budget will be tabled on December 18, and a special debate on the delimitation law is fixed for December 22."
-   }
-  },
-  {
-   "id": "patna-bihar-police-si-prelims-cancelled-1799-posts-726231-aspirants-december-16-2026",
-   "category": "Rozgar",
-   "sub": "Sarkari Naukri",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-17T08:49:37+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/patna-bihar-police-si-prelims-cancelled-1799-posts-726231-aspirants-december-16-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patna-bihar-police-si-prelims-cancelled-1799-posts-726231-aspirants-december-16-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patna-bihar-police-si-prelims-cancelled-1799-posts-726231-aspirants-december-16-2026-en.mp3",
-   "district": "Patna",
-   "state": "Bihar",
-   "hi": {
-    "title": "बिहार दरोगा भर्ती की प्रारंभिक परीक्षा भी रद्द, 1,799 पदों के लिए 7,26,231 अभ्यर्थियों ने दी थी परीक्षा",
-    "summary": "बिहार पुलिस अवर सेवा आयोग ने दरोगा भर्ती की प्रारंभिक परीक्षा रद्द कर दी है। यह परीक्षा 18 और 21 जनवरी 2026 को हुई थी और इसमें 7,26,231 अभ्यर्थी शामिल हुए थे। नई तारीख अलग से अधिसूचना जारी कर घोषित की जाएगी।"
-   },
-   "en": {
-    "title": "Bihar Police SI prelims cancelled too: 7,26,231 aspirants had taken the exam for 1,799 posts",
-    "summary": "The Bihar Police Subordinate Services Commission has cancelled the preliminary examination for sub-inspector recruitment. The exam was held on January 18 and 21, 2026, and 7,26,231 aspirants had appeared in it. A new date will be announced through a separate notification."
    }
   }
  ]
