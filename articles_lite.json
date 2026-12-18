@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-18T19:50:03+05:30",
+ "updatedAt": "2026-12-18T20:03:57+05:30",
  "articles": [
+  {
+   "id": "kalyanpuri-east-delhi-hyundai-i10-pavement-crash-woman-55-killed-three-injured-indira-camp-december-18-2026",
+   "category": "State & Local",
+   "sub": "Delhi",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-18T20:03:57+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kalyanpuri-east-delhi-hyundai-i10-pavement-crash-woman-55-killed-three-injured-indira-camp-december-18-2026.jpg",
+   "audioHi": null,
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kalyanpuri-east-delhi-hyundai-i10-pavement-crash-woman-55-killed-three-injured-indira-camp-december-18-2026-en.mp3",
+   "district": "East Delhi",
+   "state": "Delhi",
+   "hi": {
+    "title": "कल्याणपुरी में फुटपाथ पर बैठे लोगों पर चढ़ी कार, 55 साल की महिला की मौत, 3 घायल",
+    "summary": "पूर्वी दिल्ली के कल्याणपुरी में इंदिरा कैंप के ब्लॉक 18 के पास एक हुंडई आई10 कार सड़क से उतरकर फुटपाथ पर बैठे लोगों से जा टकराई। 55 साल की महिला की मौत हो गई, 3 लोग घायल हैं। पुलिस ने चालक को मौके से पकड़ लिया है।"
+   },
+   "en": {
+    "title": "Car rams people sitting on pavement in Kalyanpuri, 55-year-old woman killed, 3 injured",
+    "summary": "A Hyundai i10 veered off the road near Block 18 of Indira Camp in east Delhi's Kalyanpuri and crashed into people sitting on a pavement. A 55-year-old woman died and 3 others were injured. Police apprehended the driver at the spot."
+   }
+  },
+  {
+   "id": "japan-hokkaido-earthquake-magnitude-7-2-no-tsunami-warning-betsukai-nemuro-december-18-2026",
+   "category": "World",
+   "sub": "Asia",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-18T20:03:57+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/japan-hokkaido-earthquake-magnitude-7-2-no-tsunami-warning-betsukai-nemuro-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/japan-hokkaido-earthquake-magnitude-7-2-no-tsunami-warning-betsukai-nemuro-december-18-2026-hi.mp3",
+   "audioEn": null,
+   "hi": {
+    "title": "जापान के होक्काइडो तट पर 7.2 तीव्रता का भूकंप, सुनामी की चेतावनी नहीं",
+    "summary": "जापान के उत्तरी द्वीप होक्काइडो के पूर्वी तट के पास शुक्रवार रात 7.2 तीव्रता का भूकंप आया। जापान मौसम विज्ञान एजेंसी ने सुनामी का खतरा नहीं बताया है और तत्काल किसी के हताहत होने या नुकसान की खबर नहीं है।"
+   },
+   "en": {
+    "title": "7.2 magnitude earthquake strikes off Japan's Hokkaido coast, no tsunami warning issued",
+    "summary": "A powerful 7.2 magnitude earthquake struck off the eastern coast of Japan's northern island of Hokkaido on Friday night. The Japan Meteorological Agency said there was no tsunami danger, and there were no immediate reports of casualties or damage."
+   }
+  },
   {
    "id": "moga-councillor-factions-clash-firing-incumbent-harjit-singh-injured-ward-1-december-18-2026",
    "category": "Crime & Law",
@@ -3323,52 +3367,6 @@
    "en": {
     "title": "Charaideo Police recover 35 stolen vehicles from Nagaland's Mon, including 25 motorcycles and 10 four-wheelers",
     "summary": "In a joint Assam-Nagaland operation, 35 vehicles stolen from different districts of Upper Assam were recovered from Mon district. Police are now investigating the other members of the suspected inter-state vehicle theft syndicate and a possible link to an international network."
-   }
-  },
-  {
-   "id": "vijayawada-airport-fog-flights-delayed-air-india-diverted-hyderabad-december-17-2026",
-   "category": "Weather",
-   "sub": "IMD Alerts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T04:25:02+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vijayawada-airport-fog-flights-delayed-air-india-diverted-hyderabad-december-17-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijayawada-airport-fog-flights-delayed-air-india-diverted-hyderabad-december-17-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijayawada-airport-fog-flights-delayed-air-india-diverted-hyderabad-december-17-2026-en.mp3",
-   "district": "NTR",
-   "state": "Andhra Pradesh",
-   "hi": {
-    "title": "विजयवाड़ा हवाई अड्डे पर घने कोहरे से कई उड़ानें लेट, दिल्ली से आई एयर इंडिया की फ्लाइट हैदराबाद भेजी गई",
-    "summary": "गन्नावरम स्थित विजयवाड़ा अंतरराष्ट्रीय हवाई अड्डे पर गुरुवार को घने कोहरे और कम दृश्यता के कारण दिल्ली, हैदराबाद, बेंगलुरु, चेन्नई और सिंगापुर से जुड़ी कई उड़ानें प्रभावित हुईं। मौसम विभाग ने तटीय आंध्र प्रदेश और रायलसीमा में मध्यम कोहरा जारी रहने की संभावना जताई है।"
-   },
-   "en": {
-    "title": "Fog delays several flights at Vijayawada airport, Delhi Air India flight diverted to Hyderabad",
-    "summary": "Thick fog and low visibility at Vijayawada International Airport in Gannavaram disrupted services linking Delhi, Hyderabad, Bengaluru, Chennai and Singapore on Thursday. The IMD says moderate fog may continue in parts of coastal Andhra Pradesh and Rayalaseema."
-   }
-  },
-  {
-   "id": "world-hindu-congress-2026-opens-mumbai-mohan-bhagwat-4000-delegates-63-countries-december-18-2026",
-   "category": "Dharm-Astrology",
-   "sub": "Katha & Dharm News",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T04:25:02+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/world-hindu-congress-2026-opens-mumbai-mohan-bhagwat-4000-delegates-63-countries-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/world-hindu-congress-2026-opens-mumbai-mohan-bhagwat-4000-delegates-63-countries-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/world-hindu-congress-2026-opens-mumbai-mohan-bhagwat-4000-delegates-63-countries-december-18-2026-en.mp3",
-   "district": "Mumbai Suburban",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "मुंबई में आज से विश्व हिंदू कांग्रेस, 63 देशों के 4,000 से ज़्यादा प्रतिनिधि जुटेंगे, मोहन भागवत करेंगे उद्घाटन",
-    "summary": "जियो वर्ल्ड कन्वेंशन सेंटर में 18 से 20 दिसंबर तक चलने वाले 3 दिवसीय सम्मेलन का उद्घाटन आरएसएस प्रमुख मोहन भागवत करेंगे। पहले दिन गृह मंत्री अमित शाह और असम के मुख्यमंत्री हिमंत बिस्वा सरमा भी प्रतिनिधियों को संबोधित करेंगे।"
-   },
-   "en": {
-    "title": "World Hindu Congress opens in Mumbai today, over 4,000 delegates from 63 countries, Mohan Bhagwat to inaugurate",
-    "summary": "The three-day gathering at the Jio World Convention Centre from December 18 to 20 will be inaugurated by RSS chief Mohan Bhagwat. Home Minister Amit Shah and Assam Chief Minister Himanta Biswa Sarma will also address delegates on the opening day."
    }
   }
  ]
