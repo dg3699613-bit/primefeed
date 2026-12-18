@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-18T20:58:31+05:30",
+ "updatedAt": "2026-12-18T21:08:22+05:30",
  "articles": [
+  {
+   "id": "alipurduar-sankosh-river-60000-fish-fingerlings-released-bhutan-lake-disaster-kumargram-december-18-2026",
+   "category": "State & Local",
+   "sub": "West Bengal",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-18T21:08:22+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/alipurduar-sankosh-river-60000-fish-fingerlings-released-bhutan-lake-disaster-kumargram-december-18-2026.jpg",
+   "audioHi": null,
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/alipurduar-sankosh-river-60000-fish-fingerlings-released-bhutan-lake-disaster-kumargram-december-18-2026-en.mp3",
+   "district": "Alipurduar",
+   "state": "West Bengal",
+   "hi": {
+    "title": "भूटान की झील आपदा से मरीं सैकड़ों टन मछलियां, संकोश नदी में छोड़े गए 60,000 मछली के बच्चे",
+    "summary": "भूटान में झील आपदा के बाद संकोश नदी का पानी खराब होने से सैकड़ों टन मछलियां मर गई थीं। शुक्रवार को अलीपुरद्वार के कुमारग्राम में मंत्रियों ने नदी में करीब 60,000 मछली के बच्चे छोड़े और मछुआरों को जाल व चूना समेत जरूरी सामान भी दिया।"
+   },
+   "en": {
+    "title": "60,000 fish fingerlings released into Sankosh river after Bhutan lake disaster killed hundreds of tonnes of fish",
+    "summary": "Hundreds of tonnes of fish died in the Sankosh river after a lake disaster in Bhutan contaminated its water. On Friday, ministers released about 60,000 fish fingerlings into the river at Kumargram in Alipurduar and handed nets, lime and other essentials to affected fishermen."
+   }
+  },
   {
    "id": "annamayya-police-recover-564-lost-stolen-mobile-phones-worth-rs-1-07-crore-madanapalle-december-18-2026",
    "category": "State & Local",
@@ -3348,29 +3371,6 @@
    "en": {
     "title": "Gorakhpur gets 73 projects worth Rs 145.34 crore today as CM Yogi inaugurates science park and planetarium",
     "summary": "The Chief Minister will inaugurate 9 projects and lay foundation stones for 64 others on Friday afternoon. The science park, built for over Rs 65 crore, has an innovation lab, a space gallery and a dinosaurium."
-   }
-  },
-  {
-   "id": "ballia-woman-neelu-death-dowry-height-taunts-in-laws-saroj-devi-mohan-bari-arrested-december-17-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T05:39:06+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ballia-woman-neelu-death-dowry-height-taunts-in-laws-saroj-devi-mohan-bari-arrested-december-17-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ballia-woman-neelu-death-dowry-height-taunts-in-laws-saroj-devi-mohan-bari-arrested-december-17-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ballia-woman-neelu-death-dowry-height-taunts-in-laws-saroj-devi-mohan-bari-arrested-december-17-2026-en.mp3",
-   "district": "Ballia",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "बलिया में बहू की मौत के मामले में 68 साल की सास और 70 साल के ससुर गिरफ्तार, बुलेट बाइक की मांग और कद पर तानों का आरोप",
-    "summary": "27 साल की नीलू 11 दिसंबर को ससुराल के कमरे में मृत मिली थीं। भाई की शिकायत पर पति समेत 6 लोगों के खिलाफ मामला दर्ज है और बाकी आरोपियों की तलाश जारी है।"
-   },
-   "en": {
-    "title": "Ballia woman's in-laws, aged 68 and 70, arrested after her death; family alleges Bullet bike dowry demand and taunts over height",
-    "summary": "Neelu, 27, was found dead at her in-laws' house on December 11. A case has been registered against six people including her husband, and efforts are on to arrest the remaining accused."
    }
   }
  ]
