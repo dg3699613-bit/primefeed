@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-18T11:48:21+05:30",
+ "updatedAt": "2026-12-18T11:55:59+05:30",
  "articles": [
+  {
+   "id": "sambhal-shahi-jama-masjid-supreme-court-survey-report-trial-court-objections-december-18-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-18T11:55:59+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sambhal-shahi-jama-masjid-supreme-court-survey-report-trial-court-objections-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sambhal-shahi-jama-masjid-supreme-court-survey-report-trial-court-objections-december-18-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sambhal-shahi-jama-masjid-supreme-court-survey-report-trial-court-objections-december-18-2026-en.mp3",
+   "district": "Sambhal",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "संभल शाही जामा मस्जिद सर्वे पर सुप्रीम कोर्ट का फैसला, रिपोर्ट अब ट्रायल कोर्ट सुनेगा आपत्तियां",
+    "summary": "सुप्रीम कोर्ट ने संभल की शाही जामा मस्जिद के सर्वे के खिलाफ मस्जिद कमेटी की अपीलें निपटा दीं। एडवोकेट कमिश्नर की रिपोर्ट पर सभी पक्षों की आपत्तियां सुनकर ट्रायल कोर्ट फैसला करेगा और वाद खारिज करने की अर्जी भी अपने गुण-दोष पर तय होगी।"
+   },
+   "en": {
+    "title": "Supreme Court sends Sambhal Shahi Jama Masjid survey report to trial court for objections",
+    "summary": "The Supreme Court disposed of the mosque committee's appeals against the Sambhal Shahi Jama Masjid survey. The trial court will hear objections from all sides to the Advocate Commissioner's report and decide the plea to reject the suit on its own merits."
+   }
+  },
   {
    "id": "jind-farmers-hold-15-police-personnel-transmission-line-protest-rajpura-bhain-december-17-2026",
    "category": "Agriculture",
@@ -3340,29 +3363,6 @@
    "en": {
     "title": "NMDC announces 408 posts at Kirandul and Bacheli, Bastar ITI and diploma youth to get priority",
     "summary": "NMDC has issued advertisements for 408 posts at its Kirandul and Bacheli complexes in Dantewada district. The 200 maintenance assistant posts are for ITI holders from Bastar division institutes, while diploma holders from Bastar will get preference for 208 junior engineer posts. Applications open on December 24."
-   }
-  },
-  {
-   "id": "president-murmu-arrives-puducherry-pondicherry-university-31st-convocation-friday-december-17-2026",
-   "category": "Education",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-17T20:21:12+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/president-murmu-arrives-puducherry-pondicherry-university-31st-convocation-friday-december-17-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/president-murmu-arrives-puducherry-pondicherry-university-31st-convocation-friday-december-17-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/president-murmu-arrives-puducherry-pondicherry-university-31st-convocation-friday-december-17-2026-en.mp3",
-   "district": "Puducherry",
-   "state": "Puducherry",
-   "hi": {
-    "title": "राष्ट्रपति मुर्मू पुडुचेरी पहुंचीं, शुक्रवार को पांडिचेरी विश्वविद्यालय के 31वें दीक्षांत समारोह में देंगी डिग्रियां",
-    "summary": "राष्ट्रपति द्रौपदी मुर्मू 2 दिन के दौरे पर गुरुवार को पुडुचेरी पहुंचीं। वह शुक्रवार को पांडिचेरी केंद्रीय विश्वविद्यालय के 31वें दीक्षांत समारोह की मुख्य अतिथि होंगी और स्नातकों को डिग्रियां व डिप्लोमा देंगी।"
-   },
-   "en": {
-    "title": "President Murmu arrives in Puducherry, to confer degrees at Pondicherry University's 31st convocation on Friday",
-    "summary": "President Droupadi Murmu arrived in Puducherry on Thursday on a two-day visit. She will be the chief guest at the 31st convocation of Pondicherry Central University on Friday and will present degrees and diplomas to graduating students."
    }
   }
  ]
