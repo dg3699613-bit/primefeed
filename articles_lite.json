@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-18T15:00:24+05:30",
+ "updatedAt": "2026-12-18T15:10:04+05:30",
  "articles": [
+  {
+   "id": "poonch-mughal-road-reopened-traffic-two-day-snow-closure-pir-ki-gali-december-18-2026",
+   "category": "Weather",
+   "sub": "IMD Alerts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-18T15:10:04+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/poonch-mughal-road-reopened-traffic-two-day-snow-closure-pir-ki-gali-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/poonch-mughal-road-reopened-traffic-two-day-snow-closure-pir-ki-gali-december-18-2026-hi.mp3",
+   "audioEn": null,
+   "district": "Poonch",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "पूंछ: बर्फ़बारी से 2 दिन बंद मुग़ल रोड फिर खुला, कश्मीर घाटी से संपर्क बहाल",
+    "summary": "पीर की गली के पास बर्फ़बारी के कारण बुधवार से बंद ऐतिहासिक मुग़ल रोड शुक्रवार दोपहर यातायात के लिए फिर खोल दिया गया। बर्फ़ हटाने के बाद पूंछ और राजौरी से कश्मीर घाटी की ओर वाहन चलने लगे हैं।"
+   },
+   "en": {
+    "title": "Poonch: Mughal Road reopens after two-day snow closure, link to Kashmir Valley restored",
+    "summary": "The historic Mughal Road, shut since Wednesday after snowfall around Pir Ki Gali, was reopened to traffic on Friday afternoon, restoring the link between Poonch and Rajouri and the Kashmir Valley."
+   }
+  },
+  {
+   "id": "piyush-goyal-canada-fta-250-billion-investment-us-eu-trade-deals-december-18-2026",
+   "category": "Business",
+   "sub": "Economy",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-18T15:10:04+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/piyush-goyal-canada-fta-250-billion-investment-us-eu-trade-deals-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/piyush-goyal-canada-fta-250-billion-investment-us-eu-trade-deals-december-18-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/piyush-goyal-canada-fta-250-billion-investment-us-eu-trade-deals-december-18-2026-en.mp3",
+   "hi": {
+    "title": "कनाडा से समझौते में 250 अरब डॉलर निवेश का वादा, गोयल बोले- अमेरिका और यूरोप से भी बड़ी राहत",
+    "summary": "वाणिज्य मंत्री पीयूष गोयल ने कहा कि कनाडा के साथ व्यापार समझौते में अगले 15 साल में 250 अरब डॉलर के निवेश का वादा शामिल है। अमेरिका को जाने वाली 14 अरब डॉलर की भारतीय जेनेरिक दवाओं पर शून्य शुल्क रहेगा।"
+   },
+   "en": {
+    "title": "Canada pact carries 250 billion dollars investment promise, Goyal says as US and EU deals open markets",
+    "summary": "Commerce Minister Piyush Goyal said the India-Canada trade agreement embeds a 250 billion dollars investment commitment over 15 years, while 14 billion dollars of Indian generic medicines will enter the US at zero duty."
+   }
+  },
   {
    "id": "longding-head-hunters-motorcycle-club-10th-anniversary-charity-ride-ngamding-school-december-18-2026",
    "category": "State & Local",
@@ -3325,50 +3369,6 @@
    "en": {
     "title": "Four arrested for abduction and murder of tribal activist Mahipal Singh Maravi in Panna over illegal mining objection",
     "summary": "Police in Madhya Pradesh's Panna district have arrested four men for allegedly abducting and killing tribal leader Mahipal Singh Maravi, who had been opposing alleged illegal stone mining in the area."
-   }
-  },
-  {
-   "id": "supreme-court-bans-construction-ganga-floodplains-satellite-surveillance-11-states-december-17-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-17T22:38:48+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/supreme-court-bans-construction-ganga-floodplains-satellite-surveillance-11-states-december-17-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-bans-construction-ganga-floodplains-satellite-surveillance-11-states-december-17-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-bans-construction-ganga-floodplains-satellite-surveillance-11-states-december-17-2026-en.mp3",
-   "hi": {
-    "title": "गंगा के बाढ़ क्षेत्र में हर तरह के निर्माण पर सुप्रीम कोर्ट की रोक, सैटेलाइट से होगी निगरानी",
-    "summary": "सुप्रीम कोर्ट ने गंगा और उसकी सहायक नदियों के पूरे 100 साल वाले बाढ़ क्षेत्र में हर तरह के निर्माण पर रोक लगा दी है। बिना अनुमति बने ढांचे हटाए जाएंगे और अतिक्रमण पकड़ने के लिए लगातार सैटेलाइट निगरानी होगी।"
-   },
-   "en": {
-    "title": "Supreme Court bans all construction on Ganga floodplains, orders satellite surveillance across 11 states",
-    "summary": "The Supreme Court has barred all construction across the entire 100-year floodplain of the Ganga and its tributaries, directed removal of unauthorised structures and ordered continuous real-time satellite surveillance to detect encroachments."
-   }
-  },
-  {
-   "id": "ranchi-over-70-jpsc-jssc-aspirants-detained-student-movement-2-morabadi-december-17-2026",
-   "category": "Rozgar",
-   "sub": "Sarkari Naukri",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-17T22:28:16+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ranchi-over-70-jpsc-jssc-aspirants-detained-student-movement-2-morabadi-december-17-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ranchi-over-70-jpsc-jssc-aspirants-detained-student-movement-2-morabadi-december-17-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ranchi-over-70-jpsc-jssc-aspirants-detained-student-movement-2-morabadi-december-17-2026-en.mp3",
-   "district": "Ranchi",
-   "state": "Jharkhand",
-   "hi": {
-    "title": "रांची में आंदोलन से पहले 70 से ज़्यादा जेपीएससी-जेएसएससी अभ्यर्थी हिरासत में, मोराबादी छावनी में बदला",
-    "summary": "भर्ती परीक्षाओं में कथित गड़बड़ी की जांच की मांग को लेकर प्रस्तावित ‘स्टूडेंट मूवमेंट 2.0’ शुरू होने से पहले ही पुलिस ने छात्र नेताओं समेत 70 से अधिक अभ्यर्थियों को हिरासत में ले लिया। मोराबादी और बापू वाटिका इलाके में 24 दिसंबर तक निषेधाज्ञा लागू है।"
-   },
-   "en": {
-    "title": "Over 70 JPSC-JSSC aspirants detained in Ranchi before 'Student Movement 2.0', Morabadi turned into security zone",
-    "summary": "Police detained more than 70 aspirants and student leaders in Ranchi before the proposed protest seeking a probe into alleged irregularities in JPSC and JSSC recruitment examinations. Prohibitory orders are in force in Morabadi and Bapu Vatika till December 24."
    }
   }
  ]
