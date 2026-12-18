@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-18T09:10:17+05:30",
+ "updatedAt": "2026-12-18T09:22:11+05:30",
  "articles": [
+  {
+   "id": "pm-modi-delhi-airport-review-meeting-chinakuri-mine-rescue-36-dead-december-18-2026",
+   "category": "India",
+   "sub": "National",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-18T09:22:11+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pm-modi-delhi-airport-review-meeting-chinakuri-mine-rescue-36-dead-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-delhi-airport-review-meeting-chinakuri-mine-rescue-36-dead-december-18-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-modi-delhi-airport-review-meeting-chinakuri-mine-rescue-36-dead-december-18-2026-en.mp3",
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "दिल्ली उतरते ही एयरपोर्ट पर बैठक, पीएम मोदी ने चिनाकुरी खदान बचाव अभियान की समीक्षा की, मृतक 36",
+    "summary": "4 देशों की यात्रा से लौटे प्रधानमंत्री नरेंद्र मोदी ने शुक्रवार सुबह दिल्ली एयरपोर्ट पर ही आसनसोल की चिनाकुरी खदान हादसे के बचाव अभियान की समीक्षा बैठक की। गृह मंत्री अमित शाह बैठक में मौजूद रहे, जबकि बंगाल के मुख्यमंत्री और केंद्रीय कोयला मंत्री वीडियो कॉन्फ्रेंसिंग से जुड़े। खदान में मृतकों की संख्या 36 हो चुकी है और 26 मजदूर अब भी अंदर फंसे बताए जा रहे हैं।"
+   },
+   "en": {
+    "title": "PM Modi reviews Chinakuri mine rescue at Delhi airport on landing, death toll at 36",
+    "summary": "Prime Minister Narendra Modi, returning from a four-nation tour on Friday morning, chaired a review meeting on the Asansol Chinakuri coal mine rescue at Delhi airport itself. Home Minister Amit Shah attended, while the West Bengal Chief Minister and the Union Coal Minister joined by video conference. The death toll in the mine explosion has risen to 36, with 26 workers still trapped."
+   }
+  },
+  {
+   "id": "up-police-si-asi-151-posts-applications-open-december-18-2026",
+   "category": "Rozgar",
+   "sub": "Sarkari Naukri",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-18T09:22:11+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/up-police-si-asi-151-posts-applications-open-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/up-police-si-asi-151-posts-applications-open-december-18-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/up-police-si-asi-151-posts-applications-open-december-18-2026-en.mp3",
+   "hi": {
+    "title": "यूपी पुलिस में एसआई और एएसआई के 151 पदों पर आज से आवेदन शुरू, 17 जनवरी आखिरी तारीख",
+    "summary": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड ने उपनिरीक्षक (गोपनीय) और सहायक उपनिरीक्षक (लिपिक व लेखा) के कुल 151 पदों पर सीधी भर्ती के आवेदन शुक्रवार से शुरू कर दिए हैं। स्नातक अभ्यर्थी 17 जनवरी 2027 तक ऑनलाइन फॉर्म भर सकते हैं। आवेदन से पहले वन टाइम रजिस्ट्रेशन कराना अनिवार्य है।"
+   },
+   "en": {
+    "title": "UP Police opens applications for 151 SI and ASI posts from today, last date January 17",
+    "summary": "The Uttar Pradesh Police Recruitment and Promotion Board has opened online applications from Friday for 151 posts of Sub-Inspector (Confidential) and Assistant Sub-Inspector (Clerk and Accounts). Graduate candidates can apply online until January 17, 2027. One Time Registration on the board's website is mandatory before applying."
+   }
+  },
   {
    "id": "dibrugarh-nagen-saikia-dies-87-amch-assamese-litterateur-december-18-2026",
    "category": "India",
@@ -121,7 +165,7 @@
    "category": "Crime & Law",
    "sub": "Police & Crime",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "publishedAt": "2026-12-18T08:45:35+05:30",
    "source": "PrimeFeed Desk",
@@ -3319,52 +3363,6 @@
    "en": {
     "title": "Tikamgarh revives nearly 10 km of lost water channels, earns National Water Award honour",
     "summary": "Instead of building a new network, Tikamgarh traced the old channels that once linked its Chandeli and Bundeli-era ponds, cleared 71 encroachments and brought nearly 10 km of them back to life. The district has secured second rank in the Western Zone at the 7th National Water Awards, 2025."
-   }
-  },
-  {
-   "id": "biswanath-tea-tribes-students-protest-phuli-liquor-plan-40-rupees-effigy-atul-bora-december-17-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-17T17:10:42+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/biswanath-tea-tribes-students-protest-phuli-liquor-plan-40-rupees-effigy-atul-bora-december-17-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/biswanath-tea-tribes-students-protest-phuli-liquor-plan-40-rupees-effigy-atul-bora-december-17-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/biswanath-tea-tribes-students-protest-phuli-liquor-plan-40-rupees-effigy-atul-bora-december-17-2026-en.mp3",
-   "district": "Biswanath",
-   "state": "Assam",
-   "hi": {
-    "title": "शराब नहीं, शिक्षा चाहिए — बिस्वनाथ में 40 रुपये की फुली शराब के प्रस्ताव पर चाय जनजाति छात्रों का प्रदर्शन, मंत्री का पुतला फूंका",
-    "summary": "असम के बिस्वनाथ में ऑल असम टी ट्राइब्स स्टूडेंट्स एसोसिएशन ने 40 रुपये प्रति बोतल की प्रस्तावित फुली शराब के खिलाफ प्रदर्शन कर आबकारी मंत्री अतुल बोरा का पुतला फूंका। छात्रों ने चाय बागान मजदूरों को जमीन के पट्टे और नए स्कूलों में शिक्षकों की नियुक्ति की मांग उठाई।"
-   },
-   "en": {
-    "title": "'Education, not alcohol': Tea tribes students in Biswanath burn minister's effigy over Rs 40 Phuli liquor plan",
-    "summary": "In Assam's Biswanath, the All Assam Tea Tribes Students' Association protested against the proposed Rs 40-a-bottle Phuli liquor and burnt an effigy of Excise Minister Atul Bora. The students demanded land pattas for tea garden workers and teacher appointments in newly built schools."
-   }
-  },
-  {
-   "id": "srinagar-passport-seva-kendra-shift-batmaloo-december-28-applicants-new-address-december-17-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-17T17:10:42+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/srinagar-passport-seva-kendra-shift-batmaloo-december-28-applicants-new-address-december-17-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-passport-seva-kendra-shift-batmaloo-december-28-applicants-new-address-december-17-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-passport-seva-kendra-shift-batmaloo-december-28-applicants-new-address-december-17-2026-en.mp3",
-   "district": "Srinagar",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "श्रीनगर पासपोर्ट सेवा केंद्र 28 दिसंबर से बटमालू में, अपॉइंटमेंट वाले आवेदक नए पते पर पहुंचें",
-    "summary": "श्रीनगर का पासपोर्ट सेवा केंद्र बुलेवार्ड रोड के होटल लेक ब्रीज से हटकर 28 दिसंबर 2026 से मोमिनाबाद, बटमालू के अहमद प्लाजा में चलेगा। 28 दिसंबर या उसके बाद अपॉइंटमेंट वाले आवेदकों को नए केंद्र पर रिपोर्ट करना होगा, जबकि क्षेत्रीय पासपोर्ट कार्यालय पुरानी जगह पर ही रहेगा।"
-   },
-   "en": {
-    "title": "Srinagar Passport Seva Kendra to shift to Batmaloo from December 28, applicants to report at new address",
-    "summary": "Srinagar's Passport Seva Kendra will move from Hotel Lake Breeze on Boulevard Road to Ahmad Plaza in Moominabad, Batmaloo, from December 28, 2026. Applicants with appointments on or after that date must report to the new centre, while the Regional Passport Office will stay at the existing premises."
    }
   }
  ]
