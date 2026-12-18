@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-19T01:48:44+05:30",
+ "updatedAt": "2026-12-19T02:01:04+05:30",
  "articles": [
+  {
+   "id": "chittoor-395-road-accident-deaths-2026-collector-sp-black-spots-december-18-2026",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-19T02:01:04+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chittoor-395-road-accident-deaths-2026-collector-sp-black-spots-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chittoor-395-road-accident-deaths-2026-collector-sp-black-spots-december-18-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chittoor-395-road-accident-deaths-2026-collector-sp-black-spots-december-18-2026-en.mp3",
+   "district": "Chittoor",
+   "state": "Andhra Pradesh",
+   "hi": {
+    "title": "चित्तूर में इस साल सड़क हादसों में 395 मौतें, रोज़ औसतन 1 जान जा रही है",
+    "summary": "चित्तूर जिले में जनवरी से दिसंबर तक सड़क हादसों में 395 लोगों की मौत हो चुकी है। जिला कलेक्टर सुमित कुमार और एसपी तुषार डुडी ने शुक्रवार को ब्लैक स्पॉट सुधारने और सख्त कार्रवाई के निर्देश दिए।"
+   },
+   "en": {
+    "title": "395 killed in road accidents in Chittoor this year, one death a day on average",
+    "summary": "Chittoor district recorded 395 road accident deaths between January and December this year. Collector Sumit Kumar and SP Tushar Dudi on Friday directed black-spot repairs and stricter enforcement."
+   }
+  },
+  {
+   "id": "england-south-africa-150-wanderers-baker-3-18-lead-310-first-test-day-two-december-18-2026",
+   "category": "Cricket & Sports",
+   "sub": "Cricket",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-19T02:01:04+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/england-south-africa-150-wanderers-baker-3-18-lead-310-first-test-day-two-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/england-south-africa-150-wanderers-baker-3-18-lead-310-first-test-day-two-december-18-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/england-south-africa-150-wanderers-baker-3-18-lead-310-first-test-day-two-december-18-2026-en.mp3",
+   "hi": {
+    "title": "दक्षिण अफ्रीका 150 पर ढेर, इंग्लैंड की बढ़त 310 रन; बेकर के 3 विकेट से मैच मुट्ठी में",
+    "summary": "जोहान्सबर्ग के वांडरर्स में पहले टेस्ट के दूसरे दिन इंग्लैंड ने दक्षिण अफ्रीका को 150 रन पर समेट दिया। सॉनी बेकर ने 18 रन देकर 3 विकेट लिए और इंग्लैंड दिन का खेल खत्म होने तक 310 रन आगे हो गया।"
+   },
+   "en": {
+    "title": "South Africa bowled out for 150 as England seize 310-run lead at the Wanderers, Baker takes 3 for 18",
+    "summary": "England bowled world champions South Africa out for 150 on day two of the first Test at the Wanderers, with Sonny Baker taking 3 for 18, and closed on 88 for 2 to lead by 310 runs."
+   }
+  },
   {
    "id": "androth-90-day-prohibitory-orders-lakshadweep-cargo-crisis-december-18-2026",
    "category": "State & Local",
@@ -3327,52 +3371,6 @@
    "en": {
     "title": "Six more bodies located in Chinakuri mine, death toll rises to 42; 20 still trapped",
     "summary": "Six more bodies were located on Friday in the Chinakuri coal mine in West Bengal's Paschim Bardhaman district, taking the toll in the December 13 blast to 42. So far 23 bodies have been recovered, while 20 workers are still said to be trapped inside the mine."
-   }
-  },
-  {
-   "id": "vijayawada-avakai-festival-second-edition-cinema-culture-literature-december-18-2026",
-   "category": "Lifestyle",
-   "sub": "Travel",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T11:06:16+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vijayawada-avakai-festival-second-edition-cinema-culture-literature-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijayawada-avakai-festival-second-edition-cinema-culture-literature-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijayawada-avakai-festival-second-edition-cinema-culture-literature-december-18-2026-en.mp3",
-   "district": "NTR",
-   "state": "Andhra Pradesh",
-   "hi": {
-    "title": "विजयवाड़ा में अवाकाई महोत्सव का दूसरा दिन: सिनेमा, साहित्य और संगीत की महफिल, आज रघु दीक्षित और कार्तिक की प्रस्तुति",
-    "summary": "विजयवाड़ा के डॉ. बी.आर. अंबेडकर कला वेदिका में चल रहे अवाकाई-अमरावती सिनेमा, संस्कृति और साहित्य महोत्सव के दूसरे दिन शुक्रवार को द रघु दीक्षित प्रोजेक्ट और गायक कार्तिक की प्रस्तुतियां होंगी। 17 से 19 दिसंबर तक चलने वाले इस महोत्सव में फिल्मों की स्क्रीनिंग, साहित्यिक चर्चा, नृत्य, शिल्प कार्यशालाएं और फूड हब भी हैं।"
-   },
-   "en": {
-    "title": "Avakai festival in Vijayawada enters second day with cinema, literature and music; Raghu Dixit and Karthik to perform today",
-    "summary": "The Avakai-Amaravati Festival of Cinema, Culture and Literature at Dr B R Ambedkar Kala Vedika in Vijayawada enters its second day on Friday with performances by The Raghu Dixit Project and singer Karthik. The December 17 to 19 festival also features film screenings, literary discussions, dance, craft workshops and a food hub."
-   }
-  },
-  {
-   "id": "gurdaspur-shots-fired-guru-randhawa-house-dharowali-dera-baba-nanak-december-18-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T10:54:09+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gurdaspur-shots-fired-guru-randhawa-house-dharowali-dera-baba-nanak-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurdaspur-shots-fired-guru-randhawa-house-dharowali-dera-baba-nanak-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurdaspur-shots-fired-guru-randhawa-house-dharowali-dera-baba-nanak-december-18-2026-en.mp3",
-   "district": "Gurdaspur",
-   "state": "Punjab",
-   "hi": {
-    "title": "गुरु रंधावा के गुरदासपुर वाले घर पर देर रात फायरिंग, कोई घायल नहीं, पुलिस जांच में जुटी",
-    "summary": "पंजाबी गायक गुरु रंधावा के गुरदासपुर जिले के धरोवाली गांव स्थित घर पर गुरुवार देर रात अज्ञात हमलावरों ने कई राउंड फायरिंग की। किसी के घायल होने की खबर नहीं है। घर के बाहर सुरक्षा तैनात कर दी गई है और पुलिस हमलावरों की पहचान व फायरिंग की वजह तलाश रही है।"
-   },
-   "en": {
-    "title": "Shots fired at Guru Randhawa's house in Gurdaspur, no one injured; police launch probe",
-    "summary": "Unidentified attackers fired several rounds at Punjabi singer Guru Randhawa's house in Dharowali village in Punjab's Gurdaspur district late on Thursday night. No injuries were reported. Security has been deployed outside the house and police are trying to identify the attackers and establish the motive."
    }
   }
  ]
