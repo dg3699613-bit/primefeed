@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-18T10:54:09+05:30",
+ "updatedAt": "2026-12-18T11:06:16+05:30",
  "articles": [
+  {
+   "id": "chinakuri-mine-six-more-bodies-located-death-toll-42-twenty-still-trapped-december-18-2026",
+   "category": "India",
+   "sub": "National",
+   "breaking": true,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-18T11:06:16+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-six-more-bodies-located-death-toll-42-twenty-still-trapped-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-six-more-bodies-located-death-toll-42-twenty-still-trapped-december-18-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-six-more-bodies-located-death-toll-42-twenty-still-trapped-december-18-2026-en.mp3",
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "चिनाकुरी खदान में 6 और शव मिले, मरने वालों की संख्या 42 हुई; 20 मजदूर अब भी अंदर फंसे",
+    "summary": "पश्चिम बंगाल के पश्चिम बर्धमान जिले की चिनाकुरी कोयला खदान में शुक्रवार को 6 और शवों का पता चला, जिससे 13 दिसंबर के धमाके में मरने वालों की संख्या 42 हो गई। अब तक 23 शव बाहर निकाले जा चुके हैं, जबकि 20 मजदूर अब भी खदान के अंदर फंसे बताए जा रहे हैं।"
+   },
+   "en": {
+    "title": "Six more bodies located in Chinakuri mine, death toll rises to 42; 20 still trapped",
+    "summary": "Six more bodies were located on Friday in the Chinakuri coal mine in West Bengal's Paschim Bardhaman district, taking the toll in the December 13 blast to 42. So far 23 bodies have been recovered, while 20 workers are still said to be trapped inside the mine."
+   }
+  },
+  {
+   "id": "vijayawada-avakai-festival-second-edition-cinema-culture-literature-december-18-2026",
+   "category": "Lifestyle",
+   "sub": "Travel",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-18T11:06:16+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vijayawada-avakai-festival-second-edition-cinema-culture-literature-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijayawada-avakai-festival-second-edition-cinema-culture-literature-december-18-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijayawada-avakai-festival-second-edition-cinema-culture-literature-december-18-2026-en.mp3",
+   "district": "NTR",
+   "state": "Andhra Pradesh",
+   "hi": {
+    "title": "विजयवाड़ा में अवाकाई महोत्सव का दूसरा दिन: सिनेमा, साहित्य और संगीत की महफिल, आज रघु दीक्षित और कार्तिक की प्रस्तुति",
+    "summary": "विजयवाड़ा के डॉ. बी.आर. अंबेडकर कला वेदिका में चल रहे अवाकाई-अमरावती सिनेमा, संस्कृति और साहित्य महोत्सव के दूसरे दिन शुक्रवार को द रघु दीक्षित प्रोजेक्ट और गायक कार्तिक की प्रस्तुतियां होंगी। 17 से 19 दिसंबर तक चलने वाले इस महोत्सव में फिल्मों की स्क्रीनिंग, साहित्यिक चर्चा, नृत्य, शिल्प कार्यशालाएं और फूड हब भी हैं।"
+   },
+   "en": {
+    "title": "Avakai festival in Vijayawada enters second day with cinema, literature and music; Raghu Dixit and Karthik to perform today",
+    "summary": "The Avakai-Amaravati Festival of Cinema, Culture and Literature at Dr B R Ambedkar Kala Vedika in Vijayawada enters its second day on Friday with performances by The Raghu Dixit Project and singer Karthik. The December 17 to 19 festival also features film screenings, literary discussions, dance, craft workshops and a food hub."
+   }
+  },
   {
    "id": "gurdaspur-shots-fired-guru-randhawa-house-dharowali-dera-baba-nanak-december-18-2026",
    "category": "Crime & Law",
@@ -408,7 +454,7 @@
    "category": "India",
    "sub": "National",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "publishedAt": "2026-12-18T09:22:11+05:30",
    "source": "PrimeFeed Desk",
@@ -3319,50 +3365,6 @@
    "en": {
     "title": "Palakkad jewellery heist: lookout notices issued for two Rajasthan accused as hunt for stolen gold intensifies",
     "summary": "Police have issued fresh lookout notices for Rajasthan natives Sharvan Singh and Virender Singh in the robbery at Ishan Gold jewellery shop in Peringottukurissi in Kerala's Palakkad district. Three accused have already been arrested in the case, and police are tracing those who may have received the stolen gold."
-   }
-  },
-  {
-   "id": "datia-anganwadi-helper-nisha-dangi-fake-marksheet-fir-services-terminated-december-17-2026",
-   "category": "Crime & Law",
-   "sub": "Scams & Fraud",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-17T19:13:07+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/datia-anganwadi-helper-nisha-dangi-fake-marksheet-fir-services-terminated-december-17-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/datia-anganwadi-helper-nisha-dangi-fake-marksheet-fir-services-terminated-december-17-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/datia-anganwadi-helper-nisha-dangi-fake-marksheet-fir-services-terminated-december-17-2026-en.mp3",
-   "district": "Datia",
-   "state": "Madhya Pradesh",
-   "hi": {
-    "title": "दतिया में फर्जी मार्कशीट से आंगनबाड़ी सहायिका बनी युवती पर एफआईआर, जांच के बाद सेवा भी समाप्त",
-    "summary": "मध्य प्रदेश के दतिया में आंगनबाड़ी सहायिका भर्ती 2025 में फर्जी मार्कशीट लगाकर नौकरी पाने के आरोप में मलखानपुर निवासी निशा दांगी के खिलाफ कोतवाली पुलिस ने एफआईआर दर्ज की है। कलेक्टर के निर्देश पर हुई विभागीय जांच में दस्तावेज फर्जी पाए जाने के बाद उनकी सेवाएं पहले ही समाप्त कर दी गई थीं।"
-   },
-   "en": {
-    "title": "Datia anganwadi helper booked for allegedly getting job on fake marksheet, services terminated after probe",
-    "summary": "Kotwali police in Datia, Madhya Pradesh, have registered an FIR against Malkhanpur resident Nisha Dangi, accused of securing an anganwadi helper's job in the 2025 recruitment with a fake marksheet. Her services were terminated after a departmental inquiry ordered by the Collector found the document fake."
-   }
-  },
-  {
-   "id": "andaman-nicobar-lg-dinesh-sharma-111-projects-rs-189-65-crore-inauguration-foundation-december-17-2026",
-   "category": "India",
-   "sub": "Government & Policy",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-17T19:13:07+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/andaman-nicobar-lg-dinesh-sharma-111-projects-rs-189-65-crore-inauguration-foundation-december-17-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/andaman-nicobar-lg-dinesh-sharma-111-projects-rs-189-65-crore-inauguration-foundation-december-17-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/andaman-nicobar-lg-dinesh-sharma-111-projects-rs-189-65-crore-inauguration-foundation-december-17-2026-en.mp3",
-   "hi": {
-    "title": "अंडमान-निकोबार में 189.65 करोड़ रुपये की 111 परियोजनाएं शुरू, उपराज्यपाल ने 27 का उद्घाटन और 84 का शिलान्यास किया",
-    "summary": "अंडमान और निकोबार द्वीप समूह के उपराज्यपाल डॉ. दिनेश शर्मा ने श्री विजयापुरम के लोक निवास से 8 विभागों की 189.65 करोड़ रुपये की 111 विकास परियोजनाओं का वर्चुअल उद्घाटन और शिलान्यास किया। इनमें 56.04 करोड़ रुपये की 27 परियोजनाओं का उद्घाटन और 133.61 करोड़ रुपये की 84 परियोजनाओं का शिलान्यास शामिल है।"
-   },
-   "en": {
-    "title": "Andaman and Nicobar Lt Governor launches 111 projects worth Rs 189.65 crore, inaugurates 27 and lays foundation for 84",
-    "summary": "Andaman and Nicobar Islands Lt Governor Dr Dinesh Sharma virtually inaugurated and laid foundation stones for 111 development projects of eight departments worth Rs 189.65 crore from Lok Niwas in Sri Vijaya Puram. These include inauguration of 27 projects worth Rs 56.04 crore and foundation stones for 84 projects worth Rs 133.61 crore."
    }
   }
  ]
