@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-18T15:48:21+05:30",
+ "updatedAt": "2026-12-18T15:58:09+05:30",
  "articles": [
+  {
+   "id": "ariyalur-dalmia-cement-plant-fire-plastic-waste-ottakovil-black-smoke",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-18T15:58:09+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ariyalur-dalmia-cement-plant-fire-plastic-waste-ottakovil-black-smoke.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ariyalur-dalmia-cement-plant-fire-plastic-waste-ottakovil-black-smoke-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ariyalur-dalmia-cement-plant-fire-plastic-waste-ottakovil-black-smoke-en.mp3",
+   "district": "Ariyalur",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "अरियालूर: डालमिया सीमेंट प्लांट में प्लास्टिक कचरे में आग, काले धुएं से गांव में दहशत",
+    "summary": "अरियालूर जिले के ओट्टाक्कोविल गांव स्थित डालमिया सीमेंट प्लांट में ईंधन के लिए जमा प्लास्टिक कचरे में आग लग गई। पूरे इलाके में काला धुआं फैलने से आसपास के गांवों के लोग घबरा गए, दमकल आग पर काबू पाने में जुटी रही।"
+   },
+   "en": {
+    "title": "Ariyalur: Fire in plastic waste at Dalmia cement plant, black smoke scares nearby villages",
+    "summary": "Plastic waste stored as fuel caught fire at the Dalmia cement plant in Ottakovil village of Ariyalur district. Thick black smoke spread across the area and frightened nearby villagers, while firefighters worked to bring the blaze under control."
+   }
+  },
+  {
+   "id": "srinagar-police-attaches-rs-1015-crore-properties-six-ndps-cases",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-18T15:58:09+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/srinagar-police-attaches-rs-1015-crore-properties-six-ndps-cases.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-police-attaches-rs-1015-crore-properties-six-ndps-cases-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-police-attaches-rs-1015-crore-properties-six-ndps-cases-en.mp3",
+   "district": "Srinagar",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "श्रीनगर: नशा तस्करी के 6 मामलों में पुलिस ने 10.15 करोड़ रुपये की संपत्तियां कुर्क कीं",
+    "summary": "श्रीनगर पुलिस ने एनडीपीएस के 6 मामलों में 10.15 करोड़ रुपये से ज्यादा मूल्य की अचल संपत्तियों के खिलाफ कुर्की और जब्ती की कार्रवाई शुरू की है। कार्रवाई 5 थानों के जरिए की गई और संपत्तियों को नशे की कमाई से खरीदा गया संदेह है।"
+   },
+   "en": {
+    "title": "Srinagar: Police attaches Rs 10.15 crore properties in six NDPS cases",
+    "summary": "Srinagar Police has initiated attachment and seizure proceedings against immovable properties worth over Rs 10.15 crore in six NDPS cases. The action was carried out through five police stations against assets suspected to have been bought with drug proceeds."
+   }
+  },
   {
    "id": "puducherry-film-producer-ravindhar-chandrasekaran-arrested-rs-884-crore-dental-college-cyber-fraud-december-18-2026",
    "category": "Crime & Law",
@@ -3325,52 +3371,6 @@
    "en": {
     "title": "EU fines TikTok record 1.91 billion euros over addictive design, orders night ban for minors",
     "summary": "The European Commission said TikTok's addictive design harmed users, especially children. The company must disable endless scrolling and submit an action plan by late May 2027."
-   }
-  },
-  {
-   "id": "bhiwani-jyoti-sandwa-wins-sewing-machine-six-hour-hand-challenge-december-17-2026",
-   "category": "Viral & Trending",
-   "sub": "Trending Now",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-17T23:27:27+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhiwani-jyoti-sandwa-wins-sewing-machine-six-hour-hand-challenge-december-17-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhiwani-jyoti-sandwa-wins-sewing-machine-six-hour-hand-challenge-december-17-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhiwani-jyoti-sandwa-wins-sewing-machine-six-hour-hand-challenge-december-17-2026-en.mp3",
-   "district": "Bhiwani",
-   "state": "Haryana",
-   "hi": {
-    "title": "6 घंटे सिलाई मशीन पर हाथ रखकर खड़ी रही भिवानी की ज्योति, इनाम में मशीन घर ले गई",
-    "summary": "भिवानी में 'हुनर दिखाओ, मशीन घर ले जाओ' प्रतियोगिता में सांड़वा गांव की ज्योति सुबह 11 बजे से शाम 5 बजे तक टिकी रहीं। एक अन्य महिला को ₹60,000 का कोर्स मुफ्त मिला।"
-   },
-   "en": {
-    "title": "Bhiwani's Jyoti keeps hand on sewing machine for 6 hours, takes it home as prize",
-    "summary": "In Bhiwani's 'Hunar Dikhao, Machine Ghar Le Jao' contest, Jyoti of Sandwa village lasted from 11 am to 5 pm. Another woman received a free course worth Rs 60,000."
-   }
-  },
-  {
-   "id": "idukki-edamalakudy-off-road-gurkha-jeep-20-stretchers-rs-60-lakh-care-home-december-17-2026",
-   "category": "State & Local",
-   "sub": "South India",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-17T23:27:27+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/idukki-edamalakudy-off-road-gurkha-jeep-20-stretchers-rs-60-lakh-care-home-december-17-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/idukki-edamalakudy-off-road-gurkha-jeep-20-stretchers-rs-60-lakh-care-home-december-17-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/idukki-edamalakudy-off-road-gurkha-jeep-20-stretchers-rs-60-lakh-care-home-december-17-2026-en.mp3",
-   "district": "Idukki",
-   "state": "Kerala",
-   "hi": {
-    "title": "इडुक्की के एडामालाकुडी को मिली ऑफ-रोड जीप और 20 स्ट्रेचर, गर्भवती महिलाओं के लिए ₹60 लाख का केयर होम भी मंजूर",
-    "summary": "केरल के दूरदराज आदिवासी पंचायत एडामालाकुडी के लिए स्वास्थ्य मंत्री के. मुरलीधरन ने गुरखा जीप को हरी झंडी दिखाई। 20 आदिवासी बस्तियों के लिए 20 स्ट्रेचर भी दिए गए।"
-   },
-   "en": {
-    "title": "Edamalakudy in Idukki gets off-road Gurkha jeep and 20 stretchers, Rs 60 lakh care home approved",
-    "summary": "Health Minister K. Muraleedharan flagged off a Gurkha jeep for Edamalakudy, a remote tribal panchayat in Kerala. Twenty stretchers were given for its 20 tribal settlements."
    }
   }
  ]
