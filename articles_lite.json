@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-18T19:39:18+05:30",
+ "updatedAt": "2026-12-18T19:50:03+05:30",
  "articles": [
+  {
+   "id": "moga-councillor-factions-clash-firing-incumbent-harjit-singh-injured-ward-1-december-18-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-18T19:50:03+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/moga-councillor-factions-clash-firing-incumbent-harjit-singh-injured-ward-1-december-18-2026.jpg",
+   "audioHi": null,
+   "audioEn": null,
+   "district": "Moga",
+   "state": "Punjab",
+   "hi": {
+    "title": "मोगा में पार्षद गुटों के बीच ताबड़तोड़ फायरिंग, मौजूदा पार्षद समेत कई घायल",
+    "summary": "नगर निगम मोगा के वार्ड नंबर 1 में मौजूदा पार्षद हरजीत सिंह और पूर्व पार्षद जसविंदर सिंह काका लंडेके के गुट आमने-सामने हो गए। गोलीबारी में हरजीत सिंह समेत दोनों पक्षों के कई लोग घायल हुए, पुलिस ने मामला दर्ज कर जांच शुरू कर दी है।"
+   },
+   "en": {
+    "title": "Firing as councillor factions clash in Moga, incumbent Harjit Singh among several injured",
+    "summary": "Factions of incumbent councillor Harjit Singh and former councillor Jaswinder Singh Kaka Landeke came face to face in Ward No. 1 of Moga municipal corporation. Harjit Singh and several others from both sides were injured in the firing, and police have registered a case."
+   }
+  },
+  {
+   "id": "andhra-pradesh-sipb-clears-19-projects-rs-120826-crore-7926-jobs-aerogrid-anakapalli-december-18-2026",
+   "category": "Business",
+   "sub": "Economy",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-18T19:50:03+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/andhra-pradesh-sipb-clears-19-projects-rs-120826-crore-7926-jobs-aerogrid-anakapalli-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/andhra-pradesh-sipb-clears-19-projects-rs-120826-crore-7926-jobs-aerogrid-anakapalli-december-18-2026-hi.mp3",
+   "audioEn": null,
+   "hi": {
+    "title": "आंध्र प्रदेश में 1,20,826 करोड़ रुपये के 19 प्रोजेक्ट मंजूर, 7,926 लोगों को मिलेगा रोजगार",
+    "summary": "मुख्यमंत्री एन. चंद्रबाबू नायडू की अध्यक्षता में हुई 25वीं एसआईपीबी बैठक में उद्योग, आईटी, पर्यटन, बुनियादी ढांचे और फूड प्रोसेसिंग के 19 प्रोजेक्टों को मंजूरी मिली। सबसे बड़ा प्रोजेक्ट अनकापल्ली में एयरो ग्रिड का 1,03,018 करोड़ रुपये का निवेश है।"
+   },
+   "en": {
+    "title": "Andhra Pradesh clears 19 projects worth Rs 1,20,826 crore, 7,926 jobs expected",
+    "summary": "The 25th SIPB meeting chaired by Chief Minister N. Chandrababu Naidu approved 19 projects across industries, IT, tourism, infrastructure and food processing. The biggest is Aero Grid's Rs 1,03,018 crore investment in Anakapalli district."
+   }
+  },
   {
    "id": "gonda-fake-cement-factory-achalpur-1030-bags-sealed-branded-bags-nepal-ash-december-18-2026",
    "category": "Crime & Law",
@@ -3325,52 +3369,6 @@
    "en": {
     "title": "World Hindu Congress opens in Mumbai today, over 4,000 delegates from 63 countries, Mohan Bhagwat to inaugurate",
     "summary": "The three-day gathering at the Jio World Convention Centre from December 18 to 20 will be inaugurated by RSS chief Mohan Bhagwat. Home Minister Amit Shah and Assam Chief Minister Himanta Biswa Sarma will also address delegates on the opening day."
-   }
-  },
-  {
-   "id": "dhamtari-dps-teacher-fake-ai-obscene-audio-students-admit-cyber-complaint",
-   "category": "Crime & Law",
-   "sub": "Cyber Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T04:13:05+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dhamtari-dps-teacher-fake-ai-obscene-audio-students-admit-cyber-complaint.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhamtari-dps-teacher-fake-ai-obscene-audio-students-admit-cyber-complaint-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhamtari-dps-teacher-fake-ai-obscene-audio-students-admit-cyber-complaint-en.mp3",
-   "district": "Dhamtari",
-   "state": "Chhattisgarh",
-   "hi": {
-    "title": "धमतरी में शिक्षक का फर्जी AI अश्लील ऑडियो वायरल, प्राचार्य बोले- डांट से नाराज छात्र ने 2 साथियों संग बनाया",
-    "summary": "धमतरी के DPS स्कूल के शिक्षक और पूर्व छात्र के बीच कथित अश्लील बातचीत का ऑडियो सोशल मीडिया पर वायरल हुआ। प्राचार्य नितिन कुमार शर्मा ने इसे AI से बनाया फर्जी ऑडियो बताया, बच्चों ने अभिभावकों के सामने गलती मानी और रायपुर साइबर क्राइम में मौखिक शिकायत दर्ज कराई गई।"
-   },
-   "en": {
-    "title": "Fake AI obscene audio of Dhamtari DPS teacher goes viral, principal says scolded student made it with 2 companions",
-    "summary": "An audio purporting to be an obscene conversation between a DPS teacher and a former student went viral in Dhamtari. Principal Nitin Kumar Sharma called it a fake made with AI, said the children admitted their mistake before parents, and an oral complaint was lodged with Raipur cyber crime."
-   }
-  },
-  {
-   "id": "east-kameng-niti-aayog-joram-aniya-development-review-seppa-cardamom-deaths-flagged",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T04:13:05+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/east-kameng-niti-aayog-joram-aniya-development-review-seppa-cardamom-deaths-flagged.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-kameng-niti-aayog-joram-aniya-development-review-seppa-cardamom-deaths-flagged-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-kameng-niti-aayog-joram-aniya-development-review-seppa-cardamom-deaths-flagged-en.mp3",
-   "district": "East Kameng",
-   "state": "Arunachal Pradesh",
-   "hi": {
-    "title": "ईस्ट कामेंग में नीति आयोग की समीक्षा: शिक्षा, स्वास्थ्य और पंचायतों पर जोर, इलायची बागानों में कीट-दंश से मौतों की जांच की बात",
-    "summary": "नीति आयोग सदस्य डॉ. जोराम अनिया ने सेप्पा में ईस्ट कामेंग जिले की विकास समीक्षा की। 11 क्षेत्रों की प्रस्तुतियों के बाद स्वदेशी विरासत के दस्तावेजीकरण, व्यावसायिक शिक्षा, पंचायती राज संस्थाओं को अधिकार देने और दूरदराज के इलाकों में विशेषज्ञ स्वास्थ्य सेवाओं पर चर्चा हुई।"
-   },
-   "en": {
-    "title": "NITI Aayog reviews East Kameng: focus on education, health and panchayats, cardamom plantation insect-bite deaths flagged",
-    "summary": "NITI Aayog member Dr Joram Aniya led a development review of East Kameng district at Seppa. After presentations on 11 sectors, the meeting discussed documenting indigenous heritage, vocational education, devolution to Panchayati Raj institutions and specialist healthcare in remote areas."
    }
   }
  ]
