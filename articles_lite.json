@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-18T23:29:00+05:30",
+ "updatedAt": "2026-12-18T23:37:31+05:30",
  "articles": [
+  {
+   "id": "jammu-50-member-sikh-delegation-lg-manoj-sinha-assembly-representation-december-18-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-18T23:37:31+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jammu-50-member-sikh-delegation-lg-manoj-sinha-assembly-representation-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jammu-50-member-sikh-delegation-lg-manoj-sinha-assembly-representation-december-18-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jammu-50-member-sikh-delegation-lg-manoj-sinha-assembly-representation-december-18-2026-en.mp3",
+   "district": "Jammu",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "जम्मू में 50 सदस्यीय सिख प्रतिनिधिमंडल ने LG मनोज सिन्हा से विधानसभा में प्रतिनिधित्व मांगा",
+    "summary": "महंत मनजीत सिंह के नेतृत्व में सिख समुदाय के 50 सदस्यीय प्रतिनिधिमंडल ने उपराज्यपाल मनोज सिन्हा को ज्ञापन सौंपकर मौजूदा मनोनयन प्रभावित किए बिना विधानसभा में सार्थक प्रतिनिधित्व की मांग की।"
+   },
+   "en": {
+    "title": "In Jammu, 50-member Sikh delegation seeks Assembly representation from LG Manoj Sinha",
+    "summary": "Led by Mahant Manjeet Singh, a 50-member Sikh delegation handed Lieutenant Governor Manoj Sinha a representation seeking meaningful Assembly representation without affecting the existing nominations."
+   }
+  },
   {
    "id": "baramulla-uri-silikote-rare-markhor-rescued-near-loc-dachigam-sanctuary-december-18-2026",
    "category": "Science",
@@ -3354,29 +3377,6 @@
    "en": {
     "title": "Powerful blast on Amritsar's Tarn Taran Road, building collapses, 2 injured, FSL probe begins",
     "summary": "A building collapsed with a powerful blast-like sound on Tarn Taran Road in Amritsar on Friday morning at around 6.30 am. The sound was heard more than 1 kilometre away, the roofs of 2 to 3 shops fell and 2 people were injured. Police and the FSL team are investigating the cause."
-   }
-  },
-  {
-   "id": "ghaziabad-saba-haider-returns-home-after-illinois-win-college-to-honour-december-18-2026",
-   "category": "State & Local",
-   "sub": "Uttar Pradesh",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T08:36:26+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ghaziabad-saba-haider-returns-home-after-illinois-win-college-to-honour-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ghaziabad-saba-haider-returns-home-after-illinois-win-college-to-honour-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ghaziabad-saba-haider-returns-home-after-illinois-win-college-to-honour-december-18-2026-en.mp3",
-   "district": "Ghaziabad",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "अमेरिका में जीत के बाद पहली बार गाजियाबाद लौटीं सबा हैदर, पूर्व कॉलेज करेगा सम्मान",
-    "summary": "इलिनॉय में स्टेट रिप्रेजेंटेटिव का चुनाव जीतने वाली सबा हैदर जीत के बाद पहली बार गाजियाबाद स्थित घर पहुंचीं, जहां उनका गर्मजोशी से स्वागत हुआ। जनवरी में शपथ के बाद अच्छे सरकारी स्कूल, किफायती जीवन और बेहतर स्वास्थ्य सेवा उनकी प्राथमिकता होंगी।"
-   },
-   "en": {
-    "title": "Saba Haider returns to Ghaziabad after Illinois win, former college to honour her",
-    "summary": "Saba Haider, elected State Representative in Illinois, has reached her Ghaziabad home for the first time since her win and was warmly welcomed. After taking oath in January, good public schools, affordability and better healthcare will be her priorities."
    }
   }
  ]
