@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-19T07:48:23+05:30",
+ "updatedAt": "2026-12-19T07:57:17+05:30",
  "articles": [
+  {
+   "id": "saitual-dri-seizes-66915-kg-subsidised-bharat-urea-three-trucks-myanmar-december-16-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-19T07:57:17+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/saitual-dri-seizes-66915-kg-subsidised-bharat-urea-three-trucks-myanmar-december-16-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/saitual-dri-seizes-66915-kg-subsidised-bharat-urea-three-trucks-myanmar-december-16-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/saitual-dri-seizes-66915-kg-subsidised-bharat-urea-three-trucks-myanmar-december-16-2026-en.mp3",
+   "district": "Saitual",
+   "state": "Mizoram",
+   "hi": {
+    "title": "मिजोरम में म्यांमार ले जाई जा रही 66,915 किलो सब्सिडी वाली यूरिया पकड़ी गई, 3 ट्रक जब्त",
+    "summary": "राजस्व खुफिया निदेशालय ने मिजोरम के सैतुअल जिले में 3 ट्रकों से 1,487 बोरी भारत यूरिया जब्त की है। शक है कि मणिपुर के चुराचांदपुर के लिए आवंटित सब्सिडी वाली यह यूरिया चम्फाई-जोखावथार सीमा से म्यांमार भेजी जा रही थी। ट्रकों के साथ जुड़े लोग कोई वैध दस्तावेज नहीं दिखा पाए।"
+   },
+   "en": {
+    "title": "66,915 kg of subsidised urea headed towards Myanmar seized in Mizoram, 3 trucks impounded",
+    "summary": "The Directorate of Revenue Intelligence has seized 1,487 bags of Bharat Urea from 3 trucks in Mizoram's Saitual district. The consignment, suspected to be subsidised urea allotted to Manipur's Churachandpur, was allegedly being taken to Myanmar through the Champhai-Zokhawthar border. Those with the trucks produced no valid documents."
+   }
+  },
   {
    "id": "raipur-chhattisgarh-assembly-vandalism-21-arrested-judicial-custody-december-19-2026",
    "category": "Crime & Law",
@@ -3322,27 +3345,6 @@
    "en": {
     "title": "Nellore: MLA Kotamreddy alleges Rs 20 crore SHG loan scam in ST women's names",
     "summary": "Nellore Rural TDP MLA Kotamreddy Sridhar Reddy has sought a probe by the District Collector, alleging that bank and DRDA officials used Scheduled Tribe self-help group members' names to siphon off loans between 2022 and 2024."
-   }
-  },
-  {
-   "id": "rcb-rs-16660-crore-takeover-aditya-birla-consortium-aryaman-birla-chairman-december-18-2026",
-   "category": "Cricket & Sports",
-   "sub": "Cricket",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T16:48:46+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rcb-rs-16660-crore-takeover-aditya-birla-consortium-aryaman-birla-chairman-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rcb-rs-16660-crore-takeover-aditya-birla-consortium-aryaman-birla-chairman-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rcb-rs-16660-crore-takeover-aditya-birla-consortium-aryaman-birla-chairman-december-18-2026-en.mp3",
-   "hi": {
-    "title": "आरसीबी 16,660 करोड़ रुपये में बिकी, आदित्य बिड़ला समूह के नेतृत्व वाले संघ ने संभाली कमान",
-    "summary": "बीसीसीआई समेत सभी मंजूरियों के बाद आदित्य बिड़ला समूह, टाइम्स ऑफ इंडिया समूह, बोल्ट वेंचर्स और ब्लैकस्टोन के संघ ने रॉयल चैलेंजर्स बेंगलुरु का 100 प्रतिशत अधिग्रहण पूरा कर लिया है। पूर्व क्रिकेटर आर्यमन विक्रम बिड़ला फ्रेंचाइज़ी के चेयरमैन होंगे।"
-   },
-   "en": {
-    "title": "RCB sold for Rs 16,660 crore as Aditya Birla-led consortium takes over, Aryaman Birla chairman",
-    "summary": "After securing all approvals including the BCCI's, a consortium of Aditya Birla Group, The Times of India Group, Bolt Ventures and Blackstone has completed its 100 per cent acquisition of Royal Challengers Bengaluru. Former cricketer Aryaman Vikram Birla will chair the franchise."
    }
   }
  ]
