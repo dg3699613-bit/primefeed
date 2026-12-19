@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-19T14:16:55+05:30",
+ "updatedAt": "2026-12-19T14:28:34+05:30",
  "articles": [
+  {
+   "id": "arwal-potato-blight-outbreak-dense-fog-cold-farmers-worried-bonfires-december-19-2026",
+   "category": "Agriculture",
+   "sub": "Crops",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-19T14:28:34+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/arwal-potato-blight-outbreak-dense-fog-cold-farmers-worried-bonfires-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/arwal-potato-blight-outbreak-dense-fog-cold-farmers-worried-bonfires-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/arwal-potato-blight-outbreak-dense-fog-cold-farmers-worried-bonfires-december-19-2026-en.mp3",
+   "district": "Arwal",
+   "state": "Bihar",
+   "hi": {
+    "title": "अरवल में घने कोहरे और कड़ाके की ठंड के बीच आलू की फसल पर झुलसा रोग का प्रकोप शुरू, किसान चिंतित",
+    "summary": "बिहार के अरवल जिले में घने कोहरे, कड़ाके की ठंड और नमी के कारण आलू की फसल में झुलसा रोग का प्रकोप शुरू हो गया है। मौसम विज्ञान केंद्र ने शनिवार को अरवल समेत 19 जिलों में घने कोहरे का येलो अलर्ट जारी किया है, जबकि जिला प्रशासन ने सार्वजनिक स्थलों पर अलाव की व्यवस्था की है।"
+   },
+   "en": {
+    "title": "Potato blight outbreak begins in Arwal amid dense fog and severe cold, farmers worried",
+    "summary": "Potato crops in Bihar's Arwal district have begun to be hit by blight disease amid dense fog, severe cold and high humidity. The Meteorological Centre issued a yellow alert for dense fog in 19 districts including Arwal on Saturday, while the district administration has arranged bonfires at public places."
+   }
+  },
+  {
+   "id": "surat-udhna-history-sheeter-pankaj-pankya-murdered-road-9-three-suspects-detained-december-19-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-19T14:28:34+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/surat-udhna-history-sheeter-pankaj-pankya-murdered-road-9-three-suspects-detained-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surat-udhna-history-sheeter-pankaj-pankya-murdered-road-9-three-suspects-detained-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surat-udhna-history-sheeter-pankaj-pankya-murdered-road-9-three-suspects-detained-december-19-2026-en.mp3",
+   "district": "Surat",
+   "state": "Gujarat",
+   "hi": {
+    "title": "सूरत में आधी रात सड़क पर हिस्ट्रीशीटर पंकज की हत्या, पुलिस ने 3 संदिग्धों को पकड़ा",
+    "summary": "गुजरात के सूरत में उधना थाना क्षेत्र के रोड नंबर 9 पर देर रात करीब 12:30 बजे हिस्ट्रीशीटर पंकज उर्फ पंक्या पर 3 आरोपियों ने धारदार हथियारों से हमला कर दिया। सिविल अस्पताल में डॉक्टरों ने उसे मृत घोषित कर दिया और पुलिस ने 3 संदिग्धों को पकड़कर पूछताछ शुरू कर दी है।"
+   },
+   "en": {
+    "title": "History-sheeter Pankaj murdered on road at midnight in Surat, police detain 3 suspects",
+    "summary": "In Surat, Gujarat, history-sheeter Pankaj alias Pankya was attacked with sharp weapons by 3 accused at around 12:30 am on Road Number 9 in the Udhna police station area. Doctors at the Civil Hospital declared him dead, and police have detained 3 suspects and begun questioning them."
+   }
+  },
   {
    "id": "unakoti-cm-manik-saha-december-26-rs-200-crore-projects-inauguration-foundation-tinku-roy-december-19-2026",
    "category": "State & Local",
@@ -3291,50 +3337,6 @@
    "en": {
     "title": "Father-son Tatkal ticket racket busted in Azamgarh, 103 Aadhaar cards seized",
     "summary": "The UP STF and Azamgarh Cyber Crime Police raided the Kanhaiya Jan Seva Kendra in Gambhirpur market and arrested Sanjay Kumar Gupta and his son Aditya Gupta. Police say the duo used illegal software to book tickets in fictitious names and sold them with forged Aadhaar cards."
-   }
-  },
-  {
-   "id": "mungeli-lalpur-guru-ghasidas-270th-jayanti-satnam-cultural-building-rs-45-lakh-december-18-2026",
-   "category": "Dharm-Astrology",
-   "sub": "Mandir & Teerth",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-19T00:07:45+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mungeli-lalpur-guru-ghasidas-270th-jayanti-satnam-cultural-building-rs-45-lakh-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mungeli-lalpur-guru-ghasidas-270th-jayanti-satnam-cultural-building-rs-45-lakh-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mungeli-lalpur-guru-ghasidas-270th-jayanti-satnam-cultural-building-rs-45-lakh-december-18-2026-en.mp3",
-   "district": "Mungeli",
-   "state": "Chhattisgarh",
-   "hi": {
-    "title": "मुंगेली के लालपुर में गुरु घासीदास की 270वीं जयंती, सतनाम सांस्कृतिक भवन के विस्तार के लिए 45 लाख रुपये की घोषणा",
-    "summary": "मुख्यमंत्री विष्णु देव साय मुंगेली जिले के लालपुर में बाबा गुरु घासीदास की 270वीं जयंती समारोह में शामिल हुए। उन्होंने गुरु घासीदास मंदिर और जोड़ा जैतखाम में पूजा-अर्चना की और सतनाम सांस्कृतिक भवन के विस्तार के लिए 45 लाख रुपये देने की घोषणा की।"
-   },
-   "en": {
-    "title": "Guru Ghasidas 270th Jayanti in Mungeli Lalpur, Rs 45 lakh announced for Satnam cultural building",
-    "summary": "Chief Minister Vishnu Deo Sai attended the 270th Jayanti celebrations of Baba Guru Ghasidas at Lalpur in Mungeli district. He offered prayers at the Guru Ghasidas temple and the Joda Jaitkham and announced Rs 45 lakh for expanding the Satnam cultural building."
-   }
-  },
-  {
-   "id": "pm-surya-ghar-fresh-applications-paused-1-crore-target-reached-december-18-2026",
-   "category": "Government Schemes",
-   "sub": "Centre Schemes",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T23:57:53+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pm-surya-ghar-fresh-applications-paused-1-crore-target-reached-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-surya-ghar-fresh-applications-paused-1-crore-target-reached-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pm-surya-ghar-fresh-applications-paused-1-crore-target-reached-december-18-2026-en.mp3",
-   "hi": {
-    "title": "पीएम सूर्य घर में नए आवेदन बंद, 1 करोड़ घरों का लक्ष्य पूरा होते ही मंत्रालय ने रोकी प्रक्रिया",
-    "summary": "नवीन और नवीकरणीय ऊर्जा मंत्रालय ने कहा है कि सक्रिय आवेदनों और राज्यों को आवंटित घरों की संख्या मिलाकर 1 करोड़ के लक्ष्य तक पहुंच गई है, इसलिए फिलहाल नए आवेदन नहीं लिए जा रहे। अटके आवेदन हटने पर नए स्लॉट फिर खुलेंगे।"
-   },
-   "en": {
-    "title": "PM Surya Ghar fresh applications paused as 1 crore household target is reached",
-    "summary": "The Ministry of New and Renewable Energy says active applications and allocations to states together have reached the 1 crore household ceiling, so fresh applications are not being accepted for now. New slots will open as stagnant applications are removed."
    }
   }
  ]
