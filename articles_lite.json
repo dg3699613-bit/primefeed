@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-19T08:26:28+05:30",
+ "updatedAt": "2026-12-19T08:39:27+05:30",
  "articles": [
+  {
+   "id": "delhi-chaitanyananda-saraswati-bail-sexual-harassment-case-fsl-delay-campus-bar-december-19-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-19T08:39:27+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-chaitanyananda-saraswati-bail-sexual-harassment-case-fsl-delay-campus-bar-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-chaitanyananda-saraswati-bail-sexual-harassment-case-fsl-delay-campus-bar-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-chaitanyananda-saraswati-bail-sexual-harassment-case-fsl-delay-campus-bar-december-19-2026-en.mp3",
+   "district": "South West Delhi",
+   "state": "Delhi",
+   "hi": {
+    "title": "छात्राओं के यौन उत्पीड़न मामले में चैतन्यानंद सरस्वती को जमानत, कोर्ट ने कैंपस में रहने और जाने पर लगाई रोक",
+    "summary": "दिल्ली की एक अदालत ने वसंत कुंज के निजी संस्थान की छात्राओं के यौन उत्पीड़न के आरोपी स्वामी चैतन्यानंद सरस्वती को जमानत दे दी है। कोर्ट ने कहा कि आरोप गंभीर हैं, लेकिन फॉरेंसिक रिपोर्ट में देरी की वजह से मुकदमा आगे नहीं बढ़ पा रहा और दोष सिद्ध होने से पहले जेल में रखना सजा नहीं बन सकता। उन्हें ₹1 लाख के निजी मुचलके और उतनी ही राशि की 2 जमानतों पर रिहा करने का आदेश दिया गया है।"
+   },
+   "en": {
+    "title": "Chaitanyananda Saraswati gets bail in students' sexual harassment case, Delhi court bars him from campus",
+    "summary": "A Delhi court has granted bail to Swami Chaitanyananda Saraswati, accused of sexually harassing female students at a private institute in Vasant Kunj. The court said the allegations were grave, but the trial was being held up by pending forensic reports and pre-conviction imprisonment could not become punishment. He was granted bail on a personal bond of Rs 1 lakh with two sureties of the same amount."
+   }
+  },
+  {
+   "id": "chhattisgarh-second-foodgrain-management-ranking-november-2026-anna-chakra-december-19-2026",
+   "category": "Government Schemes",
+   "sub": "State Schemes",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-19T08:39:27+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chhattisgarh-second-foodgrain-management-ranking-november-2026-anna-chakra-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chhattisgarh-second-foodgrain-management-ranking-november-2026-anna-chakra-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chhattisgarh-second-foodgrain-management-ranking-november-2026-anna-chakra-december-19-2026-en.mp3",
+   "hi": {
+    "title": "खाद्यान्न प्रबंधन में छत्तीसगढ़ देश में दूसरे स्थान पर, नवंबर 2026 की केंद्रीय रैंकिंग में 36 राज्यों-केंद्रशासित प्रदेशों में आगे",
+    "summary": "केंद्रीय खाद्य एवं सार्वजनिक वितरण विभाग की नवंबर 2026 की रैंकिंग में छत्तीसगढ़ ने देश के 36 राज्यों और केंद्रशासित प्रदेशों में दूसरा स्थान हासिल किया है। मुख्यमंत्री विष्णु देव साय ने कहा कि अन्न चक्र तकनीक और डिजिटल निगरानी से राशन वितरण में पारदर्शिता और दक्षता बढ़ी है और नागरिक आपूर्ति निगम का परिवहन खर्च भी कम हुआ है।"
+   },
+   "en": {
+    "title": "Chhattisgarh ranks second in country in foodgrain management in Centre's November 2026 ranking of 36 states and UTs",
+    "summary": "Chhattisgarh has secured second place among 36 states and Union Territories in the Union Food and Public Distribution Department's ranking for November 2026. Chief Minister Vishnu Deo Sai said the Anna Chakra technology and digital monitoring had increased transparency and efficiency in ration distribution and reduced the Civil Supplies Corporation's transport expenditure."
+   }
+  },
   {
    "id": "patan-ashiya-khan-guest-house-murder-two-arrested-tejas-solanki-december-19-2026",
    "category": "Crime & Law",
@@ -3295,50 +3339,6 @@
    "en": {
     "title": "Sitamarhi: Magistrate who jailed man for 6 days defying Supreme Court bail order to pay Rs 1 lakh from salary, sent for training",
     "summary": "The Supreme Court has ordered that Sitamarhi judicial officer Sandeep Sahil be kept away from his present court and given no criminal jurisdiction until he undergoes proper training. The accused will get Rs 1 lakh compensation, recovered from the magistrate's salary in 10 instalments."
-   }
-  },
-  {
-   "id": "lampedusa-migrant-dinghy-rocks-14-dead-six-children-32-rescued-december-18-2026",
-   "category": "World",
-   "sub": "Europe",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T17:31:24+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lampedusa-migrant-dinghy-rocks-14-dead-six-children-32-rescued-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lampedusa-migrant-dinghy-rocks-14-dead-six-children-32-rescued-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lampedusa-migrant-dinghy-rocks-14-dead-six-children-32-rescued-december-18-2026-en.mp3",
-   "hi": {
-    "title": "इटली के लैम्पेडुसा के पास चट्टानों से टकराई प्रवासियों की डिंगी, 6 बच्चों समेत 14 की मौत, 32 बचाए गए",
-    "summary": "इटली के लैम्पेडुसा द्वीप के पास अंधेरे में प्रवासियों की रबर डिंगी चट्टानों से टकरा गई, जिससे 8 महिलाओं और 6 बच्चों समेत 14 लोगों की मौत हो गई। 32 लोगों को बचा लिया गया है और लापता लोगों की तलाश जारी है।"
-   },
-   "en": {
-    "title": "Lampedusa: Migrant dinghy hits rocks off Italy, 14 dead including 6 children, 32 rescued",
-    "summary": "A rubber dinghy carrying migrants hit rocks in the dark off Italy's Lampedusa island, killing 14 people, including 8 women and 6 children. Thirty-two people were rescued and a search for the missing is continuing."
-   }
-  },
-  {
-   "id": "jalpaiguri-doctor-medical-student-killed-car-tree-maynaguri-saptarshi-roy-critical-december-18-2026",
-   "category": "State & Local",
-   "sub": "West Bengal",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T17:19:17+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jalpaiguri-doctor-medical-student-killed-car-tree-maynaguri-saptarshi-roy-critical-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jalpaiguri-doctor-medical-student-killed-car-tree-maynaguri-saptarshi-roy-critical-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jalpaiguri-doctor-medical-student-killed-car-tree-maynaguri-saptarshi-roy-critical-december-18-2026-en.mp3",
-   "district": "Jalpaiguri",
-   "state": "West Bengal",
-   "hi": {
-    "title": "जलपाईगुड़ी: कार पेड़ से टकराई, डॉक्टर और मेडिकल छात्र की मौत, 1 डॉक्टर गंभीर",
-    "summary": "जलपाईगुड़ी जिले के मयनागुड़ी इलाके में शुक्रवार तड़के कार के पेड़ से टकराने से जलपाईगुड़ी मेडिकल कॉलेज के एक डॉक्टर और चौथे वर्ष के मेडिकल छात्र की मौत हो गई। कार चला रहे डॉक्टर गंभीर रूप से घायल हैं और सीसीयू में उनका इलाज चल रहा है।"
-   },
-   "en": {
-    "title": "Jalpaiguri: Doctor and medical student killed as car hits tree in Maynaguri, another doctor critical",
-    "summary": "A doctor and a fourth-year medical student from Jalpaiguri Medical College were killed early on Friday when their car crashed into a tree in the Maynaguri area of Jalpaiguri district. The doctor who was driving is seriously injured and is being treated in the CCU."
    }
   }
  ]
