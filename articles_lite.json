@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-19T16:36:14+05:30",
+ "updatedAt": "2026-12-19T16:46:23+05:30",
  "articles": [
+  {
+   "id": "chinakuri-mine-blast-three-company-officials-surrender-asansol-court-six-in-custody-december-19-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-19T16:46:23+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-blast-three-company-officials-surrender-asansol-court-six-in-custody-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-blast-three-company-officials-surrender-asansol-court-six-in-custody-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-blast-three-company-officials-surrender-asansol-court-six-in-custody-december-19-2026-en.mp3",
+   "hi": {
+    "title": "चिनाकुड़ी खदान हादसा: कंपनी के 3 और अधिकारी अदालत में पेश हुए, अब तक 6 आरोपी हिरासत में",
+    "summary": "पश्चिम बर्दवान के कुल्टी स्थित चिनाकुड़ी नंबर 3 कोयला खदान हादसे में खदान चलाने वाली निजी कंपनी के 3 और अधिकारियों ने शनिवार को आसनसोल अदालत में आत्मसमर्पण किया। इसके साथ मामले में हिरासत में लिए गए आरोपियों की संख्या 6 हो गई है, जबकि खदान में 42 शव मिल चुके हैं और 34 बाहर निकाले जा चुके हैं।"
+   },
+   "en": {
+    "title": "Chinakuri mine blast: three more company officials surrender in Asansol court, six now in custody",
+    "summary": "Three more officials of the private company operating the Chinakuri No. 3 coal mine in Kulti, Paschim Bardhaman, surrendered before the Asansol court on Saturday, taking the number of accused in custody to six, even as 42 bodies have been located inside the mine and 34 brought out."
+   }
+  },
+  {
+   "id": "leh-five-arrested-poaching-himalayan-ibex-scoped-rifle-meat-seized-lg-probe-december-19-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-19T16:46:23+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Leh",
+   "state": "Ladakh",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/leh-five-arrested-poaching-himalayan-ibex-scoped-rifle-meat-seized-lg-probe-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/leh-five-arrested-poaching-himalayan-ibex-scoped-rifle-meat-seized-lg-probe-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/leh-five-arrested-poaching-himalayan-ibex-scoped-rifle-meat-seized-lg-probe-december-19-2026-en.mp3",
+   "hi": {
+    "title": "लेह में संरक्षित हिमालयी आइबेक्स के शिकार के आरोप में 5 गिरफ़्तार, दूरबीन वाली राइफ़ल और मांस बरामद",
+    "summary": "लद्दाख पुलिस और वन्यजीव विभाग की संयुक्त टीम ने लेह जिले में अनुसूची 1 में संरक्षित हिमालयी आइबेक्स के शिकार के आरोप में 5 लोगों को गिरफ़्तार किया है। टीम ने दूरबीन लगी राइफ़ल, जानवर का मांस और अवशेष तथा इस्तेमाल की गई गाड़ी बरामद की है। उपराज्यपाल ने बड़े शिकार गिरोह की संभावना की भी जांच के निर्देश दिए हैं।"
+   },
+   "en": {
+    "title": "Five arrested in Leh for poaching protected Himalayan ibex, scoped rifle and meat seized",
+    "summary": "A joint team of Ladakh Police and the Wildlife Department has arrested five people in Leh district for allegedly poaching a Himalayan ibex, a Schedule 1 protected species, recovering a rifle fitted with a telescopic sight, the animal's meat and remains, and the vehicle used. The Lieutenant Governor has ordered a probe into a possible wider poaching syndicate."
+   }
+  },
   {
    "id": "srinagar-pocso-convict-aamir-ahmad-khan-20-years-rigorous-imprisonment-rs-50000-fine-december-19-2026",
    "category": "Crime & Law",
@@ -1919,7 +1965,7 @@
    "category": "India",
    "sub": "National",
    "breaking": true,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "publishedAt": "2026-12-19T09:19:47+05:30",
    "source": "PrimeFeed Desk",
@@ -3297,52 +3343,6 @@
    "en": {
     "title": "No full toll on an incomplete or broken highway: Supreme Court rejects NHAI appeal, Lakhanpur and Bann toll stays at 20%",
     "summary": "The Supreme Court has held that full toll cannot be charged when a stretch of highway is unfinished, broken or not maintained to the prescribed standard. It upheld the direction to collect only 20% of the earlier toll rates at the Lakhanpur and Bann plazas on the Pathankot-Udhampur stretch of NH-44."
-   }
-  },
-  {
-   "id": "delhi-traffic-challan-process-put-on-hold-lawyers-protest-rekha-gupta-harsh-malhotra-committee-december-18-2026",
-   "category": "State & Local",
-   "sub": "Delhi",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-19T02:29:43+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-traffic-challan-process-put-on-hold-lawyers-protest-rekha-gupta-harsh-malhotra-committee-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-traffic-challan-process-put-on-hold-lawyers-protest-rekha-gupta-harsh-malhotra-committee-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-traffic-challan-process-put-on-hold-lawyers-protest-rekha-gupta-harsh-malhotra-committee-december-18-2026-en.mp3",
-   "district": "New Delhi",
-   "state": "Delhi",
-   "hi": {
-    "title": "दिल्ली में ट्रैफिक चालान की नई प्रक्रिया पर फिलहाल रोक, वकीलों के विरोध के बाद देर रात सीएम की बैठक में बनी सहमति",
-    "summary": "अधिवक्ताओं की आपत्तियों के बाद दिल्ली सरकार ने ट्रैफिक चालान निष्पादन की जारी प्रक्रिया फिलहाल स्थगित रखने का फैसला किया है। शुक्रवार देर रात मुख्यमंत्री रेखा गुप्ता और केंद्रीय राज्य मंत्री हर्ष मल्होत्रा के साथ बार प्रतिनिधियों की बैठक में सहमति बनी और विवाद के समाधान के लिए विशेष कमेटी बनाने का फैसला हुआ।"
-   },
-   "en": {
-    "title": "Delhi puts traffic challan process on hold after lawyers' protest, special committee to find solution",
-    "summary": "The Delhi government has put the ongoing traffic challan execution process on hold following objections from advocates. The decision came at a late-night meeting on Friday between Chief Minister Rekha Gupta, Union Minister of State Harsh Malhotra and bar representatives, and a special committee will now recommend a solution."
-   }
-  },
-  {
-   "id": "gonda-gramin-bank-officer-ankur-srivastava-4-years-cbi-court-rs-5000-bribe-december-18-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-19T02:18:27+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gonda-gramin-bank-officer-ankur-srivastava-4-years-cbi-court-rs-5000-bribe-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-gramin-bank-officer-ankur-srivastava-4-years-cbi-court-rs-5000-bribe-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-gramin-bank-officer-ankur-srivastava-4-years-cbi-court-rs-5000-bribe-december-18-2026-en.mp3",
-   "district": "Gonda",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "गोंडा में 5,000 रुपये रिश्वत लेने वाले ग्रामीण बैंक अधिकारी को 4 साल की जेल, सीबीआई कोर्ट ने सुनाई सजा",
-    "summary": "लखनऊ की विशेष सीबीआई कोर्ट ने गोंडा की केशव नगर ग्रांट शाखा के तत्कालीन अधिकारी अंकुर कुमार श्रीवास्तव को रिश्वत मामले में दोषी ठहराते हुए 4 साल के कठोर कारावास और 25,000 रुपये जुर्माने की सजा सुनाई है। मामला 2015 का है, जब 50,000 रुपये की कैश-क्रेडिट सीमा के लिए 5,000 रुपये मांगे गए थे।"
-   },
-   "en": {
-    "title": "Gonda Gramin Bank officer gets 4 years in jail for Rs 5,000 bribe, CBI court convicts him",
-    "summary": "A special CBI court in Lucknow has convicted Ankur Kumar Srivastava, then an officer at Sarva UP Gramin Bank's Keshav Nagar Grant branch in Gonda, sentencing him to 4 years of rigorous imprisonment and a Rs 25,000 fine. The 2015 case involved a Rs 5,000 bribe demanded for a Rs 50,000 cash-credit limit."
    }
   }
  ]
