@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-19T07:13:43+05:30",
+ "updatedAt": "2026-12-19T07:24:09+05:30",
  "articles": [
+  {
+   "id": "doda-engineer-khalid-latif-butt-supreme-court-bail-uapa-six-and-half-years-107-witnesses-december-18-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-19T07:24:09+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/doda-engineer-khalid-latif-butt-supreme-court-bail-uapa-six-and-half-years-107-witnesses-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/doda-engineer-khalid-latif-butt-supreme-court-bail-uapa-six-and-half-years-107-witnesses-december-18-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/doda-engineer-khalid-latif-butt-supreme-court-bail-uapa-six-and-half-years-107-witnesses-december-18-2026-en.mp3",
+   "district": "Doda",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "डोडा के इंजीनियर को 6.5 साल जेल के बाद सुप्रीम कोर्ट से जमानत, यूएपीए मामले में 107 में से सिर्फ 47 गवाहों के बयान हुए",
+    "summary": "सुप्रीम कोर्ट ने डोडा जिले के कोटल गांव के इंजीनियर खालिद लतीफ बट को यूएपीए मामले में जमानत दे दी है। वह 6.5 साल से ज्यादा समय से विचाराधीन कैदी के तौर पर जेल में थे और अभियोजन के 107 गवाहों में से अब तक सिर्फ 47 के बयान दर्ज हुए हैं। कोर्ट ने साफ किया कि जमानत का मतलब बरी होना नहीं है और मुकदमा चलता रहेगा।"
+   },
+   "en": {
+    "title": "Doda engineer gets Supreme Court bail after six-and-a-half years in jail in UAPA case, only 47 of 107 witnesses examined",
+    "summary": "The Supreme Court has granted bail to Khalid Latif Butt, an engineer from Kotal village in Doda district, in a UAPA case. He had spent more than six-and-a-half years in jail as an undertrial, and only 47 of the prosecution's 107 witnesses have been examined so far. The court clarified that bail does not amount to an acquittal and the trial will continue."
+   }
+  },
+  {
+   "id": "amit-shah-detect-delete-deport-infiltrators-voter-lists-world-hindu-congress-mumbai-december-18-2026",
+   "category": "Politics",
+   "sub": "BJP",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-19T07:24:09+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amit-shah-detect-delete-deport-infiltrators-voter-lists-world-hindu-congress-mumbai-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amit-shah-detect-delete-deport-infiltrators-voter-lists-world-hindu-congress-mumbai-december-18-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amit-shah-detect-delete-deport-infiltrators-voter-lists-world-hindu-congress-mumbai-december-18-2026-en.mp3",
+   "hi": {
+    "title": "अमित शाह बोले, हर घुसपैठिये को निकालेंगे, वोटर लिस्ट से नाम काटकर देश भेजेंगे, विरोध कितना भी हो डिटेक्ट-डिलीट-डिपोर्ट होकर रहेगा",
+    "summary": "केंद्रीय गृह मंत्री अमित शाह ने मुंबई में विश्व हिंदू कांग्रेस को संबोधित करते हुए कहा कि सरकार हर घुसपैठिये की पहचान करेगी, वोटर लिस्ट से उनके नाम हटाएगी और उन्हें उनके देश भेजेगी। उन्होंने कहा कि राजनीतिक दल कितना भी विरोध करें, डिटेक्ट, डिलीट और डिपोर्ट की प्रक्रिया होकर रहेगी। शाह ने 31 दिसंबर 2029 तक देश को नशामुक्त करने का भी संकल्प दोहराया।"
+   },
+   "en": {
+    "title": "Amit Shah says every infiltrator will be thrown out, names deleted from voter lists and deported, detect-delete-deport will happen despite opposition",
+    "summary": "Union Home Minister Amit Shah, addressing the World Hindu Congress in Mumbai, said the government would identify every infiltrator, delete their names from voter lists and send them back to their countries. He said the detect, delete and deport process would be carried out no matter how much political parties oppose it. Shah also repeated the resolve to make India drug-free by December 31, 2029."
+   }
+  },
   {
    "id": "sabarimala-gold-theft-kerala-government-sanctions-prosecution-former-devaswom-board-presidents-padmakumar-vasu-december-19-2026",
    "category": "Crime & Law",
@@ -3299,50 +3343,6 @@
    "en": {
     "title": "Congress fixes three issues for Winter Session: tribal anger, electoral process and inflation",
     "summary": "The Congress has decided the three core issues it will raise in Parliament's Winter Session: nationwide tribal anger after Chhattisgarh, the assault on the electoral process, and inflation. Gaurav Gogoi called the barely six to seven day session an insult to parliamentary dignity."
-   }
-  },
-  {
-   "id": "cachar-silchar-central-jail-search-tobacco-cash-recovered-inmates",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T16:12:19+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cachar-silchar-central-jail-search-tobacco-cash-recovered-inmates.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cachar-silchar-central-jail-search-tobacco-cash-recovered-inmates-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cachar-silchar-central-jail-search-tobacco-cash-recovered-inmates-en.mp3",
-   "district": "Cachar",
-   "state": "Assam",
-   "hi": {
-    "title": "कछार: सिलचर केंद्रीय जेल में छापा, कैदियों के पास से तंबाकू और करीब 46,000 रुपये नकद मिले",
-    "summary": "कछार पुलिस ने शुक्रवार सुबह सिलचर केंद्रीय जेल में नियमित तलाशी अभियान चलाया। करीब 105 पुलिसकर्मियों की टीम को कैदियों के पास से बीड़ी, सिगरेट और सादा तंबाकू के साथ करीब 46,000 रुपये नकद मिले। पुलिस का कहना है कि नकदी जेल के अंदर ब्याज पर पैसे चलाने के कथित धंधे में इस्तेमाल हो रही थी।"
-   },
-   "en": {
-    "title": "Cachar: Tobacco and nearly Rs 46,000 cash found with inmates in Silchar Central Jail search",
-    "summary": "Cachar Police carried out a routine search at Silchar Central Jail on Friday morning. A team of around 105 police personnel recovered beedis, cigarettes and sada tobacco along with nearly Rs 46,000 in cash from inmates, which police say was allegedly being used to run a money-lending business inside the prison."
-   }
-  },
-  {
-   "id": "india-us-navies-sign-submarine-rescue-support-arrangement-washington",
-   "category": "India",
-   "sub": "Defence",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T16:12:19+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-us-navies-sign-submarine-rescue-support-arrangement-washington.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-us-navies-sign-submarine-rescue-support-arrangement-washington-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-us-navies-sign-submarine-rescue-support-arrangement-washington-en.mp3",
-   "hi": {
-    "title": "भारत-अमेरिका नौसेनाओं के बीच पनडुब्बी बचाव समझौता, संकट में एक-दूसरे के साधन मिलेंगे",
-    "summary": "भारतीय नौसेना और अमेरिकी नौसेना ने आपसी पनडुब्बी बचाव सहायता और सहयोग पर समझौता ज्ञापन पर हस्ताक्षर किए हैं। इसके तहत किसी भी देश की पनडुब्बी संकट में फंसने पर दोनों नौसेनाएं अपने बचाव साधनों से चालक दल की खोज और बचाव में मदद करेंगी। यह समझौता 31 अक्टूबर 2025 के भारत-अमेरिका प्रमुख रक्षा साझेदारी ढांचे के तहत हुआ है।"
-   },
-   "en": {
-    "title": "India, US navies sign submarine rescue pact, to share rescue assets in an emergency",
-    "summary": "The Indian Navy and the United States Navy have signed a Memorandum of Arrangement on mutual submarine rescue support and cooperation. Under it, the two navies will use their rescue assets to help search for and rescue the crew of an Indian or US submarine in distress. The arrangement sits under the India-US Major Defence Partnership framework signed on October 31, 2025."
    }
   }
  ]
