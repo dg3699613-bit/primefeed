@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-19T23:30:17+05:30",
+ "updatedAt": "2026-12-19T23:41:05+05:30",
  "articles": [
+  {
+   "id": "gadag-navjyoti-de-addiction-centre-patient-allegedly-beaten-iron-rod-two-staff-booked-december-19-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gadag-navjyoti-de-addiction-centre-patient-allegedly-beaten-iron-rod-two-staff-booked-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gadag-navjyoti-de-addiction-centre-patient-allegedly-beaten-iron-rod-two-staff-booked-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gadag-navjyoti-de-addiction-centre-patient-allegedly-beaten-iron-rod-two-staff-booked-december-19-2026-en.mp3",
+   "publishedAt": "2026-12-19T23:41:05+05:30",
+   "district": "Gadag",
+   "state": "Karnataka",
+   "hi": {
+    "title": "गदग: नशा मुक्ति केंद्र में मरीज से लोहे की रॉड से मारपीट का आरोप, 2 कर्मचारियों पर मामला दर्ज",
+    "summary": "कर्नाटक के गदग तालुक में नवज्योति नशा मुक्ति केंद्र में इलाज करा रहे एक मरीज ने 2 कर्मचारियों पर लोहे की रॉड से मारपीट, गाली-गलौज और जान से मारने की धमकी देने का आरोप लगाया है। गदग ग्रामीण पुलिस ने दोनों आरोपियों के खिलाफ मामला दर्ज किया है। स्वास्थ्य विभाग और पुलिस की टीम ने केंद्र पर छापा भी मारा है।"
+   },
+   "en": {
+    "title": "Gadag: Patient allegedly beaten with iron rod at de-addiction centre, 2 staff booked",
+    "summary": "A patient at the Navjyoti de-addiction centre in Karnataka's Gadag taluk has accused 2 employees of beating him with an iron rod, abusing him and threatening to kill him. Gadag Rural police have registered a case against both accused. Health Department officials and police also raided the centre."
+   }
+  },
+  {
+   "id": "firozpur-bsf-rejects-pakistan-civilian-killing-claim-intruder-fired-first-4kg-heroin-december-19-2026",
+   "category": "India",
+   "sub": "Defence",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/firozpur-bsf-rejects-pakistan-civilian-killing-claim-intruder-fired-first-4kg-heroin-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/firozpur-bsf-rejects-pakistan-civilian-killing-claim-intruder-fired-first-4kg-heroin-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/firozpur-bsf-rejects-pakistan-civilian-killing-claim-intruder-fired-first-4kg-heroin-december-19-2026-en.mp3",
+   "publishedAt": "2026-12-19T23:41:05+05:30",
+   "district": "Firozpur",
+   "state": "Punjab",
+   "hi": {
+    "title": "फिरोज़पुर सीमा पर 'नागरिक की हत्या' का पाकिस्तानी दावा बीएसएफ़ ने खारिज किया, कहा: घुसपैठिए ने पहले गोली चलाई",
+    "summary": "सीमा सुरक्षा बल ने पंजाब सीमा पर 17 दिसंबर को मारे गए पाकिस्तानी व्यक्ति को लेकर पाकिस्तान के आरोपों को तथ्यहीन बताया है। बीएसएफ़ का कहना है कि हथियारबंद घुसपैठिया भारतीय क्षेत्र में घुसकर गश्ती दल पर गोली चला रहा था, जिसके बाद जवानों ने आत्मरक्षा में जवाबी कार्रवाई की। उसके पास से 4 किलो हेरोइन और पिस्तौल बरामद होने का दावा किया गया है।"
+   },
+   "en": {
+    "title": "BSF rejects Pakistan's 'civilian killing' claim at Firozpur border, says intruder fired first",
+    "summary": "The Border Security Force has called Pakistan's allegations over the December 17 killing of a Pakistani national on the Punjab border factually incorrect. The BSF says the armed intruder had crossed into Indian territory and opened fire on its patrol, forcing troops to retaliate in self-defence. It says 4 kg of heroin and a pistol were recovered from him."
+   }
+  },
   {
    "id": "jamtara-anganwadi-pretext-cyber-fraud-accused-ashish-biswas-arrested-4-mobiles-3-sim-seized-december-19-2026",
    "category": "Crime & Law",
@@ -3351,50 +3397,6 @@
    "en": {
     "title": "Missing for 2 weeks, woman's body found buried behind her house in Cachar, husband arrested",
     "summary": "The body of Nasima Begum alias Sabina, missing for nearly two weeks, was recovered from beneath an areca nut tree behind her house at Amtala in Sonai, Cachar district of Assam. Her husband Akhtar Hussain, who had himself filed the missing complaint, has been arrested on suspicion of murder. He has denied killing her and blamed his elder brother."
-   }
-  },
-  {
-   "id": "meity-to-summon-meta-whatsapp-rival-ai-assistants-ban-vaishnaw-restrictive-policy-december-19-2026",
-   "category": "Technology",
-   "sub": "AI",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-19T10:53:20+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/meity-to-summon-meta-whatsapp-rival-ai-assistants-ban-vaishnaw-restrictive-policy-december-19-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/meity-to-summon-meta-whatsapp-rival-ai-assistants-ban-vaishnaw-restrictive-policy-december-19-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/meity-to-summon-meta-whatsapp-rival-ai-assistants-ban-vaishnaw-restrictive-policy-december-19-2026-en.mp3",
-   "hi": {
-    "title": "व्हाट्सऐप पर विरोधी एआई सहायकों पर रोक: सरकार मेटा को तलब करेगी, वैष्णव बोले, यह प्रतिबंधात्मक नीति है",
-    "summary": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय व्हाट्सऐप पर तीसरे पक्ष के सामान्य एआई सहायकों पर रोक लगाने की नीति पर मेटा को तलब कर स्पष्टीकरण मांगेगा। केंद्रीय मंत्री अश्विनी वैष्णव ने कहा है कि सरकार मेटा को बुलाकर पूछेगी कि ऐसी प्रतिबंधात्मक नीति क्यों बनाई गई। यह कदम भारत में मेटा के अपने एआई एजेंट म्यूज़ के लॉन्च के कुछ ही दिन बाद आया है।"
-   },
-   "en": {
-    "title": "Government to summon Meta over WhatsApp bar on rival AI assistants, Vaishnaw calls it a restrictive policy",
-    "summary": "The Ministry of Electronics and Information Technology will summon Meta to explain its policy restricting third-party general-purpose AI assistants on WhatsApp. Union Minister Ashwini Vaishnaw said the government will call Meta to discuss why it came up with such a restrictive policy. The move comes days after Meta launched its own AI agent Muse in India."
-   }
-  },
-  {
-   "id": "rohtak-milan-dhaba-three-shooters-aman-ankush-surender-arrested-agartala-december-19-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-19T10:44:32+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rohtak-milan-dhaba-three-shooters-aman-ankush-surender-arrested-agartala-december-19-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rohtak-milan-dhaba-three-shooters-aman-ankush-surender-arrested-agartala-december-19-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rohtak-milan-dhaba-three-shooters-aman-ankush-surender-arrested-agartala-december-19-2026-en.mp3",
-   "district": "Rohtak",
-   "state": "Haryana",
-   "hi": {
-    "title": "रोहतक मिलन ढाबा हत्याकांड के 3 आरोपी शूटर अगरतला से गिरफ्तार, 22 दिन पीछा कर दिल्ली पुलिस ने दबोचा",
-    "summary": "दिल्ली पुलिस की स्पेशल सेल ने रोहतक के मिलन ढाबे पर 4 लोगों की हत्या के मामले में वांछित अमन उर्फ बंटी, अंकुश और सुरेंद्र को त्रिपुरा के अगरतला से गिरफ्तार किया है। तीनों दिल्ली के आया नगर और हरियाणा के दीघल में हुई हत्याओं में भी वांछित बताए गए हैं। उन्हें दिल्ली लाने की कानूनी प्रक्रिया शुरू कर दी गई है।"
-   },
-   "en": {
-    "title": "Three accused shooters in Rohtak Milan Dhaba killings arrested in Agartala after 22-day chase",
-    "summary": "Delhi Police's Special Cell has arrested Aman alias Bunty, Ankush and Surender from Agartala in Tripura in connection with the killing of four people at Milan Dhaba in Rohtak. The three were also wanted in murder cases in Delhi's Aya Nagar and Haryana's Dighal. Legal process to bring them to Delhi has begun."
    }
   }
  ]
