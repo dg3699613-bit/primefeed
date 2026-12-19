@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-19T10:53:20+05:30",
+ "updatedAt": "2026-12-19T11:00:41+05:30",
  "articles": [
+  {
+   "id": "kapurthala-begowal-sewa-kendra-employee-kavita-found-murdered-park-december-19-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-19T11:00:41+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kapurthala-begowal-sewa-kendra-employee-kavita-found-murdered-park-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kapurthala-begowal-sewa-kendra-employee-kavita-found-murdered-park-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kapurthala-begowal-sewa-kendra-employee-kavita-found-murdered-park-december-19-2026-en.mp3",
+   "district": "Kapurthala",
+   "state": "Punjab",
+   "hi": {
+    "title": "कपूरथला में सेवा केंद्र की कर्मचारी कविता की हत्या, बाथरूम जाने के बाद पार्क में मिली लाश",
+    "summary": "पंजाब के कपूरथला जिले के बेगोवाल कस्बे में सेवा केंद्र में कंप्यूटर ऑपरेटर के तौर पर काम करने वाली 35 साल की कविता की लाश केंद्र से सटे पार्क में मिली है। पुलिस को शक है कि तेजधार हथियार से हमला किया गया। अज्ञात लोगों के खिलाफ मामला दर्ज कर जांच शुरू कर दी गई है।"
+   },
+   "en": {
+    "title": "Sewa Kendra employee Kavita found murdered in park in Kapurthala's Begowal",
+    "summary": "The body of 35-year-old Kavita, who worked as a computer operator at a Sewa Kendra in Begowal town of Punjab's Kapurthala district, was found in a park adjoining the centre. Police suspect she was attacked with a sharp-edged weapon. A case against unidentified persons is being registered and investigation has begun."
+   }
+  },
   {
    "id": "cachar-sonai-nasima-begum-body-buried-behind-house-husband-akhtar-hussain-arrested-december-19-2026",
    "category": "Crime & Law",
@@ -3314,27 +3337,6 @@
    "en": {
     "title": "Firing as councillor factions clash in Moga, incumbent Harjit Singh among several injured",
     "summary": "Factions of incumbent councillor Harjit Singh and former councillor Jaswinder Singh Kaka Landeke came face to face in Ward No. 1 of Moga municipal corporation. Harjit Singh and several others from both sides were injured in the firing, and police have registered a case."
-   }
-  },
-  {
-   "id": "andhra-pradesh-sipb-clears-19-projects-rs-120826-crore-7926-jobs-aerogrid-anakapalli-december-18-2026",
-   "category": "Business",
-   "sub": "Economy",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T19:50:03+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/andhra-pradesh-sipb-clears-19-projects-rs-120826-crore-7926-jobs-aerogrid-anakapalli-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/andhra-pradesh-sipb-clears-19-projects-rs-120826-crore-7926-jobs-aerogrid-anakapalli-december-18-2026-hi.mp3",
-   "audioEn": null,
-   "hi": {
-    "title": "आंध्र प्रदेश में 1,20,826 करोड़ रुपये के 19 प्रोजेक्ट मंजूर, 7,926 लोगों को मिलेगा रोजगार",
-    "summary": "मुख्यमंत्री एन. चंद्रबाबू नायडू की अध्यक्षता में हुई 25वीं एसआईपीबी बैठक में उद्योग, आईटी, पर्यटन, बुनियादी ढांचे और फूड प्रोसेसिंग के 19 प्रोजेक्टों को मंजूरी मिली। सबसे बड़ा प्रोजेक्ट अनकापल्ली में एयरो ग्रिड का 1,03,018 करोड़ रुपये का निवेश है।"
-   },
-   "en": {
-    "title": "Andhra Pradesh clears 19 projects worth Rs 1,20,826 crore, 7,926 jobs expected",
-    "summary": "The 25th SIPB meeting chaired by Chief Minister N. Chandrababu Naidu approved 19 projects across industries, IT, tourism, infrastructure and food processing. The biggest is Aero Grid's Rs 1,03,018 crore investment in Anakapalli district."
    }
   }
  ]
