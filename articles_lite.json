@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-19T18:07:00+05:30",
+ "updatedAt": "2026-12-19T18:18:06+05:30",
  "articles": [
+  {
+   "id": "lucknow-stf-fake-milk-dairy-17000-litres-seven-arrested-navipanah-december-19-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-19T18:18:06+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Lucknow",
+   "state": "Uttar Pradesh",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lucknow-stf-fake-milk-dairy-17000-litres-seven-arrested-navipanah-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lucknow-stf-fake-milk-dairy-17000-litres-seven-arrested-navipanah-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lucknow-stf-fake-milk-dairy-17000-litres-seven-arrested-navipanah-december-19-2026-en.mp3",
+   "hi": {
+    "title": "लखनऊ में केमिकल से बन रहा था नकली दूध, 17,000 लीटर बरामद, डेयरी संचालक समेत 7 गिरफ्तार",
+    "summary": "माल थाना क्षेत्र के नवीपनाह गांव में एसटीएफ और खाद्य सुरक्षा विभाग ने डेयरी पर छापा मारकर करीब 17,000 लीटर मिलावटी दूध, केमिकल और मिल्क पाउडर बरामद किया। संचालक समेत 7 आरोपी गिरफ्तार हुए हैं और नमूने जांच के लिए भेजे गए हैं।"
+   },
+   "en": {
+    "title": "Fake milk made with chemicals in Lucknow: 17,000 litres seized, dairy operator among 7 arrested",
+    "summary": "The STF and food safety department raided a dairy in Navipanah village in the Mal police station area and seized about 17,000 litres of adulterated milk, chemicals and milk powder. Seven accused, including the operator, have been arrested and samples sent for testing."
+   }
+  },
+  {
+   "id": "barpeta-bajali-pijush-hazarika-fake-farmers-probe-farmer-registration-february-10-december-19-2026",
+   "category": "Agriculture",
+   "sub": "Farming",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-19T18:18:06+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Barpeta",
+   "state": "Assam",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/barpeta-bajali-pijush-hazarika-fake-farmers-probe-farmer-registration-february-10-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barpeta-bajali-pijush-hazarika-fake-farmers-probe-farmer-registration-february-10-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barpeta-bajali-pijush-hazarika-fake-farmers-probe-farmer-registration-february-10-december-19-2026-en.mp3",
+   "hi": {
+    "title": "बरपेता-बजाली में नकली किसानों की जांच का आदेश, 10 फरवरी तक किसान पंजीकरण पूरा करने का लक्ष्य",
+    "summary": "असम के कृषि मंत्री पीयूष हजारिका ने शनिवार को बजाली और बरपेता में कृषि व सिंचाई कार्यक्रमों की समीक्षा की। विधायकों की शिकायतों पर नकली किसानों और किसान उत्पादक कंपनियों की स्वतंत्र जांच के निर्देश दिए गए।"
+   },
+   "en": {
+    "title": "Probe ordered into fake farmers in Barpeta-Bajali, farmer registration to be completed by February 10",
+    "summary": "Assam Agriculture Minister Pijush Hazarika on Saturday reviewed agriculture and irrigation programmes in Bajali and Barpeta. Independent probes were ordered into complaints by MLAs about fake farmers and farmer producer companies."
+   }
+  },
   {
    "id": "hasnabad-pledged-gold-jeweller-police-vehicle-torched-37-arrested-december-19-2026",
    "category": "Crime & Law",
@@ -3319,48 +3365,6 @@
    "en": {
     "title": "WhatsApp begins SIM binding checks in India, new accounts from January 1, 2027 only with registered SIM in phone",
     "summary": "WhatsApp has started rolling out SIM-binding checks in India. A new SIM permission option in Account settings will verify whether the SIM linked to the registered number is present in the phone. Removing or replacing the SIM could eventually stop access to the account."
-   }
-  },
-  {
-   "id": "assam-flood-plain-zoning-bill-passed-104-flood-projects-central-funds-december-18-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-19T04:40:39+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/assam-flood-plain-zoning-bill-passed-104-flood-projects-central-funds-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/assam-flood-plain-zoning-bill-passed-104-flood-projects-central-funds-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/assam-flood-plain-zoning-bill-passed-104-flood-projects-central-funds-december-18-2026-en.mp3",
-   "hi": {
-    "title": "असम में बाढ़ क्षेत्र में निर्माण पर लगाम का बिल पास, 104 बाढ़ परियोजनाओं के लिए केंद्र से पैसे का रास्ता खुला",
-    "summary": "असम विधानसभा ने फ्लड प्लेन ज़ोनिंग बिल 2026 ध्वनि मत से पास कर दिया। ब्रह्मपुत्र और बराक बेसिन में बाढ़ वाले इलाके 3 श्रेणियों में बंटेंगे, घर हटाने से पहले लोगों की सुनवाई होगी और खेती जारी रहेगी।"
-   },
-   "en": {
-    "title": "Assam passes flood plain zoning Bill, opens way to central funds for 104 flood projects",
-    "summary": "The Assam Assembly passed the Flood Plain Zoning Bill, 2026 by voice vote. Flood-prone areas in the Brahmaputra and Barak basins will be divided into three zones, residents will be heard before any relocation, and farming will continue."
-   }
-  },
-  {
-   "id": "maharashtra-clinical-establishments-bill-hospitals-display-rates-rs-5-lakh-fine-december-18-2026",
-   "category": "Health",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-19T04:40:39+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/maharashtra-clinical-establishments-bill-hospitals-display-rates-rs-5-lakh-fine-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maharashtra-clinical-establishments-bill-hospitals-display-rates-rs-5-lakh-fine-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maharashtra-clinical-establishments-bill-hospitals-display-rates-rs-5-lakh-fine-december-18-2026-en.mp3",
-   "hi": {
-    "title": "महाराष्ट्र में अस्पतालों को रेट बोर्ड पर लगाने होंगे, बिना रजिस्ट्रेशन चलाने पर 5 लाख रुपये तक जुर्माना",
-    "summary": "महाराष्ट्र विधानसभा ने क्लिनिकल एस्टैब्लिशमेंट बिल 2026 पास कर दिया है। अस्पताल, क्लिनिक, लैब और डायग्नोस्टिक सेंटर का रजिस्ट्रेशन अनिवार्य होगा, इलाज के रेट मराठी, हिंदी और अंग्रेजी में दिखाने होंगे और दिखाए रेट से ज्यादा वसूली नहीं होगी।"
-   },
-   "en": {
-    "title": "Maharashtra hospitals will have to display rates, fine up to Rs 5 lakh for running without registration",
-    "summary": "The Maharashtra Assembly has passed the Clinical Establishments Bill, 2026. Registration will be compulsory for hospitals, clinics, laboratories and diagnostic centres, treatment rates must be displayed in Marathi, Hindi and English, and hospitals cannot charge more than the displayed rates."
    }
   }
  ]
