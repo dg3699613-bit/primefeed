@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-19T21:09:15+05:30",
+ "updatedAt": "2026-12-19T21:20:17+05:30",
  "articles": [
+  {
+   "id": "morena-sand-mafia-attack-police-banwara-ghat-sabalgarh-tractor-freed-trolley-seized-december-19-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-19T21:20:17+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/morena-sand-mafia-attack-police-banwara-ghat-sabalgarh-tractor-freed-trolley-seized-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/morena-sand-mafia-attack-police-banwara-ghat-sabalgarh-tractor-freed-trolley-seized-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/morena-sand-mafia-attack-police-banwara-ghat-sabalgarh-tractor-freed-trolley-seized-december-19-2026-en.mp3",
+   "district": "Morena",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "मुरैना में रेत माफिया का पुलिस पर हमला, पथराव और लाठियों के बीच ट्रैक्टर छुड़ा ले गई भीड़, ट्रॉली जब्त",
+    "summary": "मुरैना के सबलगढ़ क्षेत्र में चंबल नदी के बनवारा घाट पर अवैध रेत उत्खनन रोकने पहुंची पुलिस टीम पर भीड़ ने पथराव और लाठियों से हमला कर दिया। आरोपी ट्रैक्टर छुड़ा ले गए, पुलिस एक ट्रॉली जब्त कर पाई।"
+   },
+   "en": {
+    "title": "Morena: Sand mafia attacks police at Banwara ghat, crowd frees tractor amid stones and sticks, trolley seized",
+    "summary": "A police team that went to stop illegal sand mining at Banwara ghat on the Chambal river in Morena's Sabalgarh area was attacked with stones and sticks. The crowd freed a tractor; police could seize only one trolley."
+   }
+  },
+  {
+   "id": "virat-kohli-century-gill-163-not-out-india-close-in-312-sri-lanka-ahmedabad-decider-december-19-2026",
+   "category": "Cricket & Sports",
+   "sub": "Cricket",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-19T21:20:17+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/virat-kohli-century-gill-163-not-out-india-close-in-312-sri-lanka-ahmedabad-decider-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/virat-kohli-century-gill-163-not-out-india-close-in-312-sri-lanka-ahmedabad-decider-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/virat-kohli-century-gill-163-not-out-india-close-in-312-sri-lanka-ahmedabad-decider-december-19-2026-en.mp3",
+   "district": "Ahmedabad",
+   "state": "Gujarat",
+   "hi": {
+    "title": "अहमदाबाद में कोहली का 57वां वनडे शतक, गिल 163 रन पर नाबाद, श्रीलंका के 312 रन के लक्ष्य के बेहद करीब भारत",
+    "summary": "श्रीलंका के खिलाफ तीसरे और निर्णायक वनडे में विराट कोहली ने 104 गेंदों पर अपना 57वां वनडे शतक पूरा किया, जबकि कप्तान शुभमन गिल 163 रन पर नाबाद रहे। कोहली के शतक के समय भारत 293 रन पर 1 विकेट तक पहुंचकर जीत से सिर्फ 19 रन दूर रह गया।"
+   },
+   "en": {
+    "title": "Virat Kohli's 57th ODI century joins Gill's unbeaten 163 as India close in on 312 against Sri Lanka in Ahmedabad decider",
+    "summary": "Virat Kohli completed his 57th ODI century off 104 balls in the third and deciding ODI against Sri Lanka, while captain Shubman Gill stayed unbeaten on 163. India reached 293 for 1, just 19 runs from victory."
+   }
+  },
   {
    "id": "tinsukia-rupai-pasighat-proposed-railway-line-alignment-inspected-nfr-december-19-2026",
    "category": "State & Local",
@@ -253,7 +299,7 @@
    "category": "Cricket & Sports",
    "sub": "Cricket",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "publishedAt": "2026-12-19T20:15:04+05:30",
    "source": "PrimeFeed Desk",
@@ -3335,50 +3381,6 @@
    "en": {
     "title": "Kathua youth missing in Cambodia, no contact with family since September 20, plea to External Affairs Minister for help",
     "summary": "Sahil Singh of Chajarth village in Hiranagar, Kathua district, had gone to work in Cambodia and has had no contact with his family since September 20, 2026. Jammu and Kashmir BJP president and Rajya Sabha MP Sat Sharma has written to External Affairs Minister S Jaishankar seeking urgent steps by the ministry and the Indian Embassy in Cambodia to trace him."
-   }
-  },
-  {
-   "id": "trump-administration-nearly-7-billion-offensive-weapons-israel-shaheen-congress-december-18-2026",
-   "category": "World",
-   "sub": "Middle East",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-19T08:18:56+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/trump-administration-nearly-7-billion-offensive-weapons-israel-shaheen-congress-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-administration-nearly-7-billion-offensive-weapons-israel-shaheen-congress-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-administration-nearly-7-billion-offensive-weapons-israel-shaheen-congress-december-18-2026-en.mp3",
-   "hi": {
-    "title": "ट्रंप प्रशासन इज़राइल को करीब 7 अरब डॉलर के आक्रामक हथियार देने की तैयारी में, अमेरिकी सांसद ने जताया कड़ा विरोध",
-    "summary": "न्यूयॉर्क टाइम्स की रिपोर्ट के मुताबिक ट्रंप प्रशासन ने कुछ वरिष्ठ डेमोक्रेट सांसदों के विरोध के बावजूद इज़राइल को करीब 7 अरब डॉलर के आक्रामक हथियारों की बिक्री आगे बढ़ाई है। सीनेट विदेश संबंध समिति की वरिष्ठ डेमोक्रेट सदस्य जीन शाहीन ने इसे समय से पहले का कदम बताते हुए फैसला तुरंत वापस लेने की मांग की है।"
-   },
-   "en": {
-    "title": "Trump administration moves to advance nearly 7 billion dollars in offensive weapons to Israel, senior US senator objects strongly",
-    "summary": "The Trump administration has moved to advance nearly 7 billion dollars in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported citing State Department documents. Senator Jeanne Shaheen, the ranking Democrat on the Senate Foreign Relations Committee, called the move premature and urged the administration to reverse course immediately."
-   }
-  },
-  {
-   "id": "hapur-sanjay-cold-store-fire-radhapuri-eight-fire-tenders-residents-evacuated-december-18-2026",
-   "category": "State & Local",
-   "sub": "Uttar Pradesh",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-19T08:09:13+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hapur-sanjay-cold-store-fire-radhapuri-eight-fire-tenders-residents-evacuated-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hapur-sanjay-cold-store-fire-radhapuri-eight-fire-tenders-residents-evacuated-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hapur-sanjay-cold-store-fire-radhapuri-eight-fire-tenders-residents-evacuated-december-18-2026-en.mp3",
-   "district": "Hapur",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "हापुड़ में बंद संजय कोल्ड स्टोर में भीषण आग, 8 दमकल गाड़ियां लगीं, आसपास के लोग हटाए गए",
-    "summary": "हापुड़ के राधापुरी इलाके में रेलवे रोड स्थित बंद पड़े संजय कोल्ड स्टोर में शुक्रवार शाम भीषण आग लग गई। घनी आबादी के बीच उठती लपटों से अफरातफरी मच गई, 8 फायर टेंडर मौके पर लगाए गए और एहतियातन आसपास के निवासियों को सुरक्षित जगह पहुंचाया गया। किसी के हताहत होने की सूचना नहीं है और आग का कारण जांच में है।"
-   },
-   "en": {
-    "title": "Massive fire at defunct Sanjay Cold Store in Hapur, 8 fire tenders deployed, nearby residents evacuated",
-    "summary": "A massive fire broke out on Friday evening at the defunct Sanjay Cold Store on Railway Road in Hapur's Radhapuri area. With flames rising in the middle of a densely populated neighbourhood, 8 fire tenders were deployed and nearby residents were moved to safety as a precaution. No casualties were reported and the cause of the fire is under investigation."
    }
   }
  ]
