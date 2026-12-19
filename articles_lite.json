@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-19T17:51:13+05:30",
+ "updatedAt": "2026-12-19T17:57:00+05:30",
  "articles": [
+  {
+   "id": "lalu-prasad-nepal-bp-koirala-democratic-national-award-patna-tejashwi-december-19-2026",
+   "category": "Politics",
+   "sub": "Regional Parties",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-19T17:57:00+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Patna",
+   "state": "Bihar",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lalu-prasad-nepal-bp-koirala-democratic-national-award-patna-tejashwi-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lalu-prasad-nepal-bp-koirala-democratic-national-award-patna-tejashwi-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lalu-prasad-nepal-bp-koirala-democratic-national-award-patna-tejashwi-december-19-2026-en.mp3",
+   "hi": {
+    "title": "लालू प्रसाद को नेपाल का बीपी कोइराला लोकतांत्रिक राष्ट्रीय पुरस्कार, पटना में काठमांडू से आए प्रतिनिधिमंडल ने दिया सम्मान",
+    "summary": "राष्ट्रीय जनता दल के अध्यक्ष और बिहार के पूर्व मुख्यमंत्री लालू प्रसाद को नेपाल के बीपी कोइराला लोकतांत्रिक राष्ट्रीय पुरस्कार से सम्मानित किया गया है। काठमांडू से आए बीपी संग्रहालय के प्रतिनिधिमंडल ने पटना में उनके आवास पर हुए विशेष समारोह में पुरस्कार और सम्मान राशि प्रदान की। प्रतिनिधिमंडल ने तेजस्वी यादव को भी सम्मानित किया।"
+   },
+   "en": {
+    "title": "Lalu Prasad receives Nepal's B.P. Koirala Democratic National Award in Patna, delegation from Kathmandu presents honour",
+    "summary": "RJD president and former Bihar chief minister Lalu Prasad has been conferred Nepal's B.P. Koirala Democratic National Award. A delegation from the BP Museum in Kathmandu presented the award and cash prize at a special ceremony at his Patna residence. The delegation also honoured Tejashwi Yadav."
+   }
+  },
+  {
+   "id": "thiruvananthapuram-airport-indigo-extra-flights-hyderabad-mumbai-christmas-new-year-december-19-2026",
+   "category": "Lifestyle",
+   "sub": "Travel",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-19T17:57:00+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Thiruvananthapuram",
+   "state": "Kerala",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/thiruvananthapuram-airport-indigo-extra-flights-hyderabad-mumbai-christmas-new-year-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thiruvananthapuram-airport-indigo-extra-flights-hyderabad-mumbai-christmas-new-year-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thiruvananthapuram-airport-indigo-extra-flights-hyderabad-mumbai-christmas-new-year-december-19-2026-en.mp3",
+   "hi": {
+    "title": "तिरुवनंतपुरम एयरपोर्ट से हैदराबाद और मुंबई के लिए अतिरिक्त इंडिगो उड़ानें, क्रिसमस-नए साल की भीड़ के लिए 20 दिसंबर से शुरुआत",
+    "summary": "क्रिसमस और नए साल के त्योहारी मौसम में यात्रियों की बढ़ती भीड़ को देखते हुए तिरुवनंतपुरम अंतरराष्ट्रीय हवाई अड्डे से हैदराबाद और मुंबई के लिए अतिरिक्त इंडिगो उड़ानें शुरू की जा रही हैं। हैदराबाद सेवा 20 से 31 दिसंबर तक मंगलवार को छोड़कर रोज चलेगी, जबकि मुंबई सेवा 21 दिसंबर से 16 जनवरी तक सप्ताह में 3 दिन चलेगी।"
+   },
+   "en": {
+    "title": "Thiruvananthapuram airport adds extra IndiGo flights to Hyderabad and Mumbai for Christmas-New Year rush, starting December 20",
+    "summary": "In view of the expected rise in passenger traffic during the Christmas and New Year festive season, additional IndiGo flights are being introduced from Thiruvananthapuram International Airport to Hyderabad and Mumbai. The Hyderabad service will run daily except Tuesdays from December 20 to 31, while the Mumbai service will operate 3 days a week from December 21 to January 16."
+   }
+  },
   {
    "id": "varanasi-ramna-india-first-raudra-plasma-pyrolysis-plant-biomedical-waste-10000-beds-december-19-2026",
    "category": "Science",
@@ -3313,48 +3359,6 @@
    "en": {
     "title": "Indian Navy opens 10+2 B.Tech cadet entry for 60 posts, apply online by January 11, 2027",
     "summary": "Applications have opened for the Indian Navy's 10+2 B.Tech Cadet Entry Scheme for the July 2027 course. There are 60 vacancies, the last date to apply is January 11, 2027, and there is no application fee."
-   }
-  },
-  {
-   "id": "trump-threatens-pull-us-troops-south-korea-unless-seoul-pays-more-trade-deal-december-18-2026",
-   "category": "World",
-   "sub": "USA",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-19T04:08:46+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/trump-threatens-pull-us-troops-south-korea-unless-seoul-pays-more-trade-deal-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-threatens-pull-us-troops-south-korea-unless-seoul-pays-more-trade-deal-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-threatens-pull-us-troops-south-korea-unless-seoul-pays-more-trade-deal-december-18-2026-en.mp3",
-   "hi": {
-    "title": "समझौता नहीं तो दक्षिण कोरिया से सैनिक हटा लेंगे, ट्रंप की सियोल को खुली चेतावनी",
-    "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने कहा है कि व्यापार और सैनिकों के खर्च पर समझौता नहीं हुआ तो अमेरिका दक्षिण कोरिया से अपने सैनिक हटा सकता है। दक्षिण कोरिया में इस समय करीब 28,500 अमेरिकी सैनिक तैनात हैं।"
-   },
-   "en": {
-    "title": "Trump threatens to pull US troops from South Korea unless Seoul pays more and strikes a trade deal",
-    "summary": "US President Donald Trump has said American troops could be pulled out of South Korea if Seoul does not reach a deal on trade and military costs. About 28,500 US troops are stationed in South Korea."
-   }
-  },
-  {
-   "id": "india-net-direct-tax-collections-rise-12-16-percent-rs-19-07-lakh-crore-fy27-december-18-2026",
-   "category": "Business",
-   "sub": "Economy",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-19T04:08:46+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-net-direct-tax-collections-rise-12-16-percent-rs-19-07-lakh-crore-fy27-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-net-direct-tax-collections-rise-12-16-percent-rs-19-07-lakh-crore-fy27-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-net-direct-tax-collections-rise-12-16-percent-rs-19-07-lakh-crore-fy27-december-18-2026-en.mp3",
-   "hi": {
-    "title": "प्रत्यक्ष कर संग्रह 12.16% बढ़कर 19.07 लाख करोड़ रुपये, कंपनियों के अग्रिम कर ने दिया सहारा",
-    "summary": "चालू वित्त वर्ष में 17 दिसंबर तक देश का शुद्ध प्रत्यक्ष कर संग्रह 12.16% बढ़कर 19.07 लाख करोड़ रुपये हो गया है। कंपनियों के अग्रिम कर भुगतान में 16.81% की तेज बढ़ोतरी इस उछाल की सबसे बड़ी वजह रही।"
-   },
-   "en": {
-    "title": "India net direct tax collections rise 12.16% to Rs 19.07 lakh crore, corporate advance tax leads",
-    "summary": "India's net direct tax collections rose 12.16% to Rs 19.07 lakh crore by December 17 this financial year. A 16.81% jump in corporate advance tax payments drove the increase."
    }
   }
  ]
