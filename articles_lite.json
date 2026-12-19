@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-20T03:14:29+05:30",
+ "updatedAt": "2026-12-20T03:23:14+05:30",
  "articles": [
+  {
+   "id": "amroha-bhim-army-district-president-sonu-jatav-found-dead-fir-against-wife-in-laws-december-19-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-20T03:23:14+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amroha-bhim-army-district-president-sonu-jatav-found-dead-fir-against-wife-in-laws-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amroha-bhim-army-district-president-sonu-jatav-found-dead-fir-against-wife-in-laws-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amroha-bhim-army-district-president-sonu-jatav-found-dead-fir-against-wife-in-laws-december-19-2026-en.mp3",
+   "district": "Amroha",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "अमरोहा: भीम आर्मी जिलाध्यक्ष सोनू जाटव की मौत, पिता की तहरीर पर पत्नी व ससुराल वालों पर प्राथमिकी",
+    "summary": "अमरोहा के उझारी क्षेत्र में भीम आर्मी (जय भीम संगठन) के जिलाध्यक्ष सोनू जाटव की गोली लगने से मौत हो गई। मौत से पहले बनाए गए बताए जा रहे 9 मिनट 44 सेकेंड के वीडियो में उन्होंने पत्नी और ससुराल पक्ष पर गंभीर आरोप लगाए थे, जिनकी पुलिस जांच कर रही है। पिता की तहरीर पर पत्नी समेत अन्य के खिलाफ आत्महत्या के लिए उकसाने के आरोप में प्राथमिकी दर्ज की गई है।"
+   },
+   "en": {
+    "title": "Amroha: Bhim Army district president Sonu Jatav found dead, FIR against wife and in-laws on father's complaint",
+    "summary": "Sonu Jatav, district president of the Bhim Army (Jai Bhim Sangathan), died of a gunshot wound in the Ujhari area of Amroha. In a 9 minute 44 second video said to have been recorded before his death, he levelled serious allegations against his wife and in-laws, which the police are examining. An FIR has been registered against his wife and others for alleged abetment of suicide on his father's complaint."
+   }
+  },
+  {
+   "id": "bigg-boss-20-grand-finale-december-20-voting-closes-10-am-top-five-finalists-salman-khan",
+   "category": "Entertainment",
+   "sub": "TV",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-20T03:23:14+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bigg-boss-20-grand-finale-december-20-voting-closes-10-am-top-five-finalists-salman-khan.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bigg-boss-20-grand-finale-december-20-voting-closes-10-am-top-five-finalists-salman-khan-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bigg-boss-20-grand-finale-december-20-voting-closes-10-am-top-five-finalists-salman-khan-en.mp3",
+   "hi": {
+    "title": "बिग बॉस 20 का ग्रैंड फिनाले आज: सुबह 10 बजे बंद होगी वोटिंग, रात में टॉप 5 में से चुना जाएगा विजेता",
+    "summary": "15 हफ्ते चले बिग बॉस 20 का ग्रैंड फिनाले आज, 20 दिसंबर को होगा। क़ाज़ी तौकीर, स्काउट ओपी, यंग डीएसए, गुल्लू और अरिश्फ़ा खान टॉप 5 में हैं। जियोहॉटस्टार पर वोटिंग सुबह 10 बजे बंद हो जाएगी, फिनाले रात 9 बजे स्ट्रीम होगा और सलमान खान विजेता के नाम का ऐलान करेंगे।"
+   },
+   "en": {
+    "title": "Bigg Boss 20 grand finale today: voting closes at 10 am, winner to be chosen from Top 5 tonight",
+    "summary": "The 15-week run of Bigg Boss 20 ends with its grand finale today, December 20. Qazi Touqeer, ScoutOP, Yung DSA, Gullu and Arishfa Khan are the Top 5 finalists. Voting on JioHotstar closes at 10 am, the finale streams at 9 pm, and host Salman Khan will announce the winner."
+   }
+  },
   {
    "id": "jind-andy-haryana-win-asian-premier-kabaddi-league-final-beat-ghaint-punjabi-48-40-december-19-2026",
    "category": "Cricket & Sports",
@@ -3343,50 +3387,6 @@
    "en": {
     "title": "History-sheeter Pankaj murdered on road at midnight in Surat, police detain 3 suspects",
     "summary": "In Surat, Gujarat, history-sheeter Pankaj alias Pankya was attacked with sharp weapons by 3 accused at around 12:30 am on Road Number 9 in the Udhna police station area. Doctors at the Civil Hospital declared him dead, and police have detained 3 suspects and begun questioning them."
-   }
-  },
-  {
-   "id": "unakoti-cm-manik-saha-december-26-rs-200-crore-projects-inauguration-foundation-tinku-roy-december-19-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-19T14:16:55+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/unakoti-cm-manik-saha-december-26-rs-200-crore-projects-inauguration-foundation-tinku-roy-december-19-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/unakoti-cm-manik-saha-december-26-rs-200-crore-projects-inauguration-foundation-tinku-roy-december-19-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/unakoti-cm-manik-saha-december-26-rs-200-crore-projects-inauguration-foundation-tinku-roy-december-19-2026-en.mp3",
-   "district": "Unakoti",
-   "state": "Tripura",
-   "hi": {
-    "title": "ऊनाकोटी में 26 दिसंबर को मुख्यमंत्री माणिक साहा करीब 200 करोड़ रुपये के प्रोजेक्ट का उद्घाटन और शिलान्यास करेंगे",
-    "summary": "त्रिपुरा के मुख्यमंत्री प्रो. डॉ. माणिक साहा 26 दिसंबर को ऊनाकोटी जिले का दौरा करेंगे। मंत्री टिंकू रॉय ने शनिवार को बताया कि दौरे में करीब 200 करोड़ रुपये के विकास प्रोजेक्ट का उद्घाटन और नए कामों का शिलान्यास होगा।"
-   },
-   "en": {
-    "title": "CM Manik Saha to inaugurate and lay foundation stones for Rs 200 crore projects in Unakoti on December 26",
-    "summary": "Tripura Chief Minister Prof. Dr. Manik Saha will visit Unakoti district on December 26. Minister Tinku Roy said on Saturday that development projects worth about Rs 200 crore will be inaugurated and new works launched during the visit."
-   }
-  },
-  {
-   "id": "sonia-gandhi-fir-ordered-delhi-court-1980-voter-list-citizenship-1983-compliance-december-22-december-19-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-19T14:16:55+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sonia-gandhi-fir-ordered-delhi-court-1980-voter-list-citizenship-1983-compliance-december-22-december-19-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sonia-gandhi-fir-ordered-delhi-court-1980-voter-list-citizenship-1983-compliance-december-22-december-19-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sonia-gandhi-fir-ordered-delhi-court-1980-voter-list-citizenship-1983-compliance-december-22-december-19-2026-en.mp3",
-   "hi": {
-    "title": "सोनिया गांधी के खिलाफ FIR दर्ज करने का दिल्ली कोर्ट का आदेश, 1980 की मतदाता सूची में नाम का मामला, 22 दिसंबर तक रिपोर्ट मांगी",
-    "summary": "राउज एवेन्यू कोर्ट ने कांग्रेस नेता सोनिया गांधी के खिलाफ FIR दर्ज करने का आदेश दिया है। शिकायत में आरोप है कि नागरिकता मिलने से 3 साल पहले 1980 की मतदाता सूची में उनका नाम शामिल किया गया था। पुलिस को 22 दिसंबर तक अनुपालन रिपोर्ट देनी है।"
-   },
-   "en": {
-    "title": "Delhi court orders FIR against Sonia Gandhi over 1980 voter list entry, compliance report sought by December 22",
-    "summary": "A Rouse Avenue court has ordered an FIR against Congress leader Sonia Gandhi. The complaint alleges her name was included in the 1980 electoral roll, 3 years before she got Indian citizenship. Police must file a compliance report by December 22."
    }
   }
  ]
