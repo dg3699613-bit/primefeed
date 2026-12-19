@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-19T13:51:12+05:30",
+ "updatedAt": "2026-12-19T14:00:44+05:30",
  "articles": [
+  {
+   "id": "begusarai-indian-bank-building-fire-kachhari-road-fire-brigade-controls-december-19-2026",
+   "category": "State & Local",
+   "sub": "Bihar",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-19T14:00:44+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/begusarai-indian-bank-building-fire-kachhari-road-fire-brigade-controls-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/begusarai-indian-bank-building-fire-kachhari-road-fire-brigade-controls-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/begusarai-indian-bank-building-fire-kachhari-road-fire-brigade-controls-december-19-2026-en.mp3",
+   "district": "Begusarai",
+   "state": "Bihar",
+   "hi": {
+    "title": "बेगूसराय में इंडियन बैंक की बिल्डिंग में आग, कचहरी रोड पर अफरातफरी, दमकल ने पाया काबू",
+    "summary": "बेगूसराय के नगर थाना क्षेत्र में कचहरी रोड स्थित इंडियन बैंक की बिल्डिंग में शनिवार सुबह आग लग गई। दमकल टीम ने काफी मशक्कत के बाद आग पर काबू पाया, जबकि नुकसान और आग के कारण की जांच अभी बाकी है।"
+   },
+   "en": {
+    "title": "Fire breaks out at Indian Bank building in Begusarai, fire brigade brings it under control",
+    "summary": "A fire broke out on Saturday morning at the Indian Bank building on Kachhari Road in Begusarai's Nagar police station area. The fire brigade brought the blaze under control after a long effort, while the damage and the cause are yet to be assessed."
+   }
+  },
+  {
+   "id": "surat-diamond-brokers-4200-refuse-diamond-bourse-cancel-lockers-december-19-2026",
+   "category": "Business",
+   "sub": "Economy",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-19T14:00:44+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/surat-diamond-brokers-4200-refuse-diamond-bourse-cancel-lockers-december-19-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surat-diamond-brokers-4200-refuse-diamond-bourse-cancel-lockers-december-19-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surat-diamond-brokers-4200-refuse-diamond-bourse-cancel-lockers-december-19-2026-en.mp3",
+   "district": "Surat",
+   "state": "Gujarat",
+   "hi": {
+    "title": "सूरत में 4,200 से ज्यादा हीरा ब्रोकरों का बगावती तेवर, डायमंड बूर्स नहीं जाएंगे, लॉकर रद्द कराने का फैसला",
+    "summary": "सूरत डायमंड ब्रोकर एसोसिएशन के नेताओं से नाराज 4,200 से ज्यादा ब्रोकरों ने सूरत डायमंड बूर्स में न जाने और वहां मिले अपने लॉकर सामूहिक रूप से रद्द कराने का फैसला किया है। ब्रोकरों ने खर्च और हीरों की सुरक्षा को सबसे बड़ी वजह बताया है।"
+   },
+   "en": {
+    "title": "Over 4,200 Surat diamond brokers revolt, refuse to move to Diamond Bourse, decide to cancel lockers",
+    "summary": "More than 4,200 brokers, angry with the Surat Diamond Brokers Association leadership, have decided not to go to the Surat Diamond Bourse and to collectively cancel the lockers allotted to them there, citing cost and the security of diamonds."
+   }
+  },
   {
    "id": "kamrup-bezera-pangolin-rescued-rs-50-lakh-sale-accused-jamaluddin-ahmed-held-december-19-2026",
    "category": "Crime & Law",
@@ -3291,52 +3337,6 @@
    "en": {
     "title": "Rare markhor rescued near LoC in Baramulla, to be released in Dachigam sanctuary",
     "summary": "A rare markhor found near the Line of Control in the Uri area of Jammu and Kashmir's Baramulla district was rescued safely in a joint effort by police, the Wildlife Department and local residents. The protected wild goat will now be released into the Dachigam Wildlife Sanctuary near Srinagar."
-   }
-  },
-  {
-   "id": "ganderbal-sonmarg-pony-rides-suspended-severe-cold-minus-12-2-december-18-2026",
-   "category": "Weather",
-   "sub": "IMD Alerts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T23:29:00+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ganderbal-sonmarg-pony-rides-suspended-severe-cold-minus-12-2-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganderbal-sonmarg-pony-rides-suspended-severe-cold-minus-12-2-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganderbal-sonmarg-pony-rides-suspended-severe-cold-minus-12-2-december-18-2026-en.mp3",
-   "district": "Ganderbal",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "सोनमर्ग में कड़ाके की ठंड से टट्टू सवारी बंद, तापमान -12.2 डिग्री तक गिरा",
-    "summary": "जम्मू-कश्मीर के गांदरबल जिले के सोनमर्ग में भारी बर्फबारी और कड़ाके की ठंड के बीच सोनमर्ग विकास प्राधिकरण ने सभी टट्टू गतिविधियों पर तत्काल रोक लगा दी है। ठंड से टट्टुओं के बीमार पड़ने और मरने की खबरों के बाद यह फैसला लिया गया। सोनमर्ग में न्यूनतम तापमान -12.2 डिग्री सेल्सियस दर्ज किया गया।"
-   },
-   "en": {
-    "title": "Pony rides suspended in Sonmarg amid severe cold as temperature falls to minus 12.2 degrees",
-    "summary": "The Sonamarg Development Authority has suspended all pony operations in Sonmarg in Jammu and Kashmir's Ganderbal district amid heavy snowfall and severe cold. The decision followed reports of ponies suffering and dying from exposure to extreme weather, with Sonmarg recording a minimum temperature of minus 12.2 degrees Celsius."
-   }
-  },
-  {
-   "id": "tenkasi-malayadipatti-two-six-foot-iron-age-skeletons-5000-artefacts-december-18-2026",
-   "category": "Science",
-   "sub": "Research",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T23:18:35+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tenkasi-malayadipatti-two-six-foot-iron-age-skeletons-5000-artefacts-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tenkasi-malayadipatti-two-six-foot-iron-age-skeletons-5000-artefacts-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tenkasi-malayadipatti-two-six-foot-iron-age-skeletons-5000-artefacts-december-18-2026-en.mp3",
-   "district": "Tenkasi",
-   "state": "Tamil Nadu",
-   "hi": {
-    "title": "तेनकासी में 6 फुट से लंबे 2 प्राचीन मानव कंकाल मिले, साथ में 5,000 कलाकृतियां भी निकलीं",
-    "summary": "तमिलनाडु के तेनकासी जिले के मलैयाडिपट्टी में चल रही खुदाई में 6 फुट से लंबे 2 मानव कंकाल मिले हैं। पुरातत्वविदों का मानना है कि ये लौह युग या प्रारंभिक ऐतिहासिक काल के हो सकते हैं। खुदाई से अब तक सोने और तांबे की वस्तुओं समेत कुल 5,000 कलाकृतियां भी मिली हैं।"
-   },
-   "en": {
-    "title": "Two over six-foot ancient skeletons found in Tenkasi, dig also yields 5,000 artefacts",
-    "summary": "Two human skeletons measuring over six feet have been found during excavation at Malayadipatti in Tamil Nadu's Tenkasi district. Archaeologists believe they may date to the Iron Age or the Early Historic period. The dig has so far yielded 5,000 artefacts, including gold and copper objects."
    }
   }
  ]
