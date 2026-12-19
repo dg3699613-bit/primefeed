@@ -2,29 +2,6 @@
  "updatedAt": "2026-12-19T10:02:47+05:30",
  "articles": [
   {
-   "id": "gonda-ankur-kumar-srivastava-sarva-up-gramin-bank-cbi-court-4-years-rs-5000-bribe-december-19-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-19T10:02:47+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gonda-ankur-kumar-srivastava-sarva-up-gramin-bank-cbi-court-4-years-rs-5000-bribe-december-19-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-ankur-kumar-srivastava-sarva-up-gramin-bank-cbi-court-4-years-rs-5000-bribe-december-19-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-ankur-kumar-srivastava-sarva-up-gramin-bank-cbi-court-4-years-rs-5000-bribe-december-19-2026-en.mp3",
-   "district": "Gonda",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "गोंडा में 5,000 रुपये की रिश्वत लेने वाले बैंक अधिकारी को 4 साल की जेल, सीबीआई कोर्ट ने 25,000 रुपये जुर्माना भी लगाया",
-    "summary": "लखनऊ की विशेष सीबीआई कोर्ट ने गोंडा की गौरा चौकी शाखा में तैनात रहे सर्व यूपी ग्रामीण बैंक के अधिकारी अंकुर कुमार श्रीवास्तव को रिश्वत मामले में दोषी ठहराया है। अदालत ने उन्हें 4 साल के कठोर कारावास और 25,000 रुपये जुर्माने की सज़ा सुनाई। मामला 50,000 रुपये की कैश क्रेडिट लिमिट के लिए 5,000 रुपये रिश्वत लेने का था।"
-   },
-   "en": {
-    "title": "Gonda bank officer gets 4 years in jail for taking Rs 5,000 bribe, CBI court also fines him Rs 25,000",
-    "summary": "A special CBI court in Lucknow has convicted Ankur Kumar Srivastava, a Sarva UP Gramin Bank officer posted at the Gaura Chauki branch in Gonda, in a bribery case. The court sentenced him to four years of rigorous imprisonment and a fine of Rs 25,000. The case was about a Rs 5,000 bribe taken to sanction a Rs 50,000 cash credit limit."
-   }
-  },
-  {
    "id": "mumbai-bmc-drinking-water-ban-construction-gardening-vehicle-washing-monsoon-2027-lakes-68-percent-december-19-2026",
    "category": "State & Local",
    "sub": "Maharashtra",
@@ -57,8 +34,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gorakhpur-2215-meritorious-girls-rani-laxmibai-scooty-yogi-helmet-petrol-december-19-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gorakhpur-2215-meritorious-girls-rani-laxmibai-scooty-yogi-helmet-petrol-december-19-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gorakhpur-2215-meritorious-girls-rani-laxmibai-scooty-yogi-helmet-petrol-december-19-2026-en.mp3",
-   "district": "Gorakhpur",
-   "state": "Uttar Pradesh",
    "hi": {
     "title": "गोरखपुर में 2,215 मेधावी छात्राओं को आज स्कूटी देंगे मुख्यमंत्री योगी, हेलमेट, बीमा और 4 लीटर पेट्रोल भी मुफ़्त",
     "summary": "रानी लक्ष्मीबाई स्कूटी योजना के तहत शनिवार को गोरखपुर के महंत दिग्विजयनाथ पार्क में गोरखपुर मंडल के 4 जिलों की 2,215 मेधावी छात्राओं को स्कूटी दी जाएगी। सबसे ज़्यादा 1,005 छात्राएँ कुशीनगर से चुनी गई हैं। स्कूटी के साथ हेलमेट, वाहन बीमा, पंजीकरण, ज़रूरी एसेसरीज और 4 लीटर पेट्रोल भी मुफ़्त मिलेगा।"
@@ -66,7 +41,9 @@
    "en": {
     "title": "CM Yogi to give scooties to 2,215 meritorious girls in Gorakhpur today, helmet, insurance and 4 litres of petrol free too",
     "summary": "Under the Rani Laxmibai Scooty Scheme, 2,215 meritorious girl students from four districts of the Gorakhpur division will receive scooties at Mahant Digvijaynath Park in Gorakhpur on Saturday. Kushinagar accounts for the largest share with 1,005 students. A helmet, vehicle insurance, registration, essential accessories and 4 litres of petrol will also be given free."
-   }
+   },
+   "district": "Gorakhpur",
+   "state": "Uttar Pradesh"
   },
   {
    "id": "japan-rs-6624-crore-oda-loan-delhi-metro-phase-5a-13-stations-december-19-2026",
@@ -101,8 +78,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kozhikode-gym-trainer-house-1200-syringes-steroid-cache-seized-30-centres-action-december-19-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kozhikode-gym-trainer-house-1200-syringes-steroid-cache-seized-30-centres-action-december-19-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kozhikode-gym-trainer-house-1200-syringes-steroid-cache-seized-30-centres-action-december-19-2026-en.mp3",
-   "district": "Kozhikode",
-   "state": "Kerala",
    "hi": {
     "title": "कोझिकोड में जिम ट्रेनर के किराए के घर से 1,200 से ज़्यादा इस्तेमाल की हुई सिरिंज और स्टेरॉयड का ज़ख़ीरा मिला, 30 केंद्रों पर कार्रवाई",
     "summary": "केरल में जिम और वेलनेस सेंटरों पर चले राज्यव्यापी अभियान में 237 प्रतिष्ठानों की जाँच हुई। कोझिकोड के माथोट्टम में एक जिम से जुड़े ट्रेनर के किराए के घर से एनाबॉलिक स्टेरॉयड, 1,200 से ज़्यादा इस्तेमाल की हुई सिरिंज और खाली दवा की शीशियाँ बरामद हुईं। 30 प्रतिष्ठानों पर कार्रवाई हुई है।"
@@ -110,7 +85,9 @@
    "en": {
     "title": "Over 1,200 used syringes and steroid cache seized from Kozhikode gym trainer's rented house, 30 centres face action in Kerala",
     "summary": "Officials inspected 237 gyms and wellness centres across Kerala in a joint drive against illegal performance-enhancing drugs and substandard supplements. A large stock of anabolic steroids, more than 1,200 used syringes and empty vials was recovered from the rented house of a trainer linked to a gym in Mathottam, Kozhikode. Thirty establishments faced action."
-   }
+   },
+   "district": "Kozhikode",
+   "state": "Kerala"
   },
   {
    "id": "rrb-group-d-35600-level-1-posts-approved-railway-board-notification-awaited-december-19-2026",
@@ -145,8 +122,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/baran-anta-shahbad-two-booths-repoll-panchayat-elections-counting-9pm-december-19-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/baran-anta-shahbad-two-booths-repoll-panchayat-elections-counting-9pm-december-19-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/baran-anta-shahbad-two-booths-repoll-panchayat-elections-counting-9pm-december-19-2026-en.mp3",
-   "district": "Baran",
-   "state": "Rajasthan",
    "hi": {
     "title": "बारां के अन्ता और शाहबाद के 2 बूथों पर आज फिर मतदान, रात 9 बजे से मतगणना",
     "summary": "राजस्थान पंचायतीराज चुनाव में ईवीएम की तकनीकी खराबी के कारण बारां जिले के अन्ता और शाहबाद पंचायत समितियों के 2 बूथों पर शनिवार को पुनर्मतदान हो रहा है। मतदान सुबह 7 बजे से शाम 6 बजे तक चलेगा और मतगणना उसी रात 9 बजे से शुरू होगी।"
@@ -154,7 +129,9 @@
    "en": {
     "title": "Repoll today at two booths in Baran's Anta and Shahbad, counting from 9 pm",
     "summary": "Repolling is under way on Saturday at two booths of the Anta and Shahbad panchayat samitis in Rajasthan's Baran district after a technical fault in EVMs during the panchayati raj elections. Voting runs from 7 in the morning to 6 in the evening, and counting will begin at 9 at night."
-   }
+   },
+   "district": "Baran",
+   "state": "Rajasthan"
   },
   {
    "id": "jaipur-hanuman-beniwal-fir-vidhayakpuri-police-station-bns-five-sections-pso-december-19-2026",
@@ -168,8 +145,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jaipur-hanuman-beniwal-fir-vidhayakpuri-police-station-bns-five-sections-pso-december-19-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-hanuman-beniwal-fir-vidhayakpuri-police-station-bns-five-sections-pso-december-19-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-hanuman-beniwal-fir-vidhayakpuri-police-station-bns-five-sections-pso-december-19-2026-en.mp3",
-   "district": "Jaipur",
-   "state": "Rajasthan",
    "hi": {
     "title": "सांसद हनुमान बेनीवाल के खिलाफ जयपुर में एफआईआर, बीएनएस की 5 धाराओं में केस दर्ज",
     "summary": "नागौर सांसद और आरएलपी प्रमुख हनुमान बेनीवाल के खिलाफ जयपुर के विधायकपुरी थाने में एफआईआर दर्ज की गई है। आरोप है कि शहीद स्मारक पर धरने के दौरान उन्होंने अपने पीएसओ के साथ गाली-गलौज और अभद्र भाषा का इस्तेमाल किया। केस बीएनएस की 5 धाराओं में दर्ज हुआ है।"
@@ -177,7 +152,9 @@
    "en": {
     "title": "FIR against MP Hanuman Beniwal in Jaipur, case under five BNS sections",
     "summary": "An FIR has been registered against Nagaur MP and RLP chief Hanuman Beniwal at Jaipur's Vidhayakpuri police station. He is accused of abusing his PSO and using foul language during a protest at the Martyrs' Memorial. The case has been registered under five sections of the BNS."
-   }
+   },
+   "district": "Jaipur",
+   "state": "Rajasthan"
   },
   {
    "id": "chinakuri-mine-11-more-bodies-recovered-total-34-of-42-located-december-19-2026",
@@ -191,8 +168,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-11-more-bodies-recovered-total-34-of-42-located-december-19-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-11-more-bodies-recovered-total-34-of-42-located-december-19-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-11-more-bodies-recovered-total-34-of-42-located-december-19-2026-en.mp3",
-   "district": "Paschim Bardhaman",
-   "state": "West Bengal",
    "hi": {
     "title": "चिनाकुड़ी खदान से 11 और शव निकाले गए, अब तक 34 शव बाहर आए, 42 की मौत की पुष्टि",
     "summary": "आसनसोल की चिनाकुड़ी नंबर 3 कोयला खदान में रात भर चले अभियान में 11 और शव बाहर निकाले गए। ईस्टर्न कोलफील्ड्स लिमिटेड के मुताबिक अब तक 42 शवों का पता चला है, जिनमें से 34 बाहर लाए जा चुके हैं और 8 अभी अंदर हैं।"
@@ -200,7 +175,9 @@
    "en": {
     "title": "11 more bodies recovered from Chinakuri mine, total retrieved rises to 34 of 42 located",
     "summary": "Eleven more bodies were brought out overnight from the Chinakuri No 3 coal mine in Asansol. Eastern Coalfields Limited said 42 bodies have been located so far, of which 34 have been recovered and 8 are still inside."
-   }
+   },
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal"
   },
   {
    "id": "jabalpur-patwari-devideen-patel-aide-shubham-jharia-caught-rs-5000-bribe-mutation-december-18-2026",
@@ -214,8 +191,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jabalpur-patwari-devideen-patel-aide-shubham-jharia-caught-rs-5000-bribe-mutation-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jabalpur-patwari-devideen-patel-aide-shubham-jharia-caught-rs-5000-bribe-mutation-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jabalpur-patwari-devideen-patel-aide-shubham-jharia-caught-rs-5000-bribe-mutation-december-18-2026-en.mp3",
-   "district": "Jabalpur",
-   "state": "Madhya Pradesh",
    "hi": {
     "title": "जबलपुर में नामांतरण के लिए 8,000 रुपये मांगे, 5,000 रुपये लेते पटवारी और सहयोगी लोकायुक्त के जाल में फंसे",
     "summary": "जबलपुर लोकायुक्त टीम ने चरगवां में पटवारी देवीदीन पटेल और उसके निजी सहयोगी शुभम झारिया को जमीन के नामांतरण के बदले 5,000 रुपये की रिश्वत लेते रंगे हाथों गिरफ्तार किया। आरोप है कि दोनों ने आवेदक से 8,000 रुपये मांगे थे।"
@@ -223,7 +198,9 @@
    "en": {
     "title": "Jabalpur patwari and aide caught taking Rs 5,000 bribe for land mutation after demanding Rs 8,000",
     "summary": "The Jabalpur Lokayukta team caught patwari Devideen Patel and his private aide Shubham Jharia red-handed in Chargawan while accepting Rs 5,000 for a land mutation. The two are accused of demanding Rs 8,000 from the applicant."
-   }
+   },
+   "district": "Jabalpur",
+   "state": "Madhya Pradesh"
   },
   {
    "id": "banking-bill-raise-foreign-investment-limit-public-sector-banks-49-percent-winter-session-december-19-2026",
@@ -258,8 +235,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kangpokpi-assam-railway-worker-bimal-narzary-missing-december-1-search-december-19-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangpokpi-assam-railway-worker-bimal-narzary-missing-december-1-search-december-19-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangpokpi-assam-railway-worker-bimal-narzary-missing-december-1-search-december-19-2026-en.mp3",
-   "district": "Kangpokpi",
-   "state": "Manipur",
    "hi": {
     "title": "कांगपोकपी में रेलवे सुरंग के कैंप से असम का मजदूर 1 दिसंबर से लापता, पुलिस ने तलाश शुरू की",
     "summary": "मणिपुर के कांगपोकपी जिले में रेलवे सुरंग निर्माण के कैंप से असम के बक्सा जिले के रहने वाले 40 साल के विमल नार्जरी 1 दिसंबर से लापता हैं। न्यू कैथेलमानबी पुलिस थाने ने उनकी तलाश शुरू कर दी है और लोगों से जानकारी साझा करने की अपील की है।"
@@ -267,7 +242,9 @@
    "en": {
     "title": "Assam railway worker missing from tunnel camp in Kangpokpi since December 1, police launch search",
     "summary": "Bimal Narzary, a 40-year-old worker from Assam's Baksa district, has been missing since December 1 from a railway tunnel construction camp in Manipur's Kangpokpi district. New Keithelmanbi police station has launched a search and appealed to the public to share any information about him."
-   }
+   },
+   "district": "Kangpokpi",
+   "state": "Manipur"
   },
   {
    "id": "president-murmu-auroville-literature-festival-ai-written-word-truth-december-18-2026",
@@ -281,8 +258,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/president-murmu-auroville-literature-festival-ai-written-word-truth-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/president-murmu-auroville-literature-festival-ai-written-word-truth-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/president-murmu-auroville-literature-festival-ai-written-word-truth-december-18-2026-en.mp3",
-   "district": "Villupuram",
-   "state": "Tamil Nadu",
    "hi": {
     "title": "एआई के दौर में लिखे शब्द की जिम्मेदारी और बढ़ गई है, ऑरोविल साहित्य महोत्सव में बोलीं राष्ट्रपति मुर्मू",
     "summary": "राष्ट्रपति द्रौपदी मुर्मू ने ऑरोविल साहित्य महोत्सव के तीसरे संस्करण में कहा कि आर्टिफिशियल इंटेलिजेंस और परस्पर विरोधी विमर्शों के इस दौर में लिखे हुए शब्द की नैतिक जिम्मेदारी और भी बढ़ गई है। उन्होंने कहा कि अभिव्यक्ति के साधन जितने ताकतवर होंगे, सच को बनाए रखने की जिम्मेदारी उतनी ही बड़ी होगी।"
@@ -290,7 +265,9 @@
    "en": {
     "title": "Ethical responsibility of written word greater in AI age, President Murmu says at Auroville Literature Festival",
     "summary": "President Droupadi Murmu told the third edition of the Auroville Literature Festival that the ethical responsibility of the written word assumes greater significance in the age of Artificial Intelligence and competing narratives. The more powerful our instruments of expression become, the greater is our responsibility to uphold the truth, she said."
-   }
+   },
+   "district": "Villupuram",
+   "state": "Tamil Nadu"
   },
   {
    "id": "tripura-dairy-unit-every-district-rs-5-crore-heifer-rearing-centre-rk-nagar-december-18-2026",
@@ -346,8 +323,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-chaitanyananda-saraswati-bail-sexual-harassment-case-fsl-delay-campus-bar-december-19-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-chaitanyananda-saraswati-bail-sexual-harassment-case-fsl-delay-campus-bar-december-19-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-chaitanyananda-saraswati-bail-sexual-harassment-case-fsl-delay-campus-bar-december-19-2026-en.mp3",
-   "district": "South West Delhi",
-   "state": "Delhi",
    "hi": {
     "title": "छात्राओं के यौन उत्पीड़न मामले में चैतन्यानंद सरस्वती को जमानत, कोर्ट ने कैंपस में रहने और जाने पर लगाई रोक",
     "summary": "दिल्ली की एक अदालत ने वसंत कुंज के निजी संस्थान की छात्राओं के यौन उत्पीड़न के आरोपी स्वामी चैतन्यानंद सरस्वती को जमानत दे दी है। कोर्ट ने कहा कि आरोप गंभीर हैं, लेकिन फॉरेंसिक रिपोर्ट में देरी की वजह से मुकदमा आगे नहीं बढ़ पा रहा और दोष सिद्ध होने से पहले जेल में रखना सजा नहीं बन सकता। उन्हें ₹1 लाख के निजी मुचलके और उतनी ही राशि की 2 जमानतों पर रिहा करने का आदेश दिया गया है।"
@@ -355,7 +330,9 @@
    "en": {
     "title": "Chaitanyananda Saraswati gets bail in students' sexual harassment case, Delhi court bars him from campus",
     "summary": "A Delhi court has granted bail to Swami Chaitanyananda Saraswati, accused of sexually harassing female students at a private institute in Vasant Kunj. The court said the allegations were grave, but the trial was being held up by pending forensic reports and pre-conviction imprisonment could not become punishment. He was granted bail on a personal bond of Rs 1 lakh with two sureties of the same amount."
-   }
+   },
+   "district": "South West Delhi",
+   "state": "Delhi"
   },
   {
    "id": "chhattisgarh-second-foodgrain-management-ranking-november-2026-anna-chakra-december-19-2026",
@@ -390,8 +367,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/patan-ashiya-khan-guest-house-murder-two-arrested-tejas-solanki-december-19-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patan-ashiya-khan-guest-house-murder-two-arrested-tejas-solanki-december-19-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patan-ashiya-khan-guest-house-murder-two-arrested-tejas-solanki-december-19-2026-en.mp3",
-   "district": "Patan",
-   "state": "Gujarat",
    "hi": {
     "title": "पाटण गेस्ट हाउस में भोपाल की आशिया खान की हत्या का आरोप, संबंध से इनकार पर विवाद की बात कह रही पुलिस, 2 गिरफ्तार",
     "summary": "गुजरात के पाटण के एक गेस्ट हाउस में 15 दिसंबर 2026 को भोपाल की 34 वर्षीय आशिया खान का शव मिला था। पोस्टमॉर्टम में गला दबाने से मौत की बात सामने आने के बाद पुलिस ने गेस्ट हाउस के सफाईकर्मी तेजस उर्फ झंडू सोलंकी और अनिल प्रजापति को गिरफ्तार किया है। पुलिस का आरोप है कि शारीरिक संबंध से इनकार पर हुए विवाद में आशिया की हत्या की गई।"
@@ -399,7 +374,9 @@
    "en": {
     "title": "Bhopal woman Ashiya Khan allegedly murdered in Patan guest house after refusing physical relations, police say; 2 arrested",
     "summary": "The body of 34-year-old Ashiya Khan of Bhopal was found in a guest house in Patan, Gujarat, on December 15, 2026. After the post-mortem pointed to death by strangulation, police arrested guest house sweeper Tejas alias Jhandu Solanki and Anil Prajapati. Police allege Ashiya was killed during a dispute after she refused physical relations."
-   }
+   },
+   "district": "Patan",
+   "state": "Gujarat"
   },
   {
    "id": "tripura-tsecl-first-prize-national-energy-conservation-awards-2026-group-5-december-18-2026",
@@ -434,8 +411,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kathua-hiranagar-sahil-singh-missing-cambodia-sat-sharma-mea-jaishankar-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kathua-hiranagar-sahil-singh-missing-cambodia-sat-sharma-mea-jaishankar-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kathua-hiranagar-sahil-singh-missing-cambodia-sat-sharma-mea-jaishankar-december-18-2026-en.mp3",
-   "district": "Kathua",
-   "state": "Jammu and Kashmir",
    "hi": {
     "title": "कठुआ का युवक कंबोडिया में लापता, 20 सितंबर से परिवार से कोई संपर्क नहीं, विदेश मंत्री से मदद की गुहार",
     "summary": "कठुआ जिले के हीरानगर के छजार्थ गांव के साहिल सिंह कंबोडिया में काम करने गए थे और 20 सितंबर 2026 के बाद से परिवार से उनका कोई संपर्क नहीं हुआ है। जम्मू-कश्मीर बीजेपी अध्यक्ष और राज्यसभा सांसद सत शर्मा ने विदेश मंत्री जयशंकर को पत्र लिखकर विदेश मंत्रालय और कंबोडिया स्थित भारतीय दूतावास से तुरंत तलाश की मांग की है।"
@@ -443,7 +418,9 @@
    "en": {
     "title": "Kathua youth missing in Cambodia, no contact with family since September 20, plea to External Affairs Minister for help",
     "summary": "Sahil Singh of Chajarth village in Hiranagar, Kathua district, had gone to work in Cambodia and has had no contact with his family since September 20, 2026. Jammu and Kashmir BJP president and Rajya Sabha MP Sat Sharma has written to External Affairs Minister S Jaishankar seeking urgent steps by the ministry and the Indian Embassy in Cambodia to trace him."
-   }
+   },
+   "district": "Kathua",
+   "state": "Jammu and Kashmir"
   },
   {
    "id": "trump-administration-nearly-7-billion-offensive-weapons-israel-shaheen-congress-december-18-2026",
@@ -478,8 +455,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hapur-sanjay-cold-store-fire-radhapuri-eight-fire-tenders-residents-evacuated-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hapur-sanjay-cold-store-fire-radhapuri-eight-fire-tenders-residents-evacuated-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hapur-sanjay-cold-store-fire-radhapuri-eight-fire-tenders-residents-evacuated-december-18-2026-en.mp3",
-   "district": "Hapur",
-   "state": "Uttar Pradesh",
    "hi": {
     "title": "हापुड़ में बंद संजय कोल्ड स्टोर में भीषण आग, 8 दमकल गाड़ियां लगीं, आसपास के लोग हटाए गए",
     "summary": "हापुड़ के राधापुरी इलाके में रेलवे रोड स्थित बंद पड़े संजय कोल्ड स्टोर में शुक्रवार शाम भीषण आग लग गई। घनी आबादी के बीच उठती लपटों से अफरातफरी मच गई, 8 फायर टेंडर मौके पर लगाए गए और एहतियातन आसपास के निवासियों को सुरक्षित जगह पहुंचाया गया। किसी के हताहत होने की सूचना नहीं है और आग का कारण जांच में है।"
@@ -487,7 +462,9 @@
    "en": {
     "title": "Massive fire at defunct Sanjay Cold Store in Hapur, 8 fire tenders deployed, nearby residents evacuated",
     "summary": "A massive fire broke out on Friday evening at the defunct Sanjay Cold Store on Railway Road in Hapur's Radhapuri area. With flames rising in the middle of a densely populated neighbourhood, 8 fire tenders were deployed and nearby residents were moved to safety as a precaution. No casualties were reported and the cause of the fire is under investigation."
-   }
+   },
+   "district": "Hapur",
+   "state": "Uttar Pradesh"
   },
   {
    "id": "ncpcr-draft-guidelines-children-social-media-no-autoplay-algorithmic-feed-under-18-december-18-2026",
@@ -522,8 +499,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/saitual-dri-seizes-66915-kg-subsidised-bharat-urea-three-trucks-myanmar-december-16-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/saitual-dri-seizes-66915-kg-subsidised-bharat-urea-three-trucks-myanmar-december-16-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/saitual-dri-seizes-66915-kg-subsidised-bharat-urea-three-trucks-myanmar-december-16-2026-en.mp3",
-   "district": "Saitual",
-   "state": "Mizoram",
    "hi": {
     "title": "मिजोरम में म्यांमार ले जाई जा रही 66,915 किलो सब्सिडी वाली यूरिया पकड़ी गई, 3 ट्रक जब्त",
     "summary": "राजस्व खुफिया निदेशालय ने मिजोरम के सैतुअल जिले में 3 ट्रकों से 1,487 बोरी भारत यूरिया जब्त की है। शक है कि मणिपुर के चुराचांदपुर के लिए आवंटित सब्सिडी वाली यह यूरिया चम्फाई-जोखावथार सीमा से म्यांमार भेजी जा रही थी। ट्रकों के साथ जुड़े लोग कोई वैध दस्तावेज नहीं दिखा पाए।"
@@ -531,7 +506,9 @@
    "en": {
     "title": "66,915 kg of subsidised urea headed towards Myanmar seized in Mizoram, 3 trucks impounded",
     "summary": "The Directorate of Revenue Intelligence has seized 1,487 bags of Bharat Urea from 3 trucks in Mizoram's Saitual district. The consignment, suspected to be subsidised urea allotted to Manipur's Churachandpur, was allegedly being taken to Myanmar through the Champhai-Zokhawthar border. Those with the trucks produced no valid documents."
-   }
+   },
+   "district": "Saitual",
+   "state": "Mizoram"
   },
   {
    "id": "raipur-chhattisgarh-assembly-vandalism-21-arrested-judicial-custody-december-19-2026",
@@ -545,8 +522,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/raipur-chhattisgarh-assembly-vandalism-21-arrested-judicial-custody-december-19-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-chhattisgarh-assembly-vandalism-21-arrested-judicial-custody-december-19-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-chhattisgarh-assembly-vandalism-21-arrested-judicial-custody-december-19-2026-en.mp3",
-   "district": "Raipur",
-   "state": "Chhattisgarh",
    "hi": {
     "title": "रायपुर विधानसभा तोड़फोड़ में 21 आरोपी गिरफ्तार, न्यायिक हिरासत में भेजे गए; सीसीटीवी और एआई से हुई पहचान",
     "summary": "छत्तीसगढ़ विधानसभा में 15 दिसंबर को सर्व आदिवासी समाज के प्रदर्शन के दौरान हुई तोड़फोड़ के मामले में पुलिस ने 8 जिलों से 21 आरोपियों को गिरफ्तार किया है। सभी को अदालत में पेश करने के बाद न्यायिक हिरासत में भेज दिया गया। पुलिस के मुताबिक आरोपियों की पहचान विधानसभा के 100 से ज्यादा सीसीटीवी कैमरों की फुटेज और तकनीकी सबूतों से हुई।"
@@ -554,7 +529,9 @@
    "en": {
     "title": "21 arrested over Chhattisgarh Assembly vandalism in Raipur, sent to judicial custody; identified through CCTV and AI",
     "summary": "Chhattisgarh Police have arrested 21 accused from eight districts over the vandalism during the Sarva Adivasi Samaj protest at the Assembly in Raipur on December 15. All were produced before a court and remanded to judicial custody. Police say the accused were identified from footage of more than 100 CCTV cameras and technical evidence."
-   }
+   },
+   "district": "Raipur",
+   "state": "Chhattisgarh"
   },
   {
    "id": "ahmedabad-india-sri-lanka-third-odi-decider-rohit-sharma-history-december-19-2026",
@@ -568,8 +545,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ahmedabad-india-sri-lanka-third-odi-decider-rohit-sharma-history-december-19-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmedabad-india-sri-lanka-third-odi-decider-rohit-sharma-history-december-19-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmedabad-india-sri-lanka-third-odi-decider-rohit-sharma-history-december-19-2026-en.mp3",
-   "district": "Ahmedabad",
-   "state": "Gujarat",
    "hi": {
     "title": "अहमदाबाद में आज भारत-श्रीलंका सीरीज का फैसला, श्रीलंका की नजर भारत में पहली वनडे सीरीज जीत पर; रोहित फिर सबसे बड़ी उम्मीद",
     "summary": "भारत और श्रीलंका के बीच तीसरा और निर्णायक वनडे आज अहमदाबाद के नरेंद्र मोदी स्टेडियम में दोपहर 2 बजे से खेला जाएगा। सीरीज 1-1 से बराबर है। श्रीलंका भारत की धरती पर पहली बार द्विपक्षीय वनडे सीरीज जीतने का मौका लेकर उतरेगा, जबकि भारत की उम्मीदें एक बार फिर रोहित शर्मा पर टिकी हैं, जिन्होंने दूसरे मैच में 179 रन बनाए थे।"
@@ -577,7 +552,9 @@
    "en": {
     "title": "India-Sri Lanka series decider in Ahmedabad today, Sri Lanka eye first ODI series win in India; Rohit again the big hope",
     "summary": "The third and deciding ODI between India and Sri Lanka will be played at the Narendra Modi Stadium in Ahmedabad today from 2 pm, with the series tied 1-1. Sri Lanka have a chance to win a bilateral ODI series in India for the first time, while India's hopes again rest on Rohit Sharma, who scored 179 in the second match."
-   }
+   },
+   "district": "Ahmedabad",
+   "state": "Gujarat"
   },
   {
    "id": "beed-manoj-jarange-12th-indefinite-fast-patoda-maratha-kunbi-reservation-december-19-2026",
@@ -591,8 +568,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/beed-manoj-jarange-12th-indefinite-fast-patoda-maratha-kunbi-reservation-december-19-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/beed-manoj-jarange-12th-indefinite-fast-patoda-maratha-kunbi-reservation-december-19-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/beed-manoj-jarange-12th-indefinite-fast-patoda-maratha-kunbi-reservation-december-19-2026-en.mp3",
-   "district": "Beed",
-   "state": "Maharashtra",
    "hi": {
     "title": "मनोज जरांगे आज से पाटोदा में 12वें आमरण उपोषण पर, मराठा समाज को कुणबी आरक्षण की मांग पर सरकार को घेरा",
     "summary": "मराठा आरक्षण आंदोलन के नेता मनोज जरांगे पाटील आज बीड जिले के पाटोदा में अपना 12वां आमरण उपोषण शुरू कर रहे हैं। सितंबर के उपोषण के समय सरकार ने 3 महीने में मांगों पर फैसला करने का आश्वासन दिया था, लेकिन जरांगे का कहना है कि ठोस कुछ नहीं हुआ। उपोषण स्थल पर 300 से ज्यादा पुलिसकर्मी और 50 पुलिस अधिकारी तैनात किए गए हैं।"
@@ -600,7 +575,9 @@
    "en": {
     "title": "Manoj Jarange begins 12th indefinite fast in Beed's Patoda today, corners government over Maratha Kunbi reservation",
     "summary": "Maratha reservation leader Manoj Jarange Patil is beginning his 12th indefinite hunger strike today at Patoda in Beed district. During his September fast, the government had assured a decision on the demands within three months, but Jarange says nothing concrete has happened. More than 300 police personnel and 50 police officers have been deployed at the protest site."
-   }
+   },
+   "district": "Beed",
+   "state": "Maharashtra"
   },
   {
    "id": "us-sanctions-two-indian-companies-three-officials-iran-petroleum-trade-december-19-2026",
@@ -635,8 +612,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/doda-engineer-khalid-latif-butt-supreme-court-bail-uapa-six-and-half-years-107-witnesses-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/doda-engineer-khalid-latif-butt-supreme-court-bail-uapa-six-and-half-years-107-witnesses-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/doda-engineer-khalid-latif-butt-supreme-court-bail-uapa-six-and-half-years-107-witnesses-december-18-2026-en.mp3",
-   "district": "Doda",
-   "state": "Jammu and Kashmir",
    "hi": {
     "title": "डोडा के इंजीनियर को 6.5 साल जेल के बाद सुप्रीम कोर्ट से जमानत, यूएपीए मामले में 107 में से सिर्फ 47 गवाहों के बयान हुए",
     "summary": "सुप्रीम कोर्ट ने डोडा जिले के कोटल गांव के इंजीनियर खालिद लतीफ बट को यूएपीए मामले में जमानत दे दी है। वह 6.5 साल से ज्यादा समय से विचाराधीन कैदी के तौर पर जेल में थे और अभियोजन के 107 गवाहों में से अब तक सिर्फ 47 के बयान दर्ज हुए हैं। कोर्ट ने साफ किया कि जमानत का मतलब बरी होना नहीं है और मुकदमा चलता रहेगा।"
@@ -644,7 +619,9 @@
    "en": {
     "title": "Doda engineer gets Supreme Court bail after six-and-a-half years in jail in UAPA case, only 47 of 107 witnesses examined",
     "summary": "The Supreme Court has granted bail to Khalid Latif Butt, an engineer from Kotal village in Doda district, in a UAPA case. He had spent more than six-and-a-half years in jail as an undertrial, and only 47 of the prosecution's 107 witnesses have been examined so far. The court clarified that bail does not amount to an acquittal and the trial will continue."
-   }
+   },
+   "district": "Doda",
+   "state": "Jammu and Kashmir"
   },
   {
    "id": "amit-shah-detect-delete-deport-infiltrators-voter-lists-world-hindu-congress-mumbai-december-18-2026",
@@ -679,8 +656,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sabarimala-gold-theft-kerala-government-sanctions-prosecution-former-devaswom-board-presidents-padmakumar-vasu-december-19-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sabarimala-gold-theft-kerala-government-sanctions-prosecution-former-devaswom-board-presidents-padmakumar-vasu-december-19-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sabarimala-gold-theft-kerala-government-sanctions-prosecution-former-devaswom-board-presidents-padmakumar-vasu-december-19-2026-en.mp3",
-   "district": "Pathanamthitta",
-   "state": "Kerala",
    "hi": {
     "title": "सबरीमला सोना चोरी मामला: पूर्व देवस्वम बोर्ड अध्यक्षों समेत 4 पर मुकदमा चलाने की सरकार ने दी मंजूरी",
     "summary": "केरल सरकार ने सबरीमला श्रीकोविल के दरवाजे के फ्रेम से सोना चोरी के आरोप वाले मामले में त्रावणकोर देवस्वम बोर्ड के पूर्व अध्यक्षों ए. पद्मकुमार और एन. वासु तथा पूर्व सदस्यों के.पी. शंकरदास और एन. विजयकुमार पर मुकदमा चलाने की मंजूरी दे दी है। विशेष जांच टीम ने 300 से ज्यादा गवाहों के बयान और 200 से ज्यादा सबूतों के साथ चार्जशीट तैयार कर ली है, जो कोल्लम विजिलेंस कोर्ट में दाखिल होगी।"
@@ -688,7 +663,9 @@
    "en": {
     "title": "Sabarimala gold theft case: Kerala government sanctions prosecution of 4 former Devaswom Board office-bearers",
     "summary": "The Kerala government has sanctioned the prosecution of former Travancore Devaswom Board presidents A. Padmakumar and N. Vasu and former members K. P. Sankaradas and N. Vijayakumar in the case of alleged gold theft from the door frames of the Sabarimala Sreekovil. The Special Investigation Team has prepared charge sheets with statements of more than 300 witnesses and over 200 pieces of evidence, to be filed before the Kollam Vigilance Court."
-   }
+   },
+   "district": "Pathanamthitta",
+   "state": "Kerala"
   },
   {
    "id": "rihanna-testimony-crawled-on-floor-gunfire-los-angeles-home-suspect-ortiz-chatgpt-plan-december-19-2026",
@@ -723,8 +700,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bharuch-10608-liquor-bottles-rs-3360-lakh-truck-seized-delhi-mumbai-expressway-kukarwada-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bharuch-10608-liquor-bottles-rs-3360-lakh-truck-seized-delhi-mumbai-expressway-kukarwada-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bharuch-10608-liquor-bottles-rs-3360-lakh-truck-seized-delhi-mumbai-expressway-kukarwada-december-18-2026-en.mp3",
-   "district": "Bharuch",
-   "state": "Gujarat",
    "hi": {
     "title": "भरूच में एक्सप्रेसवे पर शराब से भरा ट्रक पकड़ा, 10,608 बोतलें जब्त, कुल 54.65 लाख रुपये का माल कब्जे में",
     "summary": "गुजरात के भरूच जिले में स्टेट मॉनिटरिंग यूनिट ने दिल्ली-मुंबई एक्सप्रेसवे पर कुकरवाड़ा गांव के पास एक ट्रक रोककर उसमें छिपाई गई 10,608 शराब और बीयर की बोतलें जब्त कीं, जिनकी कीमत 33.60 लाख रुपये बताई गई है। ट्रक समेत कुल 54,65,190 रुपये का माल कब्जे में लिया गया और राजस्थान के ट्रक चालक आरोपी को हिरासत में लिया गया। पुलिस के मुताबिक यह खेप वापी से अहमदाबाद पहुंचाई जानी थी।"
@@ -732,7 +707,9 @@
    "en": {
     "title": "Liquor-laden truck seized on expressway in Bharuch, 10,608 bottles worth Rs 33.60 lakh recovered",
     "summary": "The State Monitoring Unit stopped a truck near Kukarwada village on the Delhi-Mumbai Expressway in Gujarat's Bharuch district and seized 10,608 bottles of liquor and beer hidden in it, valued at Rs 33.60 lakh. Goods worth Rs 54,65,190 in all, including the truck, were taken into custody and the Rajasthan truck driver, an accused in the case, was detained. Police say the consignment was to be delivered from Vapi to Ahmedabad."
-   }
+   },
+   "district": "Bharuch",
+   "state": "Gujarat"
   },
   {
    "id": "madhya-pradesh-obc-reservation-14-percent-government-recruitment-87-13-formula-ends-december-18-2026",
@@ -767,8 +744,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jhabua-tarkhedi-farmers-march-collector-office-irrigation-water-rabi-crops-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jhabua-tarkhedi-farmers-march-collector-office-irrigation-water-rabi-crops-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jhabua-tarkhedi-farmers-march-collector-office-irrigation-water-rabi-crops-december-18-2026-en.mp3",
-   "district": "Jhabua",
-   "state": "Madhya Pradesh",
    "hi": {
     "title": "झाबुआ में सिंचाई के पानी के लिए तारखेड़ी के किसानों का कलेक्टर कार्यालय तक पैदल मार्च, रबी फसलों पर संकट",
     "summary": "मध्य प्रदेश के झाबुआ जिले के तारखेड़ी गांव के किसान शुक्रवार को सिंचाई के पानी की मांग लेकर पैदल मार्च करते हुए कलेक्टर कार्यालय पहुंचे। महिलाओं समेत बड़ी संख्या में शामिल किसानों ने कहा कि कम बारिश से कुएं, तालाब और नाले सूख रहे हैं और पानी नहीं मिला तो गेहूं, चना और सरसों की रबी फसलें खराब हो जाएंगी।"
@@ -776,7 +751,9 @@
    "en": {
     "title": "Jhabua farmers march from Tarkhedi to collector office seeking irrigation water as rabi crops face crisis",
     "summary": "Farmers from Tarkhedi village in Madhya Pradesh's Jhabua district marched on foot to the collector office on Friday demanding irrigation water. Joined in large numbers by women, they said poor rainfall had left wells, ponds and streams drying up and that wheat, gram and mustard crops would be ruined without water."
-   }
+   },
+   "district": "Jhabua",
+   "state": "Madhya Pradesh"
   },
   {
    "id": "supreme-court-west-bengal-sir-deleted-voters-welfare-benefits-ration-article-21-december-18-2026",
@@ -811,8 +788,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gorakhpur-cm-yogi-inspects-four-night-shelters-blankets-food-tricycles-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gorakhpur-cm-yogi-inspects-four-night-shelters-blankets-food-tricycles-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gorakhpur-cm-yogi-inspects-four-night-shelters-blankets-food-tricycles-december-18-2026-en.mp3",
-   "district": "Gorakhpur",
-   "state": "Uttar Pradesh",
    "hi": {
     "title": "गोरखपुर में शीतलहर के बीच सीएम योगी रात को 4 रैन बसेरों में पहुंचे, जरूरतमंदों को बांटे कंबल और भोजन",
     "summary": "मुख्यमंत्री योगी आदित्यनाथ ने शुक्रवार देर शाम गोरखपुर के 4 रैन बसेरों का निरीक्षण किया और वहां ठहरे लोगों से सुविधाओं का हाल पूछा। उन्होंने जरूरतमंदों को कंबल व भोजन के पैकेट बांटे, राप्तीनगर में दिव्यांगजन को ट्राई साइकिल दी और अधिकारियों को बिस्तर, सफाई व भोजन की व्यवस्था में कोई कमी न रखने के निर्देश दिए।"
@@ -820,7 +795,9 @@
    "en": {
     "title": "CM Yogi visits 4 night shelters in Gorakhpur amid cold wave, hands out blankets and food",
     "summary": "Chief Minister Yogi Adityanath inspected four night shelters in Gorakhpur on Friday evening and asked those staying there about the facilities. He handed out blankets and food packets, gave tricycles to differently-abled people at Raptinagar and told officials to ensure beds, cleanliness and food for every needy person."
-   }
+   },
+   "district": "Gorakhpur",
+   "state": "Uttar Pradesh"
   },
   {
    "id": "india-men-first-world-squash-team-championships-bronze-france-semifinal-1-2-december-18-2026",
@@ -855,8 +832,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/puducherry-pondicherry-university-31st-convocation-president-murmu-26399-graduates-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puducherry-pondicherry-university-31st-convocation-president-murmu-26399-graduates-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puducherry-pondicherry-university-31st-convocation-president-murmu-26399-graduates-december-18-2026-en.mp3",
-   "district": "Puducherry",
-   "state": "Puducherry",
    "hi": {
     "title": "पुदुचेरी विश्वविद्यालय के दीक्षांत समारोह में 26,399 छात्रों को मिली डिग्री, राष्ट्रपति मुर्मू ने कहा- शोध से बनेगा विकसित भारत",
     "summary": "पुदुचेरी विश्वविद्यालय के 31वें दीक्षांत समारोह में राष्ट्रपति द्रौपदी मुर्मू ने 26,399 स्नातकों को डिग्री और डिप्लोमा मिलने के मौके पर कहा कि विश्वस्तरीय शोध और उद्यमिता को बढ़ावा देने वाले विश्वविद्यालय ही 2047 तक विकसित भारत का लक्ष्य पूरा करेंगे। उन्होंने छात्रों से जीवन भर सीखते रहने और ईमानदारी बनाए रखने की अपील की।"
@@ -864,7 +839,9 @@
    "en": {
     "title": "26,399 graduates get degrees at Pondicherry University convocation, President Murmu says research will build Viksit Bharat",
     "summary": "At the 31st convocation of Pondicherry University, where 26,399 graduates received degrees and diplomas, President Droupadi Murmu said universities producing world-class research and encouraging entrepreneurship would be essential to achieving Viksit Bharat by 2047. She urged students to remain lifelong learners and uphold integrity."
-   }
+   },
+   "district": "Puducherry",
+   "state": "Puducherry"
   },
   {
    "id": "mumbai-city-four-traffic-police-cpr-save-man-vinoli-junction-girgaum-chowpatty-december-18-2026",
@@ -878,8 +855,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mumbai-city-four-traffic-police-cpr-save-man-vinoli-junction-girgaum-chowpatty-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-city-four-traffic-police-cpr-save-man-vinoli-junction-girgaum-chowpatty-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-city-four-traffic-police-cpr-save-man-vinoli-junction-girgaum-chowpatty-december-18-2026-en.mp3",
-   "district": "Mumbai City",
-   "state": "Maharashtra",
    "hi": {
     "title": "सड़क पर बेहोश होकर गिरा आदमी, मुंबई के 4 ट्रैफिक पुलिसकर्मियों ने सीपीआर देकर बचाई जान",
     "summary": "दक्षिण मुंबई के गिरगांव चौपाटी के सामने विनोली जंक्शन पर शुक्रवार को एक आदमी चलते-चलते अचानक बेहोश होकर सड़क पर गिर पड़ा। ड्यूटी पर तैनात डीबी मार्ग ट्रैफिक डिवीजन के 4 पुलिसकर्मियों ने तुरंत सीपीआर दिया, जिससे उसे होश आ गया। इसके बाद उसे पुलिस वाहन से अस्पताल ले जाया गया।"
@@ -887,7 +862,9 @@
    "en": {
     "title": "Man collapses on road, 4 Mumbai traffic police personnel save his life with CPR",
     "summary": "A man walking near Ideal Cafe at Vinoli Junction, opposite Girgaum Chowpatty in south Mumbai, suddenly collapsed unconscious on the road on Friday. Four personnel of the DB Marg Traffic Division on duty there immediately gave him CPR, after which he regained consciousness and was taken to hospital in a police vehicle."
-   }
+   },
+   "district": "Mumbai City",
+   "state": "Maharashtra"
   },
   {
    "id": "dakshina-kannada-ms-regatta-maiden-call-new-mangalore-port-602-passengers-december-18-2026",
@@ -901,8 +878,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dakshina-kannada-ms-regatta-maiden-call-new-mangalore-port-602-passengers-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dakshina-kannada-ms-regatta-maiden-call-new-mangalore-port-602-passengers-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dakshina-kannada-ms-regatta-maiden-call-new-mangalore-port-602-passengers-december-18-2026-en.mp3",
-   "district": "Dakshina Kannada",
-   "state": "Karnataka",
    "hi": {
     "title": "मंगलुरु बंदरगाह पर पहली बार पहुंचा क्रूज़ जहाज़ एमएस रेगाटा, 602 यात्रियों के साथ गोवा से आया",
     "summary": "न्यू मैंगलोर पोर्ट पर शुक्रवार को क्रूज़ जहाज़ एमएस रेगाटा पहली बार पहुंचा। चालू क्रूज़ सीज़न का यह दूसरा जहाज़ है। मार्शल आइलैंड्स के झंडे वाला यह जहाज़ गोवा से 602 यात्रियों और 363 चालक दल के सदस्यों को लेकर आया। बंदरगाह प्राधिकरण ने जहाज़ के मास्टर के साथ स्मृति चिह्नों का आदान-प्रदान कर स्वागत किया।"
@@ -910,7 +885,9 @@
    "en": {
     "title": "Cruise ship M.S. Regatta makes maiden call at New Mangalore Port with 602 passengers from Goa",
     "summary": "Cruise vessel M.S. Regatta berthed at New Mangalore Port on Friday on its maiden call, becoming the second cruise ship of the current season. The Marshall Islands-flagged vessel, operated by Norwegian Cruise Line, arrived from Goa carrying 602 passengers and 363 crew members. The port authority exchanged plaques with the ship's Master to mark the occasion."
-   }
+   },
+   "district": "Dakshina Kannada",
+   "state": "Karnataka"
   },
   {
    "id": "india-warmest-first-half-december-125-years-20-67-degrees-imd-december-18-2026",
@@ -945,8 +922,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/balod-sarva-adivasi-samaj-block-president-rohit-mahla-ashish-arya-detained-assembly-vandalism-35-identified-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balod-sarva-adivasi-samaj-block-president-rohit-mahla-ashish-arya-detained-assembly-vandalism-35-identified-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balod-sarva-adivasi-samaj-block-president-rohit-mahla-ashish-arya-detained-assembly-vandalism-35-identified-december-18-2026-en.mp3",
-   "district": "Balod",
-   "state": "Chhattisgarh",
    "hi": {
     "title": "विधानसभा तोड़फोड़ मामले में बालोद से सर्व आदिवासी समाज के ब्लॉक अध्यक्ष समेत 2 हिरासत में, 30 से 35 लोग पुलिस की नजर में",
     "summary": "छत्तीसगढ़ विधानसभा घेराव और तोड़फोड़ मामले में पुलिस की कार्रवाई बालोद जिले तक पहुंच गई है। डौंडी ब्लॉक से सर्व आदिवासी समाज के ब्लॉक अध्यक्ष रोहित माहला और युवा प्रभाग से जुड़े आशीष आर्य को देर रात हिरासत में लेकर रायपुर लाया गया है। पुलिस ने जिले के करीब 30 से 35 लोगों को चिन्हांकित किया है। समाज के जिलाध्यक्ष ने गिरफ्तारियों पर आपत्ति जताते हुए कहा है कि आंदोलन की जानकारी सरकार को पहले ही दे दी गई थी।"
@@ -954,7 +929,9 @@
    "en": {
     "title": "Sarva Adivasi Samaj block president and another detained from Balod in Assembly vandalism case, 30 to 35 identified",
     "summary": "Police action in the Chhattisgarh Assembly gherao and vandalism case has reached Balod district. Sarva Adivasi Samaj Dondi block president Rohit Mahla and youth wing member Ashish Arya were detained late at night and brought to Raipur. Police have identified around 30 to 35 people in the district. The Samaj district president has objected to the arrests, saying the government was informed about the protest in advance."
-   }
+   },
+   "district": "Balod",
+   "state": "Chhattisgarh"
   },
   {
    "id": "shahdol-son-river-anicut-navalpur-drinking-water-medical-college-rajendra-shukla-inspection-december-17-2026",
@@ -968,8 +945,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/shahdol-son-river-anicut-navalpur-drinking-water-medical-college-rajendra-shukla-inspection-december-17-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shahdol-son-river-anicut-navalpur-drinking-water-medical-college-rajendra-shukla-inspection-december-17-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shahdol-son-river-anicut-navalpur-drinking-water-medical-college-rajendra-shukla-inspection-december-17-2026-en.mp3",
-   "district": "Shahdol",
-   "state": "Madhya Pradesh",
    "hi": {
     "title": "शहडोल की प्यास बुझाने सोन नदी पर बनेगा एनीकट, नवलपुर में करीब 27 करोड़ की परियोजना का उप मुख्यमंत्री ने किया निरीक्षण",
     "summary": "शहडोल नगर की पेयजल समस्या के स्थायी समाधान के लिए सोन नदी के नवलपुर क्षेत्र में करीब 27 करोड़ रुपये की लागत से एनीकट बनाया जाएगा। उप मुख्यमंत्री और जिले के प्रभारी मंत्री राजेंद्र शुक्ल ने गुरुवार, 17 दिसंबर को सोन बैराज स्थल का निरीक्षण कर परियोजना की रूपरेखा की जानकारी ली। एनीकट बनने से शहडोल शहर के साथ मेडिकल कॉलेज को भी पेयजल उपलब्ध कराया जा सकेगा। दौरे के दौरान उन्होंने शहडोल में 4,000 करोड़ रुपये के इस्पात संयंत्र की बात भी दोहराई।"
@@ -977,7 +952,9 @@
    "en": {
     "title": "Anicut on Son river to ease Shahdol water woes, Deputy CM inspects Rs 27 crore project at Navalpur",
     "summary": "An anicut will be built on the Son river in the Navalpur area at a cost of around Rs 27 crore for a lasting solution to Shahdol town's drinking water problem. Deputy Chief Minister and district in-charge minister Rajendra Shukla inspected the Son barrage site on Thursday, December 17, and reviewed the project outline. The anicut will supply drinking water to Shahdol town as well as the medical college. During the visit, he also reiterated the Rs 4,000 crore steel plant for Shahdol."
-   }
+   },
+   "district": "Shahdol",
+   "state": "Madhya Pradesh"
   },
   {
    "id": "guwahati-paneer-56-of-146-samples-fail-food-safety-tests-5-unsafe-kamrup-metropolitan-december-18-2026",
@@ -991,8 +968,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/guwahati-paneer-56-of-146-samples-fail-food-safety-tests-5-unsafe-kamrup-metropolitan-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guwahati-paneer-56-of-146-samples-fail-food-safety-tests-5-unsafe-kamrup-metropolitan-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guwahati-paneer-56-of-146-samples-fail-food-safety-tests-5-unsafe-kamrup-metropolitan-december-18-2026-en.mp3",
-   "district": "Kamrup Metropolitan",
-   "state": "Assam",
    "hi": {
     "title": "गुवाहाटी में बिकने वाले पनीर की जांच में बड़ा खुलासा, 146 में से 56 सैंपल फेल, 5 खाने के लिए असुरक्षित पाए गए",
     "summary": "असम में दिसंबर में लिए गए पनीर के 146 सैंपलों में से 56 खाद्य सुरक्षा मानकों पर खरे नहीं उतरे। इनमें 5 सैंपल खाने के लिए असुरक्षित घोषित किए गए हैं, जिनसे गंभीर बीमारी या मौत तक का खतरा बताया गया है। कामरूप मेट्रोपॉलिटन जिले में हालत सबसे खराब रही, जहां 23 में से 18 सैंपल फेल हुए। स्वास्थ्य विभाग ने असुरक्षित सैंपलों के जिम्मेदारों पर मुकदमा चलाने की तैयारी शुरू कर दी है।"
@@ -1000,7 +975,9 @@
    "en": {
     "title": "56 of 146 paneer samples fail food safety tests in Assam, 5 found unsafe, Kamrup Metropolitan worst hit",
     "summary": "As many as 56 of the 146 paneer samples collected in Assam in December have failed food safety tests. Five samples were declared unsafe for consumption, posing a risk of serious illness or death. Kamrup Metropolitan district fared the worst, with 18 of its 23 samples failing. The Health Department will prosecute those responsible for the unsafe samples."
-   }
+   },
+   "district": "Kamrup Metropolitan",
+   "state": "Assam"
   },
   {
    "id": "prashant-kishor-bihar-assembly-ethics-committee-notice-7-days-reply-video-forensic-december-18-2026",
@@ -1014,8 +991,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/prashant-kishor-bihar-assembly-ethics-committee-notice-7-days-reply-video-forensic-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/prashant-kishor-bihar-assembly-ethics-committee-notice-7-days-reply-video-forensic-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/prashant-kishor-bihar-assembly-ethics-committee-notice-7-days-reply-video-forensic-december-18-2026-en.mp3",
-   "district": "Patna",
-   "state": "Bihar",
    "hi": {
     "title": "प्रशांत किशोर को बिहार विधानसभा की आचार समिति का नोटिस, 7 दिन में जवाब मांगा, वायरल वीडियो की फॉरेंसिक जांच होगी",
     "summary": "बिहार विधानसभा की आचार समिति ने जन सुराज के संस्थापक और बांकीपुर के विधायक प्रशांत किशोर को नोटिस जारी कर 7 दिनों के भीतर अपना पक्ष रखने को कहा है। मामला एनडीए विधायकों पर कथित आपत्तिजनक टिप्पणी का है। समिति विवाद से जुड़े वायरल वीडियो की फॉरेंसिक जांच भी कराएगी, ताकि पता चल सके कि वीडियो में कोई एडिटिंग या छेड़छाड़ तो नहीं हुई। समिति ने अभी कोई अंतिम फैसला नहीं लिया है।"
@@ -1023,7 +998,9 @@
    "en": {
     "title": "Prashant Kishor gets Bihar Assembly ethics committee notice, 7 days to reply, viral video to face forensic test",
     "summary": "The Bihar Legislative Assembly's Ethics Committee has issued a notice to Jan Suraaj founder and Bankipur MLA Prashant Kishor, asking him to respond within seven days. The case concerns his alleged derogatory remarks about NDA legislators. The committee will also send the viral video linked to the controversy for forensic examination to check whether it was edited or altered. No final finding has been announced yet."
-   }
+   },
+   "district": "Patna",
+   "state": "Bihar"
   },
   {
    "id": "un-security-council-caretaker-catherine-pollard-secretary-general-deadlock-december-18-2026",
@@ -1079,8 +1056,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/haridwar-ardh-kumbh-2027-three-tier-traffic-plan-15-20-crore-pilgrims-32-sectors-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/haridwar-ardh-kumbh-2027-three-tier-traffic-plan-15-20-crore-pilgrims-32-sectors-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/haridwar-ardh-kumbh-2027-three-tier-traffic-plan-15-20-crore-pilgrims-32-sectors-december-18-2026-en.mp3",
-   "district": "Haridwar",
-   "state": "Uttarakhand",
    "hi": {
     "title": "हरिद्वार अर्धकुंभ 2027 में 15 से 20 करोड़ श्रद्धालुओं की तैयारी, थ्री टियर ट्रैफिक प्लान तैयार, भीड़ बढ़ी तो ट्रेनें ज्वालापुर तक ही चलेंगी",
     "summary": "हरिद्वार में 2027 के 4 महीने लंबे अर्धकुंभ मेले में 15 से 20 करोड़ श्रद्धालुओं के आने का अनुमान है। शुक्रवार को मुख्य सचिव आनंद बर्धन की अध्यक्षता में हुई उच्च स्तरीय बैठक में सुरक्षा और ट्रैफिक प्रबंधन की बड़ी योजना पर चर्चा हुई। भीड़ के हिसाब से 3 चरणों में ट्रैफिक व्यवस्था लागू होगी और अत्यधिक भीड़ की स्थिति में ट्रेनों का संचालन ज्वालापुर तक सीमित किया जा सकता है। मेला क्षेत्र 4 जिलों में 32 सेक्टरों में बांटा गया है, जहां करीब 16 किलोमीटर पक्के घाट और 45 अस्पतालों की योजना है।"
@@ -1088,7 +1063,9 @@
    "en": {
     "title": "Haridwar Ardh Kumbh 2027 gears up for 15 to 20 crore pilgrims, three-tier traffic plan drawn up, trains may be restricted to Jwalapur",
     "summary": "An estimated 15 to 20 crore pilgrims are expected at the four-month-long Ardh Kumbh Mela 2027 in Haridwar. At a high-level meeting chaired by Chief Secretary Anand Bardhan on Friday, authorities discussed an extensive security and traffic management plan. Traffic will be regulated in three phases depending on crowd levels, and in extreme congestion train operations could be restricted to Jwalapur. The fairground has been divided into 32 sectors across four districts, with around 16 kilometres of paved ghats and 45 hospitals planned."
-   }
+   },
+   "district": "Haridwar",
+   "state": "Uttarakhand"
   },
   {
    "id": "us-soldier-gannon-van-dyke-convicted-wire-fraud-polymarket-maduro-bets-400000-dollars-december-18-2026",
@@ -1144,8 +1121,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chandigarh-kamal-kishore-sharma-murder-two-suspects-held-third-accused-at-large-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandigarh-kamal-kishore-sharma-murder-two-suspects-held-third-accused-at-large-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandigarh-kamal-kishore-sharma-murder-two-suspects-held-third-accused-at-large-december-18-2026-en.mp3",
-   "district": "Chandigarh",
-   "state": "Chandigarh",
    "hi": {
     "title": "मोहाली कांग्रेस अध्यक्ष कमल किशोर शर्मा हत्याकांड में 2 संदिग्ध पकड़े गए, तीसरे आरोपी की तलाश जारी",
     "summary": "चंडीगढ़ पुलिस ने मोहाली कांग्रेस अध्यक्ष कमल किशोर शर्मा की हत्या के मामले में 2 संदिग्धों को पकड़कर पूछताछ शुरू कर दी है। वारदात में इस्तेमाल सफेद ऑल्टो कार बद्दी से बरामद हुई थी और तीसरे आरोपी की तलाश में छापे जारी हैं।"
@@ -1153,7 +1128,9 @@
    "en": {
     "title": "Two suspects held in Mohali Congress chief Kamal Kishore Sharma murder, third accused still at large",
     "summary": "Chandigarh Police have apprehended two suspects in the murder of Mohali Congress president Kamal Kishore Sharma and begun questioning them. The white Alto used in the crime was recovered from Baddi, and raids are on to trace the third accused."
-   }
+   },
+   "district": "Chandigarh",
+   "state": "Chandigarh"
   },
   {
    "id": "whatsapp-sim-binding-checks-begin-india-january-1-2027-deadline-december-18-2026",
@@ -1335,8 +1312,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bjp-national-executive-meet-in-delhi-today-5-state-polls-and-4-resolutions-on-agenda-december-19-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bjp-national-executive-meet-in-delhi-today-5-state-polls-and-4-resolutions-on-agenda-december-19-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bjp-national-executive-meet-in-delhi-today-5-state-polls-and-4-resolutions-on-agenda-december-19-2026-en.mp3",
-   "district": "New Delhi",
-   "state": "Delhi",
    "hi": {
     "title": "दिल्ली में आज से बीजेपी राष्ट्रीय कार्यकारिणी की बैठक, 5 राज्यों के चुनाव और 4 प्रस्तावों पर होगा मंथन",
     "summary": "बीजेपी की 2 दिवसीय राष्ट्रीय कार्यकारिणी की बैठक आज से पूर्वी दिल्ली में शुरू हो रही है। नितिन नवीन के अध्यक्ष बनने के बाद यह पहली राष्ट्रीय कार्यकारिणी है, जिसमें 2027 के 5 राज्यों के विधानसभा चुनावों की तैयारियों की समीक्षा होगी और प्रधानमंत्री नरेंद्र मोदी समापन सत्र को संबोधित करेंगे।"
@@ -1344,7 +1319,9 @@
    "en": {
     "title": "BJP National Executive meet begins in Delhi today, 5 state polls and 4 resolutions on the agenda",
     "summary": "The BJP's 2-day National Executive meeting begins today in East Delhi. It is the first National Executive under party president Nitin Nabin, will review preparations for the 2027 Assembly elections in 5 states, and Prime Minister Narendra Modi will address the concluding session."
-   }
+   },
+   "district": "New Delhi",
+   "state": "Delhi"
   },
   {
    "id": "anantnag-generator-fraud-absconding-accused-umar-ashraf-dar-arrested-10-of-15-machines-recovered-december-18-2026",
@@ -1358,8 +1335,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/anantnag-generator-fraud-absconding-accused-umar-ashraf-dar-arrested-10-of-15-machines-recovered-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anantnag-generator-fraud-absconding-accused-umar-ashraf-dar-arrested-10-of-15-machines-recovered-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anantnag-generator-fraud-absconding-accused-umar-ashraf-dar-arrested-10-of-15-machines-recovered-december-18-2026-en.mp3",
-   "district": "Anantnag",
-   "state": "Jammu and Kashmir",
    "hi": {
     "title": "अनंतनाग में किराये के 15 जनरेटर बेचकर फरार आरोपी गिरफ्तार, पुलिस ने 10 मशीनें बरामद कीं",
     "summary": "मट्टन पुलिस ने अप्रैल 2026 से फरार चल रहे आरोपी उमर अशरफ डार को गिरफ्तार किया है। शिकायत है कि उसने किराये पर लिए 15 जनरेटर न लौटाए, न किराया दिया और मशीनें अलग-अलग लोगों को बेच दीं।"
@@ -1367,7 +1342,9 @@
    "en": {
     "title": "Anantnag man held for allegedly selling 15 rented generators, police recover 10 machines",
     "summary": "Mattan police have arrested Umar Ashraf Dar, who had been evading arrest since April 2026. He is accused of neither returning 15 rented generator machines nor paying the rent, and instead selling them to different people."
-   }
+   },
+   "district": "Anantnag",
+   "state": "Jammu and Kashmir"
   },
   {
    "id": "luigi-mangione-sentenced-425-months-35-years-5-months-unitedhealthcare-ceo-brian-thompson-december-18-2026",
@@ -1402,8 +1379,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/shillong-soso-tham-86th-death-anniversary-state-award-indigenous-languages-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shillong-soso-tham-86th-death-anniversary-state-award-indigenous-languages-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shillong-soso-tham-86th-death-anniversary-state-award-indigenous-languages-december-18-2026-en.mp3",
-   "district": "East Khasi Hills",
-   "state": "Meghalaya",
    "hi": {
     "title": "शिलॉन्ग में सोसो थाम की 86वीं पुण्यतिथि पर बड़ा एलान, आदिवासी भाषाओं के लिए उनके नाम पर राज्य पुरस्कार की तैयारी",
     "summary": "मेघालय सरकार खासी कवि यू सोसो थाम के नाम पर राज्य स्तरीय पुरस्कार शुरू करने पर विचार कर रही है। यह सम्मान आदिवासी भाषाओं को बचाने और बढ़ावा देने वालों को मिलेगा और राज्य का चौथा बड़ा सम्मान होगा।"
@@ -1411,7 +1386,9 @@
    "en": {
     "title": "Meghalaya plans state award in Khasi poet U Soso Tham's name for saving indigenous languages",
     "summary": "The Meghalaya government is considering a state-level award in the name of legendary Khasi poet U Soso Tham. The honour, proposed at his 86th death anniversary commemoration in Shillong, would recognise people and institutions preserving indigenous languages."
-   }
+   },
+   "district": "East Khasi Hills",
+   "state": "Meghalaya"
   },
   {
    "id": "jammu-kashmir-20-day-care-cancer-centres-125-beds-sakina-itoo-nhm-december-18-2026",
@@ -1446,8 +1423,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/supaul-mayurwa-32-year-land-dispute-firing-5-shot-7-injured-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supaul-mayurwa-32-year-land-dispute-firing-5-shot-7-injured-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supaul-mayurwa-32-year-land-dispute-firing-5-shot-7-injured-december-18-2026-en.mp3",
-   "district": "Supaul",
-   "state": "Bihar",
    "hi": {
     "title": "सुपौल में 32 साल पुराने जमीन विवाद में दिनदहाड़े गोलीबारी, 5 लोगों को लगी गोली, कुल 7 घायल",
     "summary": "सुपौल के त्रिवेणीगंज थाना क्षेत्र के मयूरवा में विवादित जमीन की जुताई को लेकर 2 पक्ष भिड़ गए और गोलीबारी हो गई। गोली लगने से घायल 5 लोगों की हालत गंभीर बताई जा रही है, सभी को मधेपुरा मेडिकल कॉलेज अस्पताल रेफर किया गया है।"
@@ -1455,7 +1430,9 @@
    "en": {
     "title": "32-year land dispute turns bloody in Supaul: 5 shot, 7 injured in daylight firing over ploughing",
     "summary": "Two sides clashed over ploughing a disputed plot in Mayurwa village of Supaul's Triveniganj area and shots were fired. Five people with bullet injuries are said to be in serious condition and have been referred to Madhepura Medical College Hospital."
-   }
+   },
+   "district": "Supaul",
+   "state": "Bihar"
   },
   {
    "id": "centre-msp-procurement-3-lakh-tonnes-pulses-oilseeds-up-urad-chhattisgarh-december-18-2026",
@@ -1532,8 +1509,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bilaspur-titlagarh-passenger-train-restored-december-21-24-26-hirakud-express-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-titlagarh-passenger-train-restored-december-21-24-26-hirakud-express-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-titlagarh-passenger-train-restored-december-21-24-26-hirakud-express-december-18-2026-en.mp3",
-   "district": "Bilaspur",
-   "state": "Chhattisgarh",
    "hi": {
     "title": "बिलासपुर यात्रियों को राहत: टिटलागढ़ पैसेंजर 21, 24 और 26 दिसंबर को चलेगी, रेलवे ने रद्द करने का फैसला वापस लिया",
     "summary": "रेलवे ने टिटलागढ़-बिलासपुर-टिटलागढ़ पैसेंजर ट्रेन का परिचालन बहाल कर दिया है। यह ट्रेन 21, 24 और 26 दिसंबर को निर्धारित समय पर चलेगी। 26 दिसंबर को विशाखापत्तनम से रवाना होने वाली हीराकुंड एक्सप्रेस भी तय समय पर चलेगी।"
@@ -1541,7 +1516,9 @@
    "en": {
     "title": "Relief for Bilaspur passengers: Titlagarh passenger train restored for December 21, 24 and 26 as Railways withdraws cancellation",
     "summary": "The Railways has restored the Titlagarh-Bilaspur-Titlagarh passenger train, which will now run as scheduled on December 21, 24 and 26. The Hirakud Express leaving Visakhapatnam on December 26 will also run on time."
-   }
+   },
+   "district": "Bilaspur",
+   "state": "Chhattisgarh"
   },
   {
    "id": "supreme-court-no-full-toll-incomplete-highway-nhai-lakhanpur-bann-20-percent-december-18-2026",
@@ -1576,8 +1553,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-traffic-challan-process-put-on-hold-lawyers-protest-rekha-gupta-harsh-malhotra-committee-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-traffic-challan-process-put-on-hold-lawyers-protest-rekha-gupta-harsh-malhotra-committee-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-traffic-challan-process-put-on-hold-lawyers-protest-rekha-gupta-harsh-malhotra-committee-december-18-2026-en.mp3",
-   "district": "New Delhi",
-   "state": "Delhi",
    "hi": {
     "title": "दिल्ली में ट्रैफिक चालान की नई प्रक्रिया पर फिलहाल रोक, वकीलों के विरोध के बाद देर रात सीएम की बैठक में बनी सहमति",
     "summary": "अधिवक्ताओं की आपत्तियों के बाद दिल्ली सरकार ने ट्रैफिक चालान निष्पादन की जारी प्रक्रिया फिलहाल स्थगित रखने का फैसला किया है। शुक्रवार देर रात मुख्यमंत्री रेखा गुप्ता और केंद्रीय राज्य मंत्री हर्ष मल्होत्रा के साथ बार प्रतिनिधियों की बैठक में सहमति बनी और विवाद के समाधान के लिए विशेष कमेटी बनाने का फैसला हुआ।"
@@ -1585,7 +1560,9 @@
    "en": {
     "title": "Delhi puts traffic challan process on hold after lawyers' protest, special committee to find solution",
     "summary": "The Delhi government has put the ongoing traffic challan execution process on hold following objections from advocates. The decision came at a late-night meeting on Friday between Chief Minister Rekha Gupta, Union Minister of State Harsh Malhotra and bar representatives, and a special committee will now recommend a solution."
-   }
+   },
+   "district": "New Delhi",
+   "state": "Delhi"
   },
   {
    "id": "gonda-gramin-bank-officer-ankur-srivastava-4-years-cbi-court-rs-5000-bribe-december-18-2026",
@@ -1599,8 +1576,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gonda-gramin-bank-officer-ankur-srivastava-4-years-cbi-court-rs-5000-bribe-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-gramin-bank-officer-ankur-srivastava-4-years-cbi-court-rs-5000-bribe-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-gramin-bank-officer-ankur-srivastava-4-years-cbi-court-rs-5000-bribe-december-18-2026-en.mp3",
-   "district": "Gonda",
-   "state": "Uttar Pradesh",
    "hi": {
     "title": "गोंडा में 5,000 रुपये रिश्वत लेने वाले ग्रामीण बैंक अधिकारी को 4 साल की जेल, सीबीआई कोर्ट ने सुनाई सजा",
     "summary": "लखनऊ की विशेष सीबीआई कोर्ट ने गोंडा की केशव नगर ग्रांट शाखा के तत्कालीन अधिकारी अंकुर कुमार श्रीवास्तव को रिश्वत मामले में दोषी ठहराते हुए 4 साल के कठोर कारावास और 25,000 रुपये जुर्माने की सजा सुनाई है। मामला 2015 का है, जब 50,000 रुपये की कैश-क्रेडिट सीमा के लिए 5,000 रुपये मांगे गए थे।"
@@ -1608,7 +1583,9 @@
    "en": {
     "title": "Gonda Gramin Bank officer gets 4 years in jail for Rs 5,000 bribe, CBI court convicts him",
     "summary": "A special CBI court in Lucknow has convicted Ankur Kumar Srivastava, then an officer at Sarva UP Gramin Bank's Keshav Nagar Grant branch in Gonda, sentencing him to 4 years of rigorous imprisonment and a Rs 25,000 fine. The 2015 case involved a Rs 5,000 bribe demanded for a Rs 50,000 cash-credit limit."
-   }
+   },
+   "district": "Gonda",
+   "state": "Uttar Pradesh"
   },
   {
    "id": "jind-53-farmers-booked-fir-police-personnel-detained-transmission-line-protest-december-18-2026",
@@ -1622,8 +1599,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jind-53-farmers-booked-fir-police-personnel-detained-transmission-line-protest-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jind-53-farmers-booked-fir-police-personnel-detained-transmission-line-protest-december-18-2026-hi.mp3",
    "audioEn": null,
-   "district": "Jind",
-   "state": "Haryana",
    "hi": {
     "title": "जींद में पुलिसकर्मियों को रोकने के मामले में 53 किसानों पर केस, 13 नामजद; किसान नेताओं ने आंदोलन की चेतावनी दी",
     "summary": "जींद में ट्रांसमिशन लाइन के विरोध के दौरान पुलिसकर्मियों को रोके जाने के मामले में 53 किसान कार्यकर्ताओं के खिलाफ केस दर्ज किया गया है, जिनमें 13 नामजद हैं। किसान नेताओं का कहना है कि प्रशासन ने केस न दर्ज करने का आश्वासन दिया था, इसलिए कार्रवाई वापस न हुई तो आंदोलन होगा।"
@@ -1631,7 +1606,9 @@
    "en": {
     "title": "53 farmers booked in Jind over detention of police personnel, 13 named; leaders warn of agitation",
     "summary": "Cases have been registered against 53 farmer activists, 13 of them named, over the detention of police personnel during the transmission line protest in Jind. Farmer leaders say the administration had assured that no cases would be filed and have warned of an agitation if the action is not withdrawn."
-   }
+   },
+   "district": "Jind",
+   "state": "Haryana"
   },
   {
    "id": "kargil-drass-women-protest-pregnant-woman-unborn-twins-death-hospital-doctors-december-18-2026",
@@ -1645,8 +1622,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kargil-drass-women-protest-pregnant-woman-unborn-twins-death-hospital-doctors-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kargil-drass-women-protest-pregnant-woman-unborn-twins-death-hospital-doctors-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kargil-drass-women-protest-pregnant-woman-unborn-twins-death-hospital-doctors-december-18-2026-en.mp3",
-   "district": "Kargil",
-   "state": "Ladakh",
    "hi": {
     "title": "द्रास में गर्भवती महिला और जुड़वां बच्चों की मौत पर महिलाओं का प्रदर्शन, अस्पताल में डॉक्टरों की कमी पर सवाल",
     "summary": "लद्दाख के द्रास में 32 साल की गर्भवती महिला और उसके अजन्मे जुड़वां बच्चों की मौत के बाद शुक्रवार को महिलाओं के नेतृत्व में बड़ा प्रदर्शन हुआ। प्रदर्शनकारियों ने जिला अस्पताल में विशेषज्ञ डॉक्टरों की कमी पर जवाब मांगा, प्रशासन ने नए डॉक्टर तैनात करने और जांच का आश्वासन दिया।"
@@ -1654,7 +1629,9 @@
    "en": {
     "title": "Women lead protest in Drass after pregnant woman and unborn twins die, hospital doctor shortage questioned",
     "summary": "Women led a large protest in Drass on Friday after a 32-year-old pregnant woman and her unborn twins died at the district hospital. Protesters demanded specialist doctors and accountability, while the administration assured fresh deployments and an inquiry."
-   }
+   },
+   "district": "Kargil",
+   "state": "Ladakh"
   },
   {
    "id": "aligarh-satha-sugar-mill-farmers-12-day-protest-ends-dm-assurance-yogi-meeting-december-18-2026",
@@ -1668,8 +1645,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/aligarh-satha-sugar-mill-farmers-12-day-protest-ends-dm-assurance-yogi-meeting-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/aligarh-satha-sugar-mill-farmers-12-day-protest-ends-dm-assurance-yogi-meeting-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/aligarh-satha-sugar-mill-farmers-12-day-protest-ends-dm-assurance-yogi-meeting-december-18-2026-en.mp3",
-   "district": "Aligarh",
-   "state": "Uttar Pradesh",
    "hi": {
     "title": "अलीगढ़ में साथा चीनी मिल के लिए 12 दिन का किसान धरना खत्म, डीएम के आश्वासन पर माने किसान",
     "summary": "अलीगढ़ कलेक्ट्रेट पर साथा चीनी मिल के नवीनीकरण की मांग को लेकर 12 दिन से चल रहा गन्ना किसानों का धरना शुक्रवार को खत्म हो गया। किसानों ने ट्रैक्टर लगाकर कलेक्ट्रेट का मुख्य द्वार बंद कर दिया था, जिसके बाद डीएम अविनाश कुमार ने गन्ना आयुक्त और मुख्यमंत्री से मुलाकात कराने का आश्वासन दिया।"
@@ -1677,7 +1652,9 @@
    "en": {
     "title": "Aligarh farmers end 12-day protest for Satha sugar mill after DM's assurance, to meet CM Yogi",
     "summary": "Sugarcane farmers ended their 12-day sit-in at the Aligarh Collectorate on Friday, demanding renovation of the Satha sugar mill. After farmers blocked the main gate with tractors, DM Avinash Kumar assured them a meeting with the Sugarcane Commissioner and Chief Minister Yogi Adityanath."
-   }
+   },
+   "district": "Aligarh",
+   "state": "Uttar Pradesh"
   },
   {
    "id": "chittoor-395-road-accident-deaths-2026-collector-sp-black-spots-december-18-2026",
@@ -1691,8 +1668,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chittoor-395-road-accident-deaths-2026-collector-sp-black-spots-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chittoor-395-road-accident-deaths-2026-collector-sp-black-spots-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chittoor-395-road-accident-deaths-2026-collector-sp-black-spots-december-18-2026-en.mp3",
-   "district": "Chittoor",
-   "state": "Andhra Pradesh",
    "hi": {
     "title": "चित्तूर में इस साल सड़क हादसों में 395 मौतें, रोज़ औसतन 1 जान जा रही है",
     "summary": "चित्तूर जिले में जनवरी से दिसंबर तक सड़क हादसों में 395 लोगों की मौत हो चुकी है। जिला कलेक्टर सुमित कुमार और एसपी तुषार डुडी ने शुक्रवार को ब्लैक स्पॉट सुधारने और सख्त कार्रवाई के निर्देश दिए।"
@@ -1700,7 +1675,9 @@
    "en": {
     "title": "395 killed in road accidents in Chittoor this year, one death a day on average",
     "summary": "Chittoor district recorded 395 road accident deaths between January and December this year. Collector Sumit Kumar and SP Tushar Dudi on Friday directed black-spot repairs and stricter enforcement."
-   }
+   },
+   "district": "Chittoor",
+   "state": "Andhra Pradesh"
   },
   {
    "id": "england-south-africa-150-wanderers-baker-3-18-lead-310-first-test-day-two-december-18-2026",
@@ -1735,8 +1712,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/androth-90-day-prohibitory-orders-lakshadweep-cargo-crisis-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/androth-90-day-prohibitory-orders-lakshadweep-cargo-crisis-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/androth-90-day-prohibitory-orders-lakshadweep-cargo-crisis-december-18-2026-en.mp3",
-   "district": "Lakshadweep",
-   "state": "Lakshadweep",
    "hi": {
     "title": "लक्षद्वीप के अंड्रोथ द्वीप पर 90 दिन के लिए निषेधाज्ञा, बिना इजाजत प्रदर्शन और भीड़ पर रोक",
     "summary": "कार्गो संकट के बीच उप जिलाधिकारी कार्यालय के बाहर हुए हिंसक प्रदर्शन के बाद अंड्रोथ द्वीप पर 90 दिन के लिए निषेधाज्ञा लगा दी गई है। आदेश के मुताबिक बिना लिखित इजाजत कोई प्रदर्शन, धरना, जुलूस या सार्वजनिक सभा नहीं हो सकेगी।"
@@ -1744,7 +1719,9 @@
    "en": {
     "title": "90-day prohibitory orders clamped on Androth Island in Lakshadweep, protests and gatherings banned without permission",
     "summary": "Prohibitory orders have been clamped on Androth Island for 90 days after a violent protest outside the Deputy Collector's office amid the cargo crisis. No protest, dharna, procession or public gathering will be allowed without prior written permission."
-   }
+   },
+   "district": "Lakshadweep",
+   "state": "Lakshadweep"
   },
   {
    "id": "jaipur-hc-two-months-clear-kalwar-road-encroachments-december-18-2026",
@@ -1758,8 +1735,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jaipur-hc-two-months-clear-kalwar-road-encroachments-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-hc-two-months-clear-kalwar-road-encroachments-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-hc-two-months-clear-kalwar-road-encroachments-december-18-2026-en.mp3",
-   "district": "Jaipur",
-   "state": "Rajasthan",
    "hi": {
     "title": "जयपुर: कालवाड़ रोड से अतिक्रमण हटाने के लिए हाई कोर्ट ने दिए 2 महीने, नहीं हटे तो अफसरों को पेश होना होगा",
     "summary": "राजस्थान हाई कोर्ट ने जयपुर विकास प्राधिकरण और नगर निगम को गोल्डन बेकरी से एक्सप्रेस-वे तक कालवाड़ रोड के 200 फीट चौड़े हिस्से से 2 महीने में अतिक्रमण हटाने का निर्देश दिया है। आदेश न माना गया तो जेडीए सचिव और नगर निगम आयुक्त को खुद कोर्ट में पेश होकर वजह बतानी होगी।"
@@ -1767,7 +1742,9 @@
    "en": {
     "title": "Jaipur: High Court gives JDA two months to clear Kalwar Road encroachments, senior officials to appear if order not followed",
     "summary": "The Rajasthan High Court has directed the Jaipur Development Authority and the Jaipur Municipal Corporation to remove encroachments from the 200-ft Kalwar Road stretch between Golden Bakery and the Expressway within two months. If the order is not followed, the JDA secretary and the municipal commissioner will have to appear in court and explain why."
-   }
+   },
+   "district": "Jaipur",
+   "state": "Rajasthan"
   },
   {
    "id": "japan-megaquake-advisory-hokkaido-seven-prefectures-182-municipalities-december-19-2026",
@@ -1823,8 +1800,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/srinagar-high-court-acquits-farooq-ahmad-pinchoo-2005-child-rape-murder-case-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-high-court-acquits-farooq-ahmad-pinchoo-2005-child-rape-murder-case-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-high-court-acquits-farooq-ahmad-pinchoo-2005-child-rape-murder-case-december-18-2026-en.mp3",
-   "district": "Srinagar",
-   "state": "Jammu and Kashmir",
    "hi": {
     "title": "श्रीनगर: 2005 के बच्ची दुष्कर्म-हत्या मामले में मौत की सजा पाने वाला व्यक्ति 21 साल बाद बरी, हाई कोर्ट बोला शक सबूत नहीं होता",
     "summary": "जम्मू-कश्मीर और लद्दाख हाई कोर्ट ने फारूक अहमद पिंचू को बरी कर दिया है, जिसे निचली अदालत ने 2005 में 6 साल की बच्ची के दुष्कर्म और हत्या में मौत की सजा सुनाई थी। कोर्ट ने कहा कि अपराध कितना भी गंभीर हो, सबूत का स्तर घटाया नहीं जा सकता।"
@@ -1832,7 +1807,9 @@
    "en": {
     "title": "Srinagar: Man sentenced to death in 2005 child rape-murder case acquitted after 21 years, High Court says suspicion is not proof",
     "summary": "The Jammu and Kashmir and Ladakh High Court has acquitted Farooq Ahmad Pinchoo, who was sentenced to death by a trial court for the 2005 rape and murder of a six-year-old girl. The court said the gravity of a crime cannot lower the standard of proof."
-   }
+   },
+   "district": "Srinagar",
+   "state": "Jammu and Kashmir"
   },
   {
    "id": "un-security-council-adopts-unifil-lebanon-phased-withdrawal-resolution-2844-december-18-2026",
@@ -1867,8 +1844,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nagpur-rohit-pawar-hospitalised-fever-exhaustion-shifted-pune-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagpur-rohit-pawar-hospitalised-fever-exhaustion-shifted-pune-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagpur-rohit-pawar-hospitalised-fever-exhaustion-shifted-pune-december-18-2026-en.mp3",
-   "district": "Nagpur",
-   "state": "Maharashtra",
    "hi": {
     "title": "नागपुर में रोहित पवार की तबीयत बिगड़ी, बुखार और थकान के बाद अस्पताल में भर्ती, पुणे ले जाने की तैयारी",
     "summary": "राष्ट्रवादी कांग्रेस (शरदचंद्र पवार) के विधायक रोहित पवार को शुक्रवार दोपहर बुखार और बेचैनी के बाद नागपुर के एक निजी अस्पताल में भर्ती कराया गया। डॉक्टरों ने उनकी हालत स्थिर बताई है और आगे के इलाज के लिए उन्हें पुणे ले जाने की तैयारी है।"
@@ -1876,7 +1851,9 @@
    "en": {
     "title": "Rohit Pawar hospitalised in Nagpur with fever and exhaustion, to be shifted to Pune for further treatment",
     "summary": "NCP (SP) MLA Rohit Pawar was admitted to a private hospital in Nagpur on Friday after he developed fever and felt uneasy. Doctors said his condition was stable after initial treatment, and he was to be taken to Pune for further care."
-   }
+   },
+   "district": "Nagpur",
+   "state": "Maharashtra"
   },
   {
    "id": "uidai-deactivates-over-3-crore-aadhaar-numbers-deceased-persons-december-18-2026",
@@ -1911,8 +1888,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ernakulam-kerala-high-court-regular-bail-doctor-johnson-varghese-rape-case-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ernakulam-kerala-high-court-regular-bail-doctor-johnson-varghese-rape-case-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ernakulam-kerala-high-court-regular-bail-doctor-johnson-varghese-rape-case-december-18-2026-en.mp3",
-   "district": "Ernakulam",
-   "state": "Kerala",
    "hi": {
     "title": "कोच्चि दुष्कर्म मामले में आरोपी डॉक्टर जॉनसन वर्गीज़ को केरल हाई कोर्ट से नियमित जमानत, 21 से 23 दिसंबर तक जांच अधिकारी के सामने पेशी का आदेश",
     "summary": "न्यायमूर्ति कौसर एडप्पागथ ने 10 दिसंबर को मिली अंतरिम जमानत को स्थायी कर दिया। अदालत ने शिकायत दर्ज होने के समय और मामले की परिस्थितियों को ध्यान में रखा, साथ ही आरोपी डॉक्टर को जांच में पूरा सहयोग करने की शर्त लगाई है।"
@@ -1920,7 +1895,9 @@
    "en": {
     "title": "Kerala High Court grants regular bail to Kochi doctor Johnson Varghese in rape case, orders appearance before investigator from December 21 to 23",
     "summary": "Justice Kauser Edappagath made absolute the interim bail granted on December 10, citing the circumstances of the case and the timing of the complaint, and directed the accused doctor to cooperate fully with the investigation."
-   }
+   },
+   "district": "Ernakulam",
+   "state": "Kerala"
   },
   {
    "id": "luigi-mangione-sentencing-hearing-life-vs-25-years-unitedhealthcare-ceo-brian-thompson-december-18-2026",
@@ -1955,8 +1932,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/karivetti-11-injured-cisf-villagers-scuffle-nlc-mine-expansion-cuddalore-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karivetti-11-injured-cisf-villagers-scuffle-nlc-mine-expansion-cuddalore-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karivetti-11-injured-cisf-villagers-scuffle-nlc-mine-expansion-cuddalore-december-18-2026-en.mp3",
-   "district": "Cuddalore",
-   "state": "Tamil Nadu",
    "hi": {
     "title": "कुडलोर के करिवेट्टी में सीआईएसएफ जवानों और ग्रामीणों की झड़प में 11 घायल, एनएलसी खदान विस्तार पर फिर भड़का विवाद",
     "summary": "सेठियाथोप के पास करिवेट्टी गांव में एनएलसी इंडिया की प्रस्तावित खदान विस्तार परियोजना को लेकर 40 से अधिक परिवार अतिरिक्त मुआवजे की मांग कर रहे हैं। ग्रामीणों का आरोप है कि उनका इकलौता पहुंच मार्ग बंद कर दिया गया, जबकि पी एम के अध्यक्ष अंबुमणि रामदास ने राज्य सरकार से हस्तक्षेप की मांग की है।"
@@ -1964,7 +1939,9 @@
    "en": {
     "title": "11 injured in CISF-villagers scuffle in Cuddalore's Karivetti as NLC mine expansion row flares again",
     "summary": "Over 40 families in Karivetti village near Sethiyathope are demanding additional compensation from NLC India for its proposed mine expansion. Villagers allege their only access road was blocked, and PMK president Anbumani Ramadoss has sought the state government's intervention."
-   }
+   },
+   "district": "Cuddalore",
+   "state": "Tamil Nadu"
   },
   {
    "id": "imphal-west-constable-thongam-kamleshor-shot-dead-colleague-police-booth-december-18-2026",
@@ -1978,8 +1955,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/imphal-west-constable-thongam-kamleshor-shot-dead-colleague-police-booth-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/imphal-west-constable-thongam-kamleshor-shot-dead-colleague-police-booth-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/imphal-west-constable-thongam-kamleshor-shot-dead-colleague-police-booth-december-18-2026-en.mp3",
-   "district": "Imphal West",
-   "state": "Manipur",
    "hi": {
     "title": "इंफाल में ड्यूटी पर तैनात कांस्टेबल की साथी की गोली से मौत, परिवार ने आरोपी की बर्खास्तगी मांगी",
     "summary": "इंफाल वेस्ट में सिटी पुलिस थाने के पास पुलिस बूथ पर गुरुवार रात करीब 9 बजे कथित कहासुनी के बाद 35 साल के कांस्टेबल थोंगम कामलेश्वर को गोली लगी। राज मेडिसिटी में उनकी मौत हो गई, पुलिस ने मामला दर्ज कर जांच शुरू कर दी है, जबकि आरोपी के नाम को लेकर रिपोर्टों में अंतर है।"
@@ -1987,7 +1962,9 @@
    "en": {
     "title": "Constable shot dead allegedly by colleague on duty in Imphal, family demands accused's dismissal",
     "summary": "Constable Thongam Kamleshor, 35, was shot at a police booth near City Police Station in Imphal West around 9 pm on Thursday after an alleged altercation. He died at Raj Medicity, police have registered a case, and reports differ on the accused's name."
-   }
+   },
+   "district": "Imphal West",
+   "state": "Manipur"
   },
   {
    "id": "kamareddy-four-government-school-students-republic-day-special-guests-solar-projects-december-18-2026",
@@ -2001,8 +1978,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kamareddy-four-government-school-students-republic-day-special-guests-solar-projects-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kamareddy-four-government-school-students-republic-day-special-guests-solar-projects-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kamareddy-four-government-school-students-republic-day-special-guests-solar-projects-december-18-2026-en.mp3",
-   "district": "Kamareddy",
-   "state": "Telangana",
    "hi": {
     "title": "कामारेड्डी के सरकारी स्कूलों के 4 छात्र गणतंत्र दिवस परेड के विशेष अतिथि बनेंगे, सौर परियोजनाओं ने दिलाया मौका",
     "summary": "कोंडापुर और पलवंचा के जिला परिषद हाई स्कूलों के छात्रों की सोलर ट्री और सोलर सीडर परियोजनाओं को चुना गया है। चारों छात्र 26 जनवरी 2027 को कर्तव्य पथ पर होने वाले 78वें गणतंत्र दिवस समारोह में तेलंगाना का प्रतिनिधित्व करेंगे।"
@@ -2010,7 +1985,9 @@
    "en": {
     "title": "4 Kamareddy government school students to be Republic Day special guests, solar projects earn the honour",
     "summary": "Students of the Kondapur and Palwancha ZPHS schools were picked for their Solar Tree and Solar Seeder projects. The four will represent Telangana at the 78th Republic Day celebrations on Kartavya Path on January 26, 2027."
-   }
+   },
+   "district": "Kamareddy",
+   "state": "Telangana"
   },
   {
    "id": "west-tripura-amtali-police-recover-rs-10-lakh-stolen-gold-24-hours-gang-leader-arrested-december-18-2026",
@@ -2024,8 +2001,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/west-tripura-amtali-police-recover-rs-10-lakh-stolen-gold-24-hours-gang-leader-arrested-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-tripura-amtali-police-recover-rs-10-lakh-stolen-gold-24-hours-gang-leader-arrested-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-tripura-amtali-police-recover-rs-10-lakh-stolen-gold-24-hours-gang-leader-arrested-december-18-2026-en.mp3",
-   "district": "West Tripura",
-   "state": "Tripura",
    "hi": {
     "title": "अमतली में 24 घंटे के भीतर 10 लाख रुपये से अधिक का चोरी हुआ सोना बरामद, गिरोह का सरगना गिरफ्तार",
     "summary": "बीमार पिता के साथ अस्पताल में रहे अभिजीत पॉल के खाली घर से बुधवार रात सोने के गहने चोरी हुए थे। अमतली पुलिस ने शिकायत के 24 घंटे के भीतर गिरोह के सरगना को गिरफ्तार कर सारा सोना बरामद कर लिया, बाकी आरोपियों की तलाश जारी है।"
@@ -2033,7 +2008,9 @@
    "en": {
     "title": "Stolen gold worth over Rs 10 lakh recovered within 24 hours in Amtali, gang leader arrested",
     "summary": "Gold ornaments were stolen on Wednesday night from the empty house of Abhijit Paul, who was at a hospital with his ailing father. Amtali police arrested the gang leader and recovered all the gold within 24 hours of the complaint, and the search for the other accused is on."
-   }
+   },
+   "district": "West Tripura",
+   "state": "Tripura"
   },
   {
    "id": "jamtara-71-high-school-cyber-security-clubs-activate-digital-library-two-three-months-december-18-2026",
@@ -2047,8 +2024,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jamtara-71-high-school-cyber-security-clubs-activate-digital-library-two-three-months-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamtara-71-high-school-cyber-security-clubs-activate-digital-library-two-three-months-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamtara-71-high-school-cyber-security-clubs-activate-digital-library-two-three-months-december-18-2026-en.mp3",
-   "district": "Jamtara",
-   "state": "Jharkhand",
    "hi": {
     "title": "जामताड़ा में 71 हाई स्कूलों के साइबर सुरक्षा क्लब फिर सक्रिय होंगे, 2-3 माह में डिजिटल लाइब्रेरी",
     "summary": "डीसी आलोक कुमार ने शुक्रवार को ई-गवर्नेंस बैठक में निष्क्रिय प्रज्ञा केंद्र चालू करने, झारसेवा के लंबित आवेदन निपटाने और विद्यार्थियों के बीच साइबर जागरूकता अभियान चलाने के निर्देश दिए। पिछले वर्ष 213 कार्यक्रमों से 30,000 से अधिक लोग जागरूक हुए थे।"
@@ -2056,7 +2031,9 @@
    "en": {
     "title": "Jamtara to reactivate cyber security clubs in 71 high schools, digital library in 2-3 months",
     "summary": "At Friday's e-governance review, DC Alok Kumar ordered inactive Pragya Kendras restarted, pending Jharseva applications cleared and regular cyber awareness drives for students. Last year 213 programmes reached over 30,000 people."
-   }
+   },
+   "district": "Jamtara",
+   "state": "Jharkhand"
   },
   {
    "id": "odisha-illicit-liquor-crackdown-5317-cases-2088-arrested-309156-litres-seized-december-18-2026",
@@ -2091,8 +2068,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nandyal-two-day-deeniyat-tabligh-ijtema-concludes-peacefully-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nandyal-two-day-deeniyat-tabligh-ijtema-concludes-peacefully-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nandyal-two-day-deeniyat-tabligh-ijtema-concludes-peacefully-december-18-2026-en.mp3",
-   "district": "Nandyal",
-   "state": "Andhra Pradesh",
    "hi": {
     "title": "नंद्याल में 2 दिन का दीनियत तबलीग इज्तेमा शांतिपूर्ण संपन्न, दुआ के बाद घर लौटे हजारों लोग",
     "summary": "आंध्र प्रदेश के नंद्याल के बाहरी इलाके में 17 और 18 दिसंबर को हुआ 2 दिन का दीनियत तबलीग इज्तेमा शुक्रवार को शांतिपूर्ण ढंग से संपन्न हो गया। कोई अप्रिय घटना नहीं हुई और पुलिस ने ड्रोन कैमरों व ट्रैफिक डायवर्जन के साथ लोगों की सुरक्षित वापसी के इंतजाम किए।"
@@ -2100,7 +2075,9 @@
    "en": {
     "title": "Two-day Deeniyat Tabligh Ijtema concludes peacefully in Nandyal, thousands head home after concluding dua",
     "summary": "The two-day Deeniyat Tabligh Ijtema held on December 17 and 18 on the outskirts of Nandyal in Andhra Pradesh concluded peacefully on Friday. No untoward incident was reported, and police used drone cameras and traffic diversions to ensure participants returned home safely."
-   }
+   },
+   "district": "Nandyal",
+   "state": "Andhra Pradesh"
   },
   {
    "id": "india-u19-women-beat-bangladesh-55-runs-asia-cup-final-ira-jadhav-december-18-2026",
@@ -2135,8 +2112,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/assam-assembly-hijab-burqa-resolution-six-congress-mlas-suspended-baby-begum-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/assam-assembly-hijab-burqa-resolution-six-congress-mlas-suspended-baby-begum-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/assam-assembly-hijab-burqa-resolution-six-congress-mlas-suspended-baby-begum-december-18-2026-en.mp3",
-   "district": "Kamrup Metropolitan",
-   "state": "Assam",
    "hi": {
     "title": "असम विधानसभा में हिजाब-बुर्का प्रस्ताव पर हंगामा, 6 कांग्रेस विधायक निलंबित, मार्शल उठाकर ले गए नूरुल हुदा को",
     "summary": "असम विधानसभा के शीतकालीन सत्र के आखिरी दिन बीजेपी विधायक कमलाख्या डे पुरकायस्थ के सरकारी शिक्षण संस्थानों में हिजाब और बुर्का पर रोक के प्रस्ताव पर विपक्ष ने वेल में उतरकर विरोध किया और वॉकआउट किया। धरने पर बैठे 6 कांग्रेस विधायकों को दिन भर के लिए निलंबित कर दिया गया, जबकि बेबी बेगम का निलंबन माफी के बाद वापस ले लिया गया।"
@@ -2144,7 +2119,9 @@
    "en": {
     "title": "Hijab-burqa resolution sparks uproar in Assam Assembly, 6 Congress MLAs suspended, marshals carry out Nurul Huda",
     "summary": "On the last day of the Assam Assembly winter session, the Opposition entered the Well and walked out over BJP MLA Kamalakhya Dey Purkayastha's resolution to ban hijab and burqa in government educational institutions. Six Congress MLAs who staged a sit-in were suspended for the day, while Baby Begum's suspension was withdrawn after an apology."
-   }
+   },
+   "district": "Kamrup Metropolitan",
+   "state": "Assam"
   },
   {
    "id": "nagaland-dgp-rupin-sharma-whatsapp-hacked-six-suspects-arrested-bihar-police-december-18-2026",
@@ -2179,8 +2156,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/azamgarh-father-son-tatkal-ticket-racket-fake-aadhaar-103-cards-stf-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/azamgarh-father-son-tatkal-ticket-racket-fake-aadhaar-103-cards-stf-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/azamgarh-father-son-tatkal-ticket-racket-fake-aadhaar-103-cards-stf-december-18-2026-en.mp3",
-   "district": "Azamgarh",
-   "state": "Uttar Pradesh",
    "hi": {
     "title": "आजमगढ़ में जन सेवा केंद्र से चल रहा था तत्काल टिकट का खेल, पिता-पुत्र गिरफ्तार, 103 आधार कार्ड बरामद",
     "summary": "यूपी एसटीएफ और आजमगढ़ साइबर क्राइम पुलिस ने गंभीरपुर बाजार के कन्हैया जन सेवा केंद्र पर छापा मारकर संजय कुमार गुप्ता और उनके बेटे आदित्य गुप्ता को गिरफ्तार किया। पुलिस के मुताबिक आरोपी अवैध सॉफ्टवेयर से काल्पनिक नामों पर टिकट बुक कर फर्जी आधार कार्ड के साथ बेचते थे।"
@@ -2188,7 +2163,9 @@
    "en": {
     "title": "Father-son Tatkal ticket racket busted in Azamgarh, 103 Aadhaar cards seized",
     "summary": "The UP STF and Azamgarh Cyber Crime Police raided the Kanhaiya Jan Seva Kendra in Gambhirpur market and arrested Sanjay Kumar Gupta and his son Aditya Gupta. Police say the duo used illegal software to book tickets in fictitious names and sold them with forged Aadhaar cards."
-   }
+   },
+   "district": "Azamgarh",
+   "state": "Uttar Pradesh"
   },
   {
    "id": "mungeli-lalpur-guru-ghasidas-270th-jayanti-satnam-cultural-building-rs-45-lakh-december-18-2026",
@@ -2202,8 +2179,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mungeli-lalpur-guru-ghasidas-270th-jayanti-satnam-cultural-building-rs-45-lakh-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mungeli-lalpur-guru-ghasidas-270th-jayanti-satnam-cultural-building-rs-45-lakh-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mungeli-lalpur-guru-ghasidas-270th-jayanti-satnam-cultural-building-rs-45-lakh-december-18-2026-en.mp3",
-   "district": "Mungeli",
-   "state": "Chhattisgarh",
    "hi": {
     "title": "मुंगेली के लालपुर में गुरु घासीदास की 270वीं जयंती, सतनाम सांस्कृतिक भवन के विस्तार के लिए 45 लाख रुपये की घोषणा",
     "summary": "मुख्यमंत्री विष्णु देव साय मुंगेली जिले के लालपुर में बाबा गुरु घासीदास की 270वीं जयंती समारोह में शामिल हुए। उन्होंने गुरु घासीदास मंदिर और जोड़ा जैतखाम में पूजा-अर्चना की और सतनाम सांस्कृतिक भवन के विस्तार के लिए 45 लाख रुपये देने की घोषणा की।"
@@ -2211,7 +2186,9 @@
    "en": {
     "title": "Guru Ghasidas 270th Jayanti in Mungeli Lalpur, Rs 45 lakh announced for Satnam cultural building",
     "summary": "Chief Minister Vishnu Deo Sai attended the 270th Jayanti celebrations of Baba Guru Ghasidas at Lalpur in Mungeli district. He offered prayers at the Guru Ghasidas temple and the Joda Jaitkham and announced Rs 45 lakh for expanding the Satnam cultural building."
-   }
+   },
+   "district": "Mungeli",
+   "state": "Chhattisgarh"
   },
   {
    "id": "pm-surya-ghar-fresh-applications-paused-1-crore-target-reached-december-18-2026",
@@ -2246,8 +2223,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-rescue-resumes-after-12-hour-ventilation-halt-42-dead-19-bodies-underground-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-rescue-resumes-after-12-hour-ventilation-halt-42-dead-19-bodies-underground-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-rescue-resumes-after-12-hour-ventilation-halt-42-dead-19-bodies-underground-december-18-2026-en.mp3",
-   "district": "Paschim Bardhaman",
-   "state": "West Bengal",
    "hi": {
     "title": "चिनाकुड़ी खदान में 12 घंटे रुका रेस्क्यू फिर शुरू, 42 मौतें, 19 शव अब भी अंदर",
     "summary": "वेंटिलेशन पंखा ठीक होने के बाद शुक्रवार शाम 2 रेस्क्यू टीमें फिर चिनाकुड़ी खदान के अंदर उतरीं। अब तक 23 शव बाहर निकाले जा चुके हैं, जबकि अंदर चिह्नित 19 शवों को निकालना बाकी है।"
@@ -2255,7 +2230,9 @@
    "en": {
     "title": "Chinakuri mine rescue resumes after 12-hour ventilation halt; 42 dead, 19 bodies still underground",
     "summary": "Two rescue teams re-entered the Chinakuri mine on Friday evening after the ventilation fan was repaired. So far 23 bodies have been brought out, while 19 located bodies are yet to be retrieved."
-   }
+   },
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal"
   },
   {
    "id": "sehore-jagmalpur-government-school-classroom-floor-caves-in-13-students-teacher-video-notice-december-18-2026",
@@ -2269,8 +2246,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sehore-jagmalpur-government-school-classroom-floor-caves-in-13-students-teacher-video-notice-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sehore-jagmalpur-government-school-classroom-floor-caves-in-13-students-teacher-video-notice-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sehore-jagmalpur-government-school-classroom-floor-caves-in-13-students-teacher-video-notice-december-18-2026-en.mp3",
-   "district": "Sehore",
-   "state": "Madhya Pradesh",
    "hi": {
     "title": "सीहोर में क्लास के बीच धंसा सरकारी स्कूल का फर्श, 13 बच्चे बाल-बाल बचे, वीडियो बनाने वाली शिक्षिका को नोटिस की तैयारी",
     "summary": "आष्टा ब्लॉक के जगमालपुर गांव के सरकारी माध्यमिक स्कूल में पढ़ाई के दौरान कक्षा का फर्श अचानक धंस गया। शिक्षिका ने बच्चों को तुरंत दूसरे कमरे में भेजा, कोई गंभीर चोट नहीं आई।"
@@ -2278,7 +2253,9 @@
    "en": {
     "title": "Classroom floor caves in during lesson at Sehore government school; 13 students escape, teacher faces notice over video",
     "summary": "The floor of a classroom at a government middle school in Jagmalpur village of Ashta block suddenly gave way during lessons. The teacher moved the children to another room and no serious injury was reported."
-   }
+   },
+   "district": "Sehore",
+   "state": "Madhya Pradesh"
   },
   {
    "id": "jammu-50-member-sikh-delegation-lg-manoj-sinha-assembly-representation-december-18-2026",
@@ -2292,8 +2269,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jammu-50-member-sikh-delegation-lg-manoj-sinha-assembly-representation-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jammu-50-member-sikh-delegation-lg-manoj-sinha-assembly-representation-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jammu-50-member-sikh-delegation-lg-manoj-sinha-assembly-representation-december-18-2026-en.mp3",
-   "district": "Jammu",
-   "state": "Jammu and Kashmir",
    "hi": {
     "title": "जम्मू में 50 सदस्यीय सिख प्रतिनिधिमंडल ने LG मनोज सिन्हा से विधानसभा में प्रतिनिधित्व मांगा",
     "summary": "महंत मनजीत सिंह के नेतृत्व में सिख समुदाय के 50 सदस्यीय प्रतिनिधिमंडल ने उपराज्यपाल मनोज सिन्हा को ज्ञापन सौंपकर मौजूदा मनोनयन प्रभावित किए बिना विधानसभा में सार्थक प्रतिनिधित्व की मांग की।"
@@ -2301,7 +2276,9 @@
    "en": {
     "title": "In Jammu, 50-member Sikh delegation seeks Assembly representation from LG Manoj Sinha",
     "summary": "Led by Mahant Manjeet Singh, a 50-member Sikh delegation handed Lieutenant Governor Manoj Sinha a representation seeking meaningful Assembly representation without affecting the existing nominations."
-   }
+   },
+   "district": "Jammu",
+   "state": "Jammu and Kashmir"
   },
   {
    "id": "baramulla-uri-silikote-rare-markhor-rescued-near-loc-dachigam-sanctuary-december-18-2026",
@@ -2315,8 +2292,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/baramulla-uri-silikote-rare-markhor-rescued-near-loc-dachigam-sanctuary-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/baramulla-uri-silikote-rare-markhor-rescued-near-loc-dachigam-sanctuary-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/baramulla-uri-silikote-rare-markhor-rescued-near-loc-dachigam-sanctuary-december-18-2026-en.mp3",
-   "district": "Baramulla",
-   "state": "Jammu and Kashmir",
    "hi": {
     "title": "एलओसी के पास फंसा दुर्लभ मारखोर बचाया गया, अब दाचीगाम अभयारण्य में छोड़ा जाएगा",
     "summary": "जम्मू-कश्मीर के बारामूला जिले के उरी इलाके में नियंत्रण रेखा के पास मिला दुर्लभ मारखोर पुलिस, वन्यजीव विभाग और स्थानीय लोगों की संयुक्त कोशिश से सुरक्षित बचाया गया। इस संरक्षित जंगली बकरे को अब श्रीनगर के पास दाचीगाम वन्यजीव अभयारण्य में छोड़ा जाएगा।"
@@ -2324,7 +2299,9 @@
    "en": {
     "title": "Rare markhor rescued near LoC in Baramulla, to be released in Dachigam sanctuary",
     "summary": "A rare markhor found near the Line of Control in the Uri area of Jammu and Kashmir's Baramulla district was rescued safely in a joint effort by police, the Wildlife Department and local residents. The protected wild goat will now be released into the Dachigam Wildlife Sanctuary near Srinagar."
-   }
+   },
+   "district": "Baramulla",
+   "state": "Jammu and Kashmir"
   },
   {
    "id": "ganderbal-sonmarg-pony-rides-suspended-severe-cold-minus-12-2-december-18-2026",
@@ -2338,8 +2315,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ganderbal-sonmarg-pony-rides-suspended-severe-cold-minus-12-2-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganderbal-sonmarg-pony-rides-suspended-severe-cold-minus-12-2-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganderbal-sonmarg-pony-rides-suspended-severe-cold-minus-12-2-december-18-2026-en.mp3",
-   "district": "Ganderbal",
-   "state": "Jammu and Kashmir",
    "hi": {
     "title": "सोनमर्ग में कड़ाके की ठंड से टट्टू सवारी बंद, तापमान -12.2 डिग्री तक गिरा",
     "summary": "जम्मू-कश्मीर के गांदरबल जिले के सोनमर्ग में भारी बर्फबारी और कड़ाके की ठंड के बीच सोनमर्ग विकास प्राधिकरण ने सभी टट्टू गतिविधियों पर तत्काल रोक लगा दी है। ठंड से टट्टुओं के बीमार पड़ने और मरने की खबरों के बाद यह फैसला लिया गया। सोनमर्ग में न्यूनतम तापमान -12.2 डिग्री सेल्सियस दर्ज किया गया।"
@@ -2347,7 +2322,9 @@
    "en": {
     "title": "Pony rides suspended in Sonmarg amid severe cold as temperature falls to minus 12.2 degrees",
     "summary": "The Sonamarg Development Authority has suspended all pony operations in Sonmarg in Jammu and Kashmir's Ganderbal district amid heavy snowfall and severe cold. The decision followed reports of ponies suffering and dying from exposure to extreme weather, with Sonmarg recording a minimum temperature of minus 12.2 degrees Celsius."
-   }
+   },
+   "district": "Ganderbal",
+   "state": "Jammu and Kashmir"
   },
   {
    "id": "tenkasi-malayadipatti-two-six-foot-iron-age-skeletons-5000-artefacts-december-18-2026",
@@ -2361,8 +2338,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tenkasi-malayadipatti-two-six-foot-iron-age-skeletons-5000-artefacts-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tenkasi-malayadipatti-two-six-foot-iron-age-skeletons-5000-artefacts-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tenkasi-malayadipatti-two-six-foot-iron-age-skeletons-5000-artefacts-december-18-2026-en.mp3",
-   "district": "Tenkasi",
-   "state": "Tamil Nadu",
    "hi": {
     "title": "तेनकासी में 6 फुट से लंबे 2 प्राचीन मानव कंकाल मिले, साथ में 5,000 कलाकृतियां भी निकलीं",
     "summary": "तमिलनाडु के तेनकासी जिले के मलैयाडिपट्टी में चल रही खुदाई में 6 फुट से लंबे 2 मानव कंकाल मिले हैं। पुरातत्वविदों का मानना है कि ये लौह युग या प्रारंभिक ऐतिहासिक काल के हो सकते हैं। खुदाई से अब तक सोने और तांबे की वस्तुओं समेत कुल 5,000 कलाकृतियां भी मिली हैं।"
@@ -2370,7 +2345,9 @@
    "en": {
     "title": "Two over six-foot ancient skeletons found in Tenkasi, dig also yields 5,000 artefacts",
     "summary": "Two human skeletons measuring over six feet have been found during excavation at Malayadipatti in Tamil Nadu's Tenkasi district. Archaeologists believe they may date to the Iron Age or the Early Historic period. The dig has so far yielded 5,000 artefacts, including gold and copper objects."
-   }
+   },
+   "district": "Tenkasi",
+   "state": "Tamil Nadu"
   },
   {
    "id": "supreme-court-nine-member-commission-vantara-animal-acquisitions-september-2025-december-18-2026",
@@ -2405,8 +2382,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/anand-11-year-old-mukt-patel-collapses-dies-classroom-mother-teacher-heart-attack-suspected-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anand-11-year-old-mukt-patel-collapses-dies-classroom-mother-teacher-heart-attack-suspected-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anand-11-year-old-mukt-patel-collapses-dies-classroom-mother-teacher-heart-attack-suspected-december-18-2026-en.mp3",
-   "district": "Anand",
-   "state": "Gujarat",
    "hi": {
     "title": "आणंद में मां के सामने कक्षा में गिरा 11 साल का मुक्त, मौत; हार्ट अटैक की आशंका",
     "summary": "गुजरात के आणंद हाई स्कूल में 5वीं कक्षा के 11 साल के छात्र मुक्त धर्मेशभाई पटेल की कक्षा में अचानक गिरने से मौत हो गई। उसकी मां पिनताबेन पटेल उसी स्कूल में शिक्षिका हैं और घटना के समय कक्षा में ही थीं। पूरी घटना सीसीटीवी कैमरे में कैद हुई है। शुरुआती रिपोर्टों में हार्ट अटैक की आशंका जताई गई है, लेकिन मौत का असली कारण मेडिकल जांच के बाद ही साफ होगा।"
@@ -2414,7 +2389,9 @@
    "en": {
     "title": "11-year-old Mukt Patel collapses and dies in Anand classroom in front of mother, heart attack suspected",
     "summary": "Mukt Dharmeshbhai Patel, an 11-year-old Class 5 student at Anand High School in Gujarat, collapsed and died inside his classroom while his mother Pinataben Patel, a teacher at the same school, was present. The incident was captured on CCTV. Preliminary reports point to a suspected heart attack, but the exact cause of death is yet to be medically confirmed."
-   }
+   },
+   "district": "Anand",
+   "state": "Gujarat"
   },
   {
    "id": "mulugu-karregutta-maoist-arms-dump-rifles-ubgl-cordex-crpf-police-december-18-2026",
@@ -2428,8 +2405,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mulugu-karregutta-maoist-arms-dump-rifles-ubgl-cordex-crpf-police-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mulugu-karregutta-maoist-arms-dump-rifles-ubgl-cordex-crpf-police-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mulugu-karregutta-maoist-arms-dump-rifles-ubgl-cordex-crpf-police-december-18-2026-en.mp3",
-   "district": "Mulugu",
-   "state": "Telangana",
    "hi": {
     "title": "मुलुगु के कर्रेगुट्टा जंगल में माओवादियों का हथियार डंप मिला, राइफलें, यूबीजीएल और कॉर्डेक्स बरामद",
     "summary": "तेलंगाना के मुलुगु जिले में जिला पुलिस और सीआरपीएफ की 39वीं बटालियन ने कर्रेगुट्टा-ताड़ापाला जंगल क्षेत्र में माओवादियों का छिपाया गया बड़ा हथियार डंप बरामद किया है। मौके से 2 .303 राइफलें, 2 यूबीजीएल लांचर, 3 12 बोर हथियार, देसी मोर्टार, 22 बीजीएल गोले और विस्फोटक सामग्री मिली है। एसपी सुधीर रामनाथ केकन ने कहा कि जिले के लगभग सभी माओवादी कैडर मुख्यधारा में लौट चुके हैं और फिलहाल जिले में कोई माओवादी गतिविधि नहीं है।"
@@ -2437,7 +2412,9 @@
    "en": {
     "title": "Maoist arms dump unearthed in Mulugu's Karregutta forest, rifles, UBGLs and Cordex recovered",
     "summary": "Mulugu district police and the CRPF's 39th Battalion have unearthed a large Maoist arms dump in the Karregutta-Tadapala forest area of Telangana. The recovery includes 2 .303 rifles, 2 UBGL launchers, 3 12-bore weapons, a country-made mortar, 22 BGL shells and explosive material. SP Sudheer Ramnath Kekan said almost all Maoist cadres in the district have joined the mainstream and there is currently no Maoist activity in Mulugu."
-   }
+   },
+   "district": "Mulugu",
+   "state": "Telangana"
   },
   {
    "id": "vaishali-triple-murder-vipin-singh-prince-thakur-udit-jha-50-rounds-sihma-kalyanpur-december-18-2026",
@@ -2451,8 +2428,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vaishali-triple-murder-vipin-singh-prince-thakur-udit-jha-50-rounds-sihma-kalyanpur-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vaishali-triple-murder-vipin-singh-prince-thakur-udit-jha-50-rounds-sihma-kalyanpur-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vaishali-triple-murder-vipin-singh-prince-thakur-udit-jha-50-rounds-sihma-kalyanpur-december-18-2026-en.mp3",
-   "district": "Vaishali",
-   "state": "Bihar",
    "hi": {
     "title": "वैशाली में मामा-भांजे समेत 3 की गोली मारकर हत्या, घर पर 50 से ज्यादा राउंड फायरिंग",
     "summary": "वैशाली के भगवानपुर थाना क्षेत्र के सिहमा कल्याणपुर गांव में शुक्रवार रात करीब 8 बजे 2 बाइक पर आए 5 हमलावरों ने ठेकेदार विपिन सिंह के घर पर ताबड़तोड़ फायरिंग कर दी। विपिन सिंह, उनके भांजे प्रिंस ठाकुर और प्रिंस के दोस्त उदित झा की मौत हो गई। मौके से 50 खोखे और 20 जिंदा कारतूस बरामद हुए हैं।"
@@ -2460,7 +2435,9 @@
    "en": {
     "title": "Uncle, nephew among 3 shot dead in Vaishali, over 50 rounds fired at house",
     "summary": "Five attackers on two bikes opened indiscriminate fire at contractor Vipin Singh's house in Sihma Kalyanpur village of Vaishali's Bhagwanpur area around 8 pm on Friday. Vipin Singh, his nephew Prince Thakur and Prince's friend Udit Jha died. Police recovered 50 spent shells and 20 live cartridges from the spot."
-   }
+   },
+   "district": "Vaishali",
+   "state": "Bihar"
   },
   {
    "id": "jamnagar-hit-and-run-thar-woman-driver-hetanshi-galodiya-seven-arrested-bhujia-kotha-december-18-2026",
@@ -2474,8 +2451,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jamnagar-hit-and-run-thar-woman-driver-hetanshi-galodiya-seven-arrested-bhujia-kotha-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamnagar-hit-and-run-thar-woman-driver-hetanshi-galodiya-seven-arrested-bhujia-kotha-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamnagar-hit-and-run-thar-woman-driver-hetanshi-galodiya-seven-arrested-bhujia-kotha-december-18-2026-en.mp3",
-   "district": "Jamnagar",
-   "state": "Gujarat",
    "hi": {
     "title": "फुटपाथ पर सोए परिवार पर थार चढ़ाने वाली महिला चालक समेत 7 गिरफ्तार, थार किराए की थी",
     "summary": "जामनगर के भुजिया कोठा के सामने फुटपाथ पर सो रहे गुब्बारे बेचने वाले परिवार पर थार चढ़ाकर भागने के मामले में पुलिस ने महिला चालक हेतांशी गालोडिया समेत 7 आरोपियों को गिरफ्तार कर लिया है। 16 दिसंबर की रात करीब 11:30 बजे हुए इस हिट एंड रन में मां-बच्चों समेत 5 लोग घायल हुए थे। थार 1 दिन के लिए सेल्फ ड्राइव पर किराए पर ली गई थी।"
@@ -2483,7 +2458,9 @@
    "en": {
     "title": "Woman driver among 7 arrested for running Thar over family sleeping on Jamnagar footpath; car was rented",
     "summary": "Police have arrested seven accused, including woman driver Hetanshi Galodiya, in the case of a Thar being driven over a balloon-seller family sleeping on a footpath opposite Bhujia Kotha in Jamnagar before fleeing. Five people, including a mother and children, were injured in the hit-and-run around 11:30 pm on December 16. The Thar had been taken on rent for a day on self-drive."
-   }
+   },
+   "district": "Jamnagar",
+   "state": "Gujarat"
   },
   {
    "id": "jabalpur-rise-conclave-rs-21723-crore-investment-proposals-15-lakh-jobs-december-18-2026",
@@ -2497,8 +2474,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jabalpur-rise-conclave-rs-21723-crore-investment-proposals-15-lakh-jobs-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jabalpur-rise-conclave-rs-21723-crore-investment-proposals-15-lakh-jobs-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jabalpur-rise-conclave-rs-21723-crore-investment-proposals-15-lakh-jobs-december-18-2026-en.mp3",
-   "district": "Jabalpur",
-   "state": "Madhya Pradesh",
    "hi": {
     "title": "जबलपुर को मिले 21,723 करोड़ रुपये के निवेश प्रस्ताव, 1.5 लाख रोजगार की उम्मीद: मुख्यमंत्री मोहन यादव",
     "summary": "जबलपुर और महाकौशल क्षेत्र के लिए 21,723 करोड़ रुपये के निवेश प्रस्ताव मिले हैं, जिनसे करीब 1.5 लाख रोजगार के अवसर बनने की उम्मीद है। राइज़ कॉन्क्लेव में 3,838 करोड़ रुपये के प्रोजेक्ट का उद्घाटन या शिलान्यास हुआ और 6,200 करोड़ रुपये के निवेश वाली इकाइयों को जमीन आवंटन पत्र दिए गए।"
@@ -2506,7 +2481,9 @@
    "en": {
     "title": "Jabalpur gets Rs 21,723 crore investment proposals, 1.5 lakh jobs expected: MP CM Mohan Yadav",
     "summary": "Madhya Pradesh has received investment proposals worth Rs 21,723 crore for Jabalpur and the Mahakoshal region, expected to generate around 1.5 lakh jobs. At the RISE Conclave, projects worth Rs 3,838 crore were inaugurated or launched and land allotment letters were given for units involving Rs 6,200 crore."
-   }
+   },
+   "district": "Jabalpur",
+   "state": "Madhya Pradesh"
   },
   {
    "id": "indian-navy-mauritius-360-kg-crystal-meth-ins-ikshak-nine-crew-december-18-2026",
@@ -2541,8 +2518,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/etah-engineer-4-year-old-son-krishna-kidnapped-three-bike-riders-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/etah-engineer-4-year-old-son-krishna-kidnapped-three-bike-riders-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/etah-engineer-4-year-old-son-krishna-kidnapped-three-bike-riders-december-18-2026-en.mp3",
-   "district": "Etah",
-   "state": "Uttar Pradesh",
    "hi": {
     "title": "एटा में खेल रहे इंजीनियर के 4 साल के इकलौते बेटे को बाइक सवार 3 बदमाश उठा ले गए, 5 टीमें तलाश में",
     "summary": "एटा के मारहरा रोड पर दोस्तों के साथ खेल रहे 4 साल के कृष्णा उर्फ गरबू को बाइक सवार 3 बदमाश दिनदहाड़े उठा ले गए। पुलिस ने इलाके में नाकेबंदी कर 5 टीमें तलाश में लगाई हैं और सीसीटीवी खंगाले जा रहे हैं।"
@@ -2550,7 +2525,9 @@
    "en": {
     "title": "Engineer's 4-year-old only son kidnapped by three bike riders while playing in Etah, five teams searching",
     "summary": "Three bike-borne men kidnapped 4-year-old Krishna alias Garbu in broad daylight while he was playing with friends on Marehra Road in Etah. Police have sealed the area, put five teams on the search and are scanning CCTV footage."
-   }
+   },
+   "district": "Etah",
+   "state": "Uttar Pradesh"
   },
   {
    "id": "greater-noida-ncb-two-drug-labs-rs-11-crore-two-foreigners-arrested-december-18-2026",
@@ -2564,8 +2541,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/greater-noida-ncb-two-drug-labs-rs-11-crore-two-foreigners-arrested-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/greater-noida-ncb-two-drug-labs-rs-11-crore-two-foreigners-arrested-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/greater-noida-ncb-two-drug-labs-rs-11-crore-two-foreigners-arrested-december-18-2026-en.mp3",
-   "district": "Gautam Buddha Nagar",
-   "state": "Uttar Pradesh",
    "hi": {
     "title": "ग्रेटर नोएडा के किराए के घरों में चल रही थीं 2 ड्रग लैब, 11 करोड़ की ड्रग्स के साथ 2 विदेशी आरोपी गिरफ्तार",
     "summary": "एनसीबी ने ग्रेटर नोएडा में 2 छिपी ड्रग लैब पकड़ीं। 13.32 किलो संदिग्ध एम्फेटामाइन समेत करीब 11 करोड़ रुपये की ड्रग्स जब्त हुई और वीजा खत्म होने के बाद भी भारत में रह रहे 2 विदेशी आरोपी गिरफ्तार हुए।"
@@ -2573,7 +2548,9 @@
    "en": {
     "title": "Two drug labs running from rented houses in Greater Noida busted, drugs worth Rs 11 crore seized, two foreigners arrested",
     "summary": "The NCB busted two clandestine drug labs in Greater Noida, seizing suspected drugs worth about Rs 11 crore including 13.32 kg of amphetamine, and arrested two foreign nationals who had overstayed their visas."
-   }
+   },
+   "district": "Gautam Buddha Nagar",
+   "state": "Uttar Pradesh"
   },
   {
    "id": "doda-bhalessa-chanti-eeco-gorge-sumeet-singh-dead-nine-injured-december-18-2026",
@@ -2587,8 +2564,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/doda-bhalessa-chanti-eeco-gorge-sumeet-singh-dead-nine-injured-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/doda-bhalessa-chanti-eeco-gorge-sumeet-singh-dead-nine-injured-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/doda-bhalessa-chanti-eeco-gorge-sumeet-singh-dead-nine-injured-december-18-2026-en.mp3",
-   "district": "Doda",
-   "state": "Jammu and Kashmir",
    "hi": {
     "title": "डोडा में खाई में गिरी ईको गाड़ी, 1 की मौत, 9 घायल; एक महिला की हालत गंभीर",
     "summary": "डोडा जिले के भलेसा इलाके में चांती के पास एक ईको गाड़ी खाई में गिर गई। हादसे में चांती निवासी सुमीत सिंह की मौत हो गई और 9 लोग घायल हुए, जिनमें एक महिला को गंभीर हालत में रेफर किया गया है।"
@@ -2596,7 +2571,9 @@
    "en": {
     "title": "Eeco vehicle plunges into gorge in Doda, one dead, nine injured; woman critical",
     "summary": "An Eeco vehicle fell into a gorge near Chanti in the Bhalessa area of Doda district. Sumeet Singh of Chanti died and nine people were injured, with one woman referred in critical condition."
-   }
+   },
+   "district": "Doda",
+   "state": "Jammu and Kashmir"
   },
   {
    "id": "balotra-bike-camel-collision-kaludi-three-friends-dead-gajaram-critical-jodhpur-december-18-2026",
@@ -2610,8 +2587,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/balotra-bike-camel-collision-kaludi-three-friends-dead-gajaram-critical-jodhpur-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balotra-bike-camel-collision-kaludi-three-friends-dead-gajaram-critical-jodhpur-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balotra-bike-camel-collision-kaludi-three-friends-dead-gajaram-critical-jodhpur-december-18-2026-en.mp3",
-   "district": "Balotra",
-   "state": "Rajasthan",
    "hi": {
     "title": "अंधेरे में सड़क पर खड़े ऊंट से टकराई बाइक, बालोतरा में 3 दोस्तों की मौत, चौथा जोधपुर रेफर",
     "summary": "बालोतरा जिले में सिणधरी से लौट रहे 4 दोस्तों की बाइक कालूड़ी गांव के पास अंधेरे में ऊंट से टकरा गई। राणाराम, रामाराम और खेताराम की मौत हो गई, गंभीर घायल गजाराम को जोधपुर रेफर किया गया है।"
@@ -2619,7 +2594,9 @@
    "en": {
     "title": "Bike hits camel in the dark in Balotra, three friends dead, fourth referred to Jodhpur in critical condition",
     "summary": "Four friends returning from Sindhari on one motorcycle hit a camel near Kaludi village in Balotra district. Ranaram, Ramaram and Khetaram died, while Gajaram was referred to Jodhpur in a critical condition."
-   }
+   },
+   "district": "Balotra",
+   "state": "Rajasthan"
   },
   {
    "id": "jodhpur-cbi-court-income-tax-inspector-premsukh-didel-ca-suresh-pareek-three-years-rs-4-lakh-bribe-december-18-2026",
@@ -2633,8 +2610,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jodhpur-cbi-court-income-tax-inspector-premsukh-didel-ca-suresh-pareek-three-years-rs-4-lakh-bribe-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jodhpur-cbi-court-income-tax-inspector-premsukh-didel-ca-suresh-pareek-three-years-rs-4-lakh-bribe-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jodhpur-cbi-court-income-tax-inspector-premsukh-didel-ca-suresh-pareek-three-years-rs-4-lakh-bribe-december-18-2026-en.mp3",
-   "district": "Jodhpur",
-   "state": "Rajasthan",
    "hi": {
     "title": "4 लाख की रिश्वत मांगी थी, जोधपुर CBI कोर्ट ने आयकर निरीक्षक और CA को 3-3 साल की सजा सुनाई",
     "summary": "जोधपुर की विशेष CBI कोर्ट ने नागौर के तत्कालीन आयकर निरीक्षक प्रेमसुख डिडेल और चार्टर्ड अकाउंटेंट सुरेश पारीक को रिश्वत मामले में दोषी ठहराकर 3-3 साल कैद और 50-50 हजार रुपये जुर्माने की सजा सुनाई है।"
@@ -2642,7 +2617,9 @@
    "en": {
     "title": "Jodhpur CBI court jails former Income Tax inspector and CA for three years each in Rs 4 lakh bribery case",
     "summary": "A special CBI court in Jodhpur convicted former Nagaur Income Tax Inspector Premsukh Didel and chartered accountant Suresh Pareek, sentencing each to three years in prison and a fine of Rs 50,000."
-   }
+   },
+   "district": "Jodhpur",
+   "state": "Rajasthan"
   },
   {
    "id": "barpeta-jail-warder-makibul-islam-arrested-ganja-packets-food-items-december-18-2026",
@@ -2656,8 +2633,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/barpeta-jail-warder-makibul-islam-arrested-ganja-packets-food-items-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barpeta-jail-warder-makibul-islam-arrested-ganja-packets-food-items-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barpeta-jail-warder-makibul-islam-arrested-ganja-packets-food-items-december-18-2026-en.mp3",
-   "district": "Barpeta",
-   "state": "Assam",
    "hi": {
     "title": "बरपेटा जिला जेल के वार्डर पर खाने के सामान में गांजा ले जाने का आरोप, गेट पर पकड़े जाने के बाद गिरफ्तार",
     "summary": "असम के बरपेटा जिला जेल के वार्डर मकीबुल इस्लाम को ड्यूटी पर आते समय खाने के सामान के साथ गांजे के 2 पैकेट ले जाने के आरोप में गिरफ्तार किया गया है। जेल गेट पर सुरक्षा जांच के दौरान पैकेट पकड़े गए, जिसके बाद जेल प्रशासन ने बरपेटा पुलिस को सूचना दी।"
@@ -2665,7 +2640,9 @@
    "en": {
     "title": "Barpeta jail warder arrested after ganja packets found hidden with food items at prison gate",
     "summary": "Makibul Islam, a warder at Barpeta District Jail in Assam, has been arrested for allegedly trying to take two packets of ganja into the prison with food items while reporting for duty. The packets were detected during a security check at the jail gate."
-   }
+   },
+   "district": "Barpeta",
+   "state": "Assam"
   },
   {
    "id": "khordha-codeine-cough-syrup-racket-42960-bottles-seized-nh16-truck-december-18-2026",
@@ -2679,8 +2656,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/khordha-codeine-cough-syrup-racket-42960-bottles-seized-nh16-truck-december-18-2026.jpg",
    "audioHi": null,
    "audioEn": null,
-   "district": "Khordha",
-   "state": "Odisha",
    "hi": {
     "title": "खोरधा पुलिस ने कोडीन कफ सिरप का अंतरराज्यीय गिरोह पकड़ा, कुल 42,960 बोतलें जब्त, 9 आरोपी हिरासत में",
     "summary": "ओडिशा के खोरधा में पुलिस ने एनएच-16 पर कंटेनर ट्रक रोककर कोडीन युक्त कफ सिरप की 14,880 बोतलें जब्त की हैं। 7 दिसंबर की 28,080 बोतलों की बरामदगी मिलाकर इस मामले में कुल 42,960 बोतलें जब्त हो चुकी हैं और 9 आरोपी हिरासत में लिए गए हैं।"
@@ -2688,7 +2663,9 @@
    "en": {
     "title": "Khordha police bust codeine cough syrup racket, 42,960 bottles seized, nine accused in custody",
     "summary": "Khordha police in Odisha intercepted a container truck on NH-16 and seized 14,880 bottles of codeine-based cough syrup. With the 28,080 bottles recovered on December 7, total seizures in the case have reached 42,960 bottles and nine accused are in custody."
-   }
+   },
+   "district": "Khordha",
+   "state": "Odisha"
   },
   {
    "id": "gonda-solar-plant-battery-theft-gang-five-arrested-24-batteries-recovered-december-18-2026",
@@ -2702,8 +2679,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gonda-solar-plant-battery-theft-gang-five-arrested-24-batteries-recovered-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-solar-plant-battery-theft-gang-five-arrested-24-batteries-recovered-december-18-2026-hi.mp3",
    "audioEn": null,
-   "district": "Gonda",
-   "state": "Uttar Pradesh",
    "hi": {
     "title": "गोंडा में सोलर प्लांटों से बैटरी चुराने वाला गिरोह पकड़ा गया, 5 आरोपी गिरफ्तार, 24 बैटरियां बरामद",
     "summary": "गोंडा की वजीरगंज पुलिस ने सोलर प्लांटों से बैटरियां चुराने के आरोप में 5 लोगों को गिरफ्तार किया है। पुलिस के मुताबिक आरोपियों के पास से 24 चोरी की सोलर बैटरियां, 1,27,000 रुपये नकद, पिकअप वाहन और ग्राइंडर मशीन बरामद हुई है।"
@@ -2711,7 +2686,9 @@
    "en": {
     "title": "Solar plant battery theft gang busted in Gonda, five accused arrested, 24 batteries recovered",
     "summary": "Wazirganj police in Gonda have arrested five accused over theft of batteries from solar plants. Police said 24 stolen solar batteries, Rs 1,27,000 cash, a pickup vehicle and a grinder machine were recovered from them."
-   }
+   },
+   "district": "Gonda",
+   "state": "Uttar Pradesh"
   },
   {
    "id": "khelo-india-youth-games-ranaware-krishna-chandra-meet-records-hanamkonda-december-18-2026",
@@ -2725,8 +2702,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/khelo-india-youth-games-ranaware-krishna-chandra-meet-records-hanamkonda-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khelo-india-youth-games-ranaware-krishna-chandra-meet-records-hanamkonda-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/khelo-india-youth-games-ranaware-krishna-chandra-meet-records-hanamkonda-december-18-2026-en.mp3",
-   "district": "Hanamkonda",
-   "state": "Telangana",
    "hi": {
     "title": "खेलो इंडिया यूथ गेम्स में 2 मीट रिकॉर्ड टूटे, रणावरे ने 2.10 मीटर ऊंची कूद और कृष्णा ने 79.31 मीटर भाला फेंका",
     "summary": "हनमकोंडा में खेलो इंडिया यूथ गेम्स के आठवें दिन महाराष्ट्र के वीरेंद्र रणावरे और मध्य प्रदेश के कृष्णा चंद्रा ने मीट रिकॉर्ड बनाए। केरल के अतुल टीएम और तमिलनाडु की टी मृथिका 100 मीटर के सबसे तेज़ धावक बने।"
@@ -2734,7 +2709,9 @@
    "en": {
     "title": "Ranaware and Krishna Chandra break meet records at Khelo India Youth Games in Hanamkonda",
     "summary": "Maharashtra high jumper Virendra Ranaware cleared 2.10 metres and Madhya Pradesh javelin thrower Krishna Chandra threw 79.31 metres for meet records on day eight of the Khelo India Youth Games. Athul TM and T Mrithika won the 100 metres titles."
-   }
+   },
+   "district": "Hanamkonda",
+   "state": "Telangana"
   },
   {
    "id": "zunheboto-12-pharmacies-show-cause-notices-no-valid-pharmacist-ncord-meeting-december-18-2026",
@@ -2748,8 +2725,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/zunheboto-12-pharmacies-show-cause-notices-no-valid-pharmacist-ncord-meeting-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/zunheboto-12-pharmacies-show-cause-notices-no-valid-pharmacist-ncord-meeting-december-18-2026-hi.mp3",
    "audioEn": null,
-   "district": "Zunheboto",
-   "state": "Nagaland",
    "hi": {
     "title": "जुन्हेबोटो में 12 फार्मेसियों को कारण बताओ नोटिस, 17 में से 10 में वैध फार्मासिस्ट नहीं मिला",
     "summary": "जुन्हेबोटो में नशीले पदार्थों पर जिला स्तरीय समिति की बैठक में बताया गया कि 12 फार्मेसियों को 10 दिसंबर को कारण बताओ नोटिस जारी कर 15 दिन में जवाब मांगा गया है। जांच में 17 फार्मेसियों में से 10 बिना वैध फार्मासिस्ट के चलती पाई गई थीं।"
@@ -2757,7 +2732,9 @@
    "en": {
     "title": "12 pharmacies in Zunheboto get show-cause notices; 10 of 17 found without valid pharmacist",
     "summary": "A district NCORD meeting in Zunheboto was told that show-cause notices were issued on December 10 to 12 pharmacies, giving them 15 days to respond. An earlier inspection had found 10 of 17 pharmacies operating without valid pharmacists."
-   }
+   },
+   "district": "Zunheboto",
+   "state": "Nagaland"
   },
   {
    "id": "shreya-ghoshal-bombay-high-court-bars-ai-voice-cloning-personality-rights-december-18-2026",
@@ -2792,8 +2769,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bilaspur-yoex-crypto-fraud-rs-100-crore-two-accused-arrested-goa-2000-investors-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-yoex-crypto-fraud-rs-100-crore-two-accused-arrested-goa-2000-investors-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-yoex-crypto-fraud-rs-100-crore-two-accused-arrested-goa-2000-investors-december-18-2026-en.mp3",
-   "district": "Bilaspur",
-   "state": "Chhattisgarh",
    "hi": {
     "title": "रोज़ 1% मुनाफ़े का झांसा, 100 करोड़ से ज़्यादा की क्रिप्टो ठगी का आरोप; बिलासपुर पुलिस ने गोवा से 2 आरोपी पकड़े",
     "summary": "बिलासपुर पुलिस ने वायओईएक्स क्रिप्टो निवेश मामले में जफर इमाम और आकाश बर्मन को गोवा से गिरफ्तार किया है। पुलिस के मुताबिक निवेशकों को रोज़ 1% और महीने में 30% से ज़्यादा रिटर्न का लालच देकर यूएसडीटी में पैसा लगवाया गया और संभावित ठगी 100 करोड़ रुपये से ज़्यादा की है।"
@@ -2801,7 +2776,9 @@
    "en": {
     "title": "Daily 1% return bait, alleged crypto fraud over Rs 100 crore; Bilaspur police arrest two accused from Goa",
     "summary": "Bilaspur police have arrested Jafar Imam and Akash Barman from Goa in the YOEX crypto investment case. Police say investors were lured with daily 1% and over 30% monthly returns, made to invest in USDT, and the suspected fraud exceeds Rs 100 crore."
-   }
+   },
+   "district": "Bilaspur",
+   "state": "Chhattisgarh"
   },
   {
    "id": "assam-assembly-winter-session-record-34-bills-four-new-30-amendments-green-cess-investment-december-18-2026",
@@ -2836,8 +2813,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/alipurduar-dalsingpara-suspected-spurious-liquor-five-dead-two-women-three-ill-kalchini-december-18-2026.jpg",
    "audioHi": null,
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/alipurduar-dalsingpara-suspected-spurious-liquor-five-dead-two-women-three-ill-kalchini-december-18-2026-en.mp3",
-   "district": "Alipurduar",
-   "state": "West Bengal",
    "hi": {
     "title": "शादी में काम कर लौटे लोगों की तबीयत बिगड़ी, अलीपुरद्वार में 2 महिलाओं समेत 5 की मौत, 3 बीमार",
     "summary": "अलीपुरद्वार के कालचीनी प्रखंड के दलसिंगपाड़ा में शादी समारोह में काम करने गए करीब 11 लोग एक-एक कर बीमार पड़ गए। शुक्रवार शाम तक 2 महिलाओं समेत 5 लोगों की मौत हो गई और 3 का जिला अस्पताल में इलाज चल रहा है। अस्पताल अधीक्षक ने मौतों को मिथाइल अल्कोहल की विषाक्तता बताया है, जबकि पुलिस पोस्टमार्टम रिपोर्ट का इंतज़ार कर रही है।"
@@ -2845,7 +2820,9 @@
    "en": {
     "title": "Five dead, including two women, after wedding workers fall ill in Alipurduar; three in hospital",
     "summary": "About 11 people who had gone to work at a wedding in Dalsingpara in Alipurduar's Kalchini block fell ill one after another. By Friday evening, five people, including two women, had died and three were under treatment at the district hospital. The hospital superintendent has blamed methyl alcohol toxicity, while police are awaiting post-mortem reports."
-   }
+   },
+   "district": "Alipurduar",
+   "state": "West Bengal"
   },
   {
    "id": "nia-second-supplementary-chargesheet-red-fort-blast-three-accused-december-21-hearing-december-18-2026",
@@ -2880,8 +2857,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/alipurduar-sankosh-river-60000-fish-fingerlings-released-bhutan-lake-disaster-kumargram-december-18-2026.jpg",
    "audioHi": null,
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/alipurduar-sankosh-river-60000-fish-fingerlings-released-bhutan-lake-disaster-kumargram-december-18-2026-en.mp3",
-   "district": "Alipurduar",
-   "state": "West Bengal",
    "hi": {
     "title": "भूटान की झील आपदा से मरीं सैकड़ों टन मछलियां, संकोश नदी में छोड़े गए 60,000 मछली के बच्चे",
     "summary": "भूटान में झील आपदा के बाद संकोश नदी का पानी खराब होने से सैकड़ों टन मछलियां मर गई थीं। शुक्रवार को अलीपुरद्वार के कुमारग्राम में मंत्रियों ने नदी में करीब 60,000 मछली के बच्चे छोड़े और मछुआरों को जाल व चूना समेत जरूरी सामान भी दिया।"
@@ -2889,7 +2864,9 @@
    "en": {
     "title": "60,000 fish fingerlings released into Sankosh river after Bhutan lake disaster killed hundreds of tonnes of fish",
     "summary": "Hundreds of tonnes of fish died in the Sankosh river after a lake disaster in Bhutan contaminated its water. On Friday, ministers released about 60,000 fish fingerlings into the river at Kumargram in Alipurduar and handed nets, lime and other essentials to affected fishermen."
-   }
+   },
+   "district": "Alipurduar",
+   "state": "West Bengal"
   },
   {
    "id": "annamayya-police-recover-564-lost-stolen-mobile-phones-worth-rs-1-07-crore-madanapalle-december-18-2026",
@@ -2903,8 +2880,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/annamayya-police-recover-564-lost-stolen-mobile-phones-worth-rs-1-07-crore-madanapalle-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/annamayya-police-recover-564-lost-stolen-mobile-phones-worth-rs-1-07-crore-madanapalle-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/annamayya-police-recover-564-lost-stolen-mobile-phones-worth-rs-1-07-crore-madanapalle-december-18-2026-en.mp3",
-   "district": "Annamayya",
-   "state": "Andhra Pradesh",
    "hi": {
     "title": "अन्नामय्या पुलिस ने बरामद किए 564 खोए-चोरी हुए मोबाइल, कीमत 1.07 करोड़ रुपये; मालिकों को लौटाए",
     "summary": "आंध्र प्रदेश के अन्नामय्या जिले की पुलिस ने मोबाइल रिकवरी मेले के 10वें चरण में 1.07 करोड़ रुपये कीमत के 564 खोए और चोरी हुए मोबाइल फोन बरामद कर शुक्रवार को मदनपल्ले में उनके मालिकों को लौटा दिए। पुलिस अब तक 10 चरणों में कुल 3,517 फोन बरामद कर चुकी है।"
@@ -2912,7 +2887,9 @@
    "en": {
     "title": "Annamayya police recover 564 lost and stolen mobile phones worth Rs 1.07 crore, return them to owners",
     "summary": "Annamayya district police in Andhra Pradesh have recovered 564 lost and stolen mobile phones worth Rs 1.07 crore in the 10th phase of the Mobile Recovery Mela and returned them to their owners at Madanapalle on Friday. The police have now recovered 3,517 phones in 10 phases."
-   }
+   },
+   "district": "Annamayya",
+   "state": "Andhra Pradesh"
   },
   {
    "id": "bihar-police-9205-personnel-promoted-6800-asi-become-si-86-inspectors-dsp-december-18-2026",
@@ -2947,8 +2924,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mysuru-193-child-marriage-cases-this-year-270-last-year-190-pocso-cases-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mysuru-193-child-marriage-cases-this-year-270-last-year-190-pocso-cases-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mysuru-193-child-marriage-cases-this-year-270-last-year-190-pocso-cases-december-18-2026-en.mp3",
-   "district": "Mysuru",
-   "state": "Karnataka",
    "hi": {
     "title": "मैसूरु में इस साल 193 बाल विवाह के मामले, पिछले साल थे 270; पॉक्सो केस भी 144 से बढ़कर 190 हुए",
     "summary": "कर्नाटक राज्य बाल अधिकार संरक्षण आयोग के अध्यक्ष संतोष कुमार ने मैसूरु में कहा कि जिले में इस साल अब तक 193 बाल विवाह के मामले सामने आए हैं, जबकि पिछले साल यह संख्या 270 थी। जिले में पॉक्सो के मामले भी 2024 के 144 से बढ़कर इस साल 190 हो गए हैं।"
@@ -2956,7 +2931,9 @@
    "en": {
     "title": "193 child marriage cases in Mysuru this year after 270 last year; POCSO cases rise from 144 to 190",
     "summary": "Karnataka child rights commission chairman Santosh Kumar said in Mysuru that the district has reported 193 child marriage cases so far this year, after 270 last year. POCSO cases in the district have also risen from 144 in 2024 to 190 this year."
-   }
+   },
+   "district": "Mysuru",
+   "state": "Karnataka"
   },
   {
    "id": "lakhisarai-kiul-vande-bharat-96-liquor-bottles-16-taped-to-body-raju-kumar-19-arrested-december-18-2026",
@@ -2970,8 +2947,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lakhisarai-kiul-vande-bharat-96-liquor-bottles-16-taped-to-body-raju-kumar-19-arrested-december-18-2026.jpg",
    "audioHi": null,
    "audioEn": null,
-   "district": "Lakhisarai",
-   "state": "Bihar",
    "hi": {
     "title": "वंदे भारत में शरीर पर टेप से चिपकाकर ला रहा था 16 बोतलें, बैग में मिलीं 80 और; किऊल में 19 साल का युवक गिरफ्तार",
     "summary": "बिहार के लखीसराय जिले के किऊल स्टेशन पर रेलवे सुरक्षा बल ने वाराणसी-देवघर वंदे भारत एक्सप्रेस से उतरे 19 वर्षीय राजू कुमार को गिरफ्तार कर कुल 96 शराब की बोतलें बरामद की हैं। इनमें 16 बोतलें उसके शरीर पर टेप से चिपकाकर कपड़ों के नीचे छिपाई गई थीं और 80 बोतलें 2 बैगों में मिलीं।"
@@ -2979,7 +2954,9 @@
    "en": {
     "title": "16 bottles taped to his body, 80 more in his bags; 19-year-old held with 96 liquor bottles on Vande Bharat at Kiul",
     "summary": "The Railway Protection Force has arrested 19-year-old Raju Kumar at Kiul station in Bihar's Lakhisarai district and recovered 96 liquor bottles from him on the Varanasi-Deoghar Vande Bharat Express. Sixteen bottles were taped to his body under his clothes and 80 were found in two backpacks."
-   }
+   },
+   "district": "Lakhisarai",
+   "state": "Bihar"
   },
   {
    "id": "gurugram-khargone-arms-network-rahul-singh-19-arrested-10-pistols-20-magazines-two-minors-cover-december-18-2026",
@@ -2993,8 +2970,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gurugram-khargone-arms-network-rahul-singh-19-arrested-10-pistols-20-magazines-two-minors-cover-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-khargone-arms-network-rahul-singh-19-arrested-10-pistols-20-magazines-two-minors-cover-december-18-2026-hi.mp3",
    "audioEn": null,
-   "district": "Gurugram",
-   "state": "Haryana",
    "hi": {
     "title": "2 नाबालिगों को दिल्ली घुमाने के बहाने लाया, बैग से निकलीं 10 देसी पिस्टल; खरगोन से गुरुग्राम आया 19 साल का सप्लायर गिरफ्तार",
     "summary": "गुरुग्राम पुलिस ने मध्य प्रदेश के खरगोन से आए 19 वर्षीय राहुल सिंह को अलीपुर बस स्टॉप के पास से गिरफ्तार कर उसके बैग से 10 देसी पिस्टल और 20 मैगजीन बरामद की हैं। पुलिस के मुताबिक हथियार गुरुग्राम, रेवाड़ी और रोहतक में सक्रिय अपराधियों तक पहुंचाए जाने थे और इसके बदले आरोपी को 6 लाख रुपये मिलने थे।"
@@ -3002,7 +2977,9 @@
    "en": {
     "title": "Brought two minors as cover, 10 pistols found in his bag; 19-year-old supplier from Khargone arrested in Gurugram",
     "summary": "Gurugram Police have arrested 19-year-old Rahul Singh, who had come from Madhya Pradesh's Khargone, near Alipur bus stop and recovered 10 country-made pistols and 20 magazines from his bag. Police say the weapons were to reach criminals active in Gurugram, Rewari and Rohtak, and the accused was to get Rs 6 lakh for the delivery."
-   }
+   },
+   "district": "Gurugram",
+   "state": "Haryana"
   },
   {
    "id": "odisha-cabinet-five-proposals-24x7-drinking-water-policy-free-textbooks-private-schools-virtual-classrooms-december-18-2026",
@@ -3037,8 +3014,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kasaragod-hosabettu-village-assistant-abhilash-arrested-rs-50000-bribe-vigilance-trap-land-demarcation-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kasaragod-hosabettu-village-assistant-abhilash-arrested-rs-50000-bribe-vigilance-trap-land-demarcation-december-18-2026-hi.mp3",
    "audioEn": null,
-   "district": "Kasaragod",
-   "state": "Kerala",
    "hi": {
     "title": "कासरगोड में 10 सेंट जमीन की नाप के लिए 50,000 रुपये रिश्वत लेते ग्राम सहायक गिरफ्तार",
     "summary": "कासरगोड के होसबेट्टू ग्राम कार्यालय के सहायक पी. सी. अभिलाष को सतर्कता विभाग ने जाल बिछाकर पकड़ा। आरोप है कि उसने 10 सेंट जमीन की नाप-सीमांकन और लंबित भू-कर के लिए 1 लाख रुपये मांगे थे और पहली किस्त के 50,000 रुपये लेते हुए पकड़ा गया।"
@@ -3046,7 +3021,9 @@
    "en": {
     "title": "Kasaragod village assistant arrested taking Rs 50,000 bribe to demarcate 10-cent plot",
     "summary": "P. C. Abhilash, a village assistant at the Hosabettu Village Office in Kasaragod, was caught in a Vigilance trap. He allegedly demanded Rs 1 lakh to measure and demarcate a 10-cent plot and clear pending land tax, and was held while accepting the first instalment of Rs 50,000."
-   }
+   },
+   "district": "Kasaragod",
+   "state": "Kerala"
   },
   {
    "id": "goa-fortune-7-casino-firing-sandip-chauhan-arrested-gwalior-rs-10-crore-extortion-december-18-2026",
@@ -3060,8 +3037,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/goa-fortune-7-casino-firing-sandip-chauhan-arrested-gwalior-rs-10-crore-extortion-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/goa-fortune-7-casino-firing-sandip-chauhan-arrested-gwalior-rs-10-crore-extortion-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/goa-fortune-7-casino-firing-sandip-chauhan-arrested-gwalior-rs-10-crore-extortion-december-18-2026-en.mp3",
-   "district": "North Goa",
-   "state": "Goa",
    "hi": {
     "title": "गोवा कैसीनो फायरिंग का आरोपी ग्वालियर से गिरफ्तार, मालिक से मांगे थे 10 करोड़ रुपये",
     "summary": "कलंगुटे के फॉर्च्यून 7 कैसीनो के बाहर 3 दिसंबर को हुई फायरिंग के मामले में आरोपी संदीप चौहान उर्फ निक्की ठाकुर को ग्वालियर से गिरफ्तार किया गया है। पुलिस के मुताबिक फायरिंग के बाद कैसीनो मालिक को फोन कर 10 करोड़ रुपये मांगे गए थे। दूसरा आरोपी हिमांशु गोस्वामी अभी फरार है।"
@@ -3069,7 +3044,9 @@
    "en": {
     "title": "Goa casino firing accused arrested from Gwalior, Rs 10 crore was demanded from owner",
     "summary": "Sandip Chauhan alias Nikki Thakur has been arrested from Gwalior in connection with the December 3 firing outside the Fortune 7 Casino in Calangute. Police said the casino owner was later threatened over the phone and asked to pay Rs 10 crore. A second accused, Himanshu Goswami, is still absconding."
-   }
+   },
+   "district": "North Goa",
+   "state": "Goa"
   },
   {
    "id": "kalyanpuri-east-delhi-hyundai-i10-pavement-crash-woman-55-killed-three-injured-indira-camp-december-18-2026",
@@ -3083,8 +3060,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kalyanpuri-east-delhi-hyundai-i10-pavement-crash-woman-55-killed-three-injured-indira-camp-december-18-2026.jpg",
    "audioHi": null,
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kalyanpuri-east-delhi-hyundai-i10-pavement-crash-woman-55-killed-three-injured-indira-camp-december-18-2026-en.mp3",
-   "district": "East Delhi",
-   "state": "Delhi",
    "hi": {
     "title": "कल्याणपुरी में फुटपाथ पर बैठे लोगों पर चढ़ी कार, 55 साल की महिला की मौत, 3 घायल",
     "summary": "पूर्वी दिल्ली के कल्याणपुरी में इंदिरा कैंप के ब्लॉक 18 के पास एक हुंडई आई10 कार सड़क से उतरकर फुटपाथ पर बैठे लोगों से जा टकराई। 55 साल की महिला की मौत हो गई, 3 लोग घायल हैं। पुलिस ने चालक को मौके से पकड़ लिया है।"
@@ -3092,7 +3067,9 @@
    "en": {
     "title": "Car rams people sitting on pavement in Kalyanpuri, 55-year-old woman killed, 3 injured",
     "summary": "A Hyundai i10 veered off the road near Block 18 of Indira Camp in east Delhi's Kalyanpuri and crashed into people sitting on a pavement. A 55-year-old woman died and 3 others were injured. Police apprehended the driver at the spot."
-   }
+   },
+   "district": "East Delhi",
+   "state": "Delhi"
   },
   {
    "id": "japan-hokkaido-earthquake-magnitude-7-2-no-tsunami-warning-betsukai-nemuro-december-18-2026",
@@ -3127,8 +3104,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/moga-councillor-factions-clash-firing-incumbent-harjit-singh-injured-ward-1-december-18-2026.jpg",
    "audioHi": null,
    "audioEn": null,
-   "district": "Moga",
-   "state": "Punjab",
    "hi": {
     "title": "मोगा में पार्षद गुटों के बीच ताबड़तोड़ फायरिंग, मौजूदा पार्षद समेत कई घायल",
     "summary": "नगर निगम मोगा के वार्ड नंबर 1 में मौजूदा पार्षद हरजीत सिंह और पूर्व पार्षद जसविंदर सिंह काका लंडेके के गुट आमने-सामने हो गए। गोलीबारी में हरजीत सिंह समेत दोनों पक्षों के कई लोग घायल हुए, पुलिस ने मामला दर्ज कर जांच शुरू कर दी है।"
@@ -3136,7 +3111,9 @@
    "en": {
     "title": "Firing as councillor factions clash in Moga, incumbent Harjit Singh among several injured",
     "summary": "Factions of incumbent councillor Harjit Singh and former councillor Jaswinder Singh Kaka Landeke came face to face in Ward No. 1 of Moga municipal corporation. Harjit Singh and several others from both sides were injured in the firing, and police have registered a case."
-   }
+   },
+   "district": "Moga",
+   "state": "Punjab"
   },
   {
    "id": "andhra-pradesh-sipb-clears-19-projects-rs-120826-crore-7926-jobs-aerogrid-anakapalli-december-18-2026",
@@ -3171,8 +3148,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gonda-fake-cement-factory-achalpur-1030-bags-sealed-branded-bags-nepal-ash-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-fake-cement-factory-achalpur-1030-bags-sealed-branded-bags-nepal-ash-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-fake-cement-factory-achalpur-1030-bags-sealed-branded-bags-nepal-ash-december-18-2026-en.mp3",
-   "district": "Gonda",
-   "state": "Uttar Pradesh",
    "hi": {
     "title": "गोंडा में नकली सीमेंट का गोदाम सील, ब्रांडेड बोरियों में भरी 1030 बोरियां बरामद",
     "summary": "वजीरगंज के अचलपुर में नेपाल की सस्ती सीमेंट में चीनी मिल की राख मिलाकर बिड़ला, अल्ट्राटेक और एसीसी की बोरियों में भरने का खेल पकड़ा गया। कंपनियों के प्रतिनिधियों ने माल नकली बताया, गोदाम सील कर दिया गया।"
@@ -3180,7 +3155,9 @@
    "en": {
     "title": "Fake cement warehouse sealed in Gonda, 1,030 bags packed in branded sacks seized",
     "summary": "In Achalpur of Wazirganj, cheap cement from Nepal was allegedly mixed with sugar-mill ash and packed into Birla, UltraTech and ACC sacks. Company representatives declared the stock fake and the warehouse was sealed."
-   }
+   },
+   "district": "Gonda",
+   "state": "Uttar Pradesh"
   },
   {
    "id": "vijayapura-nidagundi-autorickshaw-bus-collision-two-women-labourers-dead-12-injured-december-18-2026",
@@ -3194,8 +3171,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vijayapura-nidagundi-autorickshaw-bus-collision-two-women-labourers-dead-12-injured-december-18-2026.jpg",
    "audioHi": null,
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijayapura-nidagundi-autorickshaw-bus-collision-two-women-labourers-dead-12-injured-december-18-2026-en.mp3",
-   "district": "Vijayapura",
-   "state": "Karnataka",
    "hi": {
     "title": "विजयपुरा में ऑटोरिक्शा बस से टकराया, 2 महिला मजदूरों की मौत, 12 घायल",
     "summary": "निडागुंडी के पास बसवाना बागेवाड़ी रोड पर सरकारी बस और 3 पहिया वाहन की टक्कर में रेखा शिवप्पा चिम्मालगी और रुद्रम्मा रामन्ना मन्निकट्टी की अस्पताल में मौत हो गई। 11 महिला मजदूर और चालक घायल हैं।"
@@ -3203,7 +3178,9 @@
    "en": {
     "title": "Autorickshaw hits bus in Vijayapura, two women labourers dead, 12 injured",
     "summary": "Rekha Shivappa Chimmalagi and Rudramma Ramanna Mannikatti died in hospital after a government bus and a three-wheeler collided on Basavana Bagewadi Road near Nidagundi. Eleven women labourers and the driver were injured."
-   }
+   },
+   "district": "Vijayapura",
+   "state": "Karnataka"
   },
   {
    "id": "nalbari-wild-elephant-kills-70-year-old-shishuram-nath-nh27-blocked-protest-december-18-2026",
@@ -3217,8 +3194,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nalbari-wild-elephant-kills-70-year-old-shishuram-nath-nh27-blocked-protest-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nalbari-wild-elephant-kills-70-year-old-shishuram-nath-nh27-blocked-protest-december-18-2026-hi.mp3",
    "audioEn": null,
-   "district": "Nalbari",
-   "state": "Assam",
    "hi": {
     "title": "नलबाड़ी में जंगली हाथी के हमले में 70 साल के शिशुराम नाथ की मौत, गुस्साए लोगों ने NH-27 जाम किया",
     "summary": "असम के नलबाड़ी जिले के बार खानाजन गांव में घर के पास भूसा जमा कर रहे 70 साल के शिशुराम नाथ पर जंगली हाथी ने हमला कर दिया। अस्पताल में इलाज के दौरान उनकी मौत हो गई, जिसके बाद लोगों ने करीब 3 घंटे तक NH-27 बंद रखा।"
@@ -3226,7 +3201,9 @@
    "en": {
     "title": "Wild elephant kills 70-year-old Shishuram Nath in Nalbari, angry residents block NH-27 for hours",
     "summary": "A wild elephant attacked 70-year-old Shishuram Nath while he was stacking hay near his home in Bar Khanajan village of Assam's Nalbari district. He died during treatment, after which residents blocked NH-27 for about 3 hours."
-   }
+   },
+   "district": "Nalbari",
+   "state": "Assam"
   },
   {
    "id": "serchhip-mizoram-first-carbon-credit-project-community-land-restoration-december-18-2026",
@@ -3240,8 +3217,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/serchhip-mizoram-first-carbon-credit-project-community-land-restoration-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/serchhip-mizoram-first-carbon-credit-project-community-land-restoration-december-18-2026-hi.mp3",
    "audioEn": null,
-   "district": "Serchhip",
-   "state": "Mizoram",
    "hi": {
     "title": "मिज़ोरम का पहला कार्बन क्रेडिट प्रोजेक्ट सेरछिप से शुरू, जंगल बचाने पर गांवों को मिलेगी कमाई",
     "summary": "मिज़ोरम ने सेरछिप जिले से राज्य का पहला कार्बन क्रेडिट प्रोजेक्ट शुरू किया है। जंगल संरक्षण, ज़मीन सुधार और पेड़ लगाने से बनने वाले क्रेडिट बेचे जाएंगे, जिससे स्थानीय समुदायों को अतिरिक्त आय होगी।"
@@ -3249,7 +3224,9 @@
    "en": {
     "title": "Mizoram's first carbon credit project begins in Serchhip, villages to earn from protecting forests",
     "summary": "Mizoram has launched the state's first carbon credit project from Serchhip district. Credits generated through forest conservation, land restoration and tree plantation will be traded, giving local communities an additional income."
-   }
+   },
+   "district": "Serchhip",
+   "state": "Mizoram"
   },
   {
    "id": "west-bengal-adani-2500-mw-green-power-deal-rs-50000-crore-investment-karan-adani-december-18-2026",
@@ -3326,8 +3303,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mohammed-siraj-firmly-in-india-2027-world-cup-plans-bahutule-bumrah-arshdeep-december-18-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mohammed-siraj-firmly-in-india-2027-world-cup-plans-bahutule-bumrah-arshdeep-december-18-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mohammed-siraj-firmly-in-india-2027-world-cup-plans-bahutule-bumrah-arshdeep-december-18-2026-en.mp3",
-   "district": "Ahmedabad",
-   "state": "Gujarat",
    "hi": {
     "title": "सिराज 2027 विश्व कप की योजना में पूरी तरह शामिल, बुमराह के साथ घातक जोड़ी: कोच बाहुतुले",
     "summary": "स्पिन गेंदबाज़ी कोच साईराज बाहुतुले ने अहमदाबाद में कहा कि मोहम्मद सिराज विश्व कप की दौड़ में मजबूती से बने हुए हैं। भारत श्रीलंका के खिलाफ तीसरे वनडे से पहले संयोजनों का प्रयोग जारी रखेगा।"
@@ -3335,7 +3310,32 @@
    "en": {
     "title": "Mohammed Siraj firmly in India's 2027 World Cup plans, lethal with Bumrah: coach Bahutule",
     "summary": "Spin bowling coach Sairaj Bahutule said in Ahmedabad that Mohammed Siraj remains firmly in contention for the World Cup. India will keep experimenting with combinations before the third ODI against Sri Lanka."
-   }
+   },
+   "district": "Ahmedabad",
+   "state": "Gujarat"
+  },
+  {
+   "id": "vizianagaram-sp-damodar-dalit-atrocity-cases-swift-action-30-legal-clinic-december-18-2026",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-18T18:55:58+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vizianagaram-sp-damodar-dalit-atrocity-cases-swift-action-30-legal-clinic-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vizianagaram-sp-damodar-dalit-atrocity-cases-swift-action-30-legal-clinic-december-18-2026-hi.mp3",
+   "audioEn": null,
+   "hi": {
+    "title": "विज़ियानगरम में दलित अत्याचार के मामलों पर एसपी का सख्त निर्देश, थानों को तुरंत कार्रवाई का आदेश, कानूनी शिविर में 30 मामले रखे गए",
+    "summary": "विज़ियानगरम के एसपी ए. आर. दामोदर ने सभी थाना प्रभारियों को जातिगत भेदभाव, छुआछूत और हिंसा के मामलों में तुरंत मदद का निर्देश दिया है। हाशिए के वर्गों के लिए लगे कानूनी शिविर में दलित पीड़ितों के करीब 30 मामलों पर चर्चा हुई।"
+   },
+   "en": {
+    "title": "Vizianagaram SP orders swift police action in Dalit atrocity cases, 30 cases taken up at legal clinic",
+    "summary": "Vizianagaram SP A.R. Damodar said all station house officers have been told to act swiftly when Dalits face caste discrimination, untouchability or violence. Nearly 30 cases involving Dalit victims were discussed at a legal clinic for marginalised sections."
+   },
+   "district": "Vizianagaram",
+   "state": "Andhra Pradesh"
   }
  ]
 }
