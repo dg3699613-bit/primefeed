@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-19T06:49:42+05:30",
+ "updatedAt": "2026-12-19T07:01:31+05:30",
  "articles": [
+  {
+   "id": "bharuch-10608-liquor-bottles-rs-3360-lakh-truck-seized-delhi-mumbai-expressway-kukarwada-december-18-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-19T07:01:31+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bharuch-10608-liquor-bottles-rs-3360-lakh-truck-seized-delhi-mumbai-expressway-kukarwada-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bharuch-10608-liquor-bottles-rs-3360-lakh-truck-seized-delhi-mumbai-expressway-kukarwada-december-18-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bharuch-10608-liquor-bottles-rs-3360-lakh-truck-seized-delhi-mumbai-expressway-kukarwada-december-18-2026-en.mp3",
+   "district": "Bharuch",
+   "state": "Gujarat",
+   "hi": {
+    "title": "भरूच में एक्सप्रेसवे पर शराब से भरा ट्रक पकड़ा, 10,608 बोतलें जब्त, कुल 54.65 लाख रुपये का माल कब्जे में",
+    "summary": "गुजरात के भरूच जिले में स्टेट मॉनिटरिंग यूनिट ने दिल्ली-मुंबई एक्सप्रेसवे पर कुकरवाड़ा गांव के पास एक ट्रक रोककर उसमें छिपाई गई 10,608 शराब और बीयर की बोतलें जब्त कीं, जिनकी कीमत 33.60 लाख रुपये बताई गई है। ट्रक समेत कुल 54,65,190 रुपये का माल कब्जे में लिया गया और राजस्थान के ट्रक चालक आरोपी को हिरासत में लिया गया। पुलिस के मुताबिक यह खेप वापी से अहमदाबाद पहुंचाई जानी थी।"
+   },
+   "en": {
+    "title": "Liquor-laden truck seized on expressway in Bharuch, 10,608 bottles worth Rs 33.60 lakh recovered",
+    "summary": "The State Monitoring Unit stopped a truck near Kukarwada village on the Delhi-Mumbai Expressway in Gujarat's Bharuch district and seized 10,608 bottles of liquor and beer hidden in it, valued at Rs 33.60 lakh. Goods worth Rs 54,65,190 in all, including the truck, were taken into custody and the Rajasthan truck driver, an accused in the case, was detained. Police say the consignment was to be delivered from Vapi to Ahmedabad."
+   }
+  },
+  {
+   "id": "madhya-pradesh-obc-reservation-14-percent-government-recruitment-87-13-formula-ends-december-18-2026",
+   "category": "Rozgar",
+   "sub": "Sarkari Naukri",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-19T07:01:31+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/madhya-pradesh-obc-reservation-14-percent-government-recruitment-87-13-formula-ends-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madhya-pradesh-obc-reservation-14-percent-government-recruitment-87-13-formula-ends-december-18-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madhya-pradesh-obc-reservation-14-percent-government-recruitment-87-13-formula-ends-december-18-2026-en.mp3",
+   "hi": {
+    "title": "मध्य प्रदेश में सरकारी भर्तियों में ओबीसी को अब 14 प्रतिशत आरक्षण, 87-13 फॉर्मूला खत्म, पुरानी नियुक्तियां सुरक्षित",
+    "summary": "मध्य प्रदेश सरकार ने आदेश जारी कर कहा है कि सुप्रीम कोर्ट का फैसला आने तक प्रदेश की सरकारी भर्तियों में ओबीसी वर्ग को 14 प्रतिशत आरक्षण मिलेगा और 87-13 फॉर्मूला खत्म कर दिया गया है। मार्च 2019 से सितंबर 2022 के बीच 27 प्रतिशत आरक्षण से हुई नियुक्तियां रद्द नहीं होंगी, उनका समायोजन अगली 3 भर्ती प्रक्रियाओं में होगा। कांग्रेस ने सरकार पर ओबीसी युवाओं के साथ धोखे का आरोप लगाया है।"
+   },
+   "en": {
+    "title": "MP government jobs to have 14 per cent OBC reservation, 87-13 formula ends, old appointments safe",
+    "summary": "The Madhya Pradesh government has issued an order saying the OBC category will get 14 per cent reservation in state government recruitments until the Supreme Court decides, and the 87-13 formula has been ended. Appointments made between March 2019 and September 2022 under 27 per cent reservation will not be cancelled, and their adjustment will be done over the next 3 recruitment processes. The Congress has accused the government of betraying OBC youth."
+   }
+  },
   {
    "id": "jhabua-tarkhedi-farmers-march-collector-office-irrigation-water-rabi-crops-december-18-2026",
    "category": "Agriculture",
@@ -3301,52 +3345,6 @@
    "en": {
     "title": "Srinagar: Police attaches Rs 10.15 crore properties in six NDPS cases",
     "summary": "Srinagar Police has initiated attachment and seizure proceedings against immovable properties worth over Rs 10.15 crore in six NDPS cases. The action was carried out through five police stations against assets suspected to have been bought with drug proceeds."
-   }
-  },
-  {
-   "id": "puducherry-film-producer-ravindhar-chandrasekaran-arrested-rs-884-crore-dental-college-cyber-fraud-december-18-2026",
-   "category": "Crime & Law",
-   "sub": "Cyber Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T15:48:21+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/puducherry-film-producer-ravindhar-chandrasekaran-arrested-rs-884-crore-dental-college-cyber-fraud-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puducherry-film-producer-ravindhar-chandrasekaran-arrested-rs-884-crore-dental-college-cyber-fraud-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puducherry-film-producer-ravindhar-chandrasekaran-arrested-rs-884-crore-dental-college-cyber-fraud-december-18-2026-en.mp3",
-   "district": "Puducherry",
-   "state": "Puducherry",
-   "hi": {
-    "title": "पुडुचेरी: डेंटल कॉलेज के 8.84 करोड़ रुपये के साइबर फ्रॉड में फिल्म निर्माता रविंदर चंद्रशेखरन गिरफ्तार",
-    "summary": "पुडुचेरी साइबर क्राइम पुलिस ने सरकारी डेंटल कॉलेज के खाते से 8.84 करोड़ रुपये उड़ाने के मामले में फिल्म निर्माता रविंदर चंद्रशेखरन समेत 3 लोगों को गिरफ्तार किया है। पुलिस अब तक करीब 4 करोड़ रुपये बरामद कर चुकी है।"
-   },
-   "en": {
-    "title": "Puducherry: Film producer Ravindhar Chandrasekaran arrested in Rs 8.84 crore dental college cyber fraud",
-    "summary": "Puducherry Cyber Crime police have arrested film producer Ravindhar Chandrasekaran and two others over the siphoning of Rs 8.84 crore from the Government Dental College account. Nearly Rs 4 crore has been recovered so far."
-   }
-  },
-  {
-   "id": "rangareddy-fire-15th-floor-flat-kismatpur-hyderabad-two-pet-dogs-die-december-18-2026",
-   "category": "State & Local",
-   "sub": "South India",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-18T15:48:21+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rangareddy-fire-15th-floor-flat-kismatpur-hyderabad-two-pet-dogs-die-december-18-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rangareddy-fire-15th-floor-flat-kismatpur-hyderabad-two-pet-dogs-die-december-18-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rangareddy-fire-15th-floor-flat-kismatpur-hyderabad-two-pet-dogs-die-december-18-2026-en.mp3",
-   "district": "Rangareddy",
-   "state": "Telangana",
-   "hi": {
-    "title": "हैदराबाद: किस्मतपुर में 15वीं मंजिल के फ्लैट में आग, अंदर बंद 2 पालतू कुत्तों की मौत",
-    "summary": "राजेंद्रनगर इलाके के किस्मतपुर में शुक्रवार सुबह एक ऊंची इमारत की 15वीं मंजिल के फ्लैट में आग लग गई। फ्लैट में कोई नहीं था, लेकिन अंदर बंद 2 पालतू कुत्तों की मौत हो गई। पुलिस को शॉर्ट सर्किट का शक है।"
-   },
-   "en": {
-    "title": "Hyderabad: Fire in 15th-floor flat at Kismatpur, two pet dogs trapped inside die",
-    "summary": "A fire broke out in a 15th-floor flat at Kismatpur in Rajendranagar on Friday morning. No one was inside the locked flat, but two pet dogs trapped in the house died. Police suspect an electrical short circuit."
    }
   }
  ]
