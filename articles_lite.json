@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-20T20:28:37+05:30",
+ "updatedAt": "2026-12-20T20:43:01+05:30",
  "articles": [
+  {
+   "id": "jammu-nia-court-fresh-non-bailable-warrants-rouf-azgar-six-others-nagrota-red-corner-december-20-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-20T20:43:01+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Jammu",
+   "state": "Jammu and Kashmir",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jammu-nia-court-fresh-non-bailable-warrants-rouf-azgar-six-others-nagrota-red-corner-december-20-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jammu-nia-court-fresh-non-bailable-warrants-rouf-azgar-six-others-nagrota-red-corner-december-20-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jammu-nia-court-fresh-non-bailable-warrants-rouf-azgar-six-others-nagrota-red-corner-december-20-2026-en.mp3",
+   "hi": {
+    "title": "नागरोटा हमला: जैश उप प्रमुख रऊफ अजगर समेत 7 फरार आरोपियों के खिलाफ नए गैर-जमानती वारंट, रेड कॉर्नर नोटिस का रास्ता खुलेगा",
+    "summary": "जम्मू की विशेष एनआईए अदालत ने 2016 के नागरोटा सेना शिविर हमले के मामले में जैश-ए-मोहम्मद के उप प्रमुख मौलाना अब्दुल रऊफ अजगर समेत 7 फरार आरोपियों के खिलाफ नए गैर-जमानती वारंट जारी करने का आदेश दिया है, ताकि इंटरपोल रेड कॉर्नर नोटिस की प्रक्रिया आगे बढ़ सके।"
+   },
+   "en": {
+    "title": "Nagrota attack: Fresh non-bailable warrants against Jaish deputy chief Rouf Azgar and 6 others, path opens for Red Corner Notices",
+    "summary": "A special NIA court in Jammu has ordered fresh non-bailable warrants against seven absconding accused, including Jaish-e-Mohammed deputy chief Maulana Abdul Rouf Azgar, in the 2016 Nagrota Army camp attack case, clearing the way for Interpol Red Corner Notices."
+   }
+  },
+  {
+   "id": "bengaluru-airport-ncb-seizes-101-4-kg-hybrid-ganja-rs-36-crore-10-arrested-bangkok-december-20-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-20T20:43:01+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Bengaluru Rural",
+   "state": "Karnataka",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bengaluru-airport-ncb-seizes-101-4-kg-hybrid-ganja-rs-36-crore-10-arrested-bangkok-december-20-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bengaluru-airport-ncb-seizes-101-4-kg-hybrid-ganja-rs-36-crore-10-arrested-bangkok-december-20-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bengaluru-airport-ncb-seizes-101-4-kg-hybrid-ganja-rs-36-crore-10-arrested-bangkok-december-20-2026-en.mp3",
+   "hi": {
+    "title": "बेंगलुरु एयरपोर्ट पर 36 करोड़ से अधिक का 101.4 किलो हाइब्रिड गांजा जब्त, बैंकॉक से आई खेप के मामले में 10 गिरफ्तार",
+    "summary": "एनसीबी की बेंगलुरु इकाई ने केम्पेगौड़ा अंतरराष्ट्रीय हवाई अड्डे पर 15 दिनों में 101.4 किलो हाइब्रिड गांजा जब्त कर 10 लोगों को गिरफ्तार किया है। तस्कर बैग से पहचान टैग हटाकर उसे लावारिस छोड़ देते थे और अंदर जीपीएस उपकरण छिपा होता था।"
+   },
+   "en": {
+    "title": "101.4 kg hybrid ganja worth over Rs 36 crore seized at Bengaluru airport, 10 arrested in Bangkok smuggling cases",
+    "summary": "The NCB's Bengaluru unit seized 101.4 kg of hybrid ganja at Kempegowda International Airport over 15 days and arrested 10 persons. Traffickers removed baggage tags, abandoned the bags at the carousel and hid GPS trackers inside them."
+   }
+  },
   {
    "id": "panchmahal-asi-balvant-bariya-body-found-achhala-forest-godhra-family-panel-postmortem-december-20-2026",
    "category": "Crime & Law",
@@ -326,7 +372,7 @@
    "category": "World",
    "sub": "Middle East",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "publishedAt": "2026-12-20T19:11:57+05:30",
    "source": "PrimeFeed Desk",
@@ -3351,50 +3397,6 @@
    "en": {
     "title": "Patna airport flight schedule changed due to dense fog, first departure at 11:25 am, new timetable till December 31",
     "summary": "A new flight schedule has been issued for Patna airport because of dense fog and low visibility, and it will remain in force till December 31. A total of 34 pairs of flights will now operate from Patna, six pairs fewer than the November schedule."
-   }
-  },
-  {
-   "id": "madhya-pradesh-first-tet-exam-today-33834-teachers-93-centres-supreme-court-directive-december-20-2026",
-   "category": "Education",
-   "sub": "Govt Exams",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-20T07:21:14+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/madhya-pradesh-first-tet-exam-today-33834-teachers-93-centres-supreme-court-directive-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madhya-pradesh-first-tet-exam-today-33834-teachers-93-centres-supreme-court-directive-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madhya-pradesh-first-tet-exam-today-33834-teachers-93-centres-supreme-court-directive-december-20-2026-en.mp3",
-   "hi": {
-    "title": "मध्य प्रदेश में आज पहली बार शिक्षकों की टीईटी परीक्षा, 1.45 लाख में से सिर्फ 33,834 शिक्षक शामिल होंगे",
-    "summary": "सुप्रीम कोर्ट के निर्देश के बाद मध्य प्रदेश में रविवार को पहली बार शिक्षक पात्रता परीक्षा हो रही है। 93 केंद्रों पर होने वाली इस परीक्षा में 33,834 शिक्षक शामिल होंगे, जबकि पात्र शिक्षकों की संख्या 1.45 लाख है।"
-   },
-   "en": {
-    "title": "Madhya Pradesh holds first TET for teachers today, only 33,834 of 1.45 lakh eligible teachers to appear",
-    "summary": "Madhya Pradesh is holding the Teacher Eligibility Test for the first time on Sunday following the Supreme Court directive. A total of 33,834 teachers will appear at 93 centres, while 1.45 lakh teachers are eligible."
-   }
-  },
-  {
-   "id": "mangaluru-ccb-seizes-3-kg-mdma-worth-rs-3-crore-brought-from-delhi-for-new-year-sale-december-19-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "source": "PrimeFeed Desk",
-   "district": "Dakshina Kannada",
-   "state": "Karnataka",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mangaluru-ccb-seizes-3-kg-mdma-worth-rs-3-crore-brought-from-delhi-for-new-year-sale-december-19-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mangaluru-ccb-seizes-3-kg-mdma-worth-rs-3-crore-brought-from-delhi-for-new-year-sale-december-19-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mangaluru-ccb-seizes-3-kg-mdma-worth-rs-3-crore-brought-from-delhi-for-new-year-sale-december-19-2026-en.mp3",
-   "publishedAt": "2026-12-20T07:13:10+05:30",
-   "hi": {
-    "title": "मंगलुरु में नए साल की बिक्री के लिए दिल्ली से लाई गई 3 किलो एमडीएमए पकड़ी गई, कीमत 3 करोड़ रुपये, 25 साल का आरोपी गिरफ्तार",
-    "summary": "मंगलुरु सीसीबी पुलिस ने कूलूर के पास 25 साल के आरोपी को गिरफ्तार कर उसके पास से करीब 3 किलो एमडीएमए बरामद की है। पुलिस के मुताबिक यह खेप दिल्ली से लाई गई थी और नए साल के जश्न में लोगों और छात्रों को बेची जानी थी।"
-   },
-   "en": {
-    "title": "Mangaluru CCB seizes 3 kg MDMA worth Rs 3 crore brought from Delhi for New Year sale, 25-year-old arrested",
-    "summary": "Mangaluru CCB police have arrested a 25-year-old accused near Kuloor and seized about 3 kg of MDMA from him. Police say the consignment was brought from Delhi and was to be sold to the public and students during New Year celebrations."
    }
   }
  ]
