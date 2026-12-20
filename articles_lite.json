@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-21T05:07:17+05:30",
+ "updatedAt": "2026-12-21T05:19:38+05:30",
  "articles": [
+  {
+   "id": "tiruvallur-ammonia-leak-18-workers-died-dormitory-28-feet-valve-tnpcb-report-ngt-december-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-21T05:19:38+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tiruvallur-ammonia-leak-18-workers-died-dormitory-28-feet-valve-tnpcb-report-ngt-december-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tiruvallur-ammonia-leak-18-workers-died-dormitory-28-feet-valve-tnpcb-report-ngt-december-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tiruvallur-ammonia-leak-18-workers-died-dormitory-28-feet-valve-tnpcb-report-ngt-december-2026-en.mp3",
+   "district": "Tiruvallur",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "तिरुवल्लुर: 18 मजदूरों की मौत वाले अमोनिया रिसाव में छात्रावास वाल्व से सिर्फ 28 फीट दूर था, रिपोर्ट में खुलासा",
+    "summary": "टीएनपीसीबी की एनजीटी को सौंपी रिपोर्ट के मुताबिक तिरुवल्लुर की सीफूड यूनिट में गैस अलार्म, स्प्रिंकलर और हाइड्रेंट नहीं थे, जबकि दिसंबर 2025 के निरीक्षण में करीब 20 उल्लंघन पहले ही पकड़े जा चुके थे। हादसे से 11 सप्ताह पहले यूनिट की अनुमति मार्च 2028 तक बढ़ा दी गई थी।"
+   },
+   "en": {
+    "title": "Tiruvallur: Dormitory was just 28 feet from failed valve in ammonia leak that killed 18 workers, report reveals",
+    "summary": "The TNPCB report to the NGT says the Tiruvallur seafood unit had no gas alarms, sprinklers or hydrants, though a December 2025 inspection had already flagged about 20 violations. The unit's consent had been renewed till March 2028 just 11 weeks before the accident."
+   }
+  },
   {
    "id": "sikar-national-lok-adalat-113673-cases-settled-rs-1317-crore-awards-16-benches-december-20-2026",
    "category": "Crime & Law",
@@ -3385,27 +3408,6 @@
    "en": {
     "title": "Chinakuri mine blast: 2 more arrested for destroying evidence, total arrests 8, Adhir Chowdhury stopped from visiting mine",
     "summary": "In the Chinakuri coal mine blast case in Paschim Bardhaman, police have arrested Rajib Das alias Shivam and Anil Turaha for allegedly destroying evidence, taking total arrests to 8. Congress leader Adhir Ranjan Chowdhury was meanwhile stopped by police from heading to the mine site."
-   }
-  },
-  {
-   "id": "india-summons-pakistan-diplomat-over-ferozepur-border-infiltration-180-metres-4-kg-heroin-december-20-2026",
-   "category": "India",
-   "sub": "Defence",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-20T15:15:45+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-summons-pakistan-diplomat-over-ferozepur-border-infiltration-180-metres-4-kg-heroin-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-summons-pakistan-diplomat-over-ferozepur-border-infiltration-180-metres-4-kg-heroin-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-summons-pakistan-diplomat-over-ferozepur-border-infiltration-180-metres-4-kg-heroin-december-20-2026-en.mp3",
-   "hi": {
-    "title": "भारत ने पाकिस्तानी राजनयिक को तलब किया, फिरोजपुर सीमा पर 180 मीटर अंदर घुसे हथियारबंद घुसपैठिए पर कड़ा विरोध",
-    "summary": "विदेश मंत्रालय ने नई दिल्ली स्थित पाकिस्तान उच्चायोग के वरिष्ठ राजनयिक को बुलाकर कड़ा विरोध दर्ज कराया है। भारत का कहना है कि 17 दिसंबर को एक हथियारबंद व्यक्ति कोहरे की आड़ में सीमा पार कर 180 मीटर अंदर आया और बीएसएफ गश्ती दल पर गोली चलाई।"
-   },
-   "en": {
-    "title": "India summons Pakistan diplomat over Ferozepur border infiltration, armed intruder came 180 metres inside",
-    "summary": "The foreign ministry called in a senior diplomat of the Pakistan High Commission in New Delhi and lodged a strong protest. India says an armed man crossed the border under cover of fog on 17 December, came 180 metres inside and fired on a BSF patrol."
    }
   }
  ]
