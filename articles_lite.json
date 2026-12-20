@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-20T17:08:46+05:30",
+ "updatedAt": "2026-12-20T17:18:29+05:30",
  "articles": [
+  {
+   "id": "bhopal-metro-bada-bagh-graveyard-aimim-mohsin-ali-khan-arrested-atif-aqeel-house-arrest-december-20-2026",
+   "category": "Politics",
+   "sub": "Regional Parties",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-20T17:18:29+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhopal-metro-bada-bagh-graveyard-aimim-mohsin-ali-khan-arrested-atif-aqeel-house-arrest-december-20-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhopal-metro-bada-bagh-graveyard-aimim-mohsin-ali-khan-arrested-atif-aqeel-house-arrest-december-20-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhopal-metro-bada-bagh-graveyard-aimim-mohsin-ali-khan-arrested-atif-aqeel-house-arrest-december-20-2026-en.mp3",
+   "district": "Bhopal",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "भोपाल मेट्रो विवाद: बड़े बाग कब्रिस्तान के पास हंगामे के बाद एआईएमआईएम प्रदेश अध्यक्ष मोहसिन अली खान गिरफ्तार, विधायक आतिफ अकील नजरबंद",
+    "summary": "भोपाल में ऑरेंज लाइन मेट्रो के अंडरग्राउंड रूट को लेकर बड़े बाग शाही कब्रिस्तान के पास विवाद गहरा गया है। पुलिस ने एआईएमआईएम प्रदेश अध्यक्ष मोहसिन अली खान को गिरफ्तार कर लिया, जबकि कांग्रेस विधायक आतिफ अकील और कार्यकर्ताओं को नजरबंद किया गया है।"
+   },
+   "en": {
+    "title": "Bhopal Metro row: AIMIM state chief Mohsin Ali Khan arrested, MLA Atif Aqeel under house arrest over Bada Bagh graveyard tunnel",
+    "summary": "The dispute over Bhopal Metro's underground route near the Bada Bagh Shahi graveyard deepened on Sunday. Police arrested AIMIM state president Mohsin Ali Khan, while Congress MLA Atif Aqeel and his supporters were detained and kept under house arrest."
+   }
+  },
+  {
+   "id": "patna-vedanta-anil-agarwal-rs-1-lakh-crore-investment-bihar-bhagalpur-buxar-gaya-ipl-team-december-20-2026",
+   "category": "Business",
+   "sub": "Economy",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-20T17:18:29+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/patna-vedanta-anil-agarwal-rs-1-lakh-crore-investment-bihar-bhagalpur-buxar-gaya-ipl-team-december-20-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patna-vedanta-anil-agarwal-rs-1-lakh-crore-investment-bihar-bhagalpur-buxar-gaya-ipl-team-december-20-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patna-vedanta-anil-agarwal-rs-1-lakh-crore-investment-bihar-bhagalpur-buxar-gaya-ipl-team-december-20-2026-en.mp3",
+   "district": "Patna",
+   "state": "Bihar",
+   "hi": {
+    "title": "पटना: वेदांता का बिहार में 1 लाख करोड़ रुपये निवेश का एलान, भागलपुर-बक्सर में इकाइयां और बिहार की अपनी आईपीएल टीम की भी बात",
+    "summary": "वेदांता समूह के चेयरमैन अनिल अग्रवाल ने पटना में बिहार में करीब 1 लाख करोड़ रुपये निवेश की योजना बताई। भागलपुर-बक्सर क्षेत्र में औद्योगिक इकाइयां, गया के पास क्रिटिकल मिनरल की तलाश और बिहार की अपनी आईपीएल टीम व भव्य स्टेडियम का प्रस्ताव भी उन्होंने रखा।"
+   },
+   "en": {
+    "title": "Patna: Vedanta announces Rs 1 lakh crore investment plan for Bihar, pitches units in Bhagalpur-Buxar and an IPL team for the state",
+    "summary": "Vedanta chairman Anil Agarwal announced plans to invest around Rs 1 lakh crore in Bihar, with industrial units along the Bhagalpur-Buxar corridor, critical mineral exploration near Gaya, and a pitch for Bihar's own IPL team and a world-class stadium."
+   }
+  },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/solapur-bjp-worker-sangramsinh-dupade-killed-sharp-weapon-kolegaon-malshiras-land-dispute-december-20-2026-en.mp3",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/solapur-bjp-worker-sangramsinh-dupade-killed-sharp-weapon-kolegaon-malshiras-land-dispute-december-20-2026-hi.mp3",
@@ -458,7 +504,7 @@
    "category": "Crime & Law",
    "sub": "Police & Crime",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "district": "Paschim Bardhaman",
    "state": "West Bengal",
@@ -3343,50 +3389,6 @@
    "en": {
     "title": "Madurai Central Prison: 6 grams of ganja seized from life convict Dharma Muneeswaran, NDPS case registered",
     "summary": "A search on a tip-off inside Madurai Central Prison led guards to 6 grams of ganja hidden in a plastic cover inside life convict Dharma Muneeswaran's towel. On a prison officer's complaint, Karimedu police have registered a case under two provisions, including the NDPS Act."
-   }
-  },
-  {
-   "id": "tel-aviv-netanyahu-supporters-block-ayalon-highway-fires-10-police-injured-11-arrested-december-19-2026",
-   "category": "World",
-   "sub": "Middle East",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-20T04:21:56+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tel-aviv-netanyahu-supporters-block-ayalon-highway-fires-10-police-injured-11-arrested-december-19-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tel-aviv-netanyahu-supporters-block-ayalon-highway-fires-10-police-injured-11-arrested-december-19-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tel-aviv-netanyahu-supporters-block-ayalon-highway-fires-10-police-injured-11-arrested-december-19-2026-en.mp3",
-   "hi": {
-    "title": "तेल अवीव में नेतन्याहू समर्थकों ने हाईवे जाम कर लगाई आग, 10 पुलिसकर्मी घायल, 11 गिरफ्तार",
-    "summary": "इजरायल के तेल अवीव में पूर्व प्रधानमंत्री बेंजामिन नेतन्याहू के समर्थकों ने लगातार दूसरे शनिवार प्रधानमंत्री गादी आइसनकोट की नई सरकार के खिलाफ प्रदर्शन किया। प्रदर्शनकारियों ने आयालोन हाईवे जाम कर आग लगाई और पुलिस पर पत्थर व आतिशबाजी फेंकी, जिसमें कम से कम 10 पुलिसकर्मी घायल हुए और 11 लोग गिरफ्तार किए गए।"
-   },
-   "en": {
-    "title": "Tel Aviv: Netanyahu supporters block highway, light fires; 10 police injured, 11 arrested",
-    "summary": "Supporters of former prime minister Benjamin Netanyahu protested for the second straight Saturday against Prime Minister Gadi Eisenkot's new government in Tel Aviv. Protesters blocked the Ayalon Highway, lit fires and hurled stones and fireworks at police, injuring at least 10 officers, while 11 people were arrested."
-   }
-  },
-  {
-   "id": "gurugram-police-dog-squad-combing-operation-three-zones-gadoli-basai-no-drugs-found-december-19-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-20T04:09:21+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gurugram-police-dog-squad-combing-operation-three-zones-gadoli-basai-no-drugs-found-december-19-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-police-dog-squad-combing-operation-three-zones-gadoli-basai-no-drugs-found-december-19-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-police-dog-squad-combing-operation-three-zones-gadoli-basai-no-drugs-found-december-19-2026-en.mp3",
-   "district": "Gurugram",
-   "state": "Haryana",
-   "hi": {
-    "title": "गुरुग्राम: डॉग स्क्वाड के साथ पुलिस का बड़ा सर्च ऑपरेशन, 3 जोन में संदिग्ध ठिकानों की तलाशी",
-    "summary": "गुरुग्राम पुलिस ने नशा तस्करी और आपराधिक गतिविधियों पर रोक के लिए डॉग स्क्वाड के साथ शहर के 3 संवेदनशील इलाकों में कॉम्बिंग ऑपरेशन चलाया। गाडौली गांव, बावरियों की झुग्गी और बसई सेक्टर-9 समेत कई जगहों की तलाशी ली गई, लेकिन कोई नशीला पदार्थ या आपत्तिजनक सामान नहीं मिला।"
-   },
-   "en": {
-    "title": "Gurugram: Police launch big search operation with dog squads, suspicious spots checked in 3 zones",
-    "summary": "Gurugram Police carried out a combing operation with dog squads in 3 sensitive areas of the city to curb drug trafficking and criminal activity. Gadoli village, the Bawariya slum and Basai Sector-9 were among the places searched, but no narcotics or objectionable material was found."
    }
   }
  ]
