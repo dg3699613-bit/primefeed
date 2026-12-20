@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-20T11:11:06+05:30",
+ "updatedAt": "2026-12-20T11:18:43+05:30",
  "articles": [
+  {
+   "id": "hardoi-dahi-village-woman-killed-animal-attack-tiger-suspected-forest-department-drone-december-20-2026",
+   "category": "State & Local",
+   "sub": "Uttar Pradesh",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "source": "PrimeFeed Desk",
+   "district": "Hardoi",
+   "state": "Uttar Pradesh",
+   "publishedAt": "2026-12-20T11:18:43+05:30",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hardoi-dahi-village-woman-killed-animal-attack-tiger-suspected-forest-department-drone-december-20-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hardoi-dahi-village-woman-killed-animal-attack-tiger-suspected-forest-department-drone-december-20-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hardoi-dahi-village-woman-killed-animal-attack-tiger-suspected-forest-department-drone-december-20-2026-en.mp3",
+   "hi": {
+    "title": "हरदोई: डही गांव में जानवर के हमले में महिला की मौत, ग्रामीणों को बाघ की आशंका, वन विभाग ने ड्रोन से निगरानी बढ़ाई",
+    "summary": "हरदोई के बेनीगंज कोतवाली क्षेत्र के डही गांव में शनिवार शाम एक महिला का शव खेत के पास मिला। ग्रामीण हमलावर जानवर के बाघ होने की आशंका जता रहे हैं, लेकिन वन विभाग ने अभी इसकी पुष्टि नहीं की है और ड्रोन से इलाके की निगरानी की जा रही है।"
+   },
+   "en": {
+    "title": "Hardoi: Woman killed in animal attack in Dahi village, villagers suspect tiger, forest department steps up drone watch",
+    "summary": "A woman's body was found near a field in Dahi village under Beniganj police station area of Hardoi on Saturday evening. Villagers suspect the attacking animal was a tiger, but the forest department has not confirmed this yet and is monitoring the area with drones."
+   }
+  },
+  {
+   "id": "kolkata-tata-steel-world-25k-geay-alemayehu-win-titles-loodhi-dhyani-top-indians-december-20-2026",
+   "category": "Cricket & Sports",
+   "sub": "Athletics",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "source": "PrimeFeed Desk",
+   "district": "Kolkata",
+   "state": "West Bengal",
+   "publishedAt": "2026-12-20T11:18:43+05:30",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kolkata-tata-steel-world-25k-geay-alemayehu-win-titles-loodhi-dhyani-top-indians-december-20-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-tata-steel-world-25k-geay-alemayehu-win-titles-loodhi-dhyani-top-indians-december-20-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-tata-steel-world-25k-geay-alemayehu-win-titles-loodhi-dhyani-top-indians-december-20-2026-en.mp3",
+   "hi": {
+    "title": "कोलकाता 25के: गेय ने 2 सेकंड से जीता पुरुष खिताब, अलेमायेहु महिला चैंपियन, लूधी और ध्यानी भारतीयों में आगे",
+    "summary": "टाटा स्टील वर्ल्ड 25के कोलकाता में तंजानिया के गैब्रियल गेराल्ड गेय ने 1 घंटा 12 मिनट 2 सेकंड में पुरुष अंतरराष्ट्रीय खिताब जीता, जबकि इथियोपिया की मेसेलेच अलेमायेहु 1 घंटा 18 मिनट 58 सेकंड में महिला चैंपियन बनीं। भारतीयों में दिनेश लूधी और अंकिता ध्यानी सबसे आगे रहे।"
+   },
+   "en": {
+    "title": "Kolkata 25K: Geay wins men's title by 2 seconds, Alemayehu is women's champion, Loodhi and Dhyani lead Indians",
+    "summary": "Tanzania's Gabriel Gerald Geay won the men's international title at the Tata Steel World 25K Kolkata in 1 hour 12 minutes 2 seconds, while Ethiopia's Meselech Alemayehu became the women's champion in 1 hour 18 minutes 58 seconds. Dinesh Loodhi and Ankita Dhyani were the fastest Indians."
+   }
+  },
   {
    "id": "prayagraj-allahabad-high-court-bhu-medical-equipment-enquiry-reports-sealed-custody-december-20-2026",
    "category": "Crime & Law",
@@ -3327,52 +3373,6 @@
    "en": {
     "title": "Annamalai announces: 'We The Leaders' to become a political party after Pongal",
     "summary": "Former Tamil Nadu BJP president K. Annamalai announced at a rally in Tiruvannamalai that his We The Leaders movement will become a full-fledged political party after Pongal next month. The party's name and flag will be unveiled later."
-   }
-  },
-  {
-   "id": "bank-of-maharashtra-cyber-security-incident-exchange-filing-no-material-impact-pune-december-19-2026",
-   "category": "Business",
-   "sub": "Banking & Finance",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-19T22:23:10+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bank-of-maharashtra-cyber-security-incident-exchange-filing-no-material-impact-pune-december-19-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bank-of-maharashtra-cyber-security-incident-exchange-filing-no-material-impact-pune-december-19-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bank-of-maharashtra-cyber-security-incident-exchange-filing-no-material-impact-pune-december-19-2026-en.mp3",
-   "district": "Pune",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "बैंक ऑफ महाराष्ट्र में साइबर सुरक्षा घटना, बैंक बोला- कामकाज पर बड़ा असर नहीं",
-    "summary": "पुणे मुख्यालय वाले बैंक ऑफ महाराष्ट्र ने शनिवार को शेयर बाज़ारों को बताया कि बैंक में साइबर सुरक्षा की एक घटना हुई है। शुरुआती जांच के आधार पर बैंक ने कहा है कि उसके कामकाज पर कोई बड़ा असर पड़ने की उम्मीद नहीं है।"
-   },
-   "en": {
-    "title": "Bank of Maharashtra reports cyber security incident, says no material impact expected",
-    "summary": "Pune-headquartered Bank of Maharashtra told the stock exchanges on Saturday that it had faced a cyber security incident. Based on preliminary findings, the bank said no material impact on its operations is expected."
-   }
-  },
-  {
-   "id": "kangpokpi-christmas-shopping-return-firing-woman-reported-killed-three-injured-saikul-december-19-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-19T22:15:16+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kangpokpi-christmas-shopping-return-firing-woman-reported-killed-three-injured-saikul-december-19-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangpokpi-christmas-shopping-return-firing-woman-reported-killed-three-injured-saikul-december-19-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangpokpi-christmas-shopping-return-firing-woman-reported-killed-three-injured-saikul-december-19-2026-en.mp3",
-   "district": "Kangpokpi",
-   "state": "Manipur",
-   "hi": {
-    "title": "कांगपोकपी में क्रिसमस खरीदारी से लौट रहे लोगों पर गोलीबारी, महिला की मौत की खबर, 3 घायल",
-    "summary": "मणिपुर के कांगपोकपी जिले में साइकुल से क्रिसमस की खरीदारी कर लौट रहे लोगों पर शनिवार शाम गोलीबारी हुई। पुलिस ने 3 लोगों के घायल होने की पुष्टि की है, जबकि स्थानीय रिपोर्टों में 1 महिला की मौत बताई गई है।"
-   },
-   "en": {
-    "title": "Kangpokpi firing on Christmas shoppers returning home: woman reported killed, 3 injured in Saikul",
-    "summary": "Gunfire hit people returning from Christmas shopping in Manipur's Kangpokpi district on Saturday evening. Police confirmed 3 injured, while local reports said a woman was killed."
    }
   }
  ]
