@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T03:39:14+05:30",
+ "updatedAt": "2026-12-21T03:43:51+05:30",
  "articles": [
   {
    "id": "ernakulam-15-year-old-north-paravur-heart-transplant-lisie-hospital-suman-19-heart-december-20-2026",
@@ -496,7 +496,6 @@
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/navsari-amalsad-chikoo-gi-tag-87-villages-grown-since-1924-90-percent-produce-delhi-december-20-2026-en.mp3",
    "district": "Navsari",
    "state": "Gujarat",
-   "updatedAt": "2026-12-21T01:59:38+05:30",
    "hi": {
     "title": "नवसारी: अमलसाड चीकू को अप्रैल 2025 में मिला GI टैग, 1924 से उग रहे फल के 87 गाँव शामिल, 90% उत्पादन दिल्ली जाता है",
     "summary": "गुजरात के नवसारी ज़िले के अमलसाड चीकू को अप्रैल 2025 में भौगोलिक संकेत यानी जीआई टैग की मान्यता मिली थी। 1924 से यहाँ चीकू की खेती हो रही है और इस पहचान से स्थानीय किसानों के लिए बाज़ार में नए मौके खुलने की उम्मीद है।"
@@ -504,7 +503,8 @@
    "en": {
     "title": "Navsari: Amalsad chikoo got GI tag in April 2025; 87 villages grow fruit since 1924, 90% of produce goes to Delhi",
     "summary": "The Amalsad chikoo of Gujarat's Navsari district received Geographical Indication (GI) tag recognition in April 2025. Chikoo has been cultivated here since 1924, and the identity is expected to open new market avenues for local farmers."
-   }
+   },
+   "updatedAt": "2026-12-21T01:59:38+05:30"
   },
   {
    "id": "ganderbal-rare-musk-deer-rescued-kangan-cherwan-shifted-dachigam-national-park-december-20-2026",
@@ -2552,22 +2552,22 @@
    "breaking": false,
    "category": "Crime & Law",
    "district": "Solapur",
+   "en": {
+    "summary": "BJP worker Sangramsinh Dupade was killed with a sharp weapon at Kolegaon in Solapur district's Malshiras taluka on Sunday morning. Early information points to a dispute over a road and adjoining farmland. Villagers blocked the road after the killing and police sent teams to hunt for the accused.",
+    "title": "Solapur: BJP worker Sangramsinh Dupade killed with sharp weapon in Kolegaon, villagers block road"
+   },
    "featured": false,
+   "hi": {
+    "summary": "सोलापुर जिले के माळशिरस तालुका के कोळेगाव में रविवार सुबह भाजपा कार्यकर्ता संग्रामसिंह दुपडे की धारदार हथियार से हत्या कर दी गई। शुरुआती जानकारी में हत्या की वजह रास्ते और उससे लगी खेती की जमीन का विवाद बताई जा रही है। घटना के बाद गांववालों ने रास्ता रोको किया और पुलिस ने आरोपियों की तलाश में टीमें रवाना कीं।",
+    "title": "सोलापुर में भाजपा कार्यकर्ता संग्रामसिंह दुपडे की धारदार हथियार से हत्या, कोळेगाव में रास्ता रोको"
+   },
    "id": "solapur-bjp-worker-sangramsinh-dupade-killed-sharp-weapon-kolegaon-malshiras-land-dispute-december-20-2026",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/solapur-bjp-worker-sangramsinh-dupade-killed-sharp-weapon-kolegaon-malshiras-land-dispute-december-20-2026.jpg",
    "publishedAt": "2026-12-20T17:08:46+05:30",
    "source": "PrimeFeed Desk",
    "state": "Maharashtra",
    "sub": "Police & Crime",
-   "trending": true,
-   "hi": {
-    "title": "सोलापुर में भाजपा कार्यकर्ता संग्रामसिंह दुपडे की धारदार हथियार से हत्या, कोळेगाव में रास्ता रोको",
-    "summary": "सोलापुर जिले के माळशिरस तालुका के कोळेगाव में रविवार सुबह भाजपा कार्यकर्ता संग्रामसिंह दुपडे की धारदार हथियार से हत्या कर दी गई। शुरुआती जानकारी में हत्या की वजह रास्ते और उससे लगी खेती की जमीन का विवाद बताई जा रही है। घटना के बाद गांववालों ने रास्ता रोको किया और पुलिस ने आरोपियों की तलाश में टीमें रवाना कीं।"
-   },
-   "en": {
-    "title": "Solapur: BJP worker Sangramsinh Dupade killed with sharp weapon in Kolegaon, villagers block road",
-    "summary": "BJP worker Sangramsinh Dupade was killed with a sharp weapon at Kolegaon in Solapur district's Malshiras taluka on Sunday morning. Early information points to a dispute over a road and adjoining farmland. Villagers blocked the road after the killing and police sent teams to hunt for the accused."
-   }
+   "trending": true
   },
   {
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mandi-sarkaghat-hrtc-four-drivers-suspended-bus-services-blocked-12-hours-fir-esma-december-20-2026-en.mp3",
@@ -2575,22 +2575,22 @@
    "breaking": false,
    "category": "State & Local",
    "district": "Mandi",
+   "en": {
+    "summary": "The Himachal Road Transport Corporation suspended four drivers, including drivers' union state president Man Singh, after bus operations were blocked for about 12 hours at the Sarkaghat depot in Mandi district on Saturday. The corporation also ordered an FIR and an assessment of the financial loss for recovery.",
+    "title": "Mandi: HRTC suspends 4 drivers after buses blocked for 12 hours at Sarkaghat, FIR and loss recovery ordered"
+   },
    "featured": false,
+   "hi": {
+    "summary": "मंडी जिले के सरकाघाट डिपो में शनिवार को करीब 12 घंटे बसों का संचालन रोकने के मामले में हिमाचल पथ परिवहन निगम ने चालक यूनियन के प्रदेशाध्यक्ष मान सिंह समेत 4 चालकों को निलंबित कर दिया। निगम ने एफआईआर दर्ज कराने और हुए वित्तीय नुकसान का आकलन कर वसूली की तैयारी के निर्देश भी दिए हैं।",
+    "title": "मंडी के सरकाघाट में 12 घंटे बसें रोकने पर एचआरटीसी के 4 चालक निलंबित, एफआईआर और नुकसान वसूली के निर्देश"
+   },
    "id": "mandi-sarkaghat-hrtc-four-drivers-suspended-bus-services-blocked-12-hours-fir-esma-december-20-2026",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mandi-sarkaghat-hrtc-four-drivers-suspended-bus-services-blocked-12-hours-fir-esma-december-20-2026.jpg",
    "publishedAt": "2026-12-20T17:08:46+05:30",
    "source": "PrimeFeed Desk",
    "state": "Himachal Pradesh",
    "sub": "Himachal Pradesh",
-   "trending": true,
-   "hi": {
-    "title": "मंडी के सरकाघाट में 12 घंटे बसें रोकने पर एचआरटीसी के 4 चालक निलंबित, एफआईआर और नुकसान वसूली के निर्देश",
-    "summary": "मंडी जिले के सरकाघाट डिपो में शनिवार को करीब 12 घंटे बसों का संचालन रोकने के मामले में हिमाचल पथ परिवहन निगम ने चालक यूनियन के प्रदेशाध्यक्ष मान सिंह समेत 4 चालकों को निलंबित कर दिया। निगम ने एफआईआर दर्ज कराने और हुए वित्तीय नुकसान का आकलन कर वसूली की तैयारी के निर्देश भी दिए हैं।"
-   },
-   "en": {
-    "title": "Mandi: HRTC suspends 4 drivers after buses blocked for 12 hours at Sarkaghat, FIR and loss recovery ordered",
-    "summary": "The Himachal Road Transport Corporation suspended four drivers, including drivers' union state president Man Singh, after bus operations were blocked for about 12 hours at the Sarkaghat depot in Mandi district on Saturday. The corporation also ordered an FIR and an assessment of the financial loss for recovery."
-   }
+   "trending": true
   },
   {
    "id": "patna-bihta-sand-tractor-crushes-bike-grandmother-grandson-among-three-killed-kauriya-pali-december-20-2026",
