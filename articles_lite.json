@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-21T04:59:16+05:30",
+ "updatedAt": "2026-12-21T05:07:17+05:30",
  "articles": [
+  {
+   "id": "sikar-national-lok-adalat-113673-cases-settled-rs-1317-crore-awards-16-benches-december-20-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-21T05:07:17+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sikar-national-lok-adalat-113673-cases-settled-rs-1317-crore-awards-16-benches-december-20-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sikar-national-lok-adalat-113673-cases-settled-rs-1317-crore-awards-16-benches-december-20-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sikar-national-lok-adalat-113673-cases-settled-rs-1317-crore-awards-16-benches-december-20-2026-en.mp3",
+   "district": "Sikar",
+   "state": "Rajasthan",
+   "hi": {
+    "title": "सीकर: राष्ट्रीय लोक अदालत में 1,13,673 मामलों का निस्तारण, 13.17 करोड़ रुपये के अवार्ड पारित",
+    "summary": "सीकर में रविवार को राष्ट्रीय लोक अदालत की 16 बैंचों में 1,13,673 प्रकरणों का राजीनामे से निस्तारण हुआ और 13.17 करोड़ रुपये के अवार्ड पारित किए गए। इनमें न्यायालयों के 91,527 लंबित और प्री-लिटिगेशन के 22,146 मामले शामिल हैं।"
+   },
+   "en": {
+    "title": "Sikar: 113,673 cases settled at National Lok Adalat, awards worth Rs 13.17 crore passed",
+    "summary": "At the National Lok Adalat in Sikar on Sunday, 113,673 cases were settled through compromise across 16 benches and awards worth Rs 13.17 crore were passed. These included 91,527 cases pending in courts and 22,146 pre-litigation cases."
+   }
+  },
   {
    "id": "bemetara-congress-expels-6-rebels-including-basant-kurre-for-6-years-maro-nagar-panchayat-poll-december-2026",
    "category": "Politics",
@@ -3383,29 +3406,6 @@
    "en": {
     "title": "India summons Pakistan diplomat over Ferozepur border infiltration, armed intruder came 180 metres inside",
     "summary": "The foreign ministry called in a senior diplomat of the Pakistan High Commission in New Delhi and lodged a strong protest. India says an armed man crossed the border under cover of fog on 17 December, came 180 metres inside and fired on a BSF patrol."
-   }
-  },
-  {
-   "id": "mehsana-unjha-isabgol-trade-revives-after-gst-removal-farmers-get-rs-3000-3500-per-maund-december-20-2026",
-   "category": "Agriculture",
-   "sub": "Crops",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-20T15:07:55+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mehsana-unjha-isabgol-trade-revives-after-gst-removal-farmers-get-rs-3000-3500-per-maund-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mehsana-unjha-isabgol-trade-revives-after-gst-removal-farmers-get-rs-3000-3500-per-maund-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mehsana-unjha-isabgol-trade-revives-after-gst-removal-farmers-get-rs-3000-3500-per-maund-december-20-2026-en.mp3",
-   "district": "Mehsana",
-   "state": "Gujarat",
-   "hi": {
-    "title": "महेसाणा: ऊंझा में इसबगोल का व्यापार फिर तेज़, GST हटने के बाद किसानों को मिल रहे 3,000 से 3,500 रुपये प्रति मन",
-    "summary": "GST पूरी तरह हटने के बाद ऊंझा के गंजबाज़ार में इसबगोल की रौनक लौट आई है। रोज़ 8 से 10 हज़ार बोरी कच्चे माल की आवक हो रही है और किसानों को प्रति मन 3,000 से 3,500 रुपये तक के भाव मिल रहे हैं।"
-   },
-   "en": {
-    "title": "Mehsana: Isabgol trade revives in Unjha after GST removal, farmers getting Rs 3,000 to 3,500 per maund",
-    "summary": "With GST fully removed, Unjha's isabgol market is busy again. Arrivals of 8,000 to 10,000 bags a day are coming in and farmers are getting Rs 3,000 to 3,500 per maund."
    }
   }
  ]
