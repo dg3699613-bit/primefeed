@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-20T16:22:09+05:30",
+ "updatedAt": "2026-12-20T16:35:12+05:30",
  "articles": [
+  {
+   "id": "himachal-snowfall-47-roads-blocked-2-national-highways-lahaul-spiti-worst-hit-december-20-2026",
+   "category": "Weather",
+   "sub": "IMD Alerts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-20T16:35:12+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/himachal-snowfall-47-roads-blocked-2-national-highways-lahaul-spiti-worst-hit-december-20-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/himachal-snowfall-47-roads-blocked-2-national-highways-lahaul-spiti-worst-hit-december-20-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/himachal-snowfall-47-roads-blocked-2-national-highways-lahaul-spiti-worst-hit-december-20-2026-en.mp3",
+   "hi": {
+    "title": "हिमाचल में बर्फबारी से 2 राष्ट्रीय राजमार्ग समेत 47 सड़कें बंद, लाहौल-स्पीति सबसे ज्यादा प्रभावित",
+    "summary": "हिमाचल प्रदेश में रविवार सुबह 10 बजे तक 2 राष्ट्रीय राजमार्गों समेत 47 सड़कें बर्फबारी के कारण बंद रहीं। लाहौल-स्पीति में सबसे ज्यादा 18 सड़कें बंद हैं, जबकि 12 बिजली ट्रांसफार्मर भी प्रभावित हुए हैं।"
+   },
+   "en": {
+    "title": "Himachal snowfall blocks 47 roads including 2 national highways, Lahaul-Spiti worst hit",
+    "summary": "As many as 47 roads, including two national highways, remained blocked by snowfall in Himachal Pradesh as of 10 am on Sunday. Lahaul-Spiti accounted for 18 closures, while 12 power transformers were also disrupted."
+   }
+  },
   {
    "id": "shimla-himachal-advocates-rs-10-lakh-health-insurance-sukh-swasthya-bima-yojana-december-20-2026",
    "category": "Government Schemes",
@@ -3366,27 +3387,6 @@
    "en": {
     "title": "Amroha: Bhim Army district president Sonu Jatav found dead, FIR against wife and in-laws on father's complaint",
     "summary": "Sonu Jatav, district president of the Bhim Army (Jai Bhim Sangathan), died of a gunshot wound in the Ujhari area of Amroha. In a 9 minute 44 second video said to have been recorded before his death, he levelled serious allegations against his wife and in-laws, which the police are examining. An FIR has been registered against his wife and others for alleged abetment of suicide on his father's complaint."
-   }
-  },
-  {
-   "id": "bigg-boss-20-grand-finale-december-20-voting-closes-10-am-top-five-finalists-salman-khan",
-   "category": "Entertainment",
-   "sub": "TV",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-20T03:23:14+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bigg-boss-20-grand-finale-december-20-voting-closes-10-am-top-five-finalists-salman-khan.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bigg-boss-20-grand-finale-december-20-voting-closes-10-am-top-five-finalists-salman-khan-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bigg-boss-20-grand-finale-december-20-voting-closes-10-am-top-five-finalists-salman-khan-en.mp3",
-   "hi": {
-    "title": "बिग बॉस 20 का ग्रैंड फिनाले आज: सुबह 10 बजे बंद होगी वोटिंग, रात में टॉप 5 में से चुना जाएगा विजेता",
-    "summary": "15 हफ्ते चले बिग बॉस 20 का ग्रैंड फिनाले आज, 20 दिसंबर को होगा। क़ाज़ी तौकीर, स्काउट ओपी, यंग डीएसए, गुल्लू और अरिश्फ़ा खान टॉप 5 में हैं। जियोहॉटस्टार पर वोटिंग सुबह 10 बजे बंद हो जाएगी, फिनाले रात 9 बजे स्ट्रीम होगा और सलमान खान विजेता के नाम का ऐलान करेंगे।"
-   },
-   "en": {
-    "title": "Bigg Boss 20 grand finale today: voting closes at 10 am, winner to be chosen from Top 5 tonight",
-    "summary": "The 15-week run of Bigg Boss 20 ends with its grand finale today, December 20. Qazi Touqeer, ScoutOP, Yung DSA, Gullu and Arishfa Khan are the Top 5 finalists. Voting on JioHotstar closes at 10 am, the finale streams at 9 pm, and host Salman Khan will announce the winner."
    }
   }
  ]
