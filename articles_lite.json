@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-21T00:04:13+05:30",
+ "updatedAt": "2026-12-21T00:17:02+05:30",
  "articles": [
+  {
+   "id": "bathinda-kacha-dhobiana-two-trucks-fire-unidentified-man-burnt-alive-short-circuit-suspected-december-20-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-21T00:17:02+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bathinda-kacha-dhobiana-two-trucks-fire-unidentified-man-burnt-alive-short-circuit-suspected-december-20-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bathinda-kacha-dhobiana-two-trucks-fire-unidentified-man-burnt-alive-short-circuit-suspected-december-20-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bathinda-kacha-dhobiana-two-trucks-fire-unidentified-man-burnt-alive-short-circuit-suspected-december-20-2026-en.mp3",
+   "district": "Bathinda",
+   "state": "Punjab",
+   "hi": {
+    "title": "बठिंडा में सड़क किनारे खड़े 2 ट्रकों में लगी आग, केबिन में सो रहे व्यक्ति की जलकर मौत, दूसरा चालक बाल-बाल बचा",
+    "summary": "कच्चा धोबियाना इलाके में रविवार तड़के करीब 2 बजे कबाड़ से भरे ट्रक में आग भड़की और पास खड़ा दूसरा ट्रक भी लपेट में आ गया। मृतक की पहचान नहीं हो सकी है, शव सिविल अस्पताल की मोर्चरी में रखा है। शॉर्ट सर्किट की आशंका है, पुलिस जांच कर रही है।"
+   },
+   "en": {
+    "title": "Two trucks gutted in Bathinda fire, man sleeping in cabin burnt alive, other driver escapes",
+    "summary": "A scrap-laden truck parked in the Kacha Dhobiana area caught fire around 2 am on Sunday and the flames spread to a second truck beside it. The dead man is yet to be identified and his body is at the Civil Hospital mortuary. A short circuit is suspected; police are investigating."
+   }
+  },
   {
    "id": "bastar-jagdalpur-government-poultry-farm-hundreds-chickens-die-bird-flu-suspected-sale-banned-samples-bhopal-december-20-2026",
    "category": "Agriculture",
@@ -3378,27 +3401,6 @@
    "en": {
     "title": "Bulandshahr BJP leader Tarun Saini murder solved, sister's father-in-law and brother-in-law accused of Rs 5 lakh contract killing, 7 held",
     "summary": "Bulandshahr police say village head Tarun Saini was killed on a Rs 5 lakh contract allegedly given by his sister's father-in-law and brother-in-law. Six accused, including two shooters injured in an encounter, have been arrested and a juvenile taken into custody."
-   }
-  },
-  {
-   "id": "fcra-amendment-bill-not-winter-session-jpc-extension-budget-session-december-20-2026",
-   "category": "Politics",
-   "sub": "Parliament",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "source": "PrimeFeed Desk",
-   "publishedAt": "2026-12-20T10:41:59+05:30",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/fcra-amendment-bill-not-winter-session-jpc-extension-budget-session-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/fcra-amendment-bill-not-winter-session-jpc-extension-budget-session-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/fcra-amendment-bill-not-winter-session-jpc-extension-budget-session-december-20-2026-en.mp3",
-   "hi": {
-    "title": "FCRA संशोधन बिल शीतकालीन सत्र में नहीं आएगा, JPC ने बजट सत्र तक मांगा समय",
-    "summary": "JPC अध्यक्ष और भाजपा सांसद संजय जायसवाल ने कहा है कि FCRA संशोधन बिल संसद के शीतकालीन सत्र में पेश नहीं किया जाएगा। समिति ने लोकसभा अध्यक्ष से बजट सत्र तक कार्यकाल बढ़ाने का अनुरोध किया है।"
-   },
-   "en": {
-    "title": "FCRA Amendment Bill will not come in Winter Session, JPC seeks time till Budget Session",
-    "summary": "JPC chairperson and BJP MP Sanjay Jaiswal has said the FCRA Amendment Bill will not be presented in Parliament's Winter Session. The panel has requested the Lok Sabha Speaker to extend its tenure until the Budget Session."
    }
   }
  ]
