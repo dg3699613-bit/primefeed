@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-21T03:08:05+05:30",
+ "updatedAt": "2026-12-21T03:18:58+05:30",
  "articles": [
+  {
+   "id": "jorhat-kaziranga-crash-toll-rises-to-28-student-beauty-dutta-19-dies-at-jmch-december-20-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-21T03:18:58+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jorhat-kaziranga-crash-toll-rises-to-28-student-beauty-dutta-19-dies-at-jmch-december-20-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jorhat-kaziranga-crash-toll-rises-to-28-student-beauty-dutta-19-dies-at-jmch-december-20-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jorhat-kaziranga-crash-toll-rises-to-28-student-beauty-dutta-19-dies-at-jmch-december-20-2026-en.mp3",
+   "district": "Jorhat",
+   "state": "Assam",
+   "hi": {
+    "title": "जोरहाट: काजीरंगा हादसे में मौतों का आंकड़ा 28 हुआ, 19 साल की छात्रा ब्यूटी दत्ता ने अस्पताल में दम तोड़ा",
+    "summary": "13 नवंबर को काजीरंगा के पास रोंगाजन में हुए सड़क हादसे में घायल 19 साल की छात्रा ब्यूटी दत्ता की रविवार को जोरहाट मेडिकल कॉलेज एंड हॉस्पिटल में मौत हो गई। वह हादसे के बाद से वेंटिलेटर पर थीं। उनकी मौत के साथ इस हादसे में मरने वालों की संख्या 28 हो गई है, जबकि 1 बच्चे समेत 4 घायल अब भी अस्पताल में भर्ती हैं।"
+   },
+   "en": {
+    "title": "Jorhat: Kaziranga crash toll rises to 28 as student Beauty Dutta, 19, dies at JMCH",
+    "summary": "Beauty Dutta, a 19-year-old student injured in the November 13 road crash at Rongajan near Kaziranga, died on Sunday at Jorhat Medical College and Hospital, where she had been on ventilator support since the accident. Her death takes the toll to 28, while four injured people, including a child, remain in hospital."
+   }
+  },
+  {
+   "id": "sagar-tiger-from-panna-traced-across-nearly-100-villages-alert-no-capture-plan-december-20-2026",
+   "category": "Science",
+   "sub": "Environment",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-21T03:18:58+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sagar-tiger-from-panna-traced-across-nearly-100-villages-alert-no-capture-plan-december-20-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sagar-tiger-from-panna-traced-across-nearly-100-villages-alert-no-capture-plan-december-20-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sagar-tiger-from-panna-traced-across-nearly-100-villages-alert-no-capture-plan-december-20-2026-en.mp3",
+   "district": "Sagar",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "सागर: पन्ना से निकला बाघ करीब 100 गांवों के आसपास घूमा, अलर्ट जारी, वन विभाग बोला पकड़ने की योजना नहीं",
+    "summary": "मध्य प्रदेश के सागर जिले में घूम रहे एक युवा बाघ की गतिविधियां करीब 100 गांवों के आसपास दर्ज की गई हैं, जिसके बाद वन विभाग ने इलाके में अलर्ट जारी किया है। उत्तरी सागर के वन मंडल अधिकारी चंद्रशेखर के मुताबिक बाघ करीब 2 साल का है, मां से अलग होकर अपने इलाके की तलाश में घूम रहा है और अब तक उसने किसी इंसान पर हमला नहीं किया है।"
+   },
+   "en": {
+    "title": "Sagar: Tiger from Panna traced across nearly 100 villages, alert sounded, no capture plan, say officials",
+    "summary": "A young tiger roaming in Madhya Pradesh's Sagar district has been traced around nearly 100 villages, prompting forest officials to sound an alert in the area. Chandrashekar, District Forest Officer of North Sagar, said the tiger appears to be about 2 years old, has separated from its mother in search of territory, and has not attacked any person so far."
+   }
+  },
   {
    "id": "kupwara-handwara-ghulam-nabi-beigh-42-dies-gmc-family-alleges-no-doctor-hospital-refutes-december-20-2026",
    "category": "Health",
@@ -3358,52 +3404,6 @@
    "en": {
     "title": "Bharatpur: School bus returning from Vrindavan trip overturns at Hanuman Tiraha, 9 students injured",
     "summary": "A bus full of schoolchildren returning from a Vrindavan school trip overturned at Hanuman Tiraha in Bharatpur on Saturday night. Nine children were injured and are being treated at RBM Hospital."
-   }
-  },
-  {
-   "id": "raichur-zp-ceo-ishwar-kumar-kandoo-drinking-water-action-plan-manvi-december-20-2026",
-   "category": "State & Local",
-   "sub": "South India",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-20T13:30:22+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/raichur-zp-ceo-ishwar-kumar-kandoo-drinking-water-action-plan-manvi-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raichur-zp-ceo-ishwar-kumar-kandoo-drinking-water-action-plan-manvi-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raichur-zp-ceo-ishwar-kumar-kandoo-drinking-water-action-plan-manvi-december-20-2026-en.mp3",
-   "district": "Raichur",
-   "state": "Karnataka",
-   "hi": {
-    "title": "रायचूर: पेयजल संकट वाले गांवों की सूची बनाकर एक्शन प्लान दें, जिला पंचायत सीईओ का अधिकारियों को निर्देश",
-    "summary": "रायचूर जिला पंचायत के सीईओ ईश्वर कुमार कंदू ने मानवी में समीक्षा बैठक कर अधिकारियों से पेयजल समस्या वाले गांवों को तुरंत चिह्नित कर कार्ययोजना सौंपने को कहा है। उन्होंने कहा कि प्रभावित बस्तियों को बिना रुकावट पानी देना सबसे बड़ी प्राथमिकता है।"
-   },
-   "en": {
-    "title": "Raichur: Identify water-hit villages and submit action plan, Zilla Panchayat CEO tells officials",
-    "summary": "Raichur Zilla Panchayat CEO Ishwar Kumar Kandoo chaired a review meeting in Manvi and directed officials to immediately identify villages facing drinking water problems and submit an action plan. He said uninterrupted supply to affected habitations is the top priority."
-   }
-  },
-  {
-   "id": "gurugram-dwarka-expressway-baleno-divider-crash-three-killed-two-critical-december-20-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-20T13:18:47+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gurugram-dwarka-expressway-baleno-divider-crash-three-killed-two-critical-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-dwarka-expressway-baleno-divider-crash-three-killed-two-critical-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-dwarka-expressway-baleno-divider-crash-three-killed-two-critical-december-20-2026-en.mp3",
-   "district": "Gurugram",
-   "state": "Haryana",
-   "hi": {
-    "title": "गुरुग्राम: द्वारका एक्सप्रेसवे पर डिवाइडर से टकराकर पलटी बलेनो, 3 युवकों की मौत, 2 गंभीर",
-    "summary": "गुरुग्राम में द्वारका एक्सप्रेसवे पर एलान मिरेकल मॉल के पास रविवार तड़के तेज़ रफ्तार मारुति बलेनो कार अनियंत्रित होकर डिवाइडर से टकरा गई। हादसे में 3 युवकों की मौत हो गई और 2 साथी गंभीर रूप से घायल हैं।"
-   },
-   "en": {
-    "title": "Gurugram: Baleno hits divider on Dwarka Expressway, 3 killed, 2 critical",
-    "summary": "A speeding Maruti Baleno lost control and hit a divider near Elan Miracle Mall on the Dwarka Expressway in Gurugram early on Sunday. Three young men were killed and two others were critically injured."
    }
   }
  ]
