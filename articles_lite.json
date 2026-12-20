@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-20T15:07:55+05:30",
+ "updatedAt": "2026-12-20T15:15:45+05:30",
  "articles": [
+  {
+   "id": "india-summons-pakistan-diplomat-over-ferozepur-border-infiltration-180-metres-4-kg-heroin-december-20-2026",
+   "category": "India",
+   "sub": "Defence",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-20T15:15:45+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-summons-pakistan-diplomat-over-ferozepur-border-infiltration-180-metres-4-kg-heroin-december-20-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-summons-pakistan-diplomat-over-ferozepur-border-infiltration-180-metres-4-kg-heroin-december-20-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-summons-pakistan-diplomat-over-ferozepur-border-infiltration-180-metres-4-kg-heroin-december-20-2026-en.mp3",
+   "hi": {
+    "title": "भारत ने पाकिस्तानी राजनयिक को तलब किया, फिरोजपुर सीमा पर 180 मीटर अंदर घुसे हथियारबंद घुसपैठिए पर कड़ा विरोध",
+    "summary": "विदेश मंत्रालय ने नई दिल्ली स्थित पाकिस्तान उच्चायोग के वरिष्ठ राजनयिक को बुलाकर कड़ा विरोध दर्ज कराया है। भारत का कहना है कि 17 दिसंबर को एक हथियारबंद व्यक्ति कोहरे की आड़ में सीमा पार कर 180 मीटर अंदर आया और बीएसएफ गश्ती दल पर गोली चलाई।"
+   },
+   "en": {
+    "title": "India summons Pakistan diplomat over Ferozepur border infiltration, armed intruder came 180 metres inside",
+    "summary": "The foreign ministry called in a senior diplomat of the Pakistan High Commission in New Delhi and lodged a strong protest. India says an armed man crossed the border under cover of fog on 17 December, came 180 metres inside and fired on a BSF patrol."
+   }
+  },
   {
    "id": "mehsana-unjha-isabgol-trade-revives-after-gst-removal-farmers-get-rs-3000-3500-per-maund-december-20-2026",
    "category": "Agriculture",
@@ -3362,29 +3383,6 @@
    "en": {
     "title": "Shimla: AAP to contest all 68 Himachal seats, Sisodia calls Sukhu government 'guarantee chor'",
     "summary": "The Aam Aadmi Party will contest all 68 seats in the Himachal Pradesh Assembly election. At a rally and press conference in Shimla, Manish Sisodia accused the Congress government of failing to fulfil even one of its 10 guarantees."
-   }
-  },
-  {
-   "id": "sri-ganganagar-man-37-sets-himself-ablaze-purani-abadi-police-station-30-percent-burns-december-19-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-20T02:03:20+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sri-ganganagar-man-37-sets-himself-ablaze-purani-abadi-police-station-30-percent-burns-december-19-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sri-ganganagar-man-37-sets-himself-ablaze-purani-abadi-police-station-30-percent-burns-december-19-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sri-ganganagar-man-37-sets-himself-ablaze-purani-abadi-police-station-30-percent-burns-december-19-2026-en.mp3",
-   "district": "Sri Ganganagar",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "श्रीगंगानगर: थाने के अंदर 37 साल के युवक ने खुद को आग लगाई, पुलिस ने बचाया; 30 प्रतिशत झुलसा",
-    "summary": "श्रीगंगानगर के पुरानी आबादी थाने में शनिवार को 37 वर्षीय जितेंद्र कुमार ने कथित तौर पर खुद को आग लगा ली। पुलिसकर्मियों ने तुरंत आग बुझाकर उसे सरकारी अस्पताल पहुंचाया, जहां वह करीब 30 प्रतिशत झुलसने के साथ इलाजरत है। उसने पिता और बुआ पर उत्पीड़न व ब्लैकमेल के आरोप लगाए हैं।"
-   },
-   "en": {
-    "title": "Sri Ganganagar: Man, 37, sets himself ablaze inside police station, cops save him; 30 per cent burns",
-    "summary": "A 37-year-old man allegedly set himself on fire inside the Purani Abadi police station in Sri Ganganagar on Saturday. Policemen doused the flames and rushed Jitendra Kumar to a government hospital, where he is being treated for around 30 per cent burns. He has alleged harassment and blackmail by his father and paternal aunt."
    }
   }
  ]
