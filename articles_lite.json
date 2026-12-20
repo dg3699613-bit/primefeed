@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-20T16:35:12+05:30",
+ "updatedAt": "2026-12-20T16:45:19+05:30",
  "articles": [
+  {
+   "id": "malkangiri-17-year-old-stabbed-to-death-malyabanta-mahotsav-balimela-protest-road-blocked-december-20-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-20T16:45:19+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/malkangiri-17-year-old-stabbed-to-death-malyabanta-mahotsav-balimela-protest-road-blocked-december-20-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/malkangiri-17-year-old-stabbed-to-death-malyabanta-mahotsav-balimela-protest-road-blocked-december-20-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/malkangiri-17-year-old-stabbed-to-death-malyabanta-mahotsav-balimela-protest-road-blocked-december-20-2026-en.mp3",
+   "district": "Malkangiri",
+   "state": "Odisha",
+   "hi": {
+    "title": "मलकानगिरि: माल्यबंत महोत्सव में 17 साल के किशोर की चाकू मारकर हत्या, बालीमेला में तनाव, सड़क जाम",
+    "summary": "ओडिशा के मलकानगिरि जिले के चित्रकोंडा में ब्लॉक स्तरीय माल्यबंत महोत्सव के दौरान पुरानी रंजिश में 17 साल के किशोर पर चाकू से हमला किया गया। कोरापुट ले जाते समय रास्ते में उसकी मौत हो गई, जिसके बाद बालीमेला में लोगों ने सड़क जाम कर दिया।"
+   },
+   "en": {
+    "title": "Malkangiri: 17-year-old stabbed to death at Malyabanta Mahotsav, Balimela tense as residents block road",
+    "summary": "A 17-year-old boy was allegedly stabbed by another minor over past enmity during the block-level Malyabanta Mahotsav at Chitrakonda in Odisha's Malkangiri district. He died while being taken to Koraput, after which angry residents blocked the road in Balimela."
+   }
+  },
+  {
+   "id": "bandipora-over-5-kanals-land-4-pakistan-based-terror-accused-attached-uapa-dgp-nalin-prabhat-december-20-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-20T16:45:19+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bandipora-over-5-kanals-land-4-pakistan-based-terror-accused-attached-uapa-dgp-nalin-prabhat-december-20-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bandipora-over-5-kanals-land-4-pakistan-based-terror-accused-attached-uapa-dgp-nalin-prabhat-december-20-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bandipora-over-5-kanals-land-4-pakistan-based-terror-accused-attached-uapa-dgp-nalin-prabhat-december-20-2026-en.mp3",
+   "district": "Bandipora",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "बांदीपोरा: पाकिस्तान में बैठे 4 आतंकी आरोपियों की 5 कनाल से ज्यादा जमीन कुर्क होगी, डीजीपी ने यूएपीए के तहत दी मंजूरी",
+    "summary": "जम्मू-कश्मीर के डीजीपी नलिन प्रभात ने बांदीपोरा के 4 आतंकी आरोपियों की 5 कनाल से ज्यादा जमीन कुर्क करने की मंजूरी दी है। पुलिस का कहना है कि चारों पाकिस्तान और पाक अधिकृत जम्मू-कश्मीर से सक्रिय हैं और जमीन का इस्तेमाल आतंकी गतिविधियों के लिए किया जा रहा था।"
+   },
+   "en": {
+    "title": "Bandipora: Over 5 kanals of land of 4 Pakistan-based terror accused to be attached under UAPA, DGP approves",
+    "summary": "Jammu and Kashmir DGP Nalin Prabhat has approved the attachment of more than 5 kanals of land belonging to 4 terror accused from Bandipora. Police say the four are operating from Pakistan and Pakistan-occupied Jammu and Kashmir and were using the land to support terrorist activities."
+   }
+  },
   {
    "id": "himachal-snowfall-47-roads-blocked-2-national-highways-lahaul-spiti-worst-hit-december-20-2026",
    "category": "Weather",
@@ -3341,52 +3387,6 @@
    "en": {
     "title": "Dindigul: Over 50 protest after guru puja permission denied at temple, police detain demonstrators",
     "summary": "In Tamil Nadu's Dindigul district, more than 50 people wearing black ribbons staged a sit-in outside Vadamadurai police station after permission to hold a guru puja at the Sankarananda Swamigal samadhi temple in S. Paraipatti near Vedasandur was denied. After talks with the police failed, the protesters were detained and kept in a private hall."
-   }
-  },
-  {
-   "id": "greater-noida-ncb-raid-rs-1-crore-meth-cocaine-seized-12-foreign-nationals-december-19-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-20T03:32:50+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/greater-noida-ncb-raid-rs-1-crore-meth-cocaine-seized-12-foreign-nationals-december-19-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/greater-noida-ncb-raid-rs-1-crore-meth-cocaine-seized-12-foreign-nationals-december-19-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/greater-noida-ncb-raid-rs-1-crore-meth-cocaine-seized-12-foreign-nationals-december-19-2026-en.mp3",
-   "district": "Gautam Buddha Nagar",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "ग्रेटर नोएडा: एनसीबी के छापे में 1 करोड़ रुपये की मेथामफेटामाइन और कोकीन बरामद, 12 विदेशी नागरिकों पर कार्रवाई",
-    "summary": "ग्रेटर नोएडा के तिलपता में एनसीबी दिल्ली और सूरजपुर पुलिस की संयुक्त टीम ने एक मकान पर छापा मारकर 195 ग्राम मेथामफेटामाइन और 160 ग्राम कोकीन बरामद की, जिनकी अंतरराष्ट्रीय बाजार में कीमत करीब 1 करोड़ रुपये आंकी गई है। उसी इमारत में बिना वैध दस्तावेज़ रह रहे 9 पुरुषों और 3 महिलाओं समेत 12 विदेशी नागरिकों के खिलाफ भी कार्रवाई शुरू की गई है।"
-   },
-   "en": {
-    "title": "Greater Noida: NCB raid seizes methamphetamine and cocaine worth Rs 1 crore, action against 12 foreign nationals",
-    "summary": "A joint team of NCB Delhi and Surajpur police raided a house in Tilpata, Greater Noida, and seized 195 grams of methamphetamine and 160 grams of cocaine, valued at around Rs 1 crore in the international market. Legal action has also been initiated against 12 foreign nationals, including nine men and three women, found staying in the same building without valid documents."
-   }
-  },
-  {
-   "id": "amroha-bhim-army-district-president-sonu-jatav-found-dead-fir-against-wife-in-laws-december-19-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-20T03:23:14+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amroha-bhim-army-district-president-sonu-jatav-found-dead-fir-against-wife-in-laws-december-19-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amroha-bhim-army-district-president-sonu-jatav-found-dead-fir-against-wife-in-laws-december-19-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amroha-bhim-army-district-president-sonu-jatav-found-dead-fir-against-wife-in-laws-december-19-2026-en.mp3",
-   "district": "Amroha",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "अमरोहा: भीम आर्मी जिलाध्यक्ष सोनू जाटव की मौत, पिता की तहरीर पर पत्नी व ससुराल वालों पर प्राथमिकी",
-    "summary": "अमरोहा के उझारी क्षेत्र में भीम आर्मी (जय भीम संगठन) के जिलाध्यक्ष सोनू जाटव की गोली लगने से मौत हो गई। मौत से पहले बनाए गए बताए जा रहे 9 मिनट 44 सेकेंड के वीडियो में उन्होंने पत्नी और ससुराल पक्ष पर गंभीर आरोप लगाए थे, जिनकी पुलिस जांच कर रही है। पिता की तहरीर पर पत्नी समेत अन्य के खिलाफ आत्महत्या के लिए उकसाने के आरोप में प्राथमिकी दर्ज की गई है।"
-   },
-   "en": {
-    "title": "Amroha: Bhim Army district president Sonu Jatav found dead, FIR against wife and in-laws on father's complaint",
-    "summary": "Sonu Jatav, district president of the Bhim Army (Jai Bhim Sangathan), died of a gunshot wound in the Ujhari area of Amroha. In a 9 minute 44 second video said to have been recorded before his death, he levelled serious allegations against his wife and in-laws, which the police are examining. An FIR has been registered against his wife and others for alleged abetment of suicide on his father's complaint."
    }
   }
  ]
