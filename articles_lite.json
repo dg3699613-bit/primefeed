@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-21T23:49:58+05:30",
+ "updatedAt": "2026-12-21T23:58:36+05:30",
  "articles": [
+  {
+   "id": "thoubal-lilong-mother-daughter-attack-3-arrested-juvenile-apprehended-december-21-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-21T23:58:36+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Thoubal",
+   "state": "Manipur",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/thoubal-lilong-mother-daughter-attack-3-arrested-juvenile-apprehended-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thoubal-lilong-mother-daughter-attack-3-arrested-juvenile-apprehended-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thoubal-lilong-mother-daughter-attack-3-arrested-juvenile-apprehended-december-21-2026-en.mp3",
+   "hi": {
+    "title": "थौबल के लिलोंग में मां-बेटी पर हमले के मामले में 3 गिरफ्तार, एक नाबालिग भी हिरासत में",
+    "summary": "मणिपुर के थौबल ज़िले के लिलोंग में सो रही मां-बेटी के सिर पर हमले के मामले में पुलिस ने एक ही परिवार के 3 लोगों को गिरफ्तार किया और एक नाबालिग को हिरासत में लिया। हमला 17 दिसंबर की रात करीब 1 बजे हुआ था।"
+   },
+   "en": {
+    "title": "3 arrested, juvenile apprehended in Thoubal mother-daughter attack case in Lilong",
+    "summary": "Police arrested 3 members of one family and apprehended a juvenile over the attack on a sleeping mother and daughter at Lilong in Manipur's Thoubal district. The attack took place at around 1 am on December 17."
+   }
+  },
   {
    "id": "west-garo-hills-northeast-largest-freeze-drying-unit-jengjal-rs-46-58-crore-pineapple-december-21-2026",
    "category": "Agriculture",
@@ -3356,29 +3379,6 @@
    "en": {
     "title": "Eetha's Sunday surge: Rs 7 crore on day 17, India net crosses Rs 122 crore; worldwide gross at Rs 160.89 crore",
     "summary": "Shraddha Kapoor's Eetha collected Rs 7 crore net in India on its 17th day, Sunday. According to Sacnilk figures, the film's India net now stands at Rs 122 crore and its worldwide gross at Rs 160.89 crore."
-   }
-  },
-  {
-   "id": "puri-sjta-reclaims-0251-acre-jagannath-land-kundaibenta-sahi-notice-board-plot-1028-december-21-2026",
-   "category": "Dharm-Astrology",
-   "sub": "Mandir & Teerth",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T09:54:42+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/puri-sjta-reclaims-0251-acre-jagannath-land-kundaibenta-sahi-notice-board-plot-1028-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puri-sjta-reclaims-0251-acre-jagannath-land-kundaibenta-sahi-notice-board-plot-1028-december-21-2026-hi.mp3",
-   "audioEn": null,
-   "district": "Puri",
-   "state": "Odisha",
-   "hi": {
-    "title": "पुरी में भगवान जगन्नाथ की 0.251 एकड़ ज़मीन पर मंदिर प्रशासन का बोर्ड, कुंडईबेंटा साही में अवैध कब्ज़े पर सख्ती",
-    "summary": "श्री जगन्नाथ मंदिर प्रशासन ने पुरी के कुंडईबेंटा साही में प्लॉट नंबर 1028 पर आधिकारिक नोटिस बोर्ड लगाकर 0.251 एकड़ ज़मीन को भगवान जगन्नाथ की संपत्ति घोषित किया है। बिना अनुमति प्रवेश पर कानूनी कार्रवाई की चेतावनी दी गई है।"
-   },
-   "en": {
-    "title": "Puri: Temple administration puts up board on 0.251 acre of Lord Jagannath land at Kundaibenta Sahi, warns encroachers",
-    "summary": "The Shree Jagannath Temple Administration has installed an official notice board on Plot No. 1028 at Kundaibenta Sahi in Puri, declaring 0.251 acres as Lord Jagannath's property and warning that unauthorised entry will invite legal action."
    }
   }
  ]
