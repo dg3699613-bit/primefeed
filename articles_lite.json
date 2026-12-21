@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-22T01:13:43+05:30",
+ "updatedAt": "2026-12-22T01:23:18+05:30",
  "articles": [
+  {
+   "id": "mandarmani-beach-festival-postponed-sisir-adhikari-hospitalised-december-21-2026",
+   "category": "State & Local",
+   "sub": "West Bengal",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-22T01:23:18+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Purba Medinipur",
+   "state": "West Bengal",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mandarmani-beach-festival-postponed-sisir-adhikari-hospitalised-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mandarmani-beach-festival-postponed-sisir-adhikari-hospitalised-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mandarmani-beach-festival-postponed-sisir-adhikari-hospitalised-december-21-2026-en.mp3",
+   "hi": {
+    "title": "15 साल बाद लौट रहा मंदारमणि बीच फेस्टिवल स्थगित, शिशिर अधिकारी अस्पताल में भर्ती",
+    "summary": "24 से 26 दिसंबर तक होने वाला मंदारमणि बीच फेस्टिवल फिलहाल टाल दिया गया है। आयोजकों ने कहा कि पूर्व सांसद शिशिर अधिकारी के बीमार होकर अस्पताल में भर्ती होने के बाद उत्सव का माहौल नहीं है, नई तारीख बाद में घोषित होगी।"
+   },
+   "en": {
+    "title": "Mandarmani Beach Festival, returning after 15 years, postponed as Sisir Adhikari lies in hospital",
+    "summary": "The Mandarmani Beach Festival scheduled from 24 to 26 December has been put off for now. Organisers said there was no mood for celebration after former MP Sisir Adhikari fell ill and was hospitalised, and a fresh date will be announced later."
+   }
+  },
+  {
+   "id": "kpsc-recruitment-scam-sit-arrests-three-more-total-five-bengaluru-december-21-2026",
+   "category": "Crime & Law",
+   "sub": "Scams & Fraud",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-22T01:23:18+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Bengaluru Urban",
+   "state": "Karnataka",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kpsc-recruitment-scam-sit-arrests-three-more-total-five-bengaluru-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kpsc-recruitment-scam-sit-arrests-three-more-total-five-bengaluru-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kpsc-recruitment-scam-sit-arrests-three-more-total-five-bengaluru-december-21-2026-en.mp3",
+   "hi": {
+    "title": "KPSC भर्ती घोटाला: SIT ने 3 और आरोपी गिरफ्तार किए, कुल गिरफ्तारियां 5 हुईं",
+    "summary": "कर्नाटक लोक सेवा आयोग की कथित फर्जी भर्ती की जांच कर रही SIT ने प्रेम कुमार, पवन रेड्डी और प्रशांत कन्नाले को गिरफ्तार किया है। पुलिस के मुताबिक प्रेम बिचौलिया था, जबकि पवन और प्रशांत मुख्य आरोपी बसवराज कन्नाले की मदद करते थे।"
+   },
+   "en": {
+    "title": "KPSC recruitment scam: SIT arrests 3 more accused, total arrests rise to 5",
+    "summary": "The SIT probing the alleged fraudulent recruitments by the Karnataka Public Service Commission has arrested Prem Kumar, Pavan Reddy and Prashanth Kannale. Police say Prem acted as a middleman, while Pavan and Prashanth assisted prime accused Basavaraj Kannale."
+   }
+  },
   {
    "id": "ganderbal-sonamarg-sarbal-avalanche-no-casualty-heavy-snowfall-chillai-kalan-december-21-2026",
    "category": "Weather",
@@ -3335,52 +3381,6 @@
    "en": {
     "title": "Mers returns to China after 11 years: 3 infected in Urumqi, 79-year-old woman dies, source unknown",
     "summary": "Three Mers coronavirus cases have been confirmed in Urumqi in China’s Xinjiang region, the country’s first since 2015. A 79-year-old woman has died and the WHO says the source of infection remains unknown."
-   }
-  },
-  {
-   "id": "hingoli-chikhalakar-tanda-kidney-disease-30-deaths-5-years-19-bedridden-december-21-2026",
-   "category": "Health",
-   "sub": "Diseases",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T11:10:40+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hingoli-chikhalakar-tanda-kidney-disease-30-deaths-5-years-19-bedridden-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hingoli-chikhalakar-tanda-kidney-disease-30-deaths-5-years-19-bedridden-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hingoli-chikhalakar-tanda-kidney-disease-30-deaths-5-years-19-bedridden-december-21-2026-en.mp3",
-   "district": "Hingoli",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "हिंगोली के 1,200 आबादी वाले गांव में किडनी रोग से 5 साल में 30 मौतें, 19 मरीज बिस्तर पर",
-    "summary": "हिंगोली जिले के सेनगाव तालुका के चिखलाकर तांडा गांव में किडनी की बीमारी ने कहर बरपा रखा है। करीब 1,200 आबादी वाले इस गांव में 5 साल में 30 लोगों की मौत हो चुकी है और 19 मरीज घर पर ही बिस्तर पर पड़े हैं।"
-   },
-   "en": {
-    "title": "Kidney disease kills 30 in 5 years in Hingoli village of 1,200, 19 patients bedridden",
-    "summary": "Kidney disease has gripped Chikhalakar Tanda village in Sengaon taluka of Maharashtra's Hingoli district. In the village of about 1,200 people, 30 have died in 5 years and 19 patients are lying bedridden at home."
-   }
-  },
-  {
-   "id": "nagaon-chamdhara-garh-ahom-era-excavation-contractor-archaeology-probe-december-21-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T11:10:40+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nagaon-chamdhara-garh-ahom-era-excavation-contractor-archaeology-probe-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagaon-chamdhara-garh-ahom-era-excavation-contractor-archaeology-probe-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagaon-chamdhara-garh-ahom-era-excavation-contractor-archaeology-probe-december-21-2026-en.mp3",
-   "district": "Nagaon",
-   "state": "Assam",
-   "hi": {
-    "title": "नगांव में अहोम काल के चामधरा गढ़ को फिर काटा गया, ठेकेदार पर जांच और पुलिस केस",
-    "summary": "असम के नगांव जिले में सामागुरी के पास रंगागढ़ा स्थित अहोम काल के ऐतिहासिक चामधरा गढ़ को खोदकर नुकसान पहुंचाने पर लोगों में भारी नाराज़गी है। पुरातत्व विभाग ने जांच शुरू कर सामागुरी थाने में केस दर्ज कराया है।"
-   },
-   "en": {
-    "title": "Ahom-era Chamdhara Garh cut again in Nagaon, probe and police case against contractor",
-    "summary": "People in Assam's Nagaon district are angry after the historic Ahom-era Chamdhara Garh at Rangagarah near Samaguri was excavated and damaged again. The Archaeology Department has begun an investigation and lodged a case at Samaguri police station."
    }
   }
  ]
