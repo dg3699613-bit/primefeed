@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-21T11:29:57+05:30",
+ "updatedAt": "2026-12-21T11:40:32+05:30",
  "articles": [
+  {
+   "id": "gurugram-ild-grand-tower-fire-woman-dies-jumping-15th-floor-children-rescued-december-21-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": true,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-21T11:40:32+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gurugram-ild-grand-tower-fire-woman-dies-jumping-15th-floor-children-rescued-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-ild-grand-tower-fire-woman-dies-jumping-15th-floor-children-rescued-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-ild-grand-tower-fire-woman-dies-jumping-15th-floor-children-rescued-december-21-2026-en.mp3",
+   "district": "Gurugram",
+   "state": "Haryana",
+   "hi": {
+    "title": "गुरुग्राम हाईराइज आग: 15वीं मंज़िल से कूदकर महिला की मौत, पति और बच्चे बचाए गए",
+    "summary": "सेक्टर 37 की आईएलडी ग्रैंड टावर में सोमवार सुबह आग लगी। आग से बचने के लिए महिला ने 15वीं मंज़िल से छलांग लगा दी और उसकी मौत हो गई, जबकि पति और बच्चों को बचा लिया गया। निवासियों ने फायर सिस्टम फेल होने का आरोप लगाया है।"
+   },
+   "en": {
+    "title": "Gurugram high-rise fire: Woman dies jumping from 15th floor, husband and children rescued",
+    "summary": "A fire broke out at ILD Grand Tower in Sector 37 on Monday morning. The woman jumped from the 15th floor to escape the flames and died, while her husband and children were rescued. Residents allege the fire safety system failed."
+   }
+  },
+  {
+   "id": "morbi-124-wall-tile-units-shut-january-15-february-15-price-hike-rs-10-box-december-21-2026",
+   "category": "Business",
+   "sub": "Economy",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-21T11:40:32+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/morbi-124-wall-tile-units-shut-january-15-february-15-price-hike-rs-10-box-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/morbi-124-wall-tile-units-shut-january-15-february-15-price-hike-rs-10-box-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/morbi-124-wall-tile-units-shut-january-15-february-15-price-hike-rs-10-box-december-21-2026-en.mp3",
+   "district": "Morbi",
+   "state": "Gujarat",
+   "hi": {
+    "title": "मोरबी की 124 वॉल टाइल फैक्ट्रियां 15 जनवरी से 1 महीने बंद रहेंगी, दाम 10 रुपये प्रति बॉक्स बढ़े",
+    "summary": "बढ़ती लागत और गोदामों में जमा बिना बिके माल से परेशान मोरबी के वॉल टाइल निर्माताओं ने 15 जनवरी से 15 फरवरी तक उत्पादन बंद रखने का फैसला किया है। वॉल टाइल के दाम प्रति बॉक्स 10 रुपये तत्काल बढ़ा दिए गए हैं।"
+   },
+   "en": {
+    "title": "Morbi's 124 wall tile units to shut for a month from January 15, prices up Rs 10 a box",
+    "summary": "Hit by rising costs and unsold stock piling up in warehouses, Morbi's wall tile makers will suspend production from January 15 to February 15. Prices have been raised by Rs 10 per box with immediate effect."
+   }
+  },
   {
    "id": "bhadradri-kothagudem-allapalli-son-allegedly-kills-father-katam-bandi-axe-fled-december-21-2026",
    "category": "Crime & Law",
@@ -2432,7 +2478,6 @@
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/navsari-amalsad-chikoo-gi-tag-87-villages-grown-since-1924-90-percent-produce-delhi-december-20-2026-en.mp3",
    "district": "Navsari",
    "state": "Gujarat",
-   "updatedAt": "2026-12-21T01:59:38+05:30",
    "hi": {
     "title": "नवसारी: अमलसाड चीकू को अप्रैल 2025 में मिला GI टैग, 1924 से उग रहे फल के 87 गाँव शामिल, 90% उत्पादन दिल्ली जाता है",
     "summary": "गुजरात के नवसारी ज़िले के अमलसाड चीकू को अप्रैल 2025 में भौगोलिक संकेत यानी जीआई टैग की मान्यता मिली थी। 1924 से यहाँ चीकू की खेती हो रही है और इस पहचान से स्थानीय किसानों के लिए बाज़ार में नए मौके खुलने की उम्मीद है।"
@@ -2440,7 +2485,8 @@
    "en": {
     "title": "Navsari: Amalsad chikoo got GI tag in April 2025; 87 villages grow fruit since 1924, 90% of produce goes to Delhi",
     "summary": "The Amalsad chikoo of Gujarat's Navsari district received Geographical Indication (GI) tag recognition in April 2025. Chikoo has been cultivated here since 1924, and the identity is expected to open new market avenues for local farmers."
-   }
+   },
+   "updatedAt": "2026-12-21T01:59:38+05:30"
   },
   {
    "id": "ganderbal-rare-musk-deer-rescued-kangan-cherwan-shifted-dachigam-national-park-december-20-2026",
@@ -3342,52 +3388,6 @@
    "en": {
     "title": "Surat: Man arrested in Adajan with 11 ivory pieces worth Rs 30.77 lakh, was looking for buyers",
     "summary": "Surat Police's PCB team arrested 29-year-old Rajsinh Chimanbhai Dhandhukia from Honey Park Road in Adajan and seized 11 pieces of ivory weighing 3.77 kg, valued at an estimated Rs 30.77 lakh. The accused and the seized ivory have been handed over to the Surat Range Forest Department for further investigation."
-   }
-  },
-  {
-   "id": "varanasi-apna-dal-rally-prayagraj-farmer-ramsukh-patel-dies-chest-pain-jagatpur-december-20-2026",
-   "category": "Politics",
-   "sub": "Regional Parties",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-20T21:48:55+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/varanasi-apna-dal-rally-prayagraj-farmer-ramsukh-patel-dies-chest-pain-jagatpur-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/varanasi-apna-dal-rally-prayagraj-farmer-ramsukh-patel-dies-chest-pain-jagatpur-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/varanasi-apna-dal-rally-prayagraj-farmer-ramsukh-patel-dies-chest-pain-jagatpur-december-20-2026-en.mp3",
-   "district": "Varanasi",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "वाराणसी में अनुप्रिया पटेल की रैली से लौट रहे प्रयागराज के किसान रामसुख पटेल की मौत, सीने में दर्द के बाद गिरे",
-    "summary": "वाराणसी के रोहनिया स्थित जगतपुर इंटर कॉलेज में अपना दल (एस) की विजय शंखनाद रैली खत्म होने के बाद प्रयागराज से आए किसान रामसुख पटेल बस पकड़ने जाते समय सीने में तेज दर्द के बाद गिर पड़े और उनकी मौत हो गई। हृदयाघात की आशंका जताई जा रही है, मौत की असल वजह पोस्टमार्टम रिपोर्ट से साफ होगी।"
-   },
-   "en": {
-    "title": "Varanasi: Prayagraj farmer Ramsukh Patel dies of suspected heart attack while returning from Anupriya Patel's rally",
-    "summary": "Ramsukh Patel, a farmer from Prayagraj who had come to Varanasi for the Apna Dal (S) Vijay Shankhnad rally at Jagatpur, collapsed with severe chest pain while walking to catch his bus after the programme ended and died. A heart attack is suspected, and police have sent the body for post-mortem."
-   }
-  },
-  {
-   "id": "kutch-samakhiyali-fake-psi-jaysingh-chauhan-arrested-rs-520-lakh-cash-fake-plate-december-20-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-20T21:39:53+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kutch-samakhiyali-fake-psi-jaysingh-chauhan-arrested-rs-520-lakh-cash-fake-plate-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kutch-samakhiyali-fake-psi-jaysingh-chauhan-arrested-rs-520-lakh-cash-fake-plate-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kutch-samakhiyali-fake-psi-jaysingh-chauhan-arrested-rs-520-lakh-cash-fake-plate-december-20-2026-en.mp3",
-   "district": "Kutch",
-   "state": "Gujarat",
-   "hi": {
-    "title": "कच्छ में वर्दी पहनकर PSI बना घूम रहा था युवक, कार से 5.20 लाख नकद और नकली नंबर प्लेट मिली",
-    "summary": "कच्छ के सामखियाली टोल प्लाजा के पास वाहन जांच में पुलिस ने 2 स्टार वाली खाकी वर्दी पहने एक युवक को पकड़ा, जो खुद को सब-इंस्पेक्टर बता रहा था। आरोपी जयसिंह चौहान राजस्थान के बाड़मेर का रहने वाला है। उसकी कार से 5.20 लाख रुपये नकद, नकली नंबर प्लेट और पुलिस की वर्दी समेत कुल 10.30 लाख रुपये का सामान जब्त किया गया है।"
-   },
-   "en": {
-    "title": "Kutch: Man roaming as a PSI in uniform caught at Samakhiyali, Rs 5.20 lakh cash and fake number plate found in car",
-    "summary": "During vehicle checking near the Samakhiyali toll plaza in Kutch, police caught a young man in a two-star khaki uniform who was claiming to be a sub-inspector. The accused, Jaysingh Chauhan, is from Barmer in Rajasthan. Police seized Rs 5.20 lakh in cash, a fake number plate and police uniform items from his car, with the total seizure valued at Rs 10.30 lakh."
    }
   }
  ]
