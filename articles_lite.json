@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-21T21:05:19+05:30",
+ "updatedAt": "2026-12-21T21:13:46+05:30",
  "articles": [
+  {
+   "id": "hyderabad-begari-praveen-life-imprisonment-three-murders-sleeping-men-2023-december-21-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-21T21:13:46+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hyderabad-begari-praveen-life-imprisonment-three-murders-sleeping-men-2023-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-begari-praveen-life-imprisonment-three-murders-sleeping-men-2023-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-begari-praveen-life-imprisonment-three-murders-sleeping-men-2023-december-21-2026-en.mp3",
+   "district": "Hyderabad",
+   "state": "Telangana",
+   "hi": {
+    "title": "हैदराबाद में सड़क किनारे सो रहे 3 लोगों की हत्या के दोषी को उम्र कैद, 60,000 रुपये जुर्माना",
+    "summary": "राजेंद्रनगर की अदालत ने बेगारी प्रवीण को 2023 के 3 हत्या मामलों में कठोर उम्र कैद की सजा सुनाई है। हर मामले में 20,000 रुपये जुर्माना भी लगाया गया है।"
+   },
+   "en": {
+    "title": "Hyderabad man gets life term for murdering 3 men sleeping by roadside, fined Rs 60,000",
+    "summary": "A Rajendranagar court has sentenced Begari Praveen to rigorous life imprisonment in three murder cases from 2023, with a fine of Rs 20,000 in each case."
+   }
+  },
+  {
+   "id": "ajay-brahmbhatt-new-gujarat-bjp-president-jagdish-vishwakarma-replaced-december-21-2026",
+   "category": "Politics",
+   "sub": "BJP",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-21T21:13:46+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ajay-brahmbhatt-new-gujarat-bjp-president-jagdish-vishwakarma-replaced-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ajay-brahmbhatt-new-gujarat-bjp-president-jagdish-vishwakarma-replaced-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ajay-brahmbhatt-new-gujarat-bjp-president-jagdish-vishwakarma-replaced-december-21-2026-en.mp3",
+   "hi": {
+    "title": "गुजरात भाजपा के नए अध्यक्ष बने अजय ब्रह्मभट्ट, करीब 15 महीने में जगदीश विश्वकर्मा की विदाई",
+    "summary": "भाजपा ने अजय ब्रह्मभट्ट को गुजरात इकाई का नया अध्यक्ष नियुक्त किया है। वह जगदीश विश्वकर्मा की जगह लेंगे, जिनका कार्यकाल बीच में ही खत्म कर दिया गया है।"
+   },
+   "en": {
+    "title": "Ajay Brahmbhatt named new Gujarat BJP president, Jagdish Vishwakarma out in about 15 months",
+    "summary": "The BJP has appointed Ajay Brahmbhatt as president of its Gujarat unit, replacing Jagdish Vishwakarma, whose term has been cut short."
+   }
+  },
   {
    "id": "delhi-sangam-vihar-dtc-bus-death-toll-rises-8-35-injured-magisterial-inquiry-december-21-2026",
    "category": "State & Local",
@@ -3331,52 +3375,6 @@
    "en": {
     "title": "Over 650 Punjab farmers detained ahead of Chandigarh march, Pandher and others released after affidavits",
     "summary": "Punjab Police took farmers into preventive detention across several districts on Sunday. Farmer leaders alleged a lathicharge, which police denied. Most farmers were released late at night after signing affidavits."
-   }
-  },
-  {
-   "id": "gurugram-dundahera-17-year-old-water-supplier-stabbed-accused-surender-chaudhary-arrested-december-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T07:42:37+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gurugram-dundahera-17-year-old-water-supplier-stabbed-accused-surender-chaudhary-arrested-december-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-dundahera-17-year-old-water-supplier-stabbed-accused-surender-chaudhary-arrested-december-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-dundahera-17-year-old-water-supplier-stabbed-accused-surender-chaudhary-arrested-december-2026-en.mp3",
-   "district": "Gurugram",
-   "state": "Haryana",
-   "hi": {
-    "title": "गुरुग्राम: 17 साल के पानी सप्लायर की हत्या का आरोपी गिरफ्तार, नौकरी छूटने के बाद काम छोड़ने का बना रहा था दबाव",
-    "summary": "दुंडाहेरा में ई-रिक्शा रोककर किशोर पर चाकू से हमला किया गया था। पुलिस ने 35 साल के आरोपी सुरेंद्र चौधरी को दुंडाहेरा बॉर्डर से गिरफ्तार किया है।"
-   },
-   "en": {
-    "title": "Gurugram: Accused in 17-year-old water supplier's killing arrested, had been pressuring him to quit work",
-    "summary": "The teenager was stabbed after his e-rickshaw was stopped in Dundahera. Police arrested 35-year-old accused Surender Chaudhary from the Dundahera border."
-   }
-  },
-  {
-   "id": "kottayam-missing-class-12-student-richard-john-spotted-rahul-gandhi-goa-event-traced-hotel-december-20-2026",
-   "category": "State & Local",
-   "sub": "South India",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T07:26:40+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kottayam-missing-class-12-student-richard-john-spotted-rahul-gandhi-goa-event-traced-hotel-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kottayam-missing-class-12-student-richard-john-spotted-rahul-gandhi-goa-event-traced-hotel-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kottayam-missing-class-12-student-richard-john-spotted-rahul-gandhi-goa-event-traced-hotel-december-20-2026-en.mp3",
-   "district": "Kottayam",
-   "state": "Kerala",
-   "hi": {
-    "title": "कोट्टायम से लापता 12वीं का छात्र राहुल गांधी के गोवा कार्यक्रम की लाइव स्ट्रीम में दिखा, होटल से मिला",
-    "summary": "14 दिसंबर से एराट्टुपेट्टा से लापता रिचर्ड जॉन को पिता ने राहुल गांधी के 'छात्रों की गूंज' कार्यक्रम की लाइव स्ट्रीमिंग में भीड़ के बीच पहचान लिया। गोवा पुलिस ने रविवार सुबह उसे होटल से खोज लिया, मंगलवार तक घर लौटने की उम्मीद है।"
-   },
-   "en": {
-    "title": "Kottayam Class 12 student missing since December 14 spotted in live stream of Rahul Gandhi's Goa event, traced to hotel",
-    "summary": "Richard John, missing from Erattupetta since December 14, was recognised by his father in the crowd during the live stream of Rahul Gandhi's 'Chhatron Ki Goonj' programme. Goa Police found him at a hotel on Sunday morning; he is expected home by Tuesday."
    }
   }
  ]
