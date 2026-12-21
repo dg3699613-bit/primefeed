@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-22T04:07:47+05:30",
+ "updatedAt": "2026-12-22T04:16:27+05:30",
  "articles": [
+  {
+   "id": "kuwait-air-defences-intercept-hostile-missiles-drones-sirens-december-22-2026",
+   "category": "World",
+   "sub": "Middle East",
+   "breaking": true,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-22T04:16:27+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kuwait-air-defences-intercept-hostile-missiles-drones-sirens-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kuwait-air-defences-intercept-hostile-missiles-drones-sirens-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kuwait-air-defences-intercept-hostile-missiles-drones-sirens-december-22-2026-en.mp3",
+   "hi": {
+    "title": "कुवैत पर मिसाइल और ड्रोन हमला, आधी रात को सायरन बजे, हवाई रक्षा ने रोके हमले",
+    "summary": "कुवैत की सेना ने मंगलवार तड़के कहा कि उसके हवाई रक्षा तंत्र दुश्मन की मिसाइलों और ड्रोन हमलों को रोक रहे हैं। पूरे देश में चेतावनी सायरन बजे। सेना ने कहा कि धमाकों की आवाजें हमले रोकने की कार्रवाई की हैं, और लोगों से सुरक्षा निर्देशों का पालन करने को कहा गया है। हमला कहां से हुआ और कोई नुकसान हुआ या नहीं, यह अभी साफ नहीं है।"
+   },
+   "en": {
+    "title": "Kuwait under missile and drone attack: sirens sound after midnight as air defences intercept hostile targets",
+    "summary": "Kuwait's army said early on Tuesday that its air defence systems were countering hostile missile and drone attacks, as warning sirens sounded across the country. The military said any explosions heard were the result of interceptions and urged people to follow safety instructions. Where the attack came from, and whether there was any damage or casualties, was not immediately clear."
+   }
+  },
+  {
+   "id": "sambalpur-courts-hoax-bomb-threats-chennai-man-custody-100-emails-december-21-2026",
+   "category": "Crime & Law",
+   "sub": "Cyber Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Sambalpur",
+   "state": "Odisha",
+   "publishedAt": "2026-12-22T04:16:27+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sambalpur-courts-hoax-bomb-threats-chennai-man-custody-100-emails-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sambalpur-courts-hoax-bomb-threats-chennai-man-custody-100-emails-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sambalpur-courts-hoax-bomb-threats-chennai-man-custody-100-emails-december-21-2026-en.mp3",
+   "hi": {
+    "title": "संबलपुर अदालतों को बम की झूठी धमकियां देने का आरोपी चेन्नई से पुलिस हिरासत में, 100 से ज्यादा ईमेल भेजने का आरोप",
+    "summary": "ओडिशा पुलिस ने संबलपुर की अदालतों को बम धमकी भरे ईमेल भेजने के आरोपी 38 साल के एस. सरथ सुब्रमण्यन की हिरासत हासिल कर ली है। आरोपी चेन्नई में न्यायिक हिरासत में था। पुलिस का आरोप है कि उसने फरवरी 2024 से देश भर की अदालतों और सरकारी दफ्तरों को 100 से ज्यादा झूठे बम धमकी ईमेल भेजे।"
+   },
+   "en": {
+    "title": "Chennai man in Odisha Police custody over hoax bomb threats to Sambalpur courts, accused of sending over 100 such emails",
+    "summary": "Odisha Police have secured the custody of 38-year-old S. Sarath Subramanian, accused of sending hoax bomb threat emails to courts in Sambalpur district. He was in judicial custody in Chennai in similar cases. Police allege he sent more than 100 hoax bomb threat emails to courts and government offices across the country since February 2024."
+   }
+  },
   {
    "id": "peren-11-zeliang-villages-ntangki-national-park-wildlife-conservation-pledge-december-21-2026",
    "category": "State & Local",
@@ -52,7 +96,7 @@
    "category": "World",
    "sub": "Others",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "publishedAt": "2026-12-22T03:53:09+05:30",
    "source": "PrimeFeed Desk",
@@ -3323,52 +3367,6 @@
    "en": {
     "title": "Visakhapatnam kidney racket: Hospital superintendent, HR manager among 3 more arrested, total reaches 6",
     "summary": "In the alleged illegal kidney transplant case linked to G.J.S. Multi-Speciality Hospital in Madhurawada, police have arrested the hospital superintendent, its HR manager and the woman who lived with the complainant. Six people have now been arrested in the case, and the three latest accused have been remanded."
-   }
-  },
-  {
-   "id": "tirupati-satyavedu-6-country-made-bombs-found-near-bc-colony-forest-road-december-21-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T14:08:05+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tirupati-satyavedu-6-country-made-bombs-found-near-bc-colony-forest-road-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tirupati-satyavedu-6-country-made-bombs-found-near-bc-colony-forest-road-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tirupati-satyavedu-6-country-made-bombs-found-near-bc-colony-forest-road-december-21-2026-en.mp3",
-   "district": "Tirupati",
-   "state": "Andhra Pradesh",
-   "hi": {
-    "title": "तिरुपति: सत्यवेडु में बीसी कॉलोनी के पास फॉरेस्ट रोड पर 6 देसी बम मिले, इलाके में दहशत",
-    "summary": "तिरुपति जिले के सत्यवेडु इलाके में बीसी कॉलोनी के पास फॉरेस्ट रोड पर 6 देसी बम मिलने से स्थानीय लोगों में दहशत फैल गई। पुलिस ने इलाके को घेरकर बम जब्त कर लिए हैं और इन्हें रखने वालों की पहचान के लिए जांच शुरू कर दी है।"
-   },
-   "en": {
-    "title": "Tirupati: 6 country-made bombs found near BC Colony on Forest Road in Satyavedu, panic among residents",
-    "summary": "The discovery of six country-made bombs near BC Colony on Forest Road in the Satyavedu area of Tirupati district triggered panic among local residents. Police secured the area, seized the explosives and launched an investigation to identify those who placed them there."
-   }
-  },
-  {
-   "id": "shimla-hrtc-drivers-call-off-strike-bus-services-resume-across-himachal-december-21-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T13:56:09+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/shimla-hrtc-drivers-call-off-strike-bus-services-resume-across-himachal-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shimla-hrtc-drivers-call-off-strike-bus-services-resume-across-himachal-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shimla-hrtc-drivers-call-off-strike-bus-services-resume-across-himachal-december-21-2026-en.mp3",
-   "district": "Shimla",
-   "state": "Himachal Pradesh",
-   "hi": {
-    "title": "शिमला: एचआरटीसी चालकों ने हड़ताल वापस ली, दोपहर 12 बजे से पूरे हिमाचल में बसें फिर दौड़ने लगीं",
-    "summary": "एचआरटीसी चालक संघ और प्रबंधन के बीच सहमति बन गई है। 4 कर्मचारियों का निलंबन वापस लेने समेत अन्य मांगों पर आश्वासन मिलने के बाद चालक काम पर लौट आए और दोपहर 12 बजे से शिमला समेत पूरे प्रदेश में बस सेवाएं बहाल हो गईं।"
-   },
-   "en": {
-    "title": "Shimla: HRTC drivers call off strike, buses start running across Himachal again from 12 noon",
-    "summary": "An agreement has been reached between the HRTC drivers' union and the management. After an assurance on withdrawing the suspension of 4 employees and other demands, drivers returned to work and bus services resumed across the state, including Shimla, from 12 noon."
    }
   }
  ]
