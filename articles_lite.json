@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-21T19:25:16+05:30",
+ "updatedAt": "2026-12-21T19:38:23+05:30",
  "articles": [
+  {
+   "id": "ramayana-part-1-box-office-rs-1100-crore-india-net-day-46-first-non-sequel-december-21-2026",
+   "category": "Entertainment",
+   "sub": "Bollywood",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-21T19:38:23+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ramayana-part-1-box-office-rs-1100-crore-india-net-day-46-first-non-sequel-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ramayana-part-1-box-office-rs-1100-crore-india-net-day-46-first-non-sequel-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ramayana-part-1-box-office-rs-1100-crore-india-net-day-46-first-non-sequel-december-21-2026-en.mp3",
+   "hi": {
+    "title": "'रामायण' ने भारत में 1,100 करोड़ का आंकड़ा पार किया, ऐसा करने वाली पहली नॉन-सीक्वल फिल्म बनी",
+    "summary": "रणबीर कपूर, यश और साई पल्लवी की फिल्म 'रामायण: पार्ट 1' ने रिलीज़ के 46वें दिन भारत में 1,100.03 करोड़ रुपये नेट कलेक्शन पूरा कर लिया है। ट्रेड ट्रैकर Sacnilk के मुताबिक यह भारत में 1,100 करोड़ नेट पार करने वाली तीसरी भारतीय फिल्म और पहली नॉन-सीक्वल फिल्म है।"
+   },
+   "en": {
+    "title": "Ramayana crosses Rs 1,100 crore India net on day 46, first non-sequel to enter the club",
+    "summary": "Ranbir Kapoor, Yash and Sai Pallavi's Ramayana: Part 1 has crossed Rs 1,100.03 crore net in India on its 46th day in theatres. Trade tracker Sacnilk says it is only the third Indian film to reach the Rs 1,100 crore India net mark, and the first non-sequel to do so."
+   }
+  },
   {
    "id": "faridkot-13th-free-assistive-devices-camp-arsh-sachhar-alimco-1100-beneficiaries-december-21-2026",
    "category": "State & Local",
@@ -3356,29 +3377,6 @@
    "en": {
     "title": "Karnataka legislature's two-day special session from today: resolution against delimitation, support for women's quota",
     "summary": "The Karnataka Legislature's two-day special session begins at Vidhana Soudha in Bengaluru at 11 am on Monday. The Congress government will move a resolution against the delimitation law and back 33 per cent women's reservation, with a clash over the caste survey report also expected."
-   }
-  },
-  {
-   "id": "ganderbal-sonamarg-tourist-bus-skids-snow-21-injured-one-critical-skims-december-20-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T06:02:14+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ganderbal-sonamarg-tourist-bus-skids-snow-21-injured-one-critical-skims-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganderbal-sonamarg-tourist-bus-skids-snow-21-injured-one-critical-skims-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ganderbal-sonamarg-tourist-bus-skids-snow-21-injured-one-critical-skims-december-20-2026-en.mp3",
-   "district": "Ganderbal",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "सोनमर्ग: बर्फ़ पर फिसली पर्यटक बस, 21 घायल, केरल के पर्यटक की हालत गंभीर",
-    "summary": "गांदरबल के सोनमर्ग में लशपथरी पुल के पास बर्फ़ से ढकी सड़क पर पर्यटक बस फिसलकर पलट गई। 20 पर्यटकों और चालक समेत 21 लोग घायल हुए, जिन्हें श्रीनगर के एसकेआईएमएस सौरा में भर्ती कराया गया है। सिर में चोट लगने से केरल के 29 साल के रिज़वान टी नज़ीर की हालत गंभीर है, बाकी 20 की हालत स्थिर बताई गई है।"
-   },
-   "en": {
-    "title": "Sonamarg: Tourist bus skids on snow, 21 injured, Kerala tourist critical",
-    "summary": "A tourist bus skidded off a snow-covered road near Lashpathri Bridge in Sonamarg, Ganderbal, injuring 21 people including 20 tourists and the driver. All were shifted to SKIMS Soura in Srinagar. Rizwan T. Nazir, 29, from Kerala is critical with head injuries, while the other 20 are stable."
    }
   }
  ]
