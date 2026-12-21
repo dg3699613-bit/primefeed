@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-21T07:56:52+05:30",
+ "updatedAt": "2026-12-21T08:06:51+05:30",
  "articles": [
+  {
+   "id": "kirti-azad-lok-sabha-seat-changed-310-to-308-after-cross-voting-delimitation-bill-mahua-moitra-december-21-2026",
+   "category": "Politics",
+   "sub": "Parliament",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-21T08:06:51+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kirti-azad-lok-sabha-seat-changed-310-to-308-after-cross-voting-delimitation-bill-mahua-moitra-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kirti-azad-lok-sabha-seat-changed-310-to-308-after-cross-voting-delimitation-bill-mahua-moitra-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kirti-azad-lok-sabha-seat-changed-310-to-308-after-cross-voting-delimitation-bill-mahua-moitra-december-21-2026-en.mp3",
+   "hi": {
+    "title": "कीर्ति आज़ाद की लोकसभा सीट बदली, महुआ मोइत्रा बोलीं- 'भाग गद्दार भाग, मेरे पास बैठने से डर गया'",
+    "summary": "पार्टी व्हिप के खिलाफ परिसीमन विधेयक के पक्ष में वोट देने वाले तृणमूल सांसद कीर्ति आज़ाद की लोकसभा सीट 310 से बदलकर 308 कर दी गई है। महुआ मोइत्रा ने इस पर तंज कसा, जबकि पार्टी उनकी अयोग्यता की मांग पर अड़ी है।"
+   },
+   "en": {
+    "title": "Kirti Azad's Lok Sabha seat changed, Mahua Moitra says 'bhaag gaddar bhaag, too scared to sit next to me'",
+    "summary": "Trinamool MP Kirti Azad, who voted for the delimitation Bill against his party's whip, has been moved from Lok Sabha seat 310 to 308. Mahua Moitra mocked the change while the party presses for his disqualification."
+   }
+  },
   {
    "id": "avanigadda-krishna-tipper-hits-auto-bike-four-dead-including-6-year-old-girl-december-21-2026",
    "category": "State & Local",
@@ -3385,27 +3406,6 @@
    "en": {
     "title": "Koraput Coffee enters Guinness World Records with 5,43,210 beans spelling its name",
     "summary": "The tribal-grown Arabica coffee of Odisha's Koraput district has entered the Guinness World Records. A total of 5,43,210 coffee beans were arranged to create the largest coffee bean sentence, spelling out Koraput Coffee."
-   }
-  },
-  {
-   "id": "india-women-u19-beat-sri-lanka-65-runs-retain-asia-cup-title-ira-jadhav-50-dubai-december-20-2026",
-   "category": "Cricket & Sports",
-   "sub": "Cricket",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-20T17:58:17+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-women-u19-beat-sri-lanka-65-runs-retain-asia-cup-title-ira-jadhav-50-dubai-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-women-u19-beat-sri-lanka-65-runs-retain-asia-cup-title-ira-jadhav-50-dubai-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-women-u19-beat-sri-lanka-65-runs-retain-asia-cup-title-ira-jadhav-50-dubai-december-20-2026-en.mp3",
-   "hi": {
-    "title": "भारत की बेटियों ने फिर जीता महिला अंडर-19 एशिया कप, फाइनल में श्रीलंका को 65 रन से हराया",
-    "summary": "दुबई में खेले गए महिला अंडर-19 एशिया कप के फाइनल में भारत ने श्रीलंका को 65 रन से हराकर लगातार दूसरा खिताब अपने नाम किया। ईरा जाधव ने 50 रन बनाए, जबकि उमा काशवी और मैत्री मनियार ने 2-2 विकेट लिए।"
-   },
-   "en": {
-    "title": "India's girls retain Women's U-19 Asia Cup, beat Sri Lanka by 65 runs in the final",
-    "summary": "India beat Sri Lanka by 65 runs in the Women's Under-19 Asia Cup final in Dubai to win their second straight title. Ira Jadhav scored 50, while Uma Kashvi and Maitri Maniar took two wickets each."
    }
   }
  ]
