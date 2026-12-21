@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-21T19:13:33+05:30",
+ "updatedAt": "2026-12-21T19:25:16+05:30",
  "articles": [
+  {
+   "id": "faridkot-13th-free-assistive-devices-camp-arsh-sachhar-alimco-1100-beneficiaries-december-21-2026",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Faridkot",
+   "state": "Punjab",
+   "publishedAt": "2026-12-21T19:25:16+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/faridkot-13th-free-assistive-devices-camp-arsh-sachhar-alimco-1100-beneficiaries-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/faridkot-13th-free-assistive-devices-camp-arsh-sachhar-alimco-1100-beneficiaries-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/faridkot-13th-free-assistive-devices-camp-arsh-sachhar-alimco-1100-beneficiaries-december-21-2026-en.mp3",
+   "hi": {
+    "title": "फरीदकोट में 13वां मुफ़्त सहायक उपकरण शिविर: बुजुर्गों और दिव्यांगों को मिले व्हीलचेयर और सुनने की मशीन",
+    "summary": "फरीदकोट के सादिक चौक स्थित रेड क्रॉस भवन में सोमवार को 13वां मुफ़्त सहायक उपकरण शिविर लगा। समाजसेवी अर्श सच्चर ने ALIMCO के सहयोग से बुजुर्गों और दिव्यांगजनों को ज़रूरत के हिसाब से सहायक उपकरण दिए। सच्चर के मुताबिक 13 शिविरों से अब तक 1100 से ज़्यादा जरूरतमंद लोगों को लाभ मिल चुका है।"
+   },
+   "en": {
+    "title": "Faridkot's 13th free assistive devices camp: elderly and disabled get wheelchairs, hearing aids",
+    "summary": "The 13th free assistive devices camp was held on Monday at the Red Cross Bhawan at Sadiq Chowk in Faridkot. Social worker Arsh Sachhar, with ALIMCO's support, gave assistive devices to elderly and disabled people according to their needs. Sachhar said over 1,100 needy people have benefited across the 13 camps so far."
+   }
+  },
+  {
+   "id": "surat-woman-traffic-constable-payal-dabhi-cpr-saves-elderly-man-vip-circle-december-21-2026",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Surat",
+   "state": "Gujarat",
+   "publishedAt": "2026-12-21T19:25:16+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/surat-woman-traffic-constable-payal-dabhi-cpr-saves-elderly-man-vip-circle-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surat-woman-traffic-constable-payal-dabhi-cpr-saves-elderly-man-vip-circle-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surat-woman-traffic-constable-payal-dabhi-cpr-saves-elderly-man-vip-circle-december-21-2026-en.mp3",
+   "hi": {
+    "title": "सूरत में सड़क पर गिरे बुजुर्ग को महिला कॉन्स्टेबल पायल डाभी ने CPR देकर बचाया, VIP सर्कल की घटना",
+    "summary": "सूरत के VIP सर्कल के पास सोमवार को एक बुजुर्ग को अचानक हार्ट अटैक आया और वह सड़क पर गिर पड़े। ड्यूटी पर तैनात महिला ट्रैफिक कॉन्स्टेबल पायल बेन डाभी ने तुरंत CPR देना शुरू किया। TRB जवान विक्रांत चंदुभाई और ट्रैफिक टीम की मदद से बुजुर्ग को पीपी सवाणी अस्पताल पहुंचाया गया, जहां उनका इलाज जारी है।"
+   },
+   "en": {
+    "title": "Surat woman traffic constable Payal Dabhi saves elderly man with CPR after heart attack at VIP Circle",
+    "summary": "An elderly man suffered a sudden heart attack and collapsed on the road near VIP Circle in Surat on Monday. Woman traffic constable Payalben Dabhi, who was on duty, immediately began giving him CPR. With help from TRB jawan Vikrant Chandubhai and the traffic team, the man was taken to PP Savani Hospital, where his treatment is continuing."
+   }
+  },
   {
    "id": "warangal-basavaraju-kumaraswamy-murder-wife-sujatha-custody-supari-allegation-december-21-2026",
    "category": "Crime & Law",
@@ -3333,52 +3379,6 @@
    "en": {
     "title": "Sonamarg: Tourist bus skids on snow, 21 injured, Kerala tourist critical",
     "summary": "A tourist bus skidded off a snow-covered road near Lashpathri Bridge in Sonamarg, Ganderbal, injuring 21 people including 20 tourists and the driver. All were shifted to SKIMS Soura in Srinagar. Rizwan T. Nazir, 29, from Kerala is critical with head injuries, while the other 20 are stable."
-   }
-  },
-  {
-   "id": "gonda-inter-district-bike-theft-gang-busted-4-accused-arrested-15-motorcycles-recovered-december-20-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T06:02:14+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gonda-inter-district-bike-theft-gang-busted-4-accused-arrested-15-motorcycles-recovered-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-inter-district-bike-theft-gang-busted-4-accused-arrested-15-motorcycles-recovered-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-inter-district-bike-theft-gang-busted-4-accused-arrested-15-motorcycles-recovered-december-20-2026-en.mp3",
-   "district": "Gonda",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "गोंडा: वाहन चोर गिरोह का पर्दाफाश, 4 आरोपी गिरफ्तार, चोरी की 15 बाइक बरामद",
-    "summary": "गोंडा में कोतवाली नगर पुलिस, एसओजी और सर्विलांस टीम की संयुक्त कार्रवाई में अंतर्जनपदीय वाहन चोर गिरोह के 4 आरोपी गिरफ्तार हुए। उनके कब्ज़े और निशानदेही पर चोरी की कुल 15 मोटरसाइकिलें बरामद हुईं। पुलिस के मुताबिक आरोपी नंबर प्लेट बदलकर और चेसिस व इंजन नंबर घिसकर बाइक ऊंचे दामों पर बेचते थे।"
-   },
-   "en": {
-    "title": "Gonda: Inter-district bike theft gang busted, 4 accused arrested, 15 stolen motorcycles recovered",
-    "summary": "In Gonda, a joint operation by Kotwali Nagar police, the SOG and the surveillance team busted an inter-district vehicle theft gang and arrested 4 accused. A total of 15 stolen motorcycles were recovered from them and on their pointing out. Police say the accused changed number plates and rubbed off chassis and engine numbers before selling the bikes at high prices."
-   }
-  },
-  {
-   "id": "gangtok-sikkim-vision-2047-first-draft-reviewed-tashiling-secretariat-launch-january-26-2027",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T05:54:10+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gangtok-sikkim-vision-2047-first-draft-reviewed-tashiling-secretariat-launch-january-26-2027.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gangtok-sikkim-vision-2047-first-draft-reviewed-tashiling-secretariat-launch-january-26-2027-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gangtok-sikkim-vision-2047-first-draft-reviewed-tashiling-secretariat-launch-january-26-2027-en.mp3",
-   "district": "Gangtok",
-   "state": "Sikkim",
-   "hi": {
-    "title": "गंगटोक: सिक्किम विज़न 2047 का पहला मसौदा तैयार, 26 जनवरी 2027 को होगा लॉन्च",
-    "summary": "ताशिलिंग सचिवालय में कार्यकारी समिति ने सिक्किम विज़न 2047 के पहले मसौदे की समीक्षा की। जनवरी के पहले हफ्ते में अंतिम दौर की चर्चा होगी, युवाओं से भी राय ली जाएगी।"
-   },
-   "en": {
-    "title": "Gangtok: Sikkim Vision 2047 first draft reviewed, launch set for January 26, 2027",
-    "summary": "The Executive Committee reviewed the first draft of Sikkim Vision 2047 at Tashiling Secretariat. A final round of consultations will be held in the first week of January, and young people will also be heard."
    }
   }
  ]
