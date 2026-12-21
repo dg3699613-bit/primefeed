@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-21T20:30:40+05:30",
+ "updatedAt": "2026-12-21T20:38:37+05:30",
  "articles": [
+  {
+   "id": "cuddalore-crop-damage-50586-hectares-withered-ministers-inspect-report-cm-two-days-december-21-2026",
+   "category": "Agriculture",
+   "sub": "Crops",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-21T20:38:37+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cuddalore-crop-damage-50586-hectares-withered-ministers-inspect-report-cm-two-days-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuddalore-crop-damage-50586-hectares-withered-ministers-inspect-report-cm-two-days-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuddalore-crop-damage-50586-hectares-withered-ministers-inspect-report-cm-two-days-december-21-2026-en.mp3",
+   "district": "Cuddalore",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "कुड्डालोर में 50,586 हेक्टेयर फसल सूखी, मंत्री टीम ने खेत देखे, 2 दिन में मुख्यमंत्री को रिपोर्ट जाएगी",
+    "summary": "तमिलनाडु के कुड्डालोर जिले में कम बारिश से 50,586 हेक्टेयर में फसलें सूख गई हैं, जिनमें 34,394 हेक्टेयर धान शामिल है। मंत्रियों की टीम ने खेतों का निरीक्षण कर किसानों की बात सुनी और रिपोर्ट मुख्यमंत्री को भेजने की तैयारी है।"
+   },
+   "en": {
+    "title": "Cuddalore crop damage: 50,586 hectares withered, ministerial team inspects fields, report to CM in 2 days",
+    "summary": "Deficient rain has withered crops on 50,586 hectares in Tamil Nadu's Cuddalore district, including 34,394 hectares of paddy. A team of ministers inspected fields, heard farmers, and will send its recommendations to the chief minister."
+   }
+  },
+  {
+   "id": "ghadc-elections-schedule-cleared-polling-january-29-counting-february-1-2027-december-21-2026",
+   "category": "Politics",
+   "sub": "Elections",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-21T20:38:37+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ghadc-elections-schedule-cleared-polling-january-29-counting-february-1-2027-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ghadc-elections-schedule-cleared-polling-january-29-counting-february-1-2027-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ghadc-elections-schedule-cleared-polling-january-29-counting-february-1-2027-december-21-2026-en.mp3",
+   "hi": {
+    "title": "GHADC चुनाव का कार्यक्रम कैबिनेट से मंज़ूर, 29 जनवरी 2027 को मतदान और 1 फरवरी को गिनती",
+    "summary": "मेघालय कैबिनेट ने गारो हिल्स स्वायत्त जिला परिषद चुनाव का कार्यक्रम मंज़ूर कर दिया है। नामांकन 15 जनवरी तक भरे जाएंगे, 29 जनवरी को मतदान होगा और 1 फरवरी 2027 को वोटों की गिनती होगी।"
+   },
+   "en": {
+    "title": "GHADC election schedule cleared by Meghalaya Cabinet, polling on January 29 and counting on February 1, 2027",
+    "summary": "The Meghalaya Cabinet has cleared the schedule for the Garo Hills Autonomous District Council elections. Nominations can be filed till January 15, polling will be held on January 29, and counting will take place on February 1, 2027."
+   }
+  },
   {
    "id": "phek-kikruma-students-union-68th-general-session-neisatuo-mero-roots-december-21-2026",
    "category": "State & Local",
@@ -3333,52 +3377,6 @@
    "en": {
     "title": "Kharge meets Kamal Kishore Sharma's family in Kharar, post-mortem still pending",
     "summary": "Congress president Mallikarjun Kharge met the family of Mohali district Congress chief Kamal Kishore Sharma at their Kharar home on Sunday. The family is refusing consent for the post-mortem until the main accused are arrested, and Sharma's son has sought an FIR against the Mohali SSP and other officers."
-   }
-  },
-  {
-   "id": "araria-fog-biting-cold-week-no-bonfires-nagar-parishad-assurance-december-2026",
-   "category": "Weather",
-   "sub": "IMD Alerts",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T06:56:47+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/araria-fog-biting-cold-week-no-bonfires-nagar-parishad-assurance-december-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/araria-fog-biting-cold-week-no-bonfires-nagar-parishad-assurance-december-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/araria-fog-biting-cold-week-no-bonfires-nagar-parishad-assurance-december-2026-en.mp3",
-   "district": "Araria",
-   "state": "Bihar",
-   "hi": {
-    "title": "अररिया में 1 सप्ताह से सुबह कोहरा, शाम कड़ाके की ठंड; अलाव न होने से लोग परेशान",
-    "summary": "अररिया में पिछले 1 सप्ताह से सुबह कोहरा, दोपहर हल्की धूप और शाम होते ही कड़ाके की ठंड का यही क्रम बना है। शहर के प्रमुख चौकों, बस स्टैंड, रेलवे स्टेशन और अस्पताल के पास नगर परिषद की ओर से अलाव की व्यवस्था शुरू नहीं होने से मजदूरों और राहगीरों को सबसे ज्यादा परेशानी हो रही है।"
-   },
-   "en": {
-    "title": "Araria shivers for a week: fog in mornings, biting cold by evening, no bonfires yet",
-    "summary": "Araria has seen the same pattern for a week: fog in the morning, mild sun by afternoon and biting cold by evening. With no bonfires arranged by the nagar parishad at main crossings, the bus stand, railway station or near the hospital, labourers and travellers are bearing the worst of it."
-   }
-  },
-  {
-   "id": "dhubri-up-vendor-detained-unauthorised-herbal-medicines-health-department-drive-december-2026",
-   "category": "Health",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T06:56:47+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dhubri-up-vendor-detained-unauthorised-herbal-medicines-health-department-drive-december-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhubri-up-vendor-detained-unauthorised-herbal-medicines-health-department-drive-december-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhubri-up-vendor-detained-unauthorised-herbal-medicines-health-department-drive-december-2026-en.mp3",
-   "district": "Dhubri",
-   "state": "Assam",
-   "hi": {
-    "title": "धुबड़ी में बिना अनुमति हर्बल दवा बेचने पर यूपी का विक्रेता हिरासत में, पुलिस को सौंपा",
-    "summary": "धुबड़ी स्वास्थ्य विभाग ने बिना अनुमति हर्बल और पारंपरिक दवाओं की बिक्री के खिलाफ विशेष अभियान चलाकर उत्तर प्रदेश के एक विक्रेता को हिरासत में लिया। विक्रेता को बाजार क्षेत्र से उठाकर धुबड़ी सदर पुलिस को सौंप दिया गया।"
-   },
-   "en": {
-    "title": "Dhubri: UP vendor detained for selling unauthorised herbal medicines, handed to police",
-    "summary": "The Dhubri Health Department detained a vendor from Uttar Pradesh during a special drive against the unauthorised sale of herbal and traditional medicines. He was picked up from the market area and handed over to Dhubri Sadar Police."
    }
   }
  ]
