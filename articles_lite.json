@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-21T18:40:13+05:30",
+ "updatedAt": "2026-12-21T18:47:59+05:30",
  "articles": [
+  {
+   "id": "rohtas-triple-murder-husband-parents-life-imprisonment-wife-two-children-karakat-december-21-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-21T18:47:59+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rohtas-triple-murder-husband-parents-life-imprisonment-wife-two-children-karakat-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rohtas-triple-murder-husband-parents-life-imprisonment-wife-two-children-karakat-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rohtas-triple-murder-husband-parents-life-imprisonment-wife-two-children-karakat-december-21-2026-en.mp3",
+   "district": "Rohtas",
+   "state": "Bihar",
+   "hi": {
+    "title": "रोहतास तिहरे हत्याकांड में पति और सास-ससुर को उम्रकैद, पत्नी और 2 मासूम बच्चों की हत्या का मामला",
+    "summary": "रोहतास के काराकाट स्थित गोड़ारी बाजार तिहरे हत्याकांड में जिला जज प्रथम ओम सागर की अदालत ने पति ऋषि राज उर्फ पृथ्वीराज और उसके माता-पिता को दोषी ठहराते हुए आजीवन कारावास की सजा सुनाई है। तीनों पर 10-10 हजार रुपये का जुर्माना भी लगाया गया है।"
+   },
+   "en": {
+    "title": "Rohtas triple murder: husband and his parents get life imprisonment for killing wife and 2 children",
+    "summary": "A Rohtas court has sentenced a man and his parents to life imprisonment in the Godari Bazar triple murder case at Karakat, convicting them of killing his wife and their 2 young children. The court also imposed a fine of Rs 10,000 on each of the three convicts."
+   }
+  },
   {
    "id": "dima-hasao-atul-bora-border-outposts-activate-two-development-blocks-december-21-2026",
    "category": "State & Local",
@@ -3360,29 +3383,6 @@
    "en": {
     "title": "Parliament Winter Session begins today, shortest in 20 years with 7 sittings till December 30",
     "summary": "The Winter Session of Parliament begins on December 21 and runs till December 30 with just 7 sittings. The government will bring 6 new Bills including on GST, banking and anti-doping, while the Opposition will press for debates on SIR, tribal rights and the Bengal mine accident."
-   }
-  },
-  {
-   "id": "tiruvallur-ammonia-leak-18-workers-died-dormitory-28-feet-valve-tnpcb-report-ngt-december-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T05:19:38+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tiruvallur-ammonia-leak-18-workers-died-dormitory-28-feet-valve-tnpcb-report-ngt-december-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tiruvallur-ammonia-leak-18-workers-died-dormitory-28-feet-valve-tnpcb-report-ngt-december-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tiruvallur-ammonia-leak-18-workers-died-dormitory-28-feet-valve-tnpcb-report-ngt-december-2026-en.mp3",
-   "district": "Tiruvallur",
-   "state": "Tamil Nadu",
-   "hi": {
-    "title": "तिरुवल्लुर: 18 मजदूरों की मौत वाले अमोनिया रिसाव में छात्रावास वाल्व से सिर्फ 28 फीट दूर था, रिपोर्ट में खुलासा",
-    "summary": "टीएनपीसीबी की एनजीटी को सौंपी रिपोर्ट के मुताबिक तिरुवल्लुर की सीफूड यूनिट में गैस अलार्म, स्प्रिंकलर और हाइड्रेंट नहीं थे, जबकि दिसंबर 2025 के निरीक्षण में करीब 20 उल्लंघन पहले ही पकड़े जा चुके थे। हादसे से 11 सप्ताह पहले यूनिट की अनुमति मार्च 2028 तक बढ़ा दी गई थी।"
-   },
-   "en": {
-    "title": "Tiruvallur: Dormitory was just 28 feet from failed valve in ammonia leak that killed 18 workers, report reveals",
-    "summary": "The TNPCB report to the NGT says the Tiruvallur seafood unit had no gas alarms, sprinklers or hydrants, though a December 2025 inspection had already flagged about 20 violations. The unit's consent had been renewed till March 2028 just 11 weeks before the accident."
    }
   }
  ]
