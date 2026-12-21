@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-21T09:19:43+05:30",
+ "updatedAt": "2026-12-21T09:31:15+05:30",
  "articles": [
+  {
+   "id": "rajkot-credit-card-cpp-plan-fraud-gang-6-arrested-bihar-delhi-call-centre-december-21-2026",
+   "category": "Crime & Law",
+   "sub": "Cyber Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-21T09:31:15+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajkot-credit-card-cpp-plan-fraud-gang-6-arrested-bihar-delhi-call-centre-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajkot-credit-card-cpp-plan-fraud-gang-6-arrested-bihar-delhi-call-centre-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajkot-credit-card-cpp-plan-fraud-gang-6-arrested-bihar-delhi-call-centre-december-21-2026-en.mp3",
+   "district": "Rajkot",
+   "state": "Gujarat",
+   "hi": {
+    "title": "राजकोट: क्रेडिट कार्ड का प्लान बंद करने के बहाने ठगी करने वाली गैंग के 6 आरोपी गिरफ्तार, बिहार-दिल्ली से चलता था कॉल सेंटर",
+    "summary": "राजकोट साइबर क्राइम पुलिस ने क्रेडिट कार्ड धारकों को सीपीपी प्लान बंद कराने के बहाने ठगने वाली अंतरराज्यीय गैंग का पर्दाफाश कर 6 आरोपियों को गिरफ्तार किया है। गैंग बिहार और दिल्ली से कॉल सेंटर चलाती थी और आवाज़ बदलकर महिला की आवाज़ में भी बात करती थी। राजकोट के एक कर्मचारी से 5.18 लाख रुपये की ठगी की शिकायत के बाद पुलिस इस गैंग तक पहुंची।"
+   },
+   "en": {
+    "title": "Rajkot: 6 arrested as credit card CPP plan fraud gang busted, call centres ran from Bihar and Delhi",
+    "summary": "Rajkot cyber crime police have busted an interstate gang that cheated credit card holders on the pretext of closing their CPP plan, arresting 6 accused. The gang ran call centres from Bihar and Delhi and even used voice modulation to sound like a woman. Police reached the gang after a Rajkot employee complained of a Rs 5.18 lakh fraud."
+   }
+  },
+  {
+   "id": "chinakuri-mine-blast-one-more-body-recovered-36-brought-surface-42-located-december-21-2026",
+   "category": "State & Local",
+   "sub": "West Bengal",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-21T09:31:15+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-blast-one-more-body-recovered-36-brought-surface-42-located-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-blast-one-more-body-recovered-36-brought-surface-42-located-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-blast-one-more-body-recovered-36-brought-surface-42-located-december-21-2026-en.mp3",
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "चिनाकुरी खदान धमाका: एक और शव बाहर निकाला गया, अब तक 36 शव सतह पर, 42 की हो चुकी है पहचान, 20 अब भी फंसे होने की आशंका",
+    "summary": "पश्चिम बंगाल के पश्चिम बर्धमान जिले की चिनाकुरी कोयला खदान से सोमवार को एक और खनिक का शव बाहर निकाला गया। इसके साथ सतह पर लाए गए शवों की संख्या 36 हो गई है, जबकि खदान के अंदर कुल 42 शवों का पता चला है। 13 दिसंबर के धमाके के बाद 20 मजदूरों के अब भी फंसे होने की आशंका है और बचाव अभियान 9वें दिन भी जारी है।"
+   },
+   "en": {
+    "title": "Chinakuri mine blast: One more body recovered, 36 brought to surface of 42 located, 20 still feared trapped",
+    "summary": "One more miner's body was brought out of the Chinakuri coal mine in West Bengal's Paschim Bardhaman district on Monday, taking the number of bodies recovered to 36 of the 42 located underground. Twenty workers are still feared trapped after the December 13 explosion, and the rescue operation entered its ninth day."
+   }
+  },
   {
    "id": "beed-ambajogai-ljp-leader-rajesh-wahule-shot-dead-unidentified-assailant-december-21-2026",
    "category": "Crime & Law",
@@ -659,7 +705,7 @@
    "category": "World",
    "sub": "Middle East",
    "breaking": true,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "publishedAt": "2026-12-21T06:48:05+05:30",
    "source": "PrimeFeed Desk",
@@ -3358,52 +3404,6 @@
    "en": {
     "title": "Thane: Wall of dilapidated Mumbra chawl collapses, 27-year-old dead, 2 injured",
     "summary": "A 20 to 25-foot-long first-floor wall of the roughly 30-year-old Khwaja Garib Nawaz Chawl collapsed on Sunday afternoon in the Kausa area of Mumbra in Thane district. Resident Rahmatullah Mirza, 27, died in the collapse and two people were injured, one of them seriously. The entire chawl of 31 homes has been evacuated as a precaution."
-   }
-  },
-  {
-   "id": "chikkamagaluru-datta-jayanti-bjp-leader-sindhu-assaulted-parking-dispute-four-detained-december-20-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-20T19:51:55+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Chikkamagaluru",
-   "state": "Karnataka",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chikkamagaluru-datta-jayanti-bjp-leader-sindhu-assaulted-parking-dispute-four-detained-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chikkamagaluru-datta-jayanti-bjp-leader-sindhu-assaulted-parking-dispute-four-detained-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chikkamagaluru-datta-jayanti-bjp-leader-sindhu-assaulted-parking-dispute-four-detained-december-20-2026-en.mp3",
-   "hi": {
-    "title": "चिक्कमगलूरु में दत्त जयंती के दौरान भाजपा नेता पर हमले का आरोप, पार्किंग विवाद में 4 हिरासत में",
-    "summary": "कर्नाटक के चिक्कमगलूरु में दत्त जयंती के दौरान मार्केट रोड पर आल्दूर भाजपा मंडल अध्यक्ष सिंधू पर होटल के सामने कार पार्किंग के विवाद में हमले का आरोप है। गंभीर रूप से घायल सिंधू जिला अस्पताल में भर्ती हैं। पुलिस ने जामिया मस्जिद के अध्यक्ष मुदस्सिर समेत 4 लोगों को हिरासत में लिया है, जबकि मुदस्सिर कैफे पर पथराव और थाने के सामने प्रदर्शन के बाद शहर में सुरक्षा बढ़ा दी गई है।"
-   },
-   "en": {
-    "title": "Chikkamagaluru: BJP leader allegedly assaulted during Datta Jayanti over parking dispute, 4 detained",
-    "summary": "Aldur BJP mandal president Sindhu was allegedly assaulted on Market Road in Chikkamagaluru during Datta Jayanti after a dispute over parking a car in front of a hotel. Seriously injured, he has been admitted to the district hospital. Police have detained four people, including Jamia Masjid president Mudassir, and security has been tightened in the city after stones were thrown at Mudassir Cafe and a protest was held outside the police station."
-   }
-  },
-  {
-   "id": "west-champaran-job-camps-105-posts-five-blocks-december-21-26-2026",
-   "category": "Rozgar",
-   "sub": "Private Jobs",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-20T19:42:59+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "West Champaran",
-   "state": "Bihar",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/west-champaran-job-camps-105-posts-five-blocks-december-21-26-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-champaran-job-camps-105-posts-five-blocks-december-21-26-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-champaran-job-camps-105-posts-five-blocks-december-21-26-2026-en.mp3",
-   "hi": {
-    "title": "पश्चिम चंपारण में 21 से 26 दिसंबर तक 5 प्रखंडों में जॉब कैंप, 105 पदों पर भर्ती",
-    "summary": "पश्चिम चंपारण जिले के 5 प्रखंडों में 21 से 26 दिसंबर तक जॉब कैंप लगाए जाएंगे, जिनमें मां कालिका सिक्योरिटी सर्विसेज प्राइवेट लिमिटेड के 105 पदों के लिए अभ्यर्थियों का चयन होगा। 18 से 40 वर्ष के 10वीं या 12वीं पास युवा आवेदन कर सकते हैं। चयनित अभ्यर्थियों को पद के अनुसार 13,000 से 30,000 रुपये तक मासिक वेतन मिलेगा।"
-   },
-   "en": {
-    "title": "West Champaran: Job camps in 5 blocks from December 21 to 26, hiring for 105 posts",
-    "summary": "Job camps will be held in five blocks of West Champaran district from December 21 to 26 to select candidates for 105 posts at Maa Kalika Security Services Private Limited. Candidates aged 18 to 40 who have passed Class 10 or Class 12 can apply, with monthly pay ranging from Rs 13,000 to Rs 30,000 depending on the post."
    }
   }
  ]
