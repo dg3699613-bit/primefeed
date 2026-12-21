@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-21T09:31:15+05:30",
+ "updatedAt": "2026-12-21T09:41:17+05:30",
  "articles": [
+  {
+   "id": "srinagar-air-india-express-6-flights-cancelled-adverse-weather-rain-snow-december-21-2026",
+   "category": "Weather",
+   "sub": "Rainfall",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-21T09:41:17+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/srinagar-air-india-express-6-flights-cancelled-adverse-weather-rain-snow-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-air-india-express-6-flights-cancelled-adverse-weather-rain-snow-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-air-india-express-6-flights-cancelled-adverse-weather-rain-snow-december-21-2026-en.mp3",
+   "district": "Srinagar",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "श्रीनगर हवाई अड्डे पर खराब मौसम से एयर इंडिया एक्सप्रेस की 6 उड़ानें रद्द, यात्रियों को स्थिति जांचने की सलाह",
+    "summary": "कश्मीर में खराब मौसम के कारण एयर इंडिया एक्सप्रेस ने सोमवार को श्रीनगर अंतरराष्ट्रीय हवाई अड्डे से आने-जाने वाली 6 उड़ानें रद्द कर दीं। हवाई अड्डा प्रशासन ने यात्रियों से घर से निकलने से पहले उड़ान की स्थिति जांचने और दोबारा बुकिंग के लिए एयरलाइन से संपर्क करने को कहा है। घाटी के मैदानी इलाकों में बारिश और ऊंचाई वाले क्षेत्रों में बर्फबारी हो रही है।"
+   },
+   "en": {
+    "title": "6 Air India Express flights cancelled at Srinagar airport as bad weather hits Kashmir, passengers told to check status",
+    "summary": "Air India Express cancelled 6 flights to and from Srinagar International Airport on Monday because of adverse weather in Kashmir. The airport authorities have asked passengers to check their flight status and contact the airline for rebooking before leaving for the airport. The valley has seen rain in the plains and snow in the higher reaches since Sunday evening."
+   }
+  },
+  {
+   "id": "lalu-rabri-tejashwi-rouse-avenue-court-irctc-money-laundering-charges-december-21-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-21T09:41:17+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lalu-rabri-tejashwi-rouse-avenue-court-irctc-money-laundering-charges-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lalu-rabri-tejashwi-rouse-avenue-court-irctc-money-laundering-charges-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lalu-rabri-tejashwi-rouse-avenue-court-irctc-money-laundering-charges-december-21-2026-en.mp3",
+   "hi": {
+    "title": "आईआरसीटीसी मामला: लालू, राबड़ी और तेजस्वी आज राउज एवेन्यू कोर्ट में पेश होंगे, मनी लॉन्ड्रिंग आरोप तय होने की बारी",
+    "summary": "राजद अध्यक्ष लालू प्रसाद, पूर्व मुख्यमंत्री राबड़ी देवी और बिहार विधानसभा में नेता प्रतिपक्ष तेजस्वी प्रसाद यादव को सोमवार को नई दिल्ली की राउज एवेन्यू कोर्ट में पेश होना है। अदालत में आईआरसीटीसी होटल टेंडर मामले से जुड़े मनी लॉन्ड्रिंग केस में आरोप तय करने की प्रक्रिया आगे बढ़नी है। राबड़ी और तेजस्वी रविवार को पटना से दिल्ली रवाना हुए, जबकि लालू खराब सेहत के कारण वीडियो कॉन्फ्रेंसिंग से जुड़ेंगे। सभी आरोपी हैं, आरोप साबित नहीं हुए हैं।"
+   },
+   "en": {
+    "title": "IRCTC case: Lalu, Rabri and Tejashwi to appear before Rouse Avenue Court today as money laundering charges come up",
+    "summary": "RJD president Lalu Prasad, former Bihar chief minister Rabri Devi and leader of opposition in the Bihar assembly Tejashwi Prasad Yadav are scheduled to appear before the Rouse Avenue Court in New Delhi on Monday for the framing of money laundering charges in the alleged IRCTC hotel tender case. Rabri and Tejashwi left Patna for Delhi on Sunday, while Lalu will join through video conferencing because of his poor health. All are accused and nothing has been proved against them."
+   }
+  },
   {
    "id": "rajkot-credit-card-cpp-plan-fraud-gang-6-arrested-bihar-delhi-call-centre-december-21-2026",
    "category": "Crime & Law",
@@ -3358,52 +3402,6 @@
    "en": {
     "title": "Nagaur: Electric current spreads through girls' hostel, students taken to hospital, 2 referred to Nagaur",
     "summary": "Electric current suddenly spread through both buildings of the Kasturba Gandhi Government Girls' Residential School hostel at Run village in Marwar Mundwa, Nagaur district, on Sunday. Several students received electric shocks and headmistress Saroj Sharma was also affected. Two students were referred to Pandit Jawaharlal Nehru Government Hospital in Nagaur, where they were discharged after treatment."
-   }
-  },
-  {
-   "id": "dhamtari-roshan-chakradhari-17-beaten-procession-dies-family-road-blockade-two-detained-december-20-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-20T20:01:07+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Dhamtari",
-   "state": "Chhattisgarh",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dhamtari-roshan-chakradhari-17-beaten-procession-dies-family-road-blockade-two-detained-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhamtari-roshan-chakradhari-17-beaten-procession-dies-family-road-blockade-two-detained-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhamtari-roshan-chakradhari-17-beaten-procession-dies-family-road-blockade-two-detained-december-20-2026-en.mp3",
-   "hi": {
-    "title": "धमतरी: जुलूस में पिटाई से घायल 17 साल के रोशन की मौत, परिजनों का चक्काजाम, 2 हिरासत में",
-    "summary": "छत्तीसगढ़ के धमतरी में अंबेडकर चौक के पास जुलूस देखने गए 17 साल के रोशन चक्रधारी पर 10 से 15 युवकों के समूह ने बेसबॉल बैट और डंडों से हमला कर दिया। सिर में गंभीर चोट के बाद रायपुर रेफर किए गए रोशन की शनिवार रात करीब 10 बजे मौत हो गई। परिजनों ने रायपुर रोड पर चक्काजाम कर आरोपियों की गिरफ्तारी और मुआवजे की मांग की, पुलिस ने 2 आरोपियों को हिरासत में लिया है।"
-   },
-   "en": {
-    "title": "Dhamtari: 17-year-old Roshan dies after beating during procession, family blocks road, 2 detained",
-    "summary": "In Dhamtari, Chhattisgarh, a group of 10 to 15 youths allegedly attacked 17-year-old Roshan Chakradhari with baseball bats and sticks when he had gone to watch a procession near Ambedkar Chowk. Referred to Raipur with a serious head injury, Roshan died around 10 pm on Saturday. His family blocked Raipur Road demanding the accused be arrested and compensation be given, and police have detained two accused."
-   }
-  },
-  {
-   "id": "thane-mumbra-kausa-khwaja-garib-nawaz-chawl-wall-collapse-rahmatullah-mirza-dead-two-injured-december-20-2026",
-   "category": "State & Local",
-   "sub": "Maharashtra",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-20T19:51:55+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Thane",
-   "state": "Maharashtra",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/thane-mumbra-kausa-khwaja-garib-nawaz-chawl-wall-collapse-rahmatullah-mirza-dead-two-injured-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thane-mumbra-kausa-khwaja-garib-nawaz-chawl-wall-collapse-rahmatullah-mirza-dead-two-injured-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thane-mumbra-kausa-khwaja-garib-nawaz-chawl-wall-collapse-rahmatullah-mirza-dead-two-injured-december-20-2026-en.mp3",
-   "hi": {
-    "title": "ठाणे के मुंब्रा में जर्जर चॉल की दीवार गिरी, 27 साल के युवक की मौत, 2 घायल",
-    "summary": "ठाणे जिले के मुंब्रा के कौसा इलाके में रविवार दोपहर करीब 30 साल पुरानी ख्वाजा गरीब नवाज चॉल की पहली मंजिल की 20 से 25 फीट लंबी दीवार गिर गई। हादसे में चॉल के निवासी रहमतुल्लाह मिर्जा (27) की मौत हो गई और 2 लोग घायल हुए, जिनमें एक की हालत गंभीर है। एहतियात के तौर पर 31 घरों वाली पूरी चॉल खाली करा ली गई है।"
-   },
-   "en": {
-    "title": "Thane: Wall of dilapidated Mumbra chawl collapses, 27-year-old dead, 2 injured",
-    "summary": "A 20 to 25-foot-long first-floor wall of the roughly 30-year-old Khwaja Garib Nawaz Chawl collapsed on Sunday afternoon in the Kausa area of Mumbra in Thane district. Resident Rahmatullah Mirza, 27, died in the collapse and two people were injured, one of them seriously. The entire chawl of 31 homes has been evacuated as a precaution."
    }
   }
  ]
