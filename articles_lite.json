@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-21T14:42:09+05:30",
+ "updatedAt": "2026-12-21T14:47:40+05:30",
  "articles": [
+  {
+   "id": "hathras-sahpau-manikpur-school-accountant-deepak-gautam-35-found-dead-police-probe-december-21-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-21T14:47:40+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hathras-sahpau-manikpur-school-accountant-deepak-gautam-35-found-dead-police-probe-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hathras-sahpau-manikpur-school-accountant-deepak-gautam-35-found-dead-police-probe-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hathras-sahpau-manikpur-school-accountant-deepak-gautam-35-found-dead-police-probe-december-21-2026-en.mp3",
+   "district": "Hathras",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "हाथरस के स्कूल में 12 साल से काम कर रहे लेखाकार मृत मिले, परिसर में मचा हड़कंप; पुलिस बोली, वजह अभी साफ नहीं",
+    "summary": "हाथरस के सहपऊ थाना क्षेत्र के मानिकपुर गांव स्थित विद्यालय में सोमवार सुबह लेखाकार दीपक गौतम मृत मिले। गोली चलने की आवाज सुनकर कर्मचारी और ग्रामीण मौके पर पहुंचे तो परिसर में अफरा-तफरी मच गई। पुलिस ने शव पोस्टमार्टम के लिए भेज दिया है और कहा है कि घटना की वजह अभी साफ नहीं हुई है, परिवार और कर्मचारियों से पूछताछ की जा रही है।"
+   },
+   "en": {
+    "title": "Hathras school accountant of 12 years found dead on campus, panic among staff; police say reason not clear yet",
+    "summary": "Deepak Gautam, an accountant at a school in Manikpur village under the Sahpau police station area of Hathras, was found dead on Monday morning. Staff and villagers rushed to the spot after hearing a gunshot, triggering panic on the campus. Police have sent the body for post-mortem and said the reason behind the incident is not clear yet, with the family and staff being questioned."
+   }
+  },
+  {
+   "id": "ballia-three-minor-girls-missing-after-school-two-police-stations-cases-registered-december-21-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-21T14:47:40+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ballia-three-minor-girls-missing-after-school-two-police-stations-cases-registered-december-21-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ballia-three-minor-girls-missing-after-school-two-police-stations-cases-registered-december-21-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ballia-three-minor-girls-missing-after-school-two-police-stations-cases-registered-december-21-2026-en.mp3",
+   "district": "Ballia",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "बलिया में स्कूल गईं 3 नाबालिग छात्राएं घर नहीं लौटीं, 2 थानों में अपहरण के मुकदमे दर्ज; पुलिस जांच में जुटी",
+    "summary": "बलिया जिले के दो अलग-अलग थाना क्षेत्रों में स्कूल पढ़ने गईं 3 नाबालिग छात्राओं के घर न लौटने के मामले सामने आए हैं। उभांव और गड़वार थानों में रविवार रात भारतीय न्याय संहिता की अपहरण की धारा के तहत मुकदमे दर्ज किए गए हैं। दोनों थानों के प्रभारियों ने सोमवार को कहा कि पुलिस मामले की जांच कर रही है और छात्राओं की तलाश जारी है।"
+   },
+   "en": {
+    "title": "Ballia: 3 minor girls who left for school do not return home, kidnapping cases filed at 2 police stations",
+    "summary": "Three minor girls who had left for school have not returned home in two separate police station areas of Ballia district. Cases under the kidnapping provision of the Bharatiya Nyaya Sanhita were registered at the Ubhav and Garwar police stations on Sunday night. The station house officers of both stations said on Monday that police are investigating and the search for the girls is on."
+   }
+  },
   {
    "id": "sultanpur-kurebhar-canal-breach-6-villages-500-families-surrounded-second-day-compensation-48-hours-december-21-2026",
    "category": "State & Local",
@@ -3354,52 +3400,6 @@
    "en": {
     "title": "Ernakulam: Cochin Carnival kicks off in Fort Kochi, flag hoisted near Parade Ground, celebrations till New Year",
     "summary": "The Cochin Carnival celebrations have kicked off in Kochi and will continue until the evening of New Year's Day. MLA Mohammed Shiyas hoisted the carnival flag at Carnival Square near the Parade Ground. Colourful wall paintings along the roadsides of Fort Kochi have also become a mark of the celebrations."
-   }
-  },
-  {
-   "id": "west-tripura-agartala-gandhi-shilp-bazaar-10-day-handloom-handicrafts-fair-governor-indrasena-reddy-nallu-december-20-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T01:18:22+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/west-tripura-agartala-gandhi-shilp-bazaar-10-day-handloom-handicrafts-fair-governor-indrasena-reddy-nallu-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-tripura-agartala-gandhi-shilp-bazaar-10-day-handloom-handicrafts-fair-governor-indrasena-reddy-nallu-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-tripura-agartala-gandhi-shilp-bazaar-10-day-handloom-handicrafts-fair-governor-indrasena-reddy-nallu-december-20-2026-en.mp3",
-   "district": "West Tripura",
-   "state": "Tripura",
-   "hi": {
-    "title": "पश्चिम त्रिपुरा: अगरतला में 10 दिन का गांधी शिल्प बाज़ार शुरू, राज्यपाल इंद्रसेना रेड्डी नल्लू ने किया उद्घाटन",
-    "summary": "अगरतला के अर्बन हाट, पुरबाशा परिसर में 10 दिन का राज्य स्तरीय गांधी शिल्प बाज़ार शुरू हो गया है। राज्यपाल इंद्रसेना रेड्डी नल्लू ने रविवार शाम मेले का उद्घाटन किया। देश के अलग-अलग हिस्सों से आए कारीगर यहां अपने हस्तशिल्प और हथकरघा उत्पाद बेच सकेंगे। मेला 29 दिसंबर तक चलेगा।"
-   },
-   "en": {
-    "title": "West Tripura: 10-day Gandhi Shilp Bazaar opens in Agartala, Governor Indrasena Reddy Nallu inaugurates fair",
-    "summary": "A 10-day state-level Gandhi Shilp Bazaar has begun at Urban Haat in the Purbasha complex in Agartala. Governor Indrasena Reddy Nallu inaugurated the handloom and handicrafts fair on Sunday evening. Artisans from different parts of the country will showcase and sell their products at the fair, which will remain open till 29 December."
-   }
-  },
-  {
-   "id": "suryapet-mahatma-gandhi-lift-irrigation-53000-acres-june-water-uttam-kumar-reddy-inspection-december-20-2026",
-   "category": "Agriculture",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T01:18:22+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/suryapet-mahatma-gandhi-lift-irrigation-53000-acres-june-water-uttam-kumar-reddy-inspection-december-20-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/suryapet-mahatma-gandhi-lift-irrigation-53000-acres-june-water-uttam-kumar-reddy-inspection-december-20-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/suryapet-mahatma-gandhi-lift-irrigation-53000-acres-june-water-uttam-kumar-reddy-inspection-december-20-2026-en.mp3",
-   "district": "Suryapet",
-   "state": "Telangana",
-   "hi": {
-    "title": "सूर्यापेट: महात्मा गांधी लिफ्ट सिंचाई परियोजना से जून तक 53,000 एकड़ को पानी देने का निर्देश, मंत्री उत्तम कुमार रेड्डी ने किया निरीक्षण",
-    "summary": "तेलंगाना के सिंचाई मंत्री उत्तम कुमार रेड्डी ने सूर्यापेट जिले के पाथा वेल्लाटूरू में महात्मा गांधी मुक्त्याला ब्रांच कैनाल लिफ्ट सिंचाई परियोजना के काम का निरीक्षण किया। उन्होंने अधिकारियों और ठेकेदारों को मार्च तक काम पूरा कर जून तक 53,000 एकड़ खेतों को सिंचाई का पानी देने के निर्देश दिए।"
-   },
-   "en": {
-    "title": "Suryapet: Uttam Kumar Reddy directs June water supply to 53,000 acres from Mahatma Gandhi lift irrigation project",
-    "summary": "Telangana Irrigation Minister Uttam Kumar Reddy inspected the Mahatma Gandhi Muktyala Branch Canal lift irrigation project works at Patha Vellaturu in Suryapet district. He directed officials and contractors to complete the works by March so that irrigation water can be supplied to 53,000 acres by June."
    }
   }
  ]
