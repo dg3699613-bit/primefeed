@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-22T09:19:50+05:30",
+ "updatedAt": "2026-12-22T09:30:45+05:30",
  "articles": [
+  {
+   "id": "north-delhi-chandni-chowk-rs-125-lakh-robbery-3-accused-arrested-manali-chase-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "North Delhi",
+   "state": "Delhi",
+   "publishedAt": "2026-12-22T09:30:45+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/north-delhi-chandni-chowk-rs-125-lakh-robbery-3-accused-arrested-manali-chase-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-delhi-chandni-chowk-rs-125-lakh-robbery-3-accused-arrested-manali-chase-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-delhi-chandni-chowk-rs-125-lakh-robbery-3-accused-arrested-manali-chase-december-22-2026-en.mp3",
+   "hi": {
+    "title": "चांदनी चौक में 12.50 लाख रुपये की लूट के 3 आरोपी गिरफ्तार, 2 को मनाली से पीछा करके पकड़ा",
+    "summary": "उत्तर दिल्ली के चांदनी चौक इलाके में कलेक्शन एजेंट से 12.50 लाख रुपये लूटने के आरोप में पुलिस ने 3 लोगों को गिरफ्तार किया है। 2 आरोपी मनाली भाग गए थे, जिन्हें कर्नाल-मनाली हाईवे पर करीब 12 घंटे के पीछा करने के बाद पकड़ा गया। पुलिस ने 2 लाख रुपये नकद, लूट के पैसे से खरीदी बताई जा रही एक कार और वारदात में इस्तेमाल स्कूटर बरामद किया है।"
+   },
+   "en": {
+    "title": "3 accused arrested for Rs 12.50 lakh robbery in Chandni Chowk, 2 caught after chase from Manali",
+    "summary": "Delhi Police have arrested three men accused of robbing a collection agent of Rs 12.50 lakh in north Delhi's Chandni Chowk area. Two of the accused had fled to Manali and were caught on the Karnal-Manali highway after a chase of about 12 hours. Police recovered Rs 2 lakh in cash, a car allegedly bought with the robbed money and the scooter used in the crime."
+   }
+  },
+  {
+   "id": "shahjahanpur-santosh-gupta-death-rs-76-lakh-cash-3-kg-gold-7-kg-silver-recovered-december-22-2026",
+   "category": "State & Local",
+   "sub": "Uttar Pradesh",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Shahjahanpur",
+   "state": "Uttar Pradesh",
+   "publishedAt": "2026-12-22T09:30:45+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/shahjahanpur-santosh-gupta-death-rs-76-lakh-cash-3-kg-gold-7-kg-silver-recovered-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shahjahanpur-santosh-gupta-death-rs-76-lakh-cash-3-kg-gold-7-kg-silver-recovered-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shahjahanpur-santosh-gupta-death-rs-76-lakh-cash-3-kg-gold-7-kg-silver-recovered-december-22-2026-en.mp3",
+   "hi": {
+    "title": "शाहजहांपुर में 77 साल की संतोष गुप्ता की अकेले मौत, घर से 76 लाख रुपये नकद और करीब 5 करोड़ का सोना-चांदी मिला",
+    "summary": "शाहजहांपुर में बंद पड़े गंगा राइस मिल परिसर में अकेली रह रही 77 वर्षीय संतोष गुप्ता की मौत के बाद उनके घर की तलाशी में करीब 76 लाख रुपये नकद, 3 किलो से ज्यादा सोना और 7 किलो चांदी मिली है। पुलिस के मुताबिक बरामद संपत्ति की कीमत करीब 5 करोड़ रुपये है और नोट गिनने के लिए मशीन मंगानी पड़ी। पोस्टमॉर्टम में मौत का कारण हार्ट अटैक बताया गया है।"
+   },
+   "en": {
+    "title": "77-year-old Santosh Gupta dies alone in Shahjahanpur, Rs 76 lakh cash and gold-silver worth about Rs 5 crore found at home",
+    "summary": "After the death of 77-year-old Santosh Gupta, who lived alone in the closed Ganga Rice Mill premises in Shahjahanpur, a search of her house yielded about Rs 76 lakh in cash, over 3 kg of gold and 7 kg of silver. Police say the recovered property is worth about Rs 5 crore and a machine had to be brought in to count the notes. The postmortem has cited a heart attack as the cause of death."
+   }
+  },
   {
    "id": "imphal-west-manipur-85-kcp-nongdrenkhomba-cadres-surrender-40-weapons-december-22-2026",
    "category": "State & Local",
@@ -3309,50 +3355,6 @@
    "en": {
     "title": "Karnataka Assembly unanimously passes Bill giving legal recognition to State flag, emblem and song",
     "summary": "The Karnataka Legislative Assembly on Monday unanimously passed the Karnataka State Symbols (Prevention of Improper Use) Bill, 2026 during its special session in Bengaluru. The yellow-and-red State flag, the Gandaberunda emblem and Kuvempu's State song will now get legal recognition and protection, with fines and imprisonment proposed for improper use."
-   }
-  },
-  {
-   "id": "bahraich-gujrahna-bonfire-thinner-two-children-anaya-afroz-die-family-burnt-december-21-2026",
-   "category": "State & Local",
-   "sub": "Uttar Pradesh",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T18:30:34+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bahraich-gujrahna-bonfire-thinner-two-children-anaya-afroz-die-family-burnt-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bahraich-gujrahna-bonfire-thinner-two-children-anaya-afroz-die-family-burnt-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bahraich-gujrahna-bonfire-thinner-two-children-anaya-afroz-die-family-burnt-december-21-2026-en.mp3",
-   "district": "Bahraich",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "बहराइच में अलाव में थिनर डालते ही भड़की आग, 3 साल की अनाया और 7 साल के अफरोज़ की मौत, परिवार के अन्य लोग झुलसे",
-    "summary": "बहराइच के मोतीपुर थाना क्षेत्र के गुजरहना गांव में रविवार शाम ठंड से बचने के लिए जलाए गए अलाव में थिनर डालते ही आग भड़क उठी। हादसे में झुलसी 3 साल की अनाया की मेडिकल कॉलेज बहराइच में और 7 साल के अफरोज़ की लखनऊ ले जाते समय मौत हो गई, जबकि परिवार के अन्य घायलों का इलाज जारी है।"
-   },
-   "en": {
-    "title": "Bahraich: Bonfire flares up as thinner is poured in, 3-year-old Anaya and 7-year-old Afroz die, family members burnt",
-    "summary": "A bonfire lit to beat the cold flared up suddenly when thinner was poured into it at Gujrahna village in Bahraich's Motipur area on Sunday evening. Three-year-old Anaya died at Bahraich Medical College and 7-year-old Afroz died on the way to Lucknow, while other injured family members are under treatment."
-   }
-  },
-  {
-   "id": "vijay-hazare-jaiswal-166-musheer-139-mumbai-beat-saurashtra-8-wickets-december-21-2026",
-   "category": "Cricket & Sports",
-   "sub": "Cricket",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T18:30:34+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vijay-hazare-jaiswal-166-musheer-139-mumbai-beat-saurashtra-8-wickets-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijay-hazare-jaiswal-166-musheer-139-mumbai-beat-saurashtra-8-wickets-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijay-hazare-jaiswal-166-musheer-139-mumbai-beat-saurashtra-8-wickets-december-21-2026-en.mp3",
-   "hi": {
-    "title": "विजय हजारे ट्रॉफी: जायसवाल के नाबाद 166 और मुशीर के नाबाद 139, मुंबई ने सौराष्ट्र को 8 विकेट से हराकर चौथी जीत दर्ज की",
-    "summary": "आलूर में विजय हजारे ट्रॉफी के एलीट ग्रुप बी मुकाबले में यशस्वी जायसवाल के नाबाद 166 और मुशीर खान के नाबाद 139 रन की बदौलत मुंबई ने सौराष्ट्र के 316 रन के जवाब में 37.1 ओवर में 317 रन बनाकर 8 विकेट से जीत दर्ज की। यह मुंबई की लगातार चौथी जीत है।"
-   },
-   "en": {
-    "title": "Vijay Hazare Trophy: Jaiswal's unbeaten 166 and Musheer's 139 not out power Mumbai to 8-wicket win over Saurashtra",
-    "summary": "Unbeaten centuries from Yashasvi Jaiswal, who made 166, and Musheer Khan, who scored 139, helped Mumbai chase down Saurashtra's 316 in just 37.1 overs for an 8-wicket win in the Vijay Hazare Trophy Elite Group B match at Alur. It was Mumbai's fourth win in four matches."
    }
   }
  ]
