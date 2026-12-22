@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-22T17:45:54+05:30",
+ "updatedAt": "2026-12-22T17:57:42+05:30",
  "articles": [
+  {
+   "id": "ernakulam-kochi-metro-new-year-trains-till-2am-fort-kochi-curbs-2300-police-december-22-2026",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Ernakulam",
+   "state": "Kerala",
+   "publishedAt": "2026-12-22T17:57:42+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ernakulam-kochi-metro-new-year-trains-till-2am-fort-kochi-curbs-2300-police-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ernakulam-kochi-metro-new-year-trains-till-2am-fort-kochi-curbs-2300-police-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ernakulam-kochi-metro-new-year-trains-till-2am-fort-kochi-curbs-2300-police-december-22-2026-en.mp3",
+   "hi": {
+    "title": "कोच्चि में नए साल की रात 2 बजे तक चलेगी मेट्रो, फोर्ट कोच्चि में 31 दिसंबर को 3 बजे से ट्रैफिक पाबंदी, 2,300 पुलिसकर्मी तैनात होंगे",
+    "summary": "नए साल के जश्न के लिए कोच्चि मेट्रो 31 दिसंबर की रात देर तक चलेगी। रात 11 बजे के बाद हर 20 मिनट में ट्रेन मिलेगी और सेवा 1 जनवरी को सुबह 2 बजे तक जारी रहेगी। उधर फोर्ट कोच्चि में भीड़ संभालने के लिए 2,300 पुलिसकर्मी तैनात होंगे, परेड ग्राउंड और वेली ग्राउंड में क्षमता के 75% से ज्यादा लोग नहीं घुस सकेंगे और 31 दिसंबर को दोपहर 3 बजे से ट्रैफिक पाबंदी लग जाएगी।"
+   },
+   "en": {
+    "title": "Kochi Metro to run till 2 am on New Year's night, Fort Kochi traffic curbs from 3 pm on December 31, 2,300 police to be deployed",
+    "summary": "Kochi Metro will run late into New Year's night, with trains every 20 minutes after 11 pm on December 31 and services continuing till 2 am on January 1. In Fort Kochi, 2,300 police personnel will be deployed to manage the crowds, entry to Parade Ground and Veli Ground will be capped at 75% of capacity, and traffic restrictions will begin at 3 pm on December 31."
+   }
+  },
   {
    "id": "nashik-vishnu-patil-brother-bjp-corporator-dinkar-patil-arrested-door-broken-extortion-atrocity-cases-december-22-2026",
    "category": "Crime & Law",
@@ -3354,29 +3377,6 @@
    "en": {
     "title": "Mumbai City FC finally win: Noufal's goal beats Inter Kashi 1-0, scorer sent off late",
     "summary": "Mumbai City FC registered their first win of the Indian Super League season in their 10th match, beating Inter Kashi 1-0 through Noufal PN's 39th-minute goal. Noufal was later sent off and the Islanders finished with ten men."
-   }
-  },
-  {
-   "id": "tripura-auto-mutation-land-records-manik-saha-e-jami-portal-december-21-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "West Tripura",
-   "state": "Tripura",
-   "publishedAt": "2026-12-22T03:22:57+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tripura-auto-mutation-land-records-manik-saha-e-jami-portal-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tripura-auto-mutation-land-records-manik-saha-e-jami-portal-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tripura-auto-mutation-land-records-manik-saha-e-jami-portal-december-21-2026-en.mp3",
-   "hi": {
-    "title": "त्रिपुरा में जमीन का म्यूटेशन अब अपने आप होगा, मुख्यमंत्री माणिक साहा ने ई-जमी पोर्टल से समयबद्ध व्यवस्था का आदेश दिया",
-    "summary": "त्रिपुरा के मुख्यमंत्री डॉ. माणिक साहा ने राजस्व विभाग को ऑटो-म्यूटेशन सुधार लागू करने का निर्देश दिया है। रजिस्ट्रेशन से पहले अधिकृत सर्वेयर जमीन का नक्शा अपडेट करेंगे और रजिस्ट्रेशन के बाद ई-जमी पोर्टल से तय समय में म्यूटेशन व नक्शा अपने आप अपडेट होगा।"
-   },
-   "en": {
-    "title": "Tripura land mutation to go automatic: CM Manik Saha orders time-bound e-Jami portal system",
-    "summary": "Tripura Chief Minister Dr Manik Saha has directed the Revenue Department to implement auto-mutation reforms. Empanelled surveyors will update land maps before registration, and mutation and map updates will then be completed online within a fixed time through the e-Jami portal."
    }
   }
  ]
