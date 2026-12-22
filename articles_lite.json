@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-22T11:46:15+05:30",
+ "updatedAt": "2026-12-22T11:58:58+05:30",
  "articles": [
+  {
+   "id": "balasore-jaleswar-nabadurga-jewellers-seven-armed-robbers-loot-rs-50-lakh-bombs-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Balasore",
+   "state": "Odisha",
+   "publishedAt": "2026-12-22T11:58:58+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/balasore-jaleswar-nabadurga-jewellers-seven-armed-robbers-loot-rs-50-lakh-bombs-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balasore-jaleswar-nabadurga-jewellers-seven-armed-robbers-loot-rs-50-lakh-bombs-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balasore-jaleswar-nabadurga-jewellers-seven-armed-robbers-loot-rs-50-lakh-bombs-december-22-2026-en.mp3",
+   "hi": {
+    "title": "बालासोर में बंदूक-तलवार लेकर घुसे 7 नकाबपोश लुटेरे, ज्वैलरी दुकान से 50 लाख से ज़्यादा के गहने लूटे, बम फोड़कर बंगाल की ओर भागे",
+    "summary": "ओडिशा के बालासोर जिले के जलेस्वर में सोमवार रात करीब 8.50 बजे 7 नकाबपोश हथियारबंद लुटेरों ने नबदुर्गा ज्वैलर्स में घुसकर मालिक और कर्मचारियों को बंदूक की नोक पर रखा और सोने-चांदी के गहने लूट लिए। लूट की रकम 50 लाख रुपये से ज़्यादा बताई गई है, हालांकि पुलिस ने अभी ठीक रकम की पुष्टि नहीं की है। भागते समय लुटेरों ने बम फोड़े और पश्चिम बंगाल की ओर निकल गए।"
+   },
+   "en": {
+    "title": "7 masked robbers with guns and swords loot over Rs 50 lakh jewellery from Balasore shop, explode bombs and flee towards Bengal",
+    "summary": "In Jaleswar in Odisha's Balasore district, seven masked armed robbers barged into Nabadurga Jewellers around 8.50 pm on Monday, held the owner and employees at gunpoint and looted gold and silver ornaments. The loot is reported to be worth over Rs 50 lakh, though police have not yet confirmed the exact value. The robbers exploded bombs while fleeing and escaped towards West Bengal."
+   }
+  },
+  {
+   "id": "aiims-guwahati-1000-cardiac-procedures-66-year-old-high-risk-angioplasty-december-22-2026",
+   "category": "Health",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Kamrup Metropolitan",
+   "state": "Assam",
+   "publishedAt": "2026-12-22T11:58:58+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/aiims-guwahati-1000-cardiac-procedures-66-year-old-high-risk-angioplasty-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/aiims-guwahati-1000-cardiac-procedures-66-year-old-high-risk-angioplasty-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/aiims-guwahati-1000-cardiac-procedures-66-year-old-high-risk-angioplasty-december-22-2026-en.mp3",
+   "hi": {
+    "title": "एम्स गुवाहाटी में 1000 कार्डियक प्रोसीजर पूरे, बायपास से इनकार करने वाले 66 साल के मरीज की हाई-रिस्क एंजियोप्लास्टी सफल",
+    "summary": "एम्स गुवाहाटी के कार्डियोलॉजी विभाग ने 1000 इंटरवेंशनल कार्डियक प्रोसीजर पूरे कर लिए हैं। इनमें 66 साल के एक मरीज का जटिल मामला भी शामिल है, जिनकी एक धमनी में 95 प्रतिशत रुकावट थी और जिन्होंने बायपास सर्जरी से इनकार कर दिया था। हाई ब्लड प्रेशर, किडनी की बीमारी और खून की कमी के बावजूद डॉक्टरों ने हाई-रिस्क एंजियोप्लास्टी सफलतापूर्वक की और मरीज अगले दिन स्थिर हालत में घर चले गए।"
+   },
+   "en": {
+    "title": "AIIMS Guwahati completes 1000 cardiac procedures, high-risk angioplasty succeeds on 66-year-old who declined bypass surgery",
+    "summary": "The cardiology department at AIIMS Guwahati has completed 1000 interventional cardiac procedures. They include a complex case of a 66-year-old patient who had 95 per cent narrowing in one artery and had declined bypass surgery. Despite hypertension, kidney disease and anaemia, doctors successfully performed a high-risk angioplasty and the patient went home in stable condition the next day."
+   }
+  },
   {
    "id": "jaisalmer-sam-pnb-atm-uproot-attempt-youth-raises-alarm-suspects-flee-scorpio-police-search-december-22-2026",
    "category": "Crime & Law",
@@ -3325,50 +3371,6 @@
    "en": {
     "title": "Hyderabad man gets life term for murdering 3 men sleeping by roadside, fined Rs 60,000",
     "summary": "A Rajendranagar court has sentenced Begari Praveen to rigorous life imprisonment in three murder cases from 2023, with a fine of Rs 20,000 in each case."
-   }
-  },
-  {
-   "id": "ajay-brahmbhatt-new-gujarat-bjp-president-jagdish-vishwakarma-replaced-december-21-2026",
-   "category": "Politics",
-   "sub": "BJP",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T21:13:46+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ajay-brahmbhatt-new-gujarat-bjp-president-jagdish-vishwakarma-replaced-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ajay-brahmbhatt-new-gujarat-bjp-president-jagdish-vishwakarma-replaced-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ajay-brahmbhatt-new-gujarat-bjp-president-jagdish-vishwakarma-replaced-december-21-2026-en.mp3",
-   "hi": {
-    "title": "गुजरात भाजपा के नए अध्यक्ष बने अजय ब्रह्मभट्ट, करीब 15 महीने में जगदीश विश्वकर्मा की विदाई",
-    "summary": "भाजपा ने अजय ब्रह्मभट्ट को गुजरात इकाई का नया अध्यक्ष नियुक्त किया है। वह जगदीश विश्वकर्मा की जगह लेंगे, जिनका कार्यकाल बीच में ही खत्म कर दिया गया है।"
-   },
-   "en": {
-    "title": "Ajay Brahmbhatt named new Gujarat BJP president, Jagdish Vishwakarma out in about 15 months",
-    "summary": "The BJP has appointed Ajay Brahmbhatt as president of its Gujarat unit, replacing Jagdish Vishwakarma, whose term has been cut short."
-   }
-  },
-  {
-   "id": "delhi-sangam-vihar-dtc-bus-death-toll-rises-8-35-injured-magisterial-inquiry-december-21-2026",
-   "category": "State & Local",
-   "sub": "Delhi",
-   "breaking": true,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T21:05:19+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-sangam-vihar-dtc-bus-death-toll-rises-8-35-injured-magisterial-inquiry-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-sangam-vihar-dtc-bus-death-toll-rises-8-35-injured-magisterial-inquiry-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-sangam-vihar-dtc-bus-death-toll-rises-8-35-injured-magisterial-inquiry-december-21-2026-en.mp3",
-   "district": "South East Delhi",
-   "state": "Delhi",
-   "hi": {
-    "title": "संगम विहार DTC बस हादसे में मौतों का आंकड़ा 8 हुआ, 35 घायल, मजिस्ट्रेट जांच के आदेश",
-    "summary": "दक्षिण दिल्ली के संगम विहार में बेकाबू DTC इलेक्ट्रिक बस ने पैदल चलने वालों और कई वाहनों को रौंद दिया। मृतकों की संख्या बढ़कर 8 हो गई है और 35 लोग घायल हैं। मुख्यमंत्री ने मजिस्ट्रेट जांच के आदेश दिए हैं।"
-   },
-   "en": {
-    "title": "Sangam Vihar DTC bus crash death toll rises to 8, 35 injured, magisterial inquiry ordered",
-    "summary": "An out-of-control DTC electric bus mowed down pedestrians and rammed several vehicles in south Delhi's Sangam Vihar. The death toll has risen to 8, with 35 injured, and the chief minister has ordered a magisterial inquiry."
    }
   }
  ]
