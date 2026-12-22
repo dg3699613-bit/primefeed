@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-22T17:32:59+05:30",
+ "updatedAt": "2026-12-22T17:45:54+05:30",
  "articles": [
+  {
+   "id": "nashik-vishnu-patil-brother-bjp-corporator-dinkar-patil-arrested-door-broken-extortion-atrocity-cases-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Nashik",
+   "state": "Maharashtra",
+   "publishedAt": "2026-12-22T17:45:54+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nashik-vishnu-patil-brother-bjp-corporator-dinkar-patil-arrested-door-broken-extortion-atrocity-cases-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nashik-vishnu-patil-brother-bjp-corporator-dinkar-patil-arrested-door-broken-extortion-atrocity-cases-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nashik-vishnu-patil-brother-bjp-corporator-dinkar-patil-arrested-door-broken-extortion-atrocity-cases-december-22-2026-en.mp3",
+   "hi": {
+    "title": "नाशिक में भाजपा पार्षद दिनकर पाटिल के भाई विष्णु पाटिल गिरफ्तार, घर का दरवाजा तोड़कर अंदर घुसी पुलिस",
+    "summary": "नाशिक में भाजपा पार्षद दिनकर पाटिल के भाई विष्णु पाटिल को शहर अपराध शाखा की यूनिट-2 ने देर रात गिरफ्तार कर लिया। विष्णु पाटिल का नाम एट्रोसिटी और जबरन वसूली के नए दर्ज मामलों में संदिग्ध आरोपी के तौर पर है। परिवार ने दरवाजा खोलने से इनकार किया, तो पुलिस ने जरूरी बल इस्तेमाल कर दरवाजा तोड़ा और उन्हें हिरासत में लिया।"
+   },
+   "en": {
+    "title": "Nashik police arrest BJP corporator Dinkar Patil's brother Vishnu Patil after breaking open house door",
+    "summary": "Nashik city crime branch Unit-2 arrested Vishnu Patil, brother of BJP corporator Dinkar Patil, late at night. Vishnu Patil is named as a suspect in newly registered atrocity and extortion cases. When the family refused to open the door, police used necessary force, broke it open and took him into custody."
+   }
+  },
+  {
+   "id": "iran-blames-us-drone-strike-iraq-three-iranians-kataib-hezbollah-commander-killed-painful-revenge-december-22-2026",
+   "category": "World",
+   "sub": "Middle East",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-22T17:45:54+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/iran-blames-us-drone-strike-iraq-three-iranians-kataib-hezbollah-commander-killed-painful-revenge-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/iran-blames-us-drone-strike-iraq-three-iranians-kataib-hezbollah-commander-killed-painful-revenge-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/iran-blames-us-drone-strike-iraq-three-iranians-kataib-hezbollah-commander-killed-painful-revenge-december-22-2026-en.mp3",
+   "hi": {
+    "title": "इराक में ड्रोन हमले में 3 ईरानी और कताइब हिज़्बुल्लाह कमांडर मारे गए, ईरान ने अमेरिका को ठहराया जिम्मेदार, 'दर्दनाक बदले' की चेतावनी",
+    "summary": "दक्षिणी इराक के धी कार प्रांत में सोमवार रात एक वाहन पर हुए ड्रोन हमले में 3 ईरानी नागरिक और इराकी सशस्त्र गुट कताइब हिज़्बुल्लाह का एक कमांडर मारे गए। ईरान के विदेश मंत्रालय ने मंगलवार को अमेरिका पर हमले का आरोप लगाया और उसे आतंकी हमला बताया। ईरान के सुरक्षा प्रमुख मोहसेन रज़ाई ने 'दर्दनाक बदले' की चेतावनी दी है।"
+   },
+   "en": {
+    "title": "3 Iranians and Kataib Hezbollah commander killed in Iraq drone strike, Iran blames US and vows painful revenge",
+    "summary": "Three Iranian nationals and a commander of the Iraqi armed group Kataib Hezbollah were killed in a drone strike on a vehicle in Iraq's Dhi Qar province on Monday night. Iran's foreign ministry on Tuesday blamed the United States and called it a terrorist attack. Iranian security chief Mohsen Rezaei has warned of painful revenge."
+   }
+  },
   {
    "id": "surat-pandesara-gidc-scrap-godown-fire-15-20-fire-tenders-loom-factories-no-casualties-december-22-2026",
    "category": "State & Local",
@@ -881,7 +925,7 @@
    "category": "Crime & Law",
    "sub": "Police & Crime",
    "breaking": true,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "district": "Ajmer",
    "state": "Rajasthan",
@@ -3333,48 +3377,6 @@
    "en": {
     "title": "Tripura land mutation to go automatic: CM Manik Saha orders time-bound e-Jami portal system",
     "summary": "Tripura Chief Minister Dr Manik Saha has directed the Revenue Department to implement auto-mutation reforms. Empanelled surveyors will update land maps before registration, and mutation and map updates will then be completed online within a fixed time through the e-Jami portal."
-   }
-  },
-  {
-   "id": "upi-fraud-19-45-lakh-cases-1701-crore-april-november-2026-lok-sabha-december-21-2026",
-   "category": "Crime & Law",
-   "sub": "Cyber Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-22T03:22:57+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/upi-fraud-19-45-lakh-cases-1701-crore-april-november-2026-lok-sabha-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/upi-fraud-19-45-lakh-cases-1701-crore-april-november-2026-lok-sabha-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/upi-fraud-19-45-lakh-cases-1701-crore-april-november-2026-lok-sabha-december-21-2026-en.mp3",
-   "hi": {
-    "title": "8 महीने में यूपीआई धोखाधड़ी के 19.45 लाख मामले, 1701 करोड़ रुपये फंसे; पूरे पिछले साल का आंकड़ा पीछे छूटा",
-    "summary": "वित्त मंत्रालय ने लोकसभा को बताया कि अप्रैल से नवंबर 2026 के बीच यूपीआई धोखाधड़ी के 19.45 लाख मामले दर्ज हुए, जिनमें 1701.29 करोड़ रुपये शामिल थे। यह आंकड़ा पूरे वित्त वर्ष 2025-26 के 17.25 लाख मामलों से भी ज्यादा है।"
-   },
-   "en": {
-    "title": "UPI fraud crosses 19.45 lakh cases and Rs 1,701 crore in 8 months, passing all of last year",
-    "summary": "The Finance Ministry told the Lok Sabha that 19.45 lakh UPI fraud cases involving Rs 1,701.29 crore were reported between April and November 2026, already more than the 17.25 lakh cases recorded in the whole of 2025-26."
-   }
-  },
-  {
-   "id": "spacex-starship-flight-16-liftoff-super-heavy-booster-caught-mechazilla-double-catch-december-22-2026",
-   "category": "Science",
-   "sub": "Space",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-22T03:14:16+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/spacex-starship-flight-16-liftoff-super-heavy-booster-caught-mechazilla-double-catch-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/spacex-starship-flight-16-liftoff-super-heavy-booster-caught-mechazilla-double-catch-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/spacex-starship-flight-16-liftoff-super-heavy-booster-caught-mechazilla-double-catch-december-22-2026-en.mp3",
-   "hi": {
-    "title": "स्टारशिप की 16वीं उड़ान: सुपर हैवी बूस्टर को टावर की बांहों ने हवा में पकड़ा, अब जहाज की वापसी पर नजर",
-    "summary": "स्पेसएक्स के स्टारशिप ने टेक्सास के स्टारबेस से 16वीं टेस्ट उड़ान भरी और करीब 7 मिनट बाद सुपर हैवी बूस्टर को लॉन्च टावर की यांत्रिक बांहों ने पकड़ लिया। ऊपरी जहाज करीब 22 घंटे बाद लौटेगा; अगर उसे भी टावर ने पकड़ लिया, तो यह किसी कक्षीय रॉकेट प्रणाली की पहली पूरी रिकवरी होगी।"
-   },
-   "en": {
-    "title": "Starship Flight 16 lifts off and its Super Heavy booster is caught by the tower; now the ship must come home",
-    "summary": "SpaceX's Starship lifted off from Starbase in Texas on its 16th test flight, and about seven minutes later the launch tower's arms caught the Super Heavy booster. The upper-stage ship returns after roughly 22 hours; catching it too would be the first full recovery of an orbital rocket system in one mission."
    }
   }
  ]
