@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-22T13:02:03+05:30",
+ "updatedAt": "2026-12-22T13:13:02+05:30",
  "articles": [
+  {
+   "id": "thanjavur-sokkanavur-farmer-shanmugam-58-dies-samba-paddy-withered-water-shortage-december-22-2026",
+   "category": "Agriculture",
+   "sub": "Crops",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Thanjavur",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "तंजावुर में पानी की कमी से सूखती सांबा धान की फसल देख 58 साल के किसान शणमुगम की मौत, 25 लाख रुपये मुआवजे की मांग",
+    "summary": "तमिलनाडु के तंजावुर जिले के पट्टुक्कोट्टै के पास सोक्कनवूर गांव के 58 साल के किसान एस. शणमुगम की सोमवार को तंजावुर मेडिकल कॉलेज अस्पताल में मौत हो गई। पुलिस के मुताबिक पानी की कमी से उनकी सांबा धान की फसल सूख रही थी। किसान संगठनों ने सूखा राहत और परिवार को 25 लाख रुपये मुआवजा देने की मांग की है।"
+   },
+   "en": {
+    "title": "Thanjavur farmer Shanmugam, 58, dies after samba paddy withers for want of water; Rs 25 lakh solatium sought",
+    "summary": "S. Shanmugam, a 58-year-old farmer from Sokkanavur village near Pattukkottai in Tamil Nadu's Thanjavur district, died on Monday at the Thanjavur Medical College Hospital. Police said his samba paddy crop had been withering due to a shortage of water. Farmer associations have demanded drought relief and Rs 25 lakh as solatium for his family."
+   },
+   "publishedAt": "2026-12-22T13:13:02+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/thanjavur-sokkanavur-farmer-shanmugam-58-dies-samba-paddy-withered-water-shortage-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thanjavur-sokkanavur-farmer-shanmugam-58-dies-samba-paddy-withered-water-shortage-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thanjavur-sokkanavur-farmer-shanmugam-58-dies-samba-paddy-withered-water-shortage-december-22-2026-en.mp3"
+  },
+  {
+   "id": "kupwara-naugam-avalanche-forward-army-post-jawan-killed-another-seriously-injured-december-22-2026",
+   "category": "Weather",
+   "sub": "IMD Alerts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Kupwara",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "कुपवाड़ा में नियंत्रण रेखा के पास अग्रिम सेना चौकी पर हिमस्खलन, 1 जवान की मौत, दूसरा गंभीर घायल",
+    "summary": "जम्मू कश्मीर के कुपवाड़ा जिले के नौगाम सेक्टर में नियंत्रण रेखा के पास एक अग्रिम सेना चौकी पर मंगलवार तड़के हिमस्खलन आने से 1 जवान की मौत हो गई और दूसरा गंभीर रूप से घायल हो गया। अधिकारियों के मुताबिक भारी बर्फबारी के बीच बर्फ और चट्टानों का मलबा चौकी के गेट पोस्ट से टकराया और 2 जवान बंकर में दब गए।"
+   },
+   "en": {
+    "title": "Avalanche hits forward Army post near LoC in Kupwara's Naugam sector, one jawan killed, another seriously injured",
+    "summary": "One Army jawan was killed and another seriously injured after an avalanche struck a forward Army post near the Line of Control in the Naugam sector of Jammu and Kashmir's Kupwara district early on Tuesday. Officials said a heavy accumulation of snow and rocks swept through the gate post amid intense snowfall, burying two soldiers in a bunker."
+   },
+   "publishedAt": "2026-12-22T13:13:02+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kupwara-naugam-avalanche-forward-army-post-jawan-killed-another-seriously-injured-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kupwara-naugam-avalanche-forward-army-post-jawan-killed-another-seriously-injured-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kupwara-naugam-avalanche-forward-army-post-jawan-killed-another-seriously-injured-december-22-2026-en.mp3"
+  },
   {
    "id": "jalna-mantha-kanadi-leopard-cub-well-rescued-four-hours-forest-team-buldhana-december-22-2026",
    "category": "State & Local",
@@ -3330,52 +3376,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/alappuzha-bihar-worker-anirudh-kumar-missing-thrown-vembanad-lake-aroor-kumbalam-bridge-december-21-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/alappuzha-bihar-worker-anirudh-kumar-missing-thrown-vembanad-lake-aroor-kumbalam-bridge-december-21-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/alappuzha-bihar-worker-anirudh-kumar-missing-thrown-vembanad-lake-aroor-kumbalam-bridge-december-21-2026-en.mp3"
-  },
-  {
-   "id": "mizoram-bana-kaih-professional-sports-initiative-rs-2-crore-chanmari-fc-rs-1-5-crore-december-21-2026",
-   "category": "Cricket & Sports",
-   "sub": "Football",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T22:22:03+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Aizawl",
-   "state": "Mizoram",
-   "hi": {
-    "title": "मिज़ोरम ने 2 करोड़ रुपये की बाना काइ खेल योजना शुरू की, चनमारी एफसी को 1.5 करोड़ रुपये मिले",
-    "summary": "मिज़ोरम सरकार ने पेशेवर खेल क्लबों के लिए 2 करोड़ रुपये सालाना की बाना काइ प्रोफ़ेशनल स्पोर्ट्स पहल शुरू की है। मुख्यमंत्री लालदुहोमा ने चनमारी एफसी को 1.5 करोड़ रुपये की एलीट सपोर्ट राशि सौंपी; यह इंडियन फ़ुटबॉल लीग में खेलने वाला राज्य का इकलौता क्लब है।"
-   },
-   "en": {
-    "title": "Mizoram launches Rs 2 crore Bana Kaih sports scheme, Chanmari FC gets Rs 1.5 crore",
-    "summary": "The Mizoram government has launched the Bana Kaih Professional Sports Initiative with an annual allocation of Rs 2 crore for professional sports clubs. Chief Minister Lalduhoma handed over an Elite Support Fund of Rs 1.5 crore to Chanmari FC, the only Mizoram club currently competing in the Indian Football League."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mizoram-bana-kaih-professional-sports-initiative-rs-2-crore-chanmari-fc-rs-1-5-crore-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mizoram-bana-kaih-professional-sports-initiative-rs-2-crore-chanmari-fc-rs-1-5-crore-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mizoram-bana-kaih-professional-sports-initiative-rs-2-crore-chanmari-fc-rs-1-5-crore-december-21-2026-en.mp3"
-  },
-  {
-   "id": "kiphire-tizu-river-fish-advisory-alleged-chemical-dumping-satami-yezami-december-21-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T22:08:43+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kiphire-tizu-river-fish-advisory-alleged-chemical-dumping-satami-yezami-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kiphire-tizu-river-fish-advisory-alleged-chemical-dumping-satami-yezami-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kiphire-tizu-river-fish-advisory-alleged-chemical-dumping-satami-yezami-december-21-2026-en.mp3",
-   "district": "Kiphire",
-   "state": "Nagaland",
-   "hi": {
-    "title": "किफिरे में तिज़ू नदी की मछली न खाने-न बेचने की सलाह, ज़हरीला केमिकल डालने से बड़ी संख्या में मछलियां मरीं",
-    "summary": "नागालैंड के किफिरे जिला प्रशासन ने तिज़ू नदी और उसके निचले हिस्सों से मछली पकड़ने, खाने, बेचने या खरीदने पर अगले आदेश तक रोक की सलाह जारी की है। सतामी और येज़ामी गांवों के बीच नदी में ज़हरीला केमिकल डालने की रिपोर्ट के बाद बड़ी संख्या में मछलियों के मरने की बात सामने आई है।"
-   },
-   "en": {
-    "title": "Kiphire advises against eating or selling Tizu River fish after alleged chemical dumping kills fish in large numbers",
-    "summary": "The Kiphire district administration in Nagaland has advised people not to collect, eat, sell or buy fish from the Tizu River and its downstream stretches until further notice. The advisory follows reports of poisonous chemicals being dumped into the river between Satami and Yezami villages, killing fish in large numbers."
-   }
   }
  ]
 }
