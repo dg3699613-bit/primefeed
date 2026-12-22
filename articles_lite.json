@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-23T00:11:01+05:30",
+ "updatedAt": "2026-12-23T00:20:18+05:30",
  "articles": [
+  {
+   "id": "durgapur-shyam-steel-gas-chamber-leak-four-workers-die-angadpur-december-22-2026",
+   "category": "State & Local",
+   "sub": "West Bengal",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "दुर्गापुर के श्याम स्टील कारखाने में गैस चैंबर से जहरीली गैस रिसी, 4 श्रमिकों की मौत, कई अस्पताल में",
+    "summary": "दुर्गापुर के अंगदपुर औद्योगिक क्षेत्र स्थित श्याम स्टील कारखाने में मंगलवार रात गैस चैंबर की सफाई के दौरान जहरीली गैस का रिसाव हो गया। करीब 6 श्रमिक इसकी चपेट में आए, जिनमें से 4 की मौत हो गई। बाकी का इलाज मिशन अस्पताल में चल रहा है।"
+   },
+   "en": {
+    "title": "Four workers die as toxic gas leaks from gas chamber at Shyam Steel factory in Durgapur, several in hospital",
+    "summary": "Toxic gas leaked during gas chamber cleaning at the Shyam Steel factory in Durgapur's Angadpur industrial area on Tuesday night. About 6 workers were affected, of whom 4 died. The rest are being treated at Mission Hospital."
+   },
+   "publishedAt": "2026-12-23T00:20:18+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/durgapur-shyam-steel-gas-chamber-leak-four-workers-die-angadpur-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/durgapur-shyam-steel-gas-chamber-leak-four-workers-die-angadpur-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/durgapur-shyam-steel-gas-chamber-leak-four-workers-die-angadpur-december-22-2026-en.mp3"
+  },
+  {
+   "id": "yemen-ras-isa-missile-attack-gorakhpur-sahil-maddheshiya-19-indians-stranded-december-22-2026",
+   "category": "State & Local",
+   "sub": "Uttar Pradesh",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "यमन के रास ईशा पोर्ट पर मिसाइल हमले के बाद गोरखपुर के साहिल समेत 19 भारतीय फंसे, परिवार ने सीएम योगी से लगाई गुहार",
+    "summary": "यमन के रास ईशा पोर्ट पर 19 दिसंबर की रात मिसाइल हमले में जहाज तबाह होने के बाद गोरखपुर के साहिल मद्धेशिया समेत 26 क्रू मेंबर फंस गए हैं, जिनमें 19 भारतीय हैं। सभी को करीब 30 किलोमीटर दूर एक होटल में सुरक्षित रखा गया है। साहिल के परिवार ने मुख्यमंत्री योगी आदित्यनाथ से मदद की गुहार लगाई है।"
+   },
+   "en": {
+    "title": "19 Indians including Gorakhpur's Sahil Maddheshiya stranded after missile attack at Yemen's Ras Isa port, family appeals to CM Yogi",
+    "summary": "After a ship was destroyed in a missile attack at Yemen's Ras Isa port on the night of December 19, 26 crew members including Gorakhpur's Sahil Maddheshiya are stranded, among them 19 Indians. All have been kept safe in a hotel about 30 kilometres away. Sahil's family has appealed to Chief Minister Yogi Adityanath for help."
+   },
+   "publishedAt": "2026-12-23T00:20:18+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/yemen-ras-isa-missile-attack-gorakhpur-sahil-maddheshiya-19-indians-stranded-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/yemen-ras-isa-missile-attack-gorakhpur-sahil-maddheshiya-19-indians-stranded-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/yemen-ras-isa-missile-attack-gorakhpur-sahil-maddheshiya-19-indians-stranded-december-22-2026-en.mp3"
+  },
   {
    "id": "ratlam-hospital-assistant-avinash-mishra-pulls-passenger-from-moving-train-platform-gap-december-22-2026",
    "category": "State & Local",
@@ -3346,50 +3390,6 @@
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ludhiana-pau-diljit-dosanjh-december-31-concert-trucks-enter-campus-students-demand-venue-shift-december-22-2026-en.mp3",
    "district": "Ludhiana",
    "state": "Punjab"
-  },
-  {
-   "id": "gonda-surat-fire-seven-workers-bodies-reach-home-rs-10-lakh-aid-families-december-22-2026",
-   "category": "State & Local",
-   "sub": "Uttar Pradesh",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "गोंडा पहुंचे सूरत आग में जान गंवाने वाले 7 मजदूरों के शव, गांवों में मातम; हर परिवार को मिलेगी 10 लाख रुपये की सहायता",
-    "summary": "सूरत की फर्नीचर फैक्टरी की आग में जान गंवाने वाले गोंडा के 7 मजदूरों के शव सोमवार देर रात करीब 2 बजे उनके घर पहुंचे। प्रशासन ने कहा है कि हर मृतक के परिवार को कुल 10 लाख रुपये की आर्थिक सहायता मिलेगी।"
-   },
-   "en": {
-    "title": "Bodies of 7 Gonda workers killed in Surat factory fire reach home, villages in mourning; Rs 10 lakh aid for each family",
-    "summary": "The bodies of 7 workers from Gonda who died in the Surat furniture factory fire reached their homes around 2 am on Monday night. The administration says each bereaved family will get Rs 10 lakh in financial assistance."
-   },
-   "publishedAt": "2026-12-22T10:21:20+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gonda-surat-fire-seven-workers-bodies-reach-home-rs-10-lakh-aid-families-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-surat-fire-seven-workers-bodies-reach-home-rs-10-lakh-aid-families-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-surat-fire-seven-workers-bodies-reach-home-rs-10-lakh-aid-families-december-22-2026-en.mp3",
-   "district": "Gonda",
-   "state": "Uttar Pradesh"
-  },
-  {
-   "id": "india-chatgpt-largest-market-weekly-active-users-openai-report-1-2-billion-december-22-2026",
-   "category": "Technology",
-   "sub": "AI",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "भारत बना ChatGPT का सबसे बड़ा बाजार, OpenAI की रिपोर्ट में खुलासा; दुनिया भर में 1.2 अरब साप्ताहिक यूज़र",
-    "summary": "OpenAI की पहली पब्लिक बेनिफिट इम्पैक्ट रिपोर्ट के मुताबिक सितंबर 2026 तक भारत साप्ताहिक सक्रिय यूज़रों के मामले में ChatGPT का सबसे बड़ा बाजार बन गया है। अक्टूबर 2026 में OpenAI के प्रोडक्ट्स के साप्ताहिक यूज़र 1.2 अरब से ज्यादा हो गए।"
-   },
-   "en": {
-    "title": "India becomes ChatGPT's largest market by weekly active users, OpenAI report reveals; 1.2 billion weekly users worldwide",
-    "summary": "According to OpenAI's first Public Benefit Impact Report, India had become ChatGPT's largest market by weekly active users as of September 2026. OpenAI's products crossed 1.2 billion weekly users in October 2026."
-   },
-   "publishedAt": "2026-12-22T10:21:20+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-chatgpt-largest-market-weekly-active-users-openai-report-1-2-billion-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-chatgpt-largest-market-weekly-active-users-openai-report-1-2-billion-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-chatgpt-largest-market-weekly-active-users-openai-report-1-2-billion-december-22-2026-en.mp3"
   }
  ]
 }
