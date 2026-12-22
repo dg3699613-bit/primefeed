@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-22T11:23:49+05:30",
+ "updatedAt": "2026-12-22T11:35:14+05:30",
  "articles": [
+  {
+   "id": "vikarabad-anantasagar-calf-found-dead-pugmarks-leopard-scare-forest-officials-investigate-december-22-2026",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Vikarabad",
+   "state": "Telangana",
+   "publishedAt": "2026-12-22T11:35:14+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vikarabad-anantasagar-calf-found-dead-pugmarks-leopard-scare-forest-officials-investigate-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vikarabad-anantasagar-calf-found-dead-pugmarks-leopard-scare-forest-officials-investigate-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vikarabad-anantasagar-calf-found-dead-pugmarks-leopard-scare-forest-officials-investigate-december-22-2026-en.mp3",
+   "hi": {
+    "title": "विकाराबाद के अनंतसागर में बछड़ा मृत मिला, पंजों के निशान से तेंदुए की दहशत; वन अधिकारी जांच में जुटे",
+    "summary": "तेलंगाना के विकाराबाद जिले के कुलकचर्ला मंडल के अनंतसागर गांव में किसान वेंकटरामुलु का बछड़ा मृत मिलने और पास के खेतों की मेड़ों पर पंजों के निशान दिखने से ग्रामीणों में तेंदुए के घूमने की आशंका फैल गई है। वन विभाग के अधिकारी मौके पर पहुंचकर जांच कर रहे हैं कि हमला तेंदुए ने किया या किसी और जंगली जानवर ने।"
+   },
+   "en": {
+    "title": "Calf found dead, pugmarks spark leopard scare in Vikarabad's Anantasagar; forest officials investigate",
+    "summary": "A calf belonging to farmer Venkataramulu was found dead in Anantasagar village of Kulakacharla mandal in Telangana's Vikarabad district, and pugmarks seen on nearby field bunds have sparked fears of a leopard moving around the village. Forest officials have reached the spot and are investigating whether the attack was by a leopard or another wild animal."
+   }
+  },
+  {
+   "id": "bargarh-12-hour-bandh-paddy-token-crisis-section-163-farmer-leader-ramesh-mahapatra-detained-december-22-2026",
+   "category": "Agriculture",
+   "sub": "Crops",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Bargarh",
+   "state": "Odisha",
+   "publishedAt": "2026-12-22T11:35:14+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bargarh-12-hour-bandh-paddy-token-crisis-section-163-farmer-leader-ramesh-mahapatra-detained-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bargarh-12-hour-bandh-paddy-token-crisis-section-163-farmer-leader-ramesh-mahapatra-detained-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bargarh-12-hour-bandh-paddy-token-crisis-section-163-farmer-leader-ramesh-mahapatra-detained-december-22-2026-en.mp3",
+   "hi": {
+    "title": "बरगढ़ में धान टोकन संकट पर 12 घंटे का बंद, धारा 163 लागू; किसान नेता रमेश महापात्रा समेत कई हिरासत में",
+    "summary": "ओडिशा के बरगढ़ जिले में धान खरीद में गड़बड़ी, टोकन की कमी और कटनी-छंटनी के नाम पर कटौती के विरोध में संयुक्त कृषक संगठन के 12 घंटे के बंद से दुकान-बाजार बंद रहे और वाहनों की आवाजाही प्रभावित हुई। प्रशासन ने सुबह 6 बजे से शाम 6 बजे तक बीएनएसएस की धारा 163 के तहत प्रतिबंध लगाए, वहीं गांधी चौक पर सड़क जाम कर रहे किसान नेता रमेश महापात्रा समेत कई प्रदर्शनकारियों को पुलिस ने हिरासत में लिया।"
+   },
+   "en": {
+    "title": "12-hour bandh in Bargarh over paddy token crisis, Section 163 imposed; farmer leader Ramesh Mahapatra among those detained",
+    "summary": "Shops and markets stayed shut and vehicular movement was hit in Odisha's Bargarh district during a 12-hour bandh called by the Samyukta Krushak Sangathan over alleged irregularities in paddy procurement, token shortages and deductions in the name of katni-chhatni. The administration imposed restrictions under Section 163 of the BNSS from 6 am to 6 pm, while police detained farmer leader Ramesh Mahapatra and several other protesters who had blocked the road at Gandhi Chowk."
+   }
+  },
   {
    "id": "haveri-mini-vidhana-soudha-power-cut-hescom-rs-163-lakh-bill-tahsildar-says-paid-december-22-2026",
    "category": "State & Local",
@@ -3323,52 +3369,6 @@
    "en": {
     "title": "Kalimpong activist Ajay Dahal on 11-day hunger strike, demands Gorkhaland Bill in winter session",
     "summary": "Activist Ajay Dahal is on an 11-day hunger strike at Lower Ichhey in Kalimpong, demanding that a Gorkhaland Bill be introduced in Parliament during the December 21 to 30 winter session."
-   }
-  },
-  {
-   "id": "namchi-rholu-diwas-sikkim-cm-tamang-32000-government-jobs-two-years-december-21-2026",
-   "category": "Rozgar",
-   "sub": "Sarkari Naukri",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T20:53:55+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/namchi-rholu-diwas-sikkim-cm-tamang-32000-government-jobs-two-years-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/namchi-rholu-diwas-sikkim-cm-tamang-32000-government-jobs-two-years-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/namchi-rholu-diwas-sikkim-cm-tamang-32000-government-jobs-two-years-december-21-2026-en.mp3",
-   "district": "Namchi",
-   "state": "Sikkim",
-   "hi": {
-    "title": "नामची में मुख्यमंत्री तमांग का ऐलान, 2 साल में 32,000 सरकारी नौकरियां, अभी आवेदन नहीं",
-    "summary": "सिक्किम के मुख्यमंत्री प्रेम सिंह तमांग ने नामची जिले के र्होलू में 18वें र्होलू दिवस पर 2 साल में 32,000 सरकारी नौकरियों की योजना बताई। उन्होंने साफ किया कि अभी आवेदन नहीं भेजने हैं।"
-   },
-   "en": {
-    "title": "At Namchi's Rholu Diwas, Sikkim CM Tamang announces 32,000 government jobs in 2 years, no applications yet",
-    "summary": "Sikkim Chief Minister Prem Singh Tamang used the 18th Rholu Diwas at Rholu in Namchi district to announce a plan for 32,000 government jobs over two years, clarifying that applications should not be sent yet."
-   }
-  },
-  {
-   "id": "cuddalore-crop-damage-50586-hectares-withered-ministers-inspect-report-cm-two-days-december-21-2026",
-   "category": "Agriculture",
-   "sub": "Crops",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T20:38:37+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cuddalore-crop-damage-50586-hectares-withered-ministers-inspect-report-cm-two-days-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuddalore-crop-damage-50586-hectares-withered-ministers-inspect-report-cm-two-days-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuddalore-crop-damage-50586-hectares-withered-ministers-inspect-report-cm-two-days-december-21-2026-en.mp3",
-   "district": "Cuddalore",
-   "state": "Tamil Nadu",
-   "hi": {
-    "title": "कुड्डालोर में 50,586 हेक्टेयर फसल सूखी, मंत्री टीम ने खेत देखे, 2 दिन में मुख्यमंत्री को रिपोर्ट जाएगी",
-    "summary": "तमिलनाडु के कुड्डालोर जिले में कम बारिश से 50,586 हेक्टेयर में फसलें सूख गई हैं, जिनमें 34,394 हेक्टेयर धान शामिल है। मंत्रियों की टीम ने खेतों का निरीक्षण कर किसानों की बात सुनी और रिपोर्ट मुख्यमंत्री को भेजने की तैयारी है।"
-   },
-   "en": {
-    "title": "Cuddalore crop damage: 50,586 hectares withered, ministerial team inspects fields, report to CM in 2 days",
-    "summary": "Deficient rain has withered crops on 50,586 hectares in Tamil Nadu's Cuddalore district, including 34,394 hectares of paddy. A team of ministers inspected fields, heard farmers, and will send its recommendations to the chief minister."
    }
   }
  ]
