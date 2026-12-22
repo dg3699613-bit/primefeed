@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-23T00:40:11+05:30",
+ "updatedAt": "2026-12-23T00:48:55+05:30",
  "articles": [
+  {
+   "id": "barnala-police-arrest-3-accused-100-grams-heroin-5-firearms-numberless-car-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-23T00:48:55+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/barnala-police-arrest-3-accused-100-grams-heroin-5-firearms-numberless-car-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barnala-police-arrest-3-accused-100-grams-heroin-5-firearms-numberless-car-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barnala-police-arrest-3-accused-100-grams-heroin-5-firearms-numberless-car-december-22-2026-en.mp3",
+   "district": "Barnala",
+   "state": "Punjab",
+   "hi": {
+    "title": "बरनाला में 100 ग्राम हेरोइन और 5 हथियारों के साथ 3 आरोपी गिरफ्तार, बिना नंबर की कार भी बरामद",
+    "summary": "बरनाला पुलिस ने नशे के खिलाफ चल रहे अभियान में 3 आरोपियों को गिरफ्तार कर उनके पास से 100 ग्राम हेरोइन, 5 अवैध हथियार, 5 जिंदा कारतूस और बिना नंबर प्लेट वाली सफेद वरना कार बरामद की है। पुलिस रिमांड के दौरान पूछताछ में 2 और हथियार मिले।"
+   },
+   "en": {
+    "title": "Barnala police arrest 3 accused with 100 grams of heroin and 5 firearms, numberless car seized",
+    "summary": "Barnala police arrested three accused in the anti-drug drive and seized 100 grams of heroin, five illegal firearms, five live cartridges and a white Verna car without a number plate. Two more weapons were recovered during police remand."
+   }
+  },
   {
    "id": "champawat-cm-dhami-inaugurates-purnagiri-sharadotsav-187-projects-rs-1640-crore-december-22-2026",
    "category": "State & Local",
@@ -3364,29 +3387,6 @@
    "en": {
     "title": "CoTU gives Manipur government January 7 deadline over Kangpokpi ambush, missing villager and security",
     "summary": "The Committee on Tribal Unity (CoTU) in Manipur's Kangpokpi district has set January 7, 2027 as the deadline for the state government to act. It has demanded justice in the December 19 ambush on three civilians, the safe recovery of a Tingpibung villager missing since November 14, and stronger security in vulnerable fringe areas."
-   }
-  },
-  {
-   "id": "kochi-sreenath-bhasi-taken-into-custody-alleged-drunk-driving-mercedes-divider-crash-december-22-2026",
-   "category": "Entertainment",
-   "sub": "Celebrity",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-22T10:53:29+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kochi-sreenath-bhasi-taken-into-custody-alleged-drunk-driving-mercedes-divider-crash-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kochi-sreenath-bhasi-taken-into-custody-alleged-drunk-driving-mercedes-divider-crash-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kochi-sreenath-bhasi-taken-into-custody-alleged-drunk-driving-mercedes-divider-crash-december-22-2026-en.mp3",
-   "district": "Ernakulam",
-   "state": "Kerala",
-   "hi": {
-    "title": "कोच्चि में अभिनेता श्रीनाथ भासी हिरासत में, शराब पीकर गाड़ी चलाने के आरोप में मर्सिडीज डिवाइडर से टकराई",
-    "summary": "मलयालम अभिनेता श्रीनाथ भासी को मंगलवार तड़के कोच्चि के थोप्पुम्पडी में कन्ननगाट्ट पुल के पास उनकी तेज रफ्तार मर्सिडीज-बेंज कार के सड़क के डिवाइडर से टकराने के बाद कथित शराब पीकर गाड़ी चलाने के आरोप में हिरासत में लिया गया। अभिनेता अकेले थे और उन्हें चोट नहीं आई, जबकि कार का अगला हिस्सा बुरी तरह क्षतिग्रस्त हो गया।"
-   },
-   "en": {
-    "title": "Actor Sreenath Bhasi taken into custody in Kochi after Mercedes crashes into divider, alleged drunk driving",
-    "summary": "Malayalam actor Sreenath Bhasi was taken into custody for alleged drunken driving after his speeding Mercedes-Benz rammed a road median near Kannangatt Bridge at Thoppumpady in Kochi early on Tuesday. The actor was alone and escaped unhurt, while the front portion of the car was badly mangled."
    }
   }
  ]
