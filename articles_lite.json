@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-22T12:19:59+05:30",
+ "updatedAt": "2026-12-22T12:44:55+05:30",
  "articles": [
+  {
+   "id": "kopardi-case-bombay-high-court-commutes-death-sentence-santosh-bhawal-nitin-bhailume-30-years-no-remission-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Ahmednagar",
+   "state": "Maharashtra",
+   "publishedAt": "2026-12-22T12:44:55+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kopardi-case-bombay-high-court-commutes-death-sentence-santosh-bhawal-nitin-bhailume-30-years-no-remission-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kopardi-case-bombay-high-court-commutes-death-sentence-santosh-bhawal-nitin-bhailume-30-years-no-remission-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kopardi-case-bombay-high-court-commutes-death-sentence-santosh-bhawal-nitin-bhailume-30-years-no-remission-december-22-2026-en.mp3",
+   "hi": {
+    "title": "कोपर्डी केस में बॉम्बे हाईकोर्ट का बड़ा फैसला, 2 दोषियों की फांसी रद्द, अब 30 साल कैद और कोई छूट नहीं",
+    "summary": "बॉम्बे हाईकोर्ट ने मंगलवार को 2016 के कोपर्डी दुष्कर्म और हत्या केस में 2 दोषियों, संतोष भवाल और नितिन भैलुमे, की मौत की सजा को 30 साल के कठोर कारावास में बदल दिया। कोर्ट ने साफ किया कि इस सजा में सामान्य छूट यानी रेमिशन नहीं मिलेगा, इसलिए समय से पहले रिहाई का रास्ता बंद रहेगा। तीसरे दोषी जितेंद्र शिंदे की 2023 में जेल में मौत हो चुकी है।"
+   },
+   "en": {
+    "title": "Kopardi case: Bombay High Court cancels death sentence of 2 convicts, orders 30 years in jail with no remission",
+    "summary": "The Bombay High Court on Tuesday commuted the death sentence of two convicts in the 2016 Kopardi rape and murder case, Santosh Bhawal and Nitin Bhailume, to 30 years of rigorous imprisonment. The court made it clear that the term will carry no ordinary remission, closing the door to premature release under the usual provisions. The third convict, Jitendra Shinde, died in jail in 2023."
+   }
+  },
   {
    "id": "washim-mohgavhan-triple-murder-vishnu-lad-accused-wife-mother-in-law-brother-in-law-killed-arrested-december-22-2026",
    "category": "Crime & Law",
@@ -3350,29 +3373,6 @@
    "en": {
     "title": "CLAT UG 2027 counselling put on hold, consortium tells Delhi High Court it will not proceed till answer key row is decided",
     "summary": "The Consortium of National Law Universities told the Delhi High Court on Monday that it would not proceed with CLAT UG 2027 counselling until the dispute over the final answer key is decided. The next hearing is on January 7, the day the first seat allotment list was due."
-   }
-  },
-  {
-   "id": "vedic-astrologer-k-n-rao-dies-at-95-bengaluru-bharatiya-vidya-bhavan-institute-of-astrology-december-21-2026",
-   "category": "Dharm-Astrology",
-   "sub": "Katha & Dharm News",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T21:48:24+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vedic-astrologer-k-n-rao-dies-at-95-bengaluru-bharatiya-vidya-bhavan-institute-of-astrology-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vedic-astrologer-k-n-rao-dies-at-95-bengaluru-bharatiya-vidya-bhavan-institute-of-astrology-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vedic-astrologer-k-n-rao-dies-at-95-bengaluru-bharatiya-vidya-bhavan-institute-of-astrology-december-21-2026-en.mp3",
-   "district": "Bengaluru Urban",
-   "state": "Karnataka",
-   "hi": {
-    "title": "प्रसिद्ध वैदिक ज्योतिषी के. एन. राव का 95 साल की उम्र में बेंगलुरु में निधन, भारतीय विद्या भवन के ज्योतिष संस्थान के संस्थापक थे",
-    "summary": "लेखक, शिक्षक और पूर्व सिविल सेवक कोटमराजु नारायण राव, जिन्हें ज्योतिष जगत के. एन. राव के नाम से जानता है, का सोमवार तड़के बेंगलुरु स्थित आवास पर निधन हो गया। वह 95 साल के थे और पिछले कुछ सालों से गुर्दे की समस्या से जूझ रहे थे।"
-   },
-   "en": {
-    "title": "Renowned Vedic astrologer K. N. Rao dies at 95 in Bengaluru, founded Bharatiya Vidya Bhavan Institute of Astrology",
-    "summary": "Author, teacher and former civil servant Kotamraju Narayana Rao, known to the astrology world as K. N. Rao, passed away at his Bengaluru residence in the early hours of Monday. He was 95 and had been unwell for the last few years because of recurring kidney problems."
    }
   }
  ]
