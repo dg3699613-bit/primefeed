@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-22T10:32:33+05:30",
+ "updatedAt": "2026-12-22T10:43:40+05:30",
  "articles": [
+  {
+   "id": "unnao-agra-lucknow-expressway-xuv-tanker-volvo-bus-fog-3-killed-mayank-giri-nitin-mehta-kashish-goyal-december-22-2026",
+   "category": "State & Local",
+   "sub": "Uttar Pradesh",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-22T10:43:40+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/unnao-agra-lucknow-expressway-xuv-tanker-volvo-bus-fog-3-killed-mayank-giri-nitin-mehta-kashish-goyal-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/unnao-agra-lucknow-expressway-xuv-tanker-volvo-bus-fog-3-killed-mayank-giri-nitin-mehta-kashish-goyal-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/unnao-agra-lucknow-expressway-xuv-tanker-volvo-bus-fog-3-killed-mayank-giri-nitin-mehta-kashish-goyal-december-22-2026-en.mp3",
+   "district": "Unnao",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "उन्नाव में कोहरे के बीच टैंकर और वोल्वो बस के बीच पिचकी XUV, दिल्ली के 2 समेत 3 की मौत, 1 गंभीर",
+    "summary": "आगरा-लखनऊ एक्सप्रेसवे पर उन्नाव के बर्रा गांव के सामने मंगलवार तड़के घने कोहरे में एक XUV आगे चल रहे टैंकर से टकराई और पीछे से आई वोल्वो बस ने उसे जोरदार टक्कर मार दी। करीब 15 फुट लंबी कार पिचककर करीब 5 फुट की रह गई। दिल्ली के मयंक गिरी और नितिन मेहता तथा कानपुर के कशिश गोयल की मौत हो गई, जबकि प्रशांत सैनी गंभीर रूप से घायल हैं।"
+   },
+   "en": {
+    "title": "XUV crushed between tanker and Volvo bus in fog in Unnao, 3 killed including 2 from Delhi, 1 seriously injured",
+    "summary": "An XUV first collided with a tanker ahead of it in dense fog on the Agra-Lucknow Expressway near Barra village in Unnao early on Tuesday, and a Volvo bus coming from behind then rammed into it. The roughly 15-foot car was crushed to about 5 feet. Mayank Giri and Nitin Mehta of Delhi and Kashish Goyal of Kanpur were killed, while Prashant Saini was seriously injured."
+   }
+  },
+  {
+   "id": "kashmir-chillai-kalan-second-day-snowfall-roads-closed-train-services-curtailed-budgam-december-22-2026",
+   "category": "Weather",
+   "sub": "IMD Alerts",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-22T10:43:40+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kashmir-chillai-kalan-second-day-snowfall-roads-closed-train-services-curtailed-budgam-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kashmir-chillai-kalan-second-day-snowfall-roads-closed-train-services-curtailed-budgam-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kashmir-chillai-kalan-second-day-snowfall-roads-closed-train-services-curtailed-budgam-december-22-2026-en.mp3",
+   "hi": {
+    "title": "कश्मीर में चिल्लई कलां के दूसरे दिन बर्फबारी से कई पहाड़ी सड़कें बंद, बनिहाल-बारामूला ट्रेन सेवा बडगाम तक सीमित",
+    "summary": "कश्मीर में 40 दिन के सबसे कड़े सर्दी के दौर चिल्लई कलां के दूसरे दिन मंगलवार को ऊंचाई वाले इलाकों में ताजा बर्फबारी और मैदानी इलाकों में बारिश से सड़क और रेल संपर्क प्रभावित हुआ। कई पहाड़ी सड़कें बंद कर दी गईं और बनिहाल-बारामूला खंड पर ट्रेन सेवाएं बडगाम तक सीमित कर दी गईं, जबकि श्रीनगर हवाई अड्डे पर उड़ानें सामान्य रहीं।"
+   },
+   "en": {
+    "title": "Snowfall on Chillai Kalan's second day closes several mountain roads in Kashmir, Banihal-Baramulla trains curtailed to Budgam",
+    "summary": "Fresh snowfall in the higher reaches and rain in the plains disrupted road and rail connectivity in Kashmir on Tuesday, the second day of Chillai Kalan, the 40-day harshest winter period. Several mountain roads were closed and train services on the Banihal-Baramulla section were curtailed to Budgam, while flights at Srinagar Airport remained normal."
+   }
+  },
   {
    "id": "bikaner-bhutta-chauraha-barricades-councillor-bhagwan-singh-medtia-lies-on-road-detained-december-22-2026",
    "category": "State & Local",
@@ -3317,52 +3361,6 @@
    "en": {
     "title": "Sirmaur murder convict gets life imprisonment, Nahan court also imposes Rs 30,000 fine",
     "summary": "The District and Sessions Court at Nahan has sentenced Aditya alias Lovely to life imprisonment for the murder of a young woman in Sirmaur's Rajgarh area about 3 years ago. The court also imposed a fine of Rs 30,000. According to the prosecution, she was killed after she refused to continue the relationship."
-   }
-  },
-  {
-   "id": "kalahandi-jakam-nature-camp-bhatra-dam-phurlijharan-waterfall-closed-forest-staff-agitation-december-21-2026",
-   "category": "Lifestyle",
-   "sub": "Travel",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T20:05:51+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kalahandi-jakam-nature-camp-bhatra-dam-phurlijharan-waterfall-closed-forest-staff-agitation-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kalahandi-jakam-nature-camp-bhatra-dam-phurlijharan-waterfall-closed-forest-staff-agitation-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kalahandi-jakam-nature-camp-bhatra-dam-phurlijharan-waterfall-closed-forest-staff-agitation-december-21-2026-en.mp3",
-   "district": "Kalahandi",
-   "state": "Odisha",
-   "hi": {
-    "title": "कलाहांडी के 3 पर्यटन स्थल बंद, वन कर्मचारियों के आंदोलन से जाकम कैंप, भात्रा बांध और फुर्लिझरण झरना प्रभावित",
-    "summary": "ओडिशा के कलाहांडी जिले में वन विभाग के क्षेत्रीय कर्मचारियों के आंदोलन के चलते 3 लोकप्रिय पर्यटन स्थल अस्थायी रूप से बंद कर दिए गए हैं। कार्लापाट वन्यजीव अभयारण्य का जाकम नेचर कैंप, जुनागढ़ रेंज का भात्रा बांध और फुर्लिझरण झरना अगले आदेश तक पर्यटकों के लिए बंद रहेंगे।"
-   },
-   "en": {
-    "title": "3 Kalahandi tourist spots shut as forest staff stir hits Jakam camp, Bhatra dam and Phurlijharan waterfall",
-    "summary": "Three popular tourist destinations in Odisha's Kalahandi district have been temporarily closed because of an agitation by Forest Department field staff. The Jakam Nature Camp in Karlapat Wildlife Sanctuary, Bhatra Dam in Junagarh Range and Phurlijharan Waterfall will remain shut for visitors until further orders."
-   }
-  },
-  {
-   "id": "angul-assistant-jailor-ramamohan-behera-found-hanging-hotel-room-police-probe-december-21-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T19:57:03+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/angul-assistant-jailor-ramamohan-behera-found-hanging-hotel-room-police-probe-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/angul-assistant-jailor-ramamohan-behera-found-hanging-hotel-room-police-probe-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/angul-assistant-jailor-ramamohan-behera-found-hanging-hotel-room-police-probe-december-21-2026-en.mp3",
-   "district": "Angul",
-   "state": "Odisha",
-   "hi": {
-    "title": "अंगुल में सहायक जेलर होटल के कमरे में फंदे से लटके मिले, पुलिस जांच में जुटी",
-    "summary": "ओडिशा के अंगुल जेल में तैनात सहायक जेलर राममोहन बेहेरा का शव नए बस स्टैंड के पास स्थित एक निजी होटल के कमरे में फंदे से लटका मिला है। वह रविवार रात करीब 10 बजे एक महिला के साथ होटल में ठहरे थे। अंगुल नगर पुलिस मौत के हालात की जांच कर रही है।"
-   },
-   "en": {
-    "title": "Angul assistant jailor found hanging in hotel room, police probe under way",
-    "summary": "Ramamohan Behera, an assistant jailor posted at Angul Jail in Odisha, was found hanging inside a private hotel room near the new bus stand. He had checked in with a woman around 10 at night on Sunday. Angul Town Police are investigating the circumstances of his death."
    }
   }
  ]
