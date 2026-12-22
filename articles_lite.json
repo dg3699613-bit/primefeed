@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-22T15:12:08+05:30",
+ "updatedAt": "2026-12-22T15:18:07+05:30",
  "articles": [
+  {
+   "id": "korba-newborn-baby-girl-body-found-near-dadar-nala-manikpur-police-scan-cctv-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Korba",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "कोरबा में नवजात बच्ची का शव मिला, कुत्ता मुंह में दबाकर सड़क पर घूमता रहा, पुलिस सीसीटीवी खंगाल रही",
+    "summary": "छत्तीसगढ़ के कोरबा में मानिकपुर चौकी क्षेत्र के दादर नाला के पास नवजात बच्ची का शव मिलने से सनसनी फैल गई। एक आवारा कुत्ता शव को मुंह में दबाकर सड़क पर घूम रहा था, स्थानीय लोगों ने उसे भगाकर शव छुड़ाया। पुलिस ने केस दर्ज कर आसपास के सीसीटीवी कैमरों की फुटेज खंगालनी शुरू कर दी है।"
+   },
+   "en": {
+    "title": "Newborn baby girl's body found in Korba, dog seen carrying it on road, police scanning CCTV",
+    "summary": "The body of a newborn baby girl was found near Dadar nala in the Manikpur outpost area of Korba in Chhattisgarh, causing shock in the locality. A stray dog was seen carrying the body in its mouth on the road before residents chased it away. Police have registered a case and begun scanning CCTV footage from the area."
+   },
+   "publishedAt": "2026-12-22T15:18:07+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/korba-newborn-baby-girl-body-found-near-dadar-nala-manikpur-police-scan-cctv-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/korba-newborn-baby-girl-body-found-near-dadar-nala-manikpur-police-scan-cctv-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/korba-newborn-baby-girl-body-found-near-dadar-nala-manikpur-police-scan-cctv-december-22-2026-en.mp3"
+  },
+  {
+   "id": "chamarajanagar-gundlupet-leopard-kills-sheep-injures-calf-farmers-demand-capture-compensation-december-22-2026",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Chamarajanagar",
+   "state": "Karnataka",
+   "hi": {
+    "title": "चामराजनगर में तेंदुए ने भेड़ को मार डाला, बछड़ा घायल, किसानों ने पकड़ने और मुआवजे की मांग की",
+    "summary": "कर्नाटक के चामराजनगर जिले के गुंडलुपेट तालुका में तेंदुए के हमलों से किसान दहशत में हैं। बेट्टदामादहल्ली गांव में तेंदुए ने एक भेड़ को मार डाला, जिससे करीब 10,000 रुपये का नुकसान हुआ, जबकि चन्नमल्लीपुरा गांव में रविवार रात तेंदुए ने घर के सामने बंधे बछड़े को घायल कर दिया। किसानों ने वन विभाग से तेंदुए को पकड़ने, तुरंत मुआवजा देने और गांवों में गश्त बढ़ाने की मांग की है।"
+   },
+   "en": {
+    "title": "Leopard kills sheep, injures calf in Chamarajanagar, farmers demand capture and compensation",
+    "summary": "Farmers in Gundlupet taluk of Karnataka's Chamarajanagar district are living in fear after leopard attacks. In Bettadamadahalli village, a leopard killed a sheep, causing a loss of about Rs 10,000, while in Channamallipura village on Sunday night a leopard injured a calf tied in front of a house. Farmers have asked the Forest Department to capture the leopard, pay compensation immediately and step up patrolling in the villages."
+   },
+   "publishedAt": "2026-12-22T15:18:07+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chamarajanagar-gundlupet-leopard-kills-sheep-injures-calf-farmers-demand-capture-compensation-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chamarajanagar-gundlupet-leopard-kills-sheep-injures-calf-farmers-demand-capture-compensation-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chamarajanagar-gundlupet-leopard-kills-sheep-injures-calf-farmers-demand-capture-compensation-december-22-2026-en.mp3"
+  },
   {
    "id": "sivaganga-paddy-withers-over-1500-acres-farmers-seek-rs-35000-per-acre-loan-waiver-december-22-2026",
    "category": "Agriculture",
@@ -3336,50 +3382,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bigg-boss-telugu-10-mukesh-gowda-wins-trophy-rs-40-lakh-car-thrigun-runner-up-december-20-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bigg-boss-telugu-10-mukesh-gowda-wins-trophy-rs-40-lakh-car-thrigun-runner-up-december-20-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bigg-boss-telugu-10-mukesh-gowda-wins-trophy-rs-40-lakh-car-thrigun-runner-up-december-20-2026-en.mp3"
-  },
-  {
-   "id": "raja-bherwani-dies-55-cardiac-arrest-day-after-sohail-khan-party-last-rites-mumbai-december-21-2026",
-   "category": "Entertainment",
-   "sub": "Bollywood",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-22T01:02:04+05:30",
-   "source": "PrimeFeed Desk",
-   "hi": {
-    "title": "राजा भेरवानी का 55 साल की उम्र में निधन, सोहैल खान की पार्टी के अगले दिन आया कार्डियक अरेस्ट",
-    "summary": "तुझे मेरी कसम, मुंबई मिरर, कुमकुम और नागिन के अभिनेता राजा भेरवानी का अंतिम संस्कार सोमवार को मुंबई के सांताक्रूज श्मशान में किया गया। परिवार का आधिकारिक बयान अभी बाकी है।"
-   },
-   "en": {
-    "title": "Raja Bherwani dies at 55 after cardiac arrest, a day after attending Sohail Khan's party",
-    "summary": "The Tujhe Meri Kasam, Mumbai Mirror, Kumkum and Naagin actor's last rites were held at Santacruz crematorium in Mumbai on Monday. An official statement from the family is still awaited."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/raja-bherwani-dies-55-cardiac-arrest-day-after-sohail-khan-party-last-rites-mumbai-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raja-bherwani-dies-55-cardiac-arrest-day-after-sohail-khan-party-last-rites-mumbai-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raja-bherwani-dies-55-cardiac-arrest-day-after-sohail-khan-party-last-rites-mumbai-december-21-2026-en.mp3"
-  },
-  {
-   "id": "vaishali-triple-murder-fir-against-8-chhotu-rana-named-brother-alleges-extortion-threats-december-21-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-22T00:50:27+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Vaishali",
-   "state": "Bihar",
-   "hi": {
-    "title": "वैशाली तिहरा हत्याकांड: 8 आरोपियों पर FIR, भाई ने छोटू राणा को नामजद किया, रंगदारी और केस उठाने की धमकी का आरोप",
-    "summary": "प्रिंस ठाकुर के भाई प्रियांशु कुमार के बयान पर भगवानपुर थाने में प्राथमिकी दर्ज हुई है। छोटू राणा, आशुतोष राणा, सन्नी आनंद और सुभाष झा नामजद हैं, 4 अज्ञात हमलावरों पर भी संदेह जताया गया है।"
-   },
-   "en": {
-    "title": "Vaishali triple murder: FIR against 8, brother names Chhotu Rana, alleges extortion and threats to withdraw case",
-    "summary": "An FIR has been registered at Bhagwanpur police station on the statement of Prince Thakur's brother Priyanshu Kumar. Chhotu Rana, Ashutosh Rana, Sunny Anand and Subhash Jha are named, with suspicion also raised over 4 unidentified assailants."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vaishali-triple-murder-fir-against-8-chhotu-rana-named-brother-alleges-extortion-threats-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vaishali-triple-murder-fir-against-8-chhotu-rana-named-brother-alleges-extortion-threats-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vaishali-triple-murder-fir-against-8-chhotu-rana-named-brother-alleges-extortion-threats-december-21-2026-en.mp3"
   }
  ]
 }
