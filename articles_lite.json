@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-22T11:35:14+05:30",
+ "updatedAt": "2026-12-22T11:46:15+05:30",
  "articles": [
+  {
+   "id": "jaisalmer-sam-pnb-atm-uproot-attempt-youth-raises-alarm-suspects-flee-scorpio-police-search-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Jaisalmer",
+   "state": "Rajasthan",
+   "publishedAt": "2026-12-22T11:46:15+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jaisalmer-sam-pnb-atm-uproot-attempt-youth-raises-alarm-suspects-flee-scorpio-police-search-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaisalmer-sam-pnb-atm-uproot-attempt-youth-raises-alarm-suspects-flee-scorpio-police-search-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaisalmer-sam-pnb-atm-uproot-attempt-youth-raises-alarm-suspects-flee-scorpio-police-search-december-22-2026-en.mp3",
+   "hi": {
+    "title": "जैसलमेर के सम में PNB ATM उखाड़ने की कोशिश नाकाम, युवक के शोर और पुलिस गश्त से संदिग्ध स्कॉर्पियो में भागे",
+    "summary": "जैसलमेर जिले के सम कस्बे में सोमवार देर रात करीब 3 बजे बदमाशों ने पंजाब नेशनल बैंक के ATM को तोड़कर उखाड़ने की कोशिश की, लेकिन नकदी नहीं ले जा सके। स्थानीय युवक के शोर मचाने और गश्त कर रही पुलिस टीम के पहुंचने पर संदिग्ध मशीन छोड़कर स्कॉर्पियो में फरार हो गए। पुलिस CCTV फुटेज खंगालकर उनकी तलाश कर रही है।"
+   },
+   "en": {
+    "title": "Bid to uproot PNB ATM in Jaisalmer's Sam foiled, suspects flee in Scorpio after youth raises alarm and police patrol arrives",
+    "summary": "Miscreants tried to break and uproot a Punjab National Bank ATM in Sam town of Jaisalmer district around 3 am on Monday night but could not take the cash. After a local youth raised an alarm and a patrolling police team reached the spot, the suspects abandoned the machine and fled in a Scorpio. Police are scanning CCTV footage to trace them."
+   }
+  },
+  {
+   "id": "supreme-court-justice-ashwani-kumar-mishra-km-nataraj-sworn-in-full-strength-38-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-22T11:46:15+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/supreme-court-justice-ashwani-kumar-mishra-km-nataraj-sworn-in-full-strength-38-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-justice-ashwani-kumar-mishra-km-nataraj-sworn-in-full-strength-38-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-justice-ashwani-kumar-mishra-km-nataraj-sworn-in-full-strength-38-december-22-2026-en.mp3",
+   "hi": {
+    "title": "सुप्रीम कोर्ट को मिले 2 नए जज, न्यायमूर्ति अश्विनी कुमार मिश्रा और केएम नटराज ने शपथ ली; अदालत पूरी ताकत 38 पर पहुंची",
+    "summary": "पंजाब और हरियाणा हाई कोर्ट के मुख्य न्यायाधीश रहे न्यायमूर्ति अश्विनी कुमार मिश्रा और वरिष्ठ अधिवक्ता व अतिरिक्त सॉलिसिटर जनरल केएम नटराज ने मंगलवार को सुप्रीम कोर्ट के जज के रूप में शपथ ली। मुख्य न्यायाधीश सूर्यकांत ने दोनों को शपथ दिलाई। इनके आने से सुप्रीम कोर्ट मुख्य न्यायाधीश समेत अपनी पूरी स्वीकृत संख्या 38 जजों पर पहुंच गया है।"
+   },
+   "en": {
+    "title": "Supreme Court gets two new judges as Justice Ashwani Kumar Mishra and KM Nataraj take oath; court reaches full strength of 38",
+    "summary": "Justice Ashwani Kumar Mishra, who was Chief Justice of the Punjab and Haryana High Court, and senior advocate and Additional Solicitor General KM Nataraj were sworn in as Supreme Court judges on Tuesday. Chief Justice of India Surya Kant administered the oath to both. With their induction, the Supreme Court has reached its full sanctioned strength of 38 judges, including the Chief Justice."
+   }
+  },
   {
    "id": "vikarabad-anantasagar-calf-found-dead-pugmarks-leopard-scare-forest-officials-investigate-december-22-2026",
    "category": "State & Local",
@@ -644,7 +688,7 @@
    "category": "World",
    "sub": "Middle East",
    "breaking": true,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "publishedAt": "2026-12-22T09:06:39+05:30",
    "source": "PrimeFeed Desk",
@@ -3325,50 +3369,6 @@
    "en": {
     "title": "Sangam Vihar DTC bus crash death toll rises to 8, 35 injured, magisterial inquiry ordered",
     "summary": "An out-of-control DTC electric bus mowed down pedestrians and rammed several vehicles in south Delhi's Sangam Vihar. The death toll has risen to 8, with 35 injured, and the chief minister has ordered a magisterial inquiry."
-   }
-  },
-  {
-   "id": "supreme-court-refuses-32-week-pregnancy-termination-plea-99-percent-born-alive-december-21-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T21:05:19+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/supreme-court-refuses-32-week-pregnancy-termination-plea-99-percent-born-alive-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-refuses-32-week-pregnancy-termination-plea-99-percent-born-alive-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/supreme-court-refuses-32-week-pregnancy-termination-plea-99-percent-born-alive-december-21-2026-en.mp3",
-   "hi": {
-    "title": "सुप्रीम कोर्ट ने 32 हफ्ते की गर्भावस्था खत्म करने की याचिका ठुकराई, कहा बच्चे के जीवित जन्म की 99% संभावना",
-    "summary": "सुप्रीम कोर्ट ने अविवाहित महिला की 32 हफ्ते की गर्भावस्था खत्म करने की याचिका पर हस्तक्षेप से इनकार कर दिया। कोर्ट ने कहा कि मेडिकल राय के मुताबिक भ्रूण के जीवित जन्म की 99% संभावना है।"
-   },
-   "en": {
-    "title": "Supreme Court refuses plea to terminate 32-week pregnancy, cites 99% chance of foetus being born alive",
-    "summary": "The Supreme Court declined to interfere with a Karnataka High Court order refusing an unmarried woman permission to terminate her 32-week pregnancy, noting medical opinion put the chance of the foetus being born alive at 99%."
-   }
-  },
-  {
-   "id": "kalimpong-ajay-dahal-11-day-hunger-strike-gorkhaland-bill-winter-session-december-21-2026",
-   "category": "State & Local",
-   "sub": "West Bengal",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-21T20:53:55+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kalimpong-ajay-dahal-11-day-hunger-strike-gorkhaland-bill-winter-session-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kalimpong-ajay-dahal-11-day-hunger-strike-gorkhaland-bill-winter-session-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kalimpong-ajay-dahal-11-day-hunger-strike-gorkhaland-bill-winter-session-december-21-2026-en.mp3",
-   "district": "Kalimpong",
-   "state": "West Bengal",
-   "hi": {
-    "title": "कालिम्पोंग में गोरखालैंड के लिए 11 दिन का अनशन, अजय दहल बोले, शीतकालीन सत्र में बिल लाओ",
-    "summary": "कालिम्पोंग के लोअर इच्छे में कार्यकर्ता अजय दहल गोरखालैंड बिल की मांग पर 11 दिन के अनशन पर बैठे हैं। उनकी मांग है कि 21 से 30 दिसंबर के शीतकालीन सत्र में संसद में अलग राज्य का बिल पेश हो।"
-   },
-   "en": {
-    "title": "Kalimpong activist Ajay Dahal on 11-day hunger strike, demands Gorkhaland Bill in winter session",
-    "summary": "Activist Ajay Dahal is on an 11-day hunger strike at Lower Ichhey in Kalimpong, demanding that a Gorkhaland Bill be introduced in Parliament during the December 21 to 30 winter session."
    }
   }
  ]
