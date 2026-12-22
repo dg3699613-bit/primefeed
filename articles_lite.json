@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-22T18:21:00+05:30",
+ "updatedAt": "2026-12-22T18:29:10+05:30",
  "articles": [
+  {
+   "id": "tapi-songadh-shopkeeper-framed-ganja-box-planted-three-accused-arrested-cctv-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-22T18:29:10+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tapi-songadh-shopkeeper-framed-ganja-box-planted-three-accused-arrested-cctv-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tapi-songadh-shopkeeper-framed-ganja-box-planted-three-accused-arrested-cctv-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tapi-songadh-shopkeeper-framed-ganja-box-planted-three-accused-arrested-cctv-december-22-2026-en.mp3",
+   "district": "Tapi",
+   "state": "Gujarat",
+   "hi": {
+    "title": "सोनगढ में दुकानदार को गांजे के झूठे केस में फंसाने की साजिश बेनकाब, चप्पल के डिब्बे में गांजा रखकर पुलिस को दी थी झूठी सूचना, 3 आरोपी गिरफ्तार",
+    "summary": "तापी जिले के सोनगढ में एक जूते-चप्पल की दुकान के मालिक को गांजे के झूठे मामले में फंसाने की साजिश का पुलिस ने पर्दाफाश किया है। पुलिस के मुताबिक कुकरमुंडा के 3 आरोपियों ने निजी रंजिश में दुकान में गांजे से भरा डिब्बा रखवाया और फिर पुलिस को झूठी सूचना देकर छापा पड़वाया। CCTV फुटेज और तकनीकी जांच के आधार पर पुलिस ने मुख्य आरोपी फैज़ान फारूख खाटिक समेत 3 लोगों को गिरफ्तार कर लिया है।"
+   },
+   "en": {
+    "title": "Plot to frame Songadh shopkeeper in false ganja case exposed, box planted in shop and police tipped off, 3 accused arrested",
+    "summary": "Police in Songadh in Gujarat's Tapi district have exposed a plot to frame a footwear shop owner in a false ganja case. According to police, three accused from Kukarmunda, acting out of personal enmity, had a box filled with ganja planted in the shop and then gave false information to the police to get a raid conducted. On the basis of CCTV footage and technical investigation, police have arrested three people, including alleged main conspirator Faizan Farukh Khatik."
+   }
+  },
   {
    "id": "gandhinagar-gseb-class-10-12-board-exam-forms-late-fee-december-24-corrections-december-28-december-22-2026",
    "category": "Education",
@@ -3356,27 +3379,6 @@
    "en": {
     "title": "Mithun eye infections in Siang: veterinary teams fan out to villages, treat animals in Pessing and Pangin",
     "summary": "After reports of corneal infections and other eye ailments among Mithuns in Siang district and adjoining West Siang in Arunachal Pradesh, the veterinary department and the Jomlo Mongku Mithun Farmers Federation have begun field examinations and treatment. Affected animals were treated at Pessing and Pangin."
-   }
-  },
-  {
-   "id": "un-security-council-catherine-pollard-caretaker-secretary-general-january-february-2027-december-21-2026",
-   "category": "World",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-22T03:53:09+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/un-security-council-catherine-pollard-caretaker-secretary-general-january-february-2027-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/un-security-council-catherine-pollard-caretaker-secretary-general-january-february-2027-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/un-security-council-catherine-pollard-caretaker-secretary-general-january-february-2027-december-21-2026-en.mp3",
-   "hi": {
-    "title": "संयुक्त राष्ट्र को 65 साल बाद कार्यवाहक प्रमुख मिलेगा, कैथरीन पोलार्ड 1 जनवरी से 28 फरवरी तक संभालेंगी कमान",
-    "summary": "संयुक्त राष्ट्र सुरक्षा परिषद ने सोमवार को सर्वसम्मति से वरिष्ठ अधिकारी कैथरीन पोलार्ड को कार्यवाहक महासचिव बनाने की सिफारिश की। एंटोनियो गुटेरेस का कार्यकाल 31 दिसंबर को खत्म हो रहा है और उत्तराधिकारी पर 11 दौर की मतदान प्रक्रिया के बाद भी सहमति नहीं बन पाई है।"
-   },
-   "en": {
-    "title": "UN turns to a caretaker chief after 65 years as Security Council picks Catherine Pollard for January and February",
-    "summary": "The UN Security Council on Monday unanimously recommended senior official Catherine Pollard as caretaker secretary-general. Antonio Guterres's term ends on December 31 and 11 rounds of voting have failed to produce a successor."
    }
   }
  ]
