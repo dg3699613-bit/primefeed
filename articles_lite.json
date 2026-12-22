@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-22T23:15:39+05:30",
+ "updatedAt": "2026-12-22T23:26:10+05:30",
  "articles": [
+  {
+   "id": "hyderabad-abn-telugu-news-office-attack-six-arrested-film-nagar-judicial-custody-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Hyderabad",
+   "state": "Telangana",
+   "hi": {
+    "title": "हैदराबाद में एबीएन तेलुगु न्यूज़ चैनल के कार्यालय पर हमले में 6 आरोपी गिरफ्तार, सभी न्यायिक हिरासत में",
+    "summary": "हैदराबाद के फिल्म नगर स्थित एबीएन तेलुगु न्यूज़ चैनल के कार्यालय पर हुए कथित हमले के मामले में पुलिस अब तक 6 आरोपियों को गिरफ्तार कर चुकी है और सभी को न्यायिक हिरासत में भेजा गया है। पुलिस के मुताबिक शनिवार सुबह एक समूह ने एक राजनीतिक दल और उसके नेता को खराब रोशनी में दिखाने वाले कार्यक्रम को लेकर कार्यालय को निशाना बनाया था। बाकी शामिल लोगों की पहचान और उनकी भूमिका की जांच जारी है।"
+   },
+   "en": {
+    "title": "Six arrested for attack on ABN Telugu News Channel office in Hyderabad, all sent to judicial custody",
+    "summary": "Police have so far arrested six accused in connection with the alleged attack on the ABN Telugu News Channel office at Film Nagar in Hyderabad, and all of them have been remanded to judicial custody. According to police, a group targeted the office on Saturday morning over a show that portrayed a political party and its leader in poor light. Efforts to identify the remaining persons involved and establish their roles are continuing."
+   },
+   "publishedAt": "2026-12-22T23:26:10+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hyderabad-abn-telugu-news-office-attack-six-arrested-film-nagar-judicial-custody-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-abn-telugu-news-office-attack-six-arrested-film-nagar-judicial-custody-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-abn-telugu-news-office-attack-six-arrested-film-nagar-judicial-custody-december-22-2026-en.mp3"
+  },
+  {
+   "id": "karaikal-pajancoa-agriculture-college-salary-account-rs-23-crore-cyber-fraud-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Cyber Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Karaikal",
+   "state": "Puducherry",
+   "hi": {
+    "title": "कारैक्काल कृषि महाविद्यालय के वेतन खाते से करीब 2.3 करोड़ रुपये साइबर ठगी से गायब, जांच शुरू",
+    "summary": "पुडुचेरी साइबर क्राइम पुलिस ने कारैक्काल स्थित पंडित जवाहरलाल नेहरू कृषि महाविद्यालय के बैंक खाते से करीब 2.3 करोड़ रुपये निकाले जाने की जांच शुरू कर दी है। महाविद्यालय के 200 से ज़्यादा कर्मचारियों के वेतन के लिए यह रकम इंडियन बैंक के खाते में रखी गई थी। महाविद्यालय के डीन और बैंक की क्षेत्रीय शाखा, दोनों ने साइबर क्राइम पुलिस में शिकायत दी है।"
+   },
+   "en": {
+    "title": "About Rs 2.3 crore siphoned from Karaikal agriculture college salary account in cyber fraud, probe begins",
+    "summary": "The Puducherry Cyber Crime police have launched an investigation after about Rs 2.3 crore was siphoned off from the bank account of the Pandit Jawaharlal Nehru College of Agriculture in Karaikal. The money had been parked in the college's Indian Bank salary account for paying over 200 staff. Both the college Dean and the bank's zonal branch have lodged complaints with the Cyber Crime police."
+   },
+   "publishedAt": "2026-12-22T23:26:10+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/karaikal-pajancoa-agriculture-college-salary-account-rs-23-crore-cyber-fraud-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karaikal-pajancoa-agriculture-college-salary-account-rs-23-crore-cyber-fraud-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karaikal-pajancoa-agriculture-college-salary-account-rs-23-crore-cyber-fraud-december-22-2026-en.mp3"
+  },
   {
    "id": "nagpur-koradi-mahagenco-two-engineers-arrested-acb-rs-2-lakh-bribe-contractor-bills-december-22-2026",
    "category": "Crime & Law",
@@ -3344,52 +3390,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/north-delhi-chandni-chowk-rs-125-lakh-robbery-3-accused-arrested-manali-chase-december-22-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-delhi-chandni-chowk-rs-125-lakh-robbery-3-accused-arrested-manali-chase-december-22-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-delhi-chandni-chowk-rs-125-lakh-robbery-3-accused-arrested-manali-chase-december-22-2026-en.mp3"
-  },
-  {
-   "id": "shahjahanpur-santosh-gupta-death-rs-76-lakh-cash-3-kg-gold-7-kg-silver-recovered-december-22-2026",
-   "category": "State & Local",
-   "sub": "Uttar Pradesh",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Shahjahanpur",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "शाहजहांपुर में 77 साल की संतोष गुप्ता की अकेले मौत, घर से 76 लाख रुपये नकद और करीब 5 करोड़ का सोना-चांदी मिला",
-    "summary": "शाहजहांपुर में बंद पड़े गंगा राइस मिल परिसर में अकेली रह रही 77 वर्षीय संतोष गुप्ता की मौत के बाद उनके घर की तलाशी में करीब 76 लाख रुपये नकद, 3 किलो से ज्यादा सोना और 7 किलो चांदी मिली है। पुलिस के मुताबिक बरामद संपत्ति की कीमत करीब 5 करोड़ रुपये है और नोट गिनने के लिए मशीन मंगानी पड़ी। पोस्टमॉर्टम में मौत का कारण हार्ट अटैक बताया गया है।"
-   },
-   "en": {
-    "title": "77-year-old Santosh Gupta dies alone in Shahjahanpur, Rs 76 lakh cash and gold-silver worth about Rs 5 crore found at home",
-    "summary": "After the death of 77-year-old Santosh Gupta, who lived alone in the closed Ganga Rice Mill premises in Shahjahanpur, a search of her house yielded about Rs 76 lakh in cash, over 3 kg of gold and 7 kg of silver. Police say the recovered property is worth about Rs 5 crore and a machine had to be brought in to count the notes. The postmortem has cited a heart attack as the cause of death."
-   },
-   "publishedAt": "2026-12-22T09:30:45+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/shahjahanpur-santosh-gupta-death-rs-76-lakh-cash-3-kg-gold-7-kg-silver-recovered-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shahjahanpur-santosh-gupta-death-rs-76-lakh-cash-3-kg-gold-7-kg-silver-recovered-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shahjahanpur-santosh-gupta-death-rs-76-lakh-cash-3-kg-gold-7-kg-silver-recovered-december-22-2026-en.mp3"
-  },
-  {
-   "id": "imphal-west-manipur-85-kcp-nongdrenkhomba-cadres-surrender-40-weapons-december-22-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "मणिपुर में आज 85 KCP कैडर हथियार डालेंगे, इम्फाल में मुख्यमंत्री के सामने होगा समर्पण",
-    "summary": "मणिपुर में कांगलेइपाक कम्युनिस्ट पार्टी (KCP) के नोंगद्रेनखोम्बा गुट के कम से कम 85 कैडर मंगलवार सुबह 10 बजे इम्फाल में हथियार डालकर समर्पण करेंगे। यह इस साल किसी KCP गुट का तीसरा बड़ा समर्पण होगा।"
-   },
-   "en": {
-    "title": "85 KCP cadres to lay down arms in Manipur today, surrender before Chief Minister in Imphal",
-    "summary": "At least 85 cadres of the Nongdrenkhomba faction of the Kangleipak Communist Party (KCP) will surrender and lay down their weapons in Imphal at 10 am on Tuesday. This will be the third major surrender by a KCP faction this year."
-   },
-   "publishedAt": "2026-12-22T09:19:50+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/imphal-west-manipur-85-kcp-nongdrenkhomba-cadres-surrender-40-weapons-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/imphal-west-manipur-85-kcp-nongdrenkhomba-cadres-surrender-40-weapons-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/imphal-west-manipur-85-kcp-nongdrenkhomba-cadres-surrender-40-weapons-december-22-2026-en.mp3",
-   "district": "Imphal West",
-   "state": "Manipur"
   }
  ]
 }
