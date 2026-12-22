@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-22T21:51:17+05:30",
+ "updatedAt": "2026-12-22T22:00:25+05:30",
  "articles": [
+  {
+   "id": "south-west-garo-hills-two-garudachal-vidyapeeth-school-buildings-ampati-belbari-inaugurated-december-22-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "South West Garo Hills",
+   "state": "Meghalaya",
+   "hi": {
+    "title": "साउथ वेस्ट गारो हिल्स में अम्पाती और बेलबारी के गरुडाचल विद्यापीठ स्कूलों की 2 नई इमारतों का उद्घाटन",
+    "summary": "मेघालय के साउथ वेस्ट गारो हिल्स जिले के अम्पाती और बेलबारी में गरुडाचल विद्यापीठ हायर सेकेंडरी स्कूलों की 2 नई इमारतों का उद्घाटन किया गया। इनके निर्माण के लिए उत्तर पूर्वी परिषद ने आर्थिक मदद दी, जबकि निर्माण कार्य एनपीसीसी ने किया।"
+   },
+   "en": {
+    "title": "Two new Garudachal Vidyapeeth school buildings inaugurated at Ampati and Belbari in South West Garo Hills",
+    "summary": "Two newly constructed buildings of the Garudachal Vidyapeeth Higher Secondary Schools at Ampati and Belbari in Meghalaya's South West Garo Hills district have been inaugurated. The North Eastern Council provided financial assistance for the construction, while the NPCC executed the work."
+   },
+   "publishedAt": "2026-12-22T22:00:25+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/south-west-garo-hills-two-garudachal-vidyapeeth-school-buildings-ampati-belbari-inaugurated-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-west-garo-hills-two-garudachal-vidyapeeth-school-buildings-ampati-belbari-inaugurated-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-west-garo-hills-two-garudachal-vidyapeeth-school-buildings-ampati-belbari-inaugurated-december-22-2026-en.mp3"
+  },
   {
    "id": "jagatsinghpur-paradip-port-jswptpl-terminal-iron-ore-coal-dual-cargo-10-rakes-december-22-2026",
    "category": "State & Local",
@@ -3369,27 +3392,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/manipur-farmer-body-indefinite-ban-broiler-chicken-chick-imports-h5n1-assam-december-21-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-farmer-body-indefinite-ban-broiler-chicken-chick-imports-h5n1-assam-december-21-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-farmer-body-indefinite-ban-broiler-chicken-chick-imports-h5n1-assam-december-21-2026-en.mp3"
-  },
-  {
-   "id": "indigo-bengaluru-hanoi-daily-flight-tamil-nadu-puducherry-via-bengaluru-december-21-2026",
-   "category": "Lifestyle",
-   "sub": "Travel",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "इंडिगो की बेंगलुरु-हनोई रोजाना उड़ान शुरू, तमिलनाडु और पुडुचेरी से वियतनाम का रास्ता आसान",
-    "summary": "इंडिगो की 20 दिसंबर से शुरू हुई बेंगलुरु-हनोई रोजाना रात की उड़ान से चेन्नई, कोयंबटूर, मदुरै, तिरुचिरापल्ली और पुडुचेरी के यात्री बेंगलुरु होते हुए वियतनाम की राजधानी हनोई जा सकेंगे। 232 सीटों वाला यह विमान रात 11:30 बजे बेंगलुरु से उड़कर अगली सुबह 5:55 बजे हनोई पहुंचता है।"
-   },
-   "en": {
-    "title": "IndiGo starts daily Bengaluru-Hanoi flight, opening Vietnam route for Tamil Nadu and Puducherry via Bengaluru",
-    "summary": "IndiGo's Bengaluru-Hanoi daily night flight, launched on December 20, lets passengers from Chennai, Coimbatore, Madurai, Tiruchirappalli and Puducherry fly to the Vietnamese capital via Bengaluru. The 232-seat aircraft leaves Bengaluru at 11.30 p.m. and reaches Hanoi at 5.55 a.m. the following day."
-   },
-   "publishedAt": "2026-12-22T07:52:21+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/indigo-bengaluru-hanoi-daily-flight-tamil-nadu-puducherry-via-bengaluru-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indigo-bengaluru-hanoi-daily-flight-tamil-nadu-puducherry-via-bengaluru-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indigo-bengaluru-hanoi-daily-flight-tamil-nadu-puducherry-via-bengaluru-december-21-2026-en.mp3"
   }
  ]
 }
