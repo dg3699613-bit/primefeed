@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-23T04:49:14+05:30",
+ "updatedAt": "2026-12-23T04:57:07+05:30",
  "articles": [
+  {
+   "id": "dhanbad-bccl-munidih-colliery-cable-blast-more-than-15-workers-injured-seam-16-december-22-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Dhanbad",
+   "state": "Jharkhand",
+   "hi": {
+    "title": "धनबाद की मुनिडीह कोलियरी में केबल ब्लास्ट, धुआं भरने से 15 से अधिक श्रमिक घायल",
+    "summary": "झारखंड के धनबाद में बीसीसीएल की मुनिडीह कोलियरी की भूमिगत खदान में मंगलवार देर शाम बिजली केबल में ब्लास्ट हो गया। 16 नंबर सीम में धुआं भरने से 15 से अधिक श्रमिक घायल हो गए, जिन्हें मुनिडीह और धनबाद के अस्पतालों में भर्ती कराया गया है।"
+   },
+   "en": {
+    "title": "Cable blast in BCCL Munidih colliery in Dhanbad, more than 15 workers injured as smoke fills mine",
+    "summary": "A power cable blast in the underground mine of BCCL's Munidih colliery in Jharkhand's Dhanbad late on Tuesday filled the 16 number seam with smoke, injuring more than 15 workers. The injured have been admitted to hospitals in Munidih and Dhanbad."
+   },
+   "publishedAt": "2026-12-23T04:57:07+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dhanbad-bccl-munidih-colliery-cable-blast-more-than-15-workers-injured-seam-16-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhanbad-bccl-munidih-colliery-cable-blast-more-than-15-workers-injured-seam-16-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhanbad-bccl-munidih-colliery-cable-blast-more-than-15-workers-injured-seam-16-december-22-2026-en.mp3"
+  },
+  {
+   "id": "india-rejects-pakistan-reko-diq-attack-allegations-jaiswal-stop-pointing-fingers-december-22-2026",
+   "category": "World",
+   "sub": "Pakistan",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "रेको डिक हमले पर पाकिस्तान के आरोप भारत ने किए खारिज, जयसवाल बोले- उंगली उठाना बंद करो",
+    "summary": "भारत ने बलूचिस्तान के रेको डिक खनन परियोजना पर हुए हमले में भारतीय संलिप्तता के पाकिस्तान के आरोपों को पूरी तरह खारिज कर दिया है। विदेश मंत्रालय के प्रवक्ता रणधीर जयसवाल ने कहा कि पाकिस्तान दूसरों पर उंगली उठाना बंद करे और अपने अंदर झांककर देखे।"
+   },
+   "en": {
+    "title": "India rejects Pakistan's Reko Diq attack allegations, Jaiswal says stop pointing fingers",
+    "summary": "India has completely rejected Pakistan's allegations of Indian involvement in the attack on the Reko Diq mining project in Balochistan. MEA spokesperson Randhir Jaiswal said Pakistan should stop pointing fingers at others and look within itself."
+   },
+   "publishedAt": "2026-12-23T04:57:07+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-rejects-pakistan-reko-diq-attack-allegations-jaiswal-stop-pointing-fingers-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-rejects-pakistan-reko-diq-attack-allegations-jaiswal-stop-pointing-fingers-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-rejects-pakistan-reko-diq-attack-allegations-jaiswal-stop-pointing-fingers-december-22-2026-en.mp3"
+  },
   {
    "id": "wokha-31st-winter-cricket-challenge-genesis-cc-beat-mavericks-59-runs-lijanbemo-december-22-2026",
    "category": "Cricket & Sports",
@@ -3322,52 +3366,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vellore-pallikonda-toll-plaza-dentist-fake-call-mother-death-constable-chest-pain-angio-december-22-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vellore-pallikonda-toll-plaza-dentist-fake-call-mother-death-constable-chest-pain-angio-december-22-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vellore-pallikonda-toll-plaza-dentist-fake-call-mother-death-constable-chest-pain-angio-december-22-2026-en.mp3"
-  },
-  {
-   "id": "palamu-satbarwa-14-year-old-boy-tied-pole-beaten-theft-allegation-fir-two-accused-absconding-december-22-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Palamu",
-   "state": "Jharkhand",
-   "hi": {
-    "title": "पलामू में 14 साल के लड़के को खंभे से बांधकर पीटने का आरोप, 2 आरोपियों पर FIR, दोनों फरार",
-    "summary": "झारखंड के पलामू जिले के सतबरवा थाना क्षेत्र के बारी गांव में चोरी के आरोप में 14 साल के लड़के को रस्सी से बांधकर खंभे से बांधने और पीटने का मामला सामने आया है। पुलिस ने पिता के बयान पर 2 आरोपियों के खिलाफ FIR दर्ज की है और उनकी तलाश जारी है। घटना 14 दिसंबर की है, जो 20 दिसंबर को सामने आई।"
-   },
-   "en": {
-    "title": "Palamu: 14-year-old boy tied to pole and beaten over theft allegation, FIR against 2 accused, both absconding",
-    "summary": "A 14-year-old boy was allegedly tied with a rope to a pole and beaten over an allegation of theft in Bari village under Satbarwa police station limits in Jharkhand's Palamu district. Police have registered an FIR against 2 accused on the father's statement and a search is under way. The incident took place on 14 December and came to light on 20 December."
-   },
-   "publishedAt": "2026-12-22T15:03:48+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/palamu-satbarwa-14-year-old-boy-tied-pole-beaten-theft-allegation-fir-two-accused-absconding-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/palamu-satbarwa-14-year-old-boy-tied-pole-beaten-theft-allegation-fir-two-accused-absconding-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/palamu-satbarwa-14-year-old-boy-tied-pole-beaten-theft-allegation-fir-two-accused-absconding-december-22-2026-en.mp3"
-  },
-  {
-   "id": "bhagalpur-eight-express-trains-diverted-via-bhagalpur-asansol-mega-block-december-23-33-trains-cancelled-december-22-2026",
-   "category": "India",
-   "sub": "Railways",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Bhagalpur",
-   "state": "Bihar",
-   "hi": {
-    "title": "पूर्वा और दुरंतो समेत 8 एक्सप्रेस ट्रेनें भागलपुर होकर चलेंगी, 23 दिसंबर को 33 ट्रेनें रद्द",
-    "summary": "पूर्व रेलवे के आसनसोल मंडल में 23 दिसंबर को मेगा ट्रैफिक और पावर ब्लॉक के कारण पूर्वा, दुरंतो और अकाल तख्त समेत 8 लंबी दूरी की ट्रेनों का रूट बदलकर उन्हें भागलपुर होकर चलाया जाएगा। उसी दिन 16 मेल-एक्सप्रेस और 17 मेमू समेत कुल 33 ट्रेनें रद्द रहेंगी।"
-   },
-   "en": {
-    "title": "8 express trains including Poorva and Duronto to run via Bhagalpur, 33 trains cancelled on 23 December",
-    "summary": "Because of a mega traffic and power block in Eastern Railway's Asansol division on 23 December, 8 long-distance trains including the Poorva, Duronto and Akal Takht expresses will be diverted via Bhagalpur. On the same day, 33 trains in all, including 16 mail and express trains and 17 MEMU services, will remain cancelled."
-   },
-   "publishedAt": "2026-12-22T15:03:48+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhagalpur-eight-express-trains-diverted-via-bhagalpur-asansol-mega-block-december-23-33-trains-cancelled-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhagalpur-eight-express-trains-diverted-via-bhagalpur-asansol-mega-block-december-23-33-trains-cancelled-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhagalpur-eight-express-trains-diverted-via-bhagalpur-asansol-mega-block-december-23-33-trains-cancelled-december-22-2026-en.mp3"
   }
  ]
 }
