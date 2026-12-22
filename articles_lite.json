@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-22T08:45:57+05:30",
+ "updatedAt": "2026-12-22T08:57:05+05:30",
  "articles": [
+  {
+   "id": "dakshina-kannada-earthquake-4-0-tremors-chikkamagaluru-hassan-kodagu-december-22-2026",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Dakshina Kannada",
+   "state": "Karnataka",
+   "publishedAt": "2026-12-22T08:57:05+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dakshina-kannada-earthquake-4-0-tremors-chikkamagaluru-hassan-kodagu-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dakshina-kannada-earthquake-4-0-tremors-chikkamagaluru-hassan-kodagu-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dakshina-kannada-earthquake-4-0-tremors-chikkamagaluru-hassan-kodagu-december-22-2026-en.mp3",
+   "hi": {
+    "title": "दक्षिण कन्नड़ में सुबह 4.0 तीव्रता का भूकंप, चिक्कमगलुरु, हासन और कोडागु तक कांपी धरती",
+    "summary": "कर्नाटक के दक्षिण कन्नड़ जिले में मंगलवार सुबह 7:20 बजे 4.0 तीव्रता का भूकंप आया। झटके सुलिया, पुत्तूर और बेल्तंगडी के अलावा चिक्कमगलुरु, हासन के सकलेशपुर और कोडागु के मदिकेरी-विराजपेट तक महसूस हुए। कई जगह लोग घरों से बाहर भागे, हालांकि जान-माल के नुकसान की कोई खबर नहीं है।"
+   },
+   "en": {
+    "title": "4.0 earthquake hits Dakshina Kannada in morning, tremors felt in Chikkamagaluru, Hassan and Kodagu",
+    "summary": "An earthquake of magnitude 4.0 struck Karnataka's Dakshina Kannada district at 7:20 am on Tuesday. Tremors were felt in Sullia, Puttur and Beltangady, and as far as Chikkamagaluru, Sakleshpur in Hassan and Madikeri-Virajpet in Kodagu. People rushed out of homes in several places, though there were no reports of casualties or damage."
+   }
+  },
+  {
+   "id": "agra-fake-medicine-factory-sealed-3-years-kapil-agrawal-absconding-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Scams & Fraud",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Agra",
+   "state": "Uttar Pradesh",
+   "publishedAt": "2026-12-22T08:57:05+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/agra-fake-medicine-factory-sealed-3-years-kapil-agrawal-absconding-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/agra-fake-medicine-factory-sealed-3-years-kapil-agrawal-absconding-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/agra-fake-medicine-factory-sealed-3-years-kapil-agrawal-absconding-december-22-2026-en.mp3",
+   "hi": {
+    "title": "आगरा में 3 साल से चल रही नकली दवा फैक्ट्री सील, करोड़ों के इंजेक्शन-सिरप अस्पतालों तक पहुंचे, आरोपी फरार",
+    "summary": "आगरा के कालिंदी विहार के मोहन नगर में करीब 3 साल से चल रही नकली दवा फैक्ट्री को औषधि विभाग ने सील कर दिया है। आरोपी कपिल अग्रवाल पर ग्लूकोज और रंग मिलाकर नकली एंटीबायोटिक इंजेक्शन और बच्चों के ड्राई सिरप बनाकर अस्पतालों और मेडिकल स्टोरों को सप्लाई करने का आरोप है। छापे के दौरान वह टीम को चकमा देकर फरार हो गया था और अभी तक पकड़ा नहीं गया है।"
+   },
+   "en": {
+    "title": "Fake medicine factory running for 3 years sealed in Agra, injections and syrup worth crores reached hospitals, accused absconding",
+    "summary": "The drug department has sealed a fake medicine factory that had been running for about 3 years in Mohan Nagar, Kalindi Vihar, Agra. Accused Kapil Agrawal allegedly made fake antibiotic injections and children's dry syrup by mixing glucose and colour, and supplied them to hospitals and medical stores. He had escaped during the raid and is yet to be caught."
+   }
+  },
   {
    "id": "ballari-sirigeri-javed-body-found-on-bike-family-suspects-murder-december-21-2026",
    "category": "Crime & Law",
@@ -3309,52 +3355,6 @@
    "en": {
     "title": "Bigg Boss Tamil 10: Wildcard TTF Vasan lifts trophy, wins Rs 50 lakh and a car; Jason Kaushi first runner-up",
     "summary": "Motovlogger TTF Vasan has won the trophy of Bigg Boss Tamil Season 10. In the grand finale held on December 20, wildcard contestant Vasan beat Jason Kaushi and took home a cash prize of Rs 50 lakh along with a car."
-   }
-  },
-  {
-   "id": "hamirpur-pregnant-usha-murder-husband-rakesh-gokul-pal-arrested-two-wanted-december-21-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T17:53:16+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hamirpur-pregnant-usha-murder-husband-rakesh-gokul-pal-arrested-two-wanted-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hamirpur-pregnant-usha-murder-husband-rakesh-gokul-pal-arrested-two-wanted-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hamirpur-pregnant-usha-murder-husband-rakesh-gokul-pal-arrested-two-wanted-december-21-2026-en.mp3",
-   "district": "Hamirpur",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "हमीरपुर में गर्भवती ऊषा की हत्या का खुलासा, पति समेत 2 आरोपी गिरफ्तार; 2 की तलाश जारी",
-    "summary": "गिरवर के जंगल में 19 नवंबर को मिले शव की पहचान लॉकेट से ऊषा के रूप में हुई। पुलिस के मुताबिक चरित्र पर शक के चलते पति राकेश ने पिता और अन्य आरोपियों के साथ मिलकर हत्या की साजिश रची थी।"
-   },
-   "en": {
-    "title": "Hamirpur: Pregnant Usha's murder cracked, husband and one more accused arrested; 2 still wanted",
-    "summary": "The body found in Girwar forest on November 19 was identified as Usha from a locket. Police say her husband Rakesh plotted the murder with his father and others over suspicion about her character."
-   }
-  },
-  {
-   "id": "raipur-mahadev-betting-app-saurabh-chandrakar-13-day-judicial-remand-january-2-december-21-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T17:53:16+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/raipur-mahadev-betting-app-saurabh-chandrakar-13-day-judicial-remand-january-2-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-mahadev-betting-app-saurabh-chandrakar-13-day-judicial-remand-january-2-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raipur-mahadev-betting-app-saurabh-chandrakar-13-day-judicial-remand-january-2-december-21-2026-en.mp3",
-   "district": "Raipur",
-   "state": "Chhattisgarh",
-   "hi": {
-    "title": "महादेव सट्टा ऐप: सौरभ चंद्राकर को 13 दिन की न्यायिक रिमांड, 2 जनवरी तक जेल में रहेगा आरोपी",
-    "summary": "ईडी की 7 दिन की रिमांड खत्म होने के बाद सौरभ चंद्राकर को सोमवार को रायपुर की पीएमएलए विशेष अदालत में पेश किया गया। अदालत ने उसे 13 दिन की न्यायिक रिमांड पर जेल भेज दिया।"
-   },
-   "en": {
-    "title": "Mahadev betting app: Saurabh Chandrakar sent to 13-day judicial remand, to stay in jail till January 2",
-    "summary": "After his 7-day ED remand ended, Saurabh Chandrakar was produced before the special PMLA court in Raipur on Monday. The court sent him to judicial remand for 13 days."
    }
   }
  ]
