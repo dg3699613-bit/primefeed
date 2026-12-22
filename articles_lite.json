@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-22T23:48:11+05:30",
+ "updatedAt": "2026-12-23T00:01:05+05:30",
  "articles": [
+  {
+   "id": "raisen-silwani-pickup-overturns-22-labourers-injured-two-women-referred-december-22-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Raisen",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "रायसेन के सिलवानी में मजदूरों से भरी पिकअप पलटी, 22 घायल; 2 महिलाएं जिला अस्पताल रेफर",
+    "summary": "सिलवानी-सागर मार्ग पर गुरपुर के पास मंगलवार को मजदूरों से भरी पिकअप अनियंत्रित होकर पलट गई। 22 मजदूर घायल हुए, जिनमें से 2 महिलाओं को रायसेन जिला अस्पताल भेजा गया है।"
+   },
+   "en": {
+    "title": "Pickup carrying labourers overturns in Raisen's Silwani, 22 injured; two women referred to district hospital",
+    "summary": "A pickup carrying labourers overturned near Gurpur on the Silwani-Sagar road on Tuesday. Twenty-two workers were injured, and two women were referred to the district hospital in Raisen."
+   },
+   "publishedAt": "2026-12-23T00:01:05+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/raisen-silwani-pickup-overturns-22-labourers-injured-two-women-referred-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raisen-silwani-pickup-overturns-22-labourers-injured-two-women-referred-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raisen-silwani-pickup-overturns-22-labourers-injured-two-women-referred-december-22-2026-en.mp3"
+  },
+  {
+   "id": "meghalaya-assembly-permanent-building-mawdiangdiang-inaugurated-25-years-after-2001-fire-december-22-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "East Khasi Hills",
+   "state": "Meghalaya",
+   "hi": {
+    "title": "25 साल बाद मेघालय विधानसभा को मिला स्थायी भवन, मावदियांगदियांग में नए परिसर का उद्घाटन",
+    "summary": "शिलॉन्ग के मावदियांगदियांग में मेघालय विधानसभा के नए भवन का मंगलवार को उद्घाटन हुआ। 2001 में आग से पुराना भवन जलने के बाद से विधानसभा अस्थायी जगहों से चल रही थी।"
+   },
+   "en": {
+    "title": "Meghalaya Assembly gets permanent home after 25 years as new Mawdiangdiang complex is inaugurated",
+    "summary": "The new Meghalaya Legislative Assembly building at Mawdiangdiang in New Shillong Township was inaugurated on Tuesday, ending nearly 25 years of the legislature functioning from temporary premises after the 2001 fire."
+   },
+   "publishedAt": "2026-12-23T00:01:05+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/meghalaya-assembly-permanent-building-mawdiangdiang-inaugurated-25-years-after-2001-fire-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/meghalaya-assembly-permanent-building-mawdiangdiang-inaugurated-25-years-after-2001-fire-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/meghalaya-assembly-permanent-building-mawdiangdiang-inaugurated-25-years-after-2001-fire-december-22-2026-en.mp3"
+  },
   {
    "id": "birbhum-pregnant-preeti-pandey-murder-husband-rahul-mandal-accomplice-tapas-pradhan-life-imprisonment-december-22-2026",
    "category": "Crime & Law",
@@ -3344,52 +3390,6 @@
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mayiladuthurai-anandathandavapuram-family-three-found-dead-debt-burden-suspected-police-probe-december-22-2026-en.mp3",
    "district": "Mayiladuthurai",
    "state": "Tamil Nadu"
-  },
-  {
-   "id": "chinakuri-mine-ex-navy-divers-join-rescue-day-10-20-feared-trapped-36-bodies-recovered-december-22-2026",
-   "category": "State & Local",
-   "sub": "West Bengal",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "चिनाकुरी खदान बचाव के 10वें दिन पूर्व नौसेना गोताखोर उतरे, 20 मजदूर अब भी फंसे होने की आशंका",
-    "summary": "पश्चिम बर्धमान की चिनाकुरी नंबर 3 कोयला खदान में मंगलवार को बचाव अभियान 10वें दिन में पहुंच गया। पूर्व भारतीय नौसेना के कई गोताखोर अभियान में शामिल हुए, जबकि 20 मजदूर अब भी अंदर फंसे होने की आशंका है और 36 शव बाहर निकाले जा चुके हैं।"
-   },
-   "en": {
-    "title": "Ex-Navy divers join Chinakuri mine rescue on day 10, 20 still feared trapped, 36 bodies recovered",
-    "summary": "The rescue operation at the Chinakuri No. 3 coal mine in Paschim Bardhaman entered its 10th day on Tuesday, with several former Indian Navy divers joining the effort. Twenty workers are still feared trapped underground, while 36 bodies have been recovered so far."
-   },
-   "publishedAt": "2026-12-22T10:01:37+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chinakuri-mine-ex-navy-divers-join-rescue-day-10-20-feared-trapped-36-bodies-recovered-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-ex-navy-divers-join-rescue-day-10-20-feared-trapped-36-bodies-recovered-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chinakuri-mine-ex-navy-divers-join-rescue-day-10-20-feared-trapped-36-bodies-recovered-december-22-2026-en.mp3",
-   "district": "Paschim Bardhaman",
-   "state": "West Bengal"
-  },
-  {
-   "id": "greater-noida-dadri-bypass-dense-fog-over-7-vehicles-collide-roadways-bus-hit-december-22-2026",
-   "category": "State & Local",
-   "sub": "Uttar Pradesh",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "hi": {
-    "title": "ग्रेटर नोएडा के दादरी बाईपास पर कोहरे में एक के बाद एक भिड़े 7 से ज्यादा वाहन, रोडवेज बस भी चपेट में",
-    "summary": "ग्रेटर नोएडा के दादरी बाईपास पर मंगलवार सुबह घने कोहरे और कम दृश्यता के बीच आधा दर्जन से अधिक वाहन आपस में टकरा गए। हादसे की चपेट में रोडवेज बस भी आई, कई वाहन क्षतिग्रस्त हुए और बाईपास पर लंबा जाम लग गया।"
-   },
-   "en": {
-    "title": "Over 7 vehicles pile up in dense fog on Greater Noida's Dadri bypass, roadways bus among those hit",
-    "summary": "More than half a dozen vehicles collided one after another amid dense fog and low visibility on the Dadri bypass in Greater Noida on Tuesday morning. A roadways bus was also caught in the pile-up, several vehicles were damaged and a long jam built up on the bypass."
-   },
-   "publishedAt": "2026-12-22T10:01:37+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/greater-noida-dadri-bypass-dense-fog-over-7-vehicles-collide-roadways-bus-hit-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/greater-noida-dadri-bypass-dense-fog-over-7-vehicles-collide-roadways-bus-hit-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/greater-noida-dadri-bypass-dense-fog-over-7-vehicles-collide-roadways-bus-hit-december-22-2026-en.mp3",
-   "district": "Gautam Buddha Nagar",
-   "state": "Uttar Pradesh"
   }
  ]
 }
