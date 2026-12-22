@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-22T12:53:29+05:30",
+ "updatedAt": "2026-12-22T13:02:03+05:30",
  "articles": [
+  {
+   "id": "jalna-mantha-kanadi-leopard-cub-well-rescued-four-hours-forest-team-buldhana-december-22-2026",
+   "category": "State & Local",
+   "sub": "Maharashtra",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Jalna",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "जालना में कुएं में गिरा तेंदुए का शावक 4 घंटे की मशक्कत के बाद सुरक्षित निकाला गया, बुलढाणा परियोजना में छोड़ा जाएगा",
+    "summary": "महाराष्ट्र के जालना जिले की मंठा तहसील में तलणी के पास कानडी इलाके के एक खेत के कुएं में गिरे तेंदुए के शावक को वन विभाग और छत्रपति संभाजीनगर की रेस्क्यू टीम ने करीब 4 घंटे की कोशिश के बाद सुरक्षित बाहर निकाल लिया। शावक सोमवार सुबह किसानों को कुएं में दिखाई दिया था। वन अधिकारियों के मुताबिक चिकित्सकीय जांच और प्राथमिक उपचार के बाद उसे बुलढाणा परियोजना में छोड़ा जाएगा।"
+   },
+   "en": {
+    "title": "Leopard cub that fell into Jalna farm well rescued after 4-hour operation, to be released at Buldhana project",
+    "summary": "A leopard cub that fell into a farm well at Kanadi near Talni in Mantha taluka of Maharashtra's Jalna district was brought out safely after a nearly four-hour operation by the forest department and a rescue team from Chhatrapati Sambhajinagar. Farmers spotted the cub in the well on Monday morning. Forest officials said it will be released at the Buldhana project after a medical check and primary treatment."
+   },
+   "publishedAt": "2026-12-22T13:02:03+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jalna-mantha-kanadi-leopard-cub-well-rescued-four-hours-forest-team-buldhana-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jalna-mantha-kanadi-leopard-cub-well-rescued-four-hours-forest-team-buldhana-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jalna-mantha-kanadi-leopard-cub-well-rescued-four-hours-forest-team-buldhana-december-22-2026-en.mp3"
+  },
+  {
+   "id": "nia-searches-13-locations-tamil-nadu-ltte-tnla-online-secessionist-content-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "तमिलनाडु में एनआईए की 13 जगहों पर तलाशी, प्रतिबंधित एलटीटीई और टीएनएलए के समर्थन में ऑनलाइन सामग्री का मामला",
+    "summary": "राष्ट्रीय जांच एजेंसी ने मंगलवार को तमिलनाडु में 13 जगहों पर तलाशी ली। मामला प्रतिबंधित एलटीटीई और तमिलनाडु लिबरेशन आर्मी के समर्थन में ऑनलाइन अलगाववादी सामग्री फैलाने के आरोपों से जुड़ा है। त्रिची में 3, विरुधुनगर में 2 और मदुरै, तंजावुर, थेनी, तूतीकोरिन, सलेम, विल्लुपुरम, तिरुवन्नामलै और कुड्डालोर में 1-1 जगह तलाशी हुई। अधिकारियों के मुताबिक यह मामला चेन्नई शाखा जांच रही है।"
+   },
+   "en": {
+    "title": "NIA searches 13 locations across Tamil Nadu in case over online content supporting banned LTTE, TNLA",
+    "summary": "The National Investigation Agency on Tuesday searched 13 locations across Tamil Nadu in a case linked to allegations of spreading secessionist content online in support of the banned LTTE and the Tamil Nadu Liberation Army. The searches covered three places in Trichy, two in Virudhunagar and one each in Madurai, Thanjavur, Theni, Thoothukudi, Salem, Villupuram, Tiruvannamalai and Cuddalore. Officials said the case is being investigated by the agency's Chennai branch."
+   },
+   "publishedAt": "2026-12-22T13:02:03+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nia-searches-13-locations-tamil-nadu-ltte-tnla-online-secessionist-content-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nia-searches-13-locations-tamil-nadu-ltte-tnla-online-secessionist-content-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nia-searches-13-locations-tamil-nadu-ltte-tnla-online-secessionist-content-december-22-2026-en.mp3"
+  },
   {
    "id": "khargone-kakarda-police-outpost-blast-ranjeet-katija-ats-three-unknown-men-bomb-uapa-december-22-2026",
    "category": "Crime & Law",
@@ -3331,50 +3375,6 @@
    "en": {
     "title": "Kiphire advises against eating or selling Tizu River fish after alleged chemical dumping kills fish in large numbers",
     "summary": "The Kiphire district administration in Nagaland has advised people not to collect, eat, sell or buy fish from the Tizu River and its downstream stretches until further notice. The advisory follows reports of poisonous chemicals being dumped into the river between Satami and Yezami villages, killing fish in large numbers."
-   }
-  },
-  {
-   "id": "kerala-udf-approves-excise-policy-2026-27-dry-day-stays-no-new-three-star-bars-december-21-2026",
-   "category": "State & Local",
-   "sub": "South India",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T22:08:43+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kerala-udf-approves-excise-policy-2026-27-dry-day-stays-no-new-three-star-bars-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kerala-udf-approves-excise-policy-2026-27-dry-day-stays-no-new-three-star-bars-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kerala-udf-approves-excise-policy-2026-27-dry-day-stays-no-new-three-star-bars-december-21-2026-en.mp3",
-   "hi": {
-    "title": "केरल में यूडीएफ़ ने आबकारी नीति को मंज़ूरी दी, महीने का ड्राई डे रहेगा, नए 3 स्टार बार नहीं खुलेंगे",
-    "summary": "केरल के सत्तारूढ़ यूनाइटेड डेमोक्रेटिक फ्रंट ने सोमवार को 2026-27 की आबकारी नीति को मंज़ूरी दे दी। हर महीने की 1 तारीख़ का ड्राई डे जारी रहेगा, नए 3 स्टार बार लाइसेंस नहीं दिए जाएंगे और बेकरी से कम अल्कोहल वाली शराब बेचने का प्रस्ताव भी छोड़ दिया गया है। नीति मंगलवार को कैबिनेट के सामने रखी जाएगी।"
-   },
-   "en": {
-    "title": "Kerala UDF approves excise policy, monthly dry day stays, no new three-star bars",
-    "summary": "Kerala's ruling United Democratic Front on Monday approved the 2026-27 excise policy. The dry day on the first of every month will continue, no new three-star bar licences will be issued, and the proposal to sell low-alcohol liquor through bakeries has been dropped. The policy will be placed before the State Cabinet on Tuesday."
-   }
-  },
-  {
-   "id": "tarn-taran-aap-mla-harmeet-singh-sandhu-joins-congress-angad-deep-singh-sohal-new-candidate-december-21-2026",
-   "category": "Politics",
-   "sub": "Elections",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T21:58:54+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tarn-taran-aap-mla-harmeet-singh-sandhu-joins-congress-angad-deep-singh-sohal-new-candidate-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tarn-taran-aap-mla-harmeet-singh-sandhu-joins-congress-angad-deep-singh-sohal-new-candidate-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tarn-taran-aap-mla-harmeet-singh-sandhu-joins-congress-angad-deep-singh-sohal-new-candidate-december-21-2026-en.mp3",
-   "district": "Tarn Taran",
-   "state": "Punjab",
-   "hi": {
-    "title": "तरन तारन के आप विधायक हरमीत सिंह संधू कांग्रेस में शामिल, आप ने अंगद दीप सिंह सोहल को बनाया नया उम्मीदवार",
-    "summary": "पंजाब के तरन तारन से आम आदमी पार्टी के विधायक और घोषित उम्मीदवार हरमीत सिंह संधू सोमवार को दिल्ली में कांग्रेस में शामिल हो गए। कुछ ही घंटों के भीतर आप ने अंगद दीप सिंह सोहल को तरन तारन से 2027 के विधानसभा चुनाव का अपना नया उम्मीदवार घोषित कर दिया।"
-   },
-   "en": {
-    "title": "Tarn Taran AAP MLA Harmeet Singh Sandhu joins Congress, AAP names Angad Deep Singh Sohal as new candidate",
-    "summary": "AAP MLA and declared candidate from Tarn Taran in Punjab, Harmeet Singh Sandhu, joined the Congress in Delhi on Monday. Within hours, the AAP announced Angad Deep Singh Sohal as its new candidate from Tarn Taran for the 2027 assembly elections."
    }
   }
  ]
