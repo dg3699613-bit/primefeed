@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-22T11:58:58+05:30",
+ "updatedAt": "2026-12-22T12:08:50+05:30",
  "articles": [
+  {
+   "id": "medak-yusufpet-leopard-school-building-attack-2-injured-220-students-rtc-bus-december-22-2026",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Medak",
+   "state": "Telangana",
+   "publishedAt": "2026-12-22T12:08:50+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/medak-yusufpet-leopard-school-building-attack-2-injured-220-students-rtc-bus-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/medak-yusufpet-leopard-school-building-attack-2-injured-220-students-rtc-bus-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/medak-yusufpet-leopard-school-building-attack-2-injured-220-students-rtc-bus-december-22-2026-en.mp3",
+   "hi": {
+    "title": "मेदक के यूसुफपेट में स्कूल की इमारत पर बैठा तेंदुआ, भागते समय 2 ग्रामीणों पर हमला, 220 छात्रों को बस से सुरक्षित भेजा",
+    "summary": "तेलंगाना के मेदक जिले के पापन्नापेट मंडल के यूसुफपेट गांव में मंगलवार सुबह तेंदुआ जिला परिषद हाई स्कूल की इमारत पर बैठा दिखा। ग्रामीणों के शोर मचाने पर भागते समय तेंदुए ने 2 ग्रामीणों पर हमला कर दिया। दोनों को मामूली चोटें आईं और उन्हें मेदक के सरकारी अस्पताल ले जाया गया, जहां उनकी हालत स्थिर बताई गई। स्कूल के 220 छात्रों को शिक्षकों और सरपंच ने आरटीसी बस से सुरक्षित जगह भेज दिया।"
+   },
+   "en": {
+    "title": "Leopard on school building in Medak's Yusufpet attacks 2 villagers while fleeing, 220 students sent to safety in RTC bus",
+    "summary": "In Yusufpet village in Papannapet mandal of Telangana's Medak district, a leopard was spotted sitting on the Zilla Parishad High School building on Tuesday morning. As villagers raised noise to drive it away, the leopard attacked two villagers while fleeing. Both sustained minor injuries and were taken to the government hospital in Medak, where their condition was stable. Teachers and the sarpanch sent the school's 220 students to safety in an RTC bus."
+   }
+  },
+  {
+   "id": "puri-gadisagoda-asi-manoj-kumar-das-vigilance-trap-rs-6000-bribe-three-searches-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Puri",
+   "state": "Odisha",
+   "publishedAt": "2026-12-22T12:08:50+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/puri-gadisagoda-asi-manoj-kumar-das-vigilance-trap-rs-6000-bribe-three-searches-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puri-gadisagoda-asi-manoj-kumar-das-vigilance-trap-rs-6000-bribe-three-searches-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puri-gadisagoda-asi-manoj-kumar-das-vigilance-trap-rs-6000-bribe-three-searches-december-22-2026-en.mp3",
+   "hi": {
+    "title": "पुरी में 6000 रुपये रिश्वत लेते पकड़े गए गदिसागोडा थाने के एएसआई, विजिलेंस ने रकम जब्त की, 3 जगह तलाशी",
+    "summary": "ओडिशा विजिलेंस ने पुरी जिले के गदिसागोडा थाने में तैनात एएसआई मनोज कुमार दास को सोमवार को 6000 रुपये रिश्वत लेते हुए पकड़ लिया। आरोप है कि आरोपी एएसआई ने थाने में दर्ज एक मामले में मदद के बदले शिकायतकर्ता से रकम मांगी थी और न देने पर गिरफ्तार कर कोर्ट भेजने की धमकी दी थी। विजिलेंस टीम ने रकम बरामद कर जब्त कर ली और आरोपी से जुड़ी 3 जगहों पर तलाशी शुरू की।"
+   },
+   "en": {
+    "title": "Gadisagoda police ASI caught taking Rs 6,000 bribe in Puri, Vigilance seizes money and searches three locations",
+    "summary": "Odisha Vigilance on Monday caught Manoj Kumar Das, an Assistant Sub-Inspector posted at Gadisagoda police station in Puri district, while allegedly accepting a bribe of Rs 6,000. The accused ASI had allegedly demanded the money from a complainant to help him in a case registered at the station and threatened to arrest him and forward him to court if the bribe was not paid. The Vigilance team recovered and seized the money and launched searches at three locations linked to the accused."
+   }
+  },
   {
    "id": "balasore-jaleswar-nabadurga-jewellers-seven-armed-robbers-loot-rs-50-lakh-bombs-december-22-2026",
    "category": "Crime & Law",
@@ -3327,50 +3373,6 @@
    "en": {
     "title": "4.5 kg cocaine hidden in bag handles seized at Mumbai airport, 2 Kenyan nationals from Doha arrested",
     "summary": "The DRI recovered about 4.5 kg of cocaine concealed in the handles and tubes of checked-in bags carried by two Kenyan passengers who arrived in Mumbai from Doha. Both have been arrested."
-   }
-  },
-  {
-   "id": "rajasthan-high-court-1509-judicial-officers-pso-gunner-two-months-order-december-21-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T21:24:15+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajasthan-high-court-1509-judicial-officers-pso-gunner-two-months-order-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajasthan-high-court-1509-judicial-officers-pso-gunner-two-months-order-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajasthan-high-court-1509-judicial-officers-pso-gunner-two-months-order-december-21-2026-en.mp3",
-   "hi": {
-    "title": "राजस्थान के 1,509 न्यायिक अधिकारियों को 2 महीने में पीएसओ-गनर दो, हाईकोर्ट का सख्त आदेश",
-    "summary": "राजस्थान हाईकोर्ट ने राज्य सरकार को निर्देश दिया है कि हर सेवारत न्यायिक अधिकारी को 2 महीने के भीतर कम से कम 1 पीएसओ या सशस्त्र गनर उपलब्ध कराया जाए। कोर्ट ने कहा, सुरक्षा कोई अहसान नहीं है।"
-   },
-   "en": {
-    "title": "Give Rajasthan's 1,509 judicial officers a PSO-gunner within 2 months, High Court orders",
-    "summary": "The Rajasthan High Court has directed the state government to provide every serving judicial officer at least one PSO or armed gunner within two months, saying security is not a favour."
-   }
-  },
-  {
-   "id": "hyderabad-begari-praveen-life-imprisonment-three-murders-sleeping-men-2023-december-21-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T21:13:46+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hyderabad-begari-praveen-life-imprisonment-three-murders-sleeping-men-2023-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-begari-praveen-life-imprisonment-three-murders-sleeping-men-2023-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-begari-praveen-life-imprisonment-three-murders-sleeping-men-2023-december-21-2026-en.mp3",
-   "district": "Hyderabad",
-   "state": "Telangana",
-   "hi": {
-    "title": "हैदराबाद में सड़क किनारे सो रहे 3 लोगों की हत्या के दोषी को उम्र कैद, 60,000 रुपये जुर्माना",
-    "summary": "राजेंद्रनगर की अदालत ने बेगारी प्रवीण को 2023 के 3 हत्या मामलों में कठोर उम्र कैद की सजा सुनाई है। हर मामले में 20,000 रुपये जुर्माना भी लगाया गया है।"
-   },
-   "en": {
-    "title": "Hyderabad man gets life term for murdering 3 men sleeping by roadside, fined Rs 60,000",
-    "summary": "A Rajendranagar court has sentenced Begari Praveen to rigorous life imprisonment in three murder cases from 2023, with a fine of Rs 20,000 in each case."
    }
   }
  ]
