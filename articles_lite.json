@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-22T19:17:47+05:30",
+ "updatedAt": "2026-12-22T19:30:58+05:30",
  "articles": [
+  {
+   "id": "kangra-nurpur-chitta-trafficking-three-convicted-10-years-21-properties-rs-57-crore-forfeiture-proposal-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Kangra",
+   "state": "Himachal Pradesh",
+   "hi": {
+    "title": "कांगड़ा के नूरपुर में चिट्टा तस्करी के 3 दोषियों को 10-10 साल की कठोर कैद, 5.7 करोड़ से ज़्यादा की 21 संपत्तियां जब्त करने का प्रस्ताव दिल्ली भेजा",
+    "summary": "नूरपुर पुलिस ने चिट्टा तस्करी से अर्जित 5.7 करोड़ रुपये से ज़्यादा मूल्य की 21 संपत्तियों को सरकार के पक्ष में जब्त करने की प्रक्रिया शुरू कर दी है और प्रस्ताव सक्षम प्राधिकारी, नई दिल्ली को भेजा है। इस मामले में धर्मेंद्र उर्फ गोविंदा, उसकी मां राज कुमारी और पत्नी मोनिका रानी को अदालत ने 10-10 वर्ष के कठोर कारावास और 1-1 लाख रुपये जुर्माने की सजा सुनाई है।"
+   },
+   "en": {
+    "title": "3 convicted in Nurpur chitta trafficking case in Kangra get 10 years each, proposal sent to forfeit 21 properties worth over Rs 5.7 crore",
+    "summary": "Nurpur police have begun the process to forfeit 21 properties worth over Rs 5.7 crore, earned through chitta trafficking, in favour of the government, and have sent the proposal to the competent authority in New Delhi. In the case, Dharmendra alias Govinda, his mother Raj Kumari and wife Monika Rani were sentenced by the court to 10 years of rigorous imprisonment each and a fine of Rs 1 lakh each."
+   },
+   "publishedAt": "2026-12-22T19:30:58+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kangra-nurpur-chitta-trafficking-three-convicted-10-years-21-properties-rs-57-crore-forfeiture-proposal-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangra-nurpur-chitta-trafficking-three-convicted-10-years-21-properties-rs-57-crore-forfeiture-proposal-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangra-nurpur-chitta-trafficking-three-convicted-10-years-21-properties-rs-57-crore-forfeiture-proposal-december-22-2026-en.mp3"
+  },
+  {
+   "id": "telangana-sir-final-electoral-roll-270-crore-electors-6791-lakh-deletion-20-percent-december-22-2026",
+   "category": "Politics",
+   "sub": "Elections",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "hi": {
+    "title": "तेलंगाना में SIR के बाद अंतिम मतदाता सूची जारी, मतदाता 3.38 करोड़ से घटकर 2.70 करोड़ रह गए; 67.91 लाख नाम कम, 20.08% की गिरावट",
+    "summary": "तेलंगाना में विशेष गहन पुनरीक्षण (SIR) के बाद मंगलवार को अंतिम मतदाता सूची जारी हुई, जिसमें कुल 2,70,35,152 मतदाता हैं। पुनरीक्षण से पहले यह संख्या 3,38,26,448 थी, यानी 67.91 लाख मतदाता कम हुए और 20.08% की गिरावट दर्ज हुई। अंतिम सूची में महिला मतदाता पुरुषों से ज़्यादा हैं।"
+   },
+   "en": {
+    "title": "Telangana final electoral roll after SIR out, electors fall from 3.38 crore to 2.70 crore; 67.91 lakh names fewer, a 20.08% drop",
+    "summary": "Telangana's final electoral roll after the Special Intensive Revision (SIR) was published on Tuesday with a total of 2,70,35,152 electors. Before the revision the number was 3,38,26,448, a fall of 67.91 lakh electors or 20.08%. Women outnumber men in the final roll."
+   },
+   "publishedAt": "2026-12-22T19:30:58+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/telangana-sir-final-electoral-roll-270-crore-electors-6791-lakh-deletion-20-percent-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/telangana-sir-final-electoral-roll-270-crore-electors-6791-lakh-deletion-20-percent-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/telangana-sir-final-electoral-roll-270-crore-electors-6791-lakh-deletion-20-percent-december-22-2026-en.mp3"
+  },
   {
    "id": "chandrapur-farmers-shetkari-sanghatana-dharna-collector-office-crop-insurance-fair-price-demands-december-22-2026",
    "category": "Agriculture",
@@ -121,7 +165,7 @@
    "category": "Politics",
    "sub": "Parliament",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "hi": {
     "title": "दिल्ली की अनधिकृत कॉलोनियों और झुग्गियों को 2030 तक सुरक्षा, राज्यसभा ने विधेयक किया पास",
@@ -3334,52 +3378,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/north-korea-kim-jong-un-nuclear-expansion-party-plenary-december-22-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-korea-kim-jong-un-nuclear-expansion-party-plenary-december-22-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-korea-kim-jong-un-nuclear-expansion-party-plenary-december-22-2026-en.mp3"
-  },
-  {
-   "id": "sitapur-new-lpg-connections-resume-after-10-months-86-agencies-10-kg-composite-cylinder-december-21-2026",
-   "category": "State & Local",
-   "sub": "Uttar Pradesh",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Sitapur",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "सीतापुर में 10 महीने बाद फिर शुरू हुए नए LPG कनेक्शन, 86 एजेंसियों पर मिलेगा 10 किलो का कंपोजिट सिलेंडर",
-    "summary": "सीतापुर जिले में करीब 10 महीने बाद नए घरेलू LPG कनेक्शन मिलने का रास्ता खुल गया है। गैस की कमी के कारण मार्च से लगी रोक हटने के बाद जिले की सभी 86 गैस एजेंसियों पर 10 किलो के कंपोजिट सिलेंडर के साथ नया कनेक्शन देने की व्यवस्था शुरू की गई है।"
-   },
-   "en": {
-    "title": "New LPG connections resume in Sitapur after 10 months, 10 kg composite cylinder at 86 agencies",
-    "summary": "The way has opened for new domestic LPG connections in Sitapur district after about 10 months. After the ban imposed in March due to gas shortage was lifted, arrangements to give new connections with a 10 kg composite cylinder have started at all 86 gas agencies in the district."
-   },
-   "publishedAt": "2026-12-22T04:56:45+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sitapur-new-lpg-connections-resume-after-10-months-86-agencies-10-kg-composite-cylinder-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sitapur-new-lpg-connections-resume-after-10-months-86-agencies-10-kg-composite-cylinder-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sitapur-new-lpg-connections-resume-after-10-months-86-agencies-10-kg-composite-cylinder-december-21-2026-en.mp3"
-  },
-  {
-   "id": "varanasi-pm-modi-today-cm-kamal-first-instalment-rs-10000-2500-scooties-eye-hospital-december-22-2026",
-   "category": "Government Schemes",
-   "sub": "Women",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Varanasi",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "वाराणसी में आज PM मोदी जारी करेंगे CM कमल योजना की पहली किस्त, महिलाओं के खाते में आएंगे 10,000 रुपये",
-    "summary": "प्रधानमंत्री नरेंद्र मोदी आज वाराणसी दौरे पर CM कमल योजना की 10,000 रुपये की पहली किस्त जारी करेंगे और करीब 2,500 मेधावी छात्राओं को स्कूटी वितरित करेंगे। इससे पहले वह काशी में 100 बेड के सद्गुरु नेत्र चिकित्सालय का उद्घाटन करेंगे।"
-   },
-   "en": {
-    "title": "PM Modi in Varanasi today to release CM Kamal Yojana first instalment of Rs 10,000 to women",
-    "summary": "Prime Minister Narendra Modi will release the first instalment of Rs 10,000 under the CM Kamal Yojana during his Varanasi visit today and distribute scooties to around 2,500 meritorious female students. Before that, he will inaugurate the 100-bed Sadguru Netra Chikitsalaya in Kashi."
-   },
-   "publishedAt": "2026-12-22T04:56:45+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/varanasi-pm-modi-today-cm-kamal-first-instalment-rs-10000-2500-scooties-eye-hospital-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/varanasi-pm-modi-today-cm-kamal-first-instalment-rs-10000-2500-scooties-eye-hospital-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/varanasi-pm-modi-today-cm-kamal-first-instalment-rs-10000-2500-scooties-eye-hospital-december-22-2026-en.mp3"
   }
  ]
 }
