@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-22T22:00:25+05:30",
+ "updatedAt": "2026-12-22T22:16:55+05:30",
  "articles": [
+  {
+   "id": "east-garo-hills-plea-restrict-heavy-trucks-christmas-festive-season-joshua-marak-dc-december-22-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "East Garo Hills",
+   "state": "Meghalaya",
+   "hi": {
+    "title": "क्रिसमस के त्योहारी मौसम में ईस्ट गारो हिल्स में भारी ट्रकों पर रोक की मांग, अधिवक्ता ने डीसी को दिया ज्ञापन",
+    "summary": "विलियमनगर के अधिवक्ता जोशुआ च. मराक ने ईस्ट गारो हिल्स के उपायुक्त से क्रिसमस और नववर्ष के दौरान नांगापा-सोंगसाक मार्ग पर पत्थर ढोने वाले डंपरों और मेंदीपाथर की ओर जाने वाले कोयला ट्रकों की आवाजाही सीमित करने की मांग की है। उनका कहना है कि दिन-रात चलने वाले भारी वाहन पैदल चलने वालों के लिए खतरा बन गए हैं।"
+   },
+   "en": {
+    "title": "Plea to restrict heavy trucks in East Garo Hills during Christmas season, advocate writes to DC",
+    "summary": "Williamnagar advocate Joshua Ch. Marak has urged the East Garo Hills Deputy Commissioner to restrict stone-carrying dumpers on the Nangapa-Songsak road and regulate coal trucks towards Mendipathar during Christmas and New Year. He says heavy vehicles plying day and night have become a danger for pedestrians."
+   },
+   "publishedAt": "2026-12-22T22:16:55+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/east-garo-hills-plea-restrict-heavy-trucks-christmas-festive-season-joshua-marak-dc-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-garo-hills-plea-restrict-heavy-trucks-christmas-festive-season-joshua-marak-dc-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-garo-hills-plea-restrict-heavy-trucks-christmas-festive-season-joshua-marak-dc-december-22-2026-en.mp3"
+  },
+  {
+   "id": "india-beat-sri-lanka-5-wickets-rajkot-first-t20i-abhishek-48-kishan-41-axar-4-26-december-22-2026",
+   "category": "Cricket & Sports",
+   "sub": "Cricket",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "district": "Rajkot",
+   "state": "Gujarat",
+   "hi": {
+    "title": "राजकोट में भारत ने श्रीलंका को 5 विकेट से हराया, अभिषेक के 48 और किशन के 41 रन से 169 का लक्ष्य हासिल",
+    "summary": "निरंजन शाह स्टेडियम में खेले गए पहले टी20 अंतरराष्ट्रीय मैच में भारत ने श्रीलंका के 168/8 के जवाब में 169/5 बनाकर 5 विकेट से जीत दर्ज की और 3 मैचों की सीरीज में 1-0 की बढ़त ली। अभिषेक शर्मा ने 19 गेंदों में 48 और ईशान किशन ने 22 गेंदों में 41 रन बनाए, जबकि अक्षर पटेल ने करियर के सर्वश्रेष्ठ 4/26 लिए।"
+   },
+   "en": {
+    "title": "India beat Sri Lanka by 5 wickets in Rajkot T20I opener, Abhishek 48 and Kishan 41 power chase of 169",
+    "summary": "India chased down Sri Lanka's 168/8 with 169/5 to win the first T20 International at the Niranjan Shah Stadium by 5 wickets and take a 1-0 lead in the three-match series. Abhishek Sharma smashed 48 off 19 balls and Ishan Kishan 41 off 22, after Axar Patel's career-best 4/26."
+   },
+   "publishedAt": "2026-12-22T22:16:55+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-beat-sri-lanka-5-wickets-rajkot-first-t20i-abhishek-48-kishan-41-axar-4-26-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-beat-sri-lanka-5-wickets-rajkot-first-t20i-abhishek-48-kishan-41-axar-4-26-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-beat-sri-lanka-5-wickets-rajkot-first-t20i-abhishek-48-kishan-41-axar-4-26-december-22-2026-en.mp3"
+  },
   {
    "id": "south-west-garo-hills-two-garudachal-vidyapeeth-school-buildings-ampati-belbari-inaugurated-december-22-2026",
    "category": "State & Local",
@@ -688,7 +734,7 @@
    "category": "Politics",
    "sub": "Elections",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "hi": {
     "title": "तेलंगाना में SIR के बाद अंतिम मतदाता सूची जारी, मतदाता 3.38 करोड़ से घटकर 2.70 करोड़ रह गए; 67.91 लाख नाम कम, 20.08% की गिरावट",
@@ -3350,48 +3396,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vijayapura-prosecutor-sayyed-asifulla-qadri-shot-cctv-children-6-arrested-revenge-december-21-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijayapura-prosecutor-sayyed-asifulla-qadri-shot-cctv-children-6-arrested-revenge-december-21-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vijayapura-prosecutor-sayyed-asifulla-qadri-shot-cctv-children-6-arrested-revenge-december-21-2026-en.mp3"
-  },
-  {
-   "id": "uttar-pradesh-dense-fog-orange-alert-37-districts-66-districts-imd-december-22-2026",
-   "category": "Weather",
-   "sub": "IMD Alerts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "यूपी के 66 जिलों में घने कोहरे की चेतावनी, गोंडा समेत 38 जिलों में ऑरेंज अलर्ट; दृश्यता शून्य तक गिर सकती है",
-    "summary": "मौसम विभाग ने मंगलवार को उत्तर प्रदेश के 66 जिलों में घने कोहरे की चेतावनी दी है। इनमें 38 जिलों में ऑरेंज अलर्ट है और कई जगह दृश्यता शून्य मीटर तक रहने की आशंका है। 25 दिसंबर तक कोहरे से राहत के आसार नहीं हैं।"
-   },
-   "en": {
-    "title": "Dense fog warning for 66 districts in UP, orange alert in 38 including Gonda; visibility may drop to zero",
-    "summary": "The weather department has warned of dense fog in 66 districts of Uttar Pradesh on Tuesday. An orange alert is in place for 38 districts and visibility may fall to zero metres at several places. No relief from fog is expected till December 25."
-   },
-   "publishedAt": "2026-12-22T08:01:26+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/uttar-pradesh-dense-fog-orange-alert-37-districts-66-districts-imd-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uttar-pradesh-dense-fog-orange-alert-37-districts-66-districts-imd-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/uttar-pradesh-dense-fog-orange-alert-37-districts-66-districts-imd-december-22-2026-en.mp3"
-  },
-  {
-   "id": "manipur-farmer-body-indefinite-ban-broiler-chicken-chick-imports-h5n1-assam-december-21-2026",
-   "category": "Agriculture",
-   "sub": "Livestock",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "मणिपुर में बाहर से ब्रॉयलर मुर्गी और चूजे लाने पर अनिश्चितकालीन रोक, असम में बर्ड फ्लू के बाद फैसला",
-    "summary": "मणिपुर के फार्मर वेलफेयर मॉनिटरिंग टीम ने राज्य के बाहर से बिक्री के लिए तैयार ब्रॉयलर मुर्गियों और चूजों के आयात पर अनिश्चितकालीन रोक लगा दी है। यह कदम स्थानीय पोल्ट्री किसानों की सुरक्षा और पड़ोसी असम में पुष्ट एच5एन1 बर्ड फ्लू के प्रसार को रोकने के लिए उठाया गया है।"
-   },
-   "en": {
-    "title": "Manipur farmer body imposes indefinite ban on broiler chicken and chick imports amid H5N1 outbreak in Assam",
-    "summary": "The Farmer Welfare Monitoring Team in Manipur has imposed an indefinite ban on importing ready-to-sell broiler chickens and chicks from outside the state. The move is aimed at protecting local poultry farmers and preventing the spread of avian influenza after a confirmed H5N1 outbreak in neighbouring Assam."
-   },
-   "publishedAt": "2026-12-22T07:51:41+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/manipur-farmer-body-indefinite-ban-broiler-chicken-chick-imports-h5n1-assam-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-farmer-body-indefinite-ban-broiler-chicken-chick-imports-h5n1-assam-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-farmer-body-indefinite-ban-broiler-chicken-chick-imports-h5n1-assam-december-21-2026-en.mp3"
   }
  ]
 }
