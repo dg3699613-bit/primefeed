@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-22T13:59:50+05:30",
+ "updatedAt": "2026-12-22T14:09:58+05:30",
  "articles": [
+  {
+   "id": "ajmer-court-firing-history-sheeter-sanjay-meena-om-gehlot-killed-lawyer-mohammad-injured-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": true,
+   "featured": true,
+   "trending": true,
+   "district": "Ajmer",
+   "state": "Rajasthan",
+   "hi": {
+    "title": "अजमेर कोर्ट परिसर में ताबड़तोड़ फायरिंग, हिस्ट्रीशीटर संजय मीणा समेत 2 की मौत, वकील घायल, 2 हिरासत में",
+    "summary": "अजमेर जिला न्यायालय की तीसरी मंजिल पर एडीजे कोर्ट नंबर 5 के अंदर और बाहर मंगलवार दोपहर हमलावरों ने कई राउंड फायरिंग कर दी। हिस्ट्रीशीटर संजय मीणा की मौके पर मौत हो गई, ओम गहलोत ने अस्पताल में दम तोड़ा और वकील मोहम्मद गोली लगने से घायल हैं। पुलिस ने 2 संदिग्धों को हिरासत में लिया है।"
+   },
+   "en": {
+    "title": "Firing inside Ajmer court complex kills history-sheeter Sanjay Meena and one more, lawyer injured, 2 detained",
+    "summary": "Attackers fired several rounds inside and outside ADJ Court Number 5 on the third floor of the Ajmer district court on Tuesday afternoon. History-sheeter Sanjay Meena died on the spot, Om Gehlot succumbed in hospital and lawyer Mohammad was injured by bullets. Police have detained 2 suspects."
+   },
+   "publishedAt": "2026-12-22T14:09:58+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ajmer-court-firing-history-sheeter-sanjay-meena-om-gehlot-killed-lawyer-mohammad-injured-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ajmer-court-firing-history-sheeter-sanjay-meena-om-gehlot-killed-lawyer-mohammad-injured-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ajmer-court-firing-history-sheeter-sanjay-meena-om-gehlot-killed-lawyer-mohammad-injured-december-22-2026-en.mp3"
+  },
+  {
+   "id": "dharashiv-osmanabad-ujani-1-tmc-water-vanevadi-26-years-wait-ends-december-22-2026",
+   "category": "State & Local",
+   "sub": "Maharashtra",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Osmanabad",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "26 साल का इंतजार खत्म, उजनी का 1 टीएमसी पानी धाराशिव पहुंचा, आधी रात कैनाल पर जश्न मनाते रहे लोग",
+    "summary": "पश्चिम महाराष्ट्र के उजनी बांध से छोड़ा गया 1 टीएमसी पानी सोमवार देर रात तुलजापुर तालुका के वानेवाडी पहुंच गया। कड़ाके की ठंड के बावजूद महिलाएं, किसान और बुजुर्ग कैनाल किनारे डटे रहे और पानी दिखते ही तुलजाभवानी के जयघोष के साथ जश्न शुरू हो गया।"
+   },
+   "en": {
+    "title": "26-year wait ends as 1 TMC of Ujani water reaches Dharashiv, villagers celebrate at canal past 10 pm",
+    "summary": "One TMC of water released from the Ujani dam in western Maharashtra reached Vanevadi in Tuljapur taluka late on Monday night. Despite the biting cold, women, farmers and elderly villagers stayed by the canal and broke into celebrations with chants of Tuljabhavani as the flow arrived."
+   },
+   "publishedAt": "2026-12-22T14:09:58+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dharashiv-osmanabad-ujani-1-tmc-water-vanevadi-26-years-wait-ends-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dharashiv-osmanabad-ujani-1-tmc-water-vanevadi-26-years-wait-ends-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dharashiv-osmanabad-ujani-1-tmc-water-vanevadi-26-years-wait-ends-december-22-2026-en.mp3"
+  },
   {
    "id": "almora-jal-sansthan-strike-part-time-workers-join-water-supply-hit-chaukhutia-10000-people-december-22-2026",
    "category": "State & Local",
@@ -349,7 +395,7 @@
    "category": "India",
    "sub": "Government & Policy",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "district": "Varanasi",
    "state": "Uttar Pradesh",
@@ -3332,52 +3378,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chatra-tandwa-ntpc-rs-50-lakh-compensation-each-three-deceased-workers-families-december-21-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chatra-tandwa-ntpc-rs-50-lakh-compensation-each-three-deceased-workers-families-december-21-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chatra-tandwa-ntpc-rs-50-lakh-compensation-each-three-deceased-workers-families-december-21-2026-en.mp3"
-  },
-  {
-   "id": "mandi-sundernagar-harabag-delhi-car-rams-parked-car-couple-niece-killed-2-women-injured-december-21-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T23:07:42+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Mandi",
-   "state": "Himachal Pradesh",
-   "hi": {
-    "title": "मंडी में खाना खाकर कार में बैठ रहे परिवार को दिल्ली नंबर की गाड़ी ने मारी टक्कर, पति-पत्नी और भतीजी की मौत, 2 महिलाएं गंभीर",
-    "summary": "हिमाचल प्रदेश के मंडी ज़िले के सुंदरनगर के हराबाग में सोमवार दोपहर एक तेज़ रफ़्तार दिल्ली नंबर की कार ने सड़क किनारे खड़ी गाड़ी और उसके पास खड़े 5 लोगों को टक्कर मार दी। हादसे में सोलन ज़िले के देवी राम, उनकी पत्नी मीना देवी और भतीजी ममता की मौत हो गई, जबकि 2 महिलाएं गंभीर रूप से घायल हैं। पुलिस ने कार चालक को गिरफ्तार कर लिया है।"
-   },
-   "en": {
-    "title": "Delhi-number car rams family getting into their car after eating in Mandi, couple and niece killed, 2 women seriously injured",
-    "summary": "A speeding Delhi-number car rammed a parked vehicle and 5 people standing near it at Harabag in Sundernagar, Mandi district, on Monday afternoon. Devi Ram, his wife Meena Devi and their niece Mamta, all from Solan district, were killed, while 2 women were seriously injured. Police have arrested the car driver."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mandi-sundernagar-harabag-delhi-car-rams-parked-car-couple-niece-killed-2-women-injured-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mandi-sundernagar-harabag-delhi-car-rams-parked-car-couple-niece-killed-2-women-injured-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mandi-sundernagar-harabag-delhi-car-rams-parked-car-couple-niece-killed-2-women-injured-december-21-2026-en.mp3"
-  },
-  {
-   "id": "gurugram-ild-grand-fire-fir-against-developer-alm-private-limited-sit-probe-farhana-death-december-21-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-21T23:07:42+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Gurugram",
-   "state": "Haryana",
-   "hi": {
-    "title": "गुरुग्राम अग्निकांड में महिला की मौत के बाद डेवलपर पर FIR, फायर सेफ्टी में लापरवाही का आरोप, SIT जांच शुरू",
-    "summary": "गुरुग्राम के सेक्टर 37 स्थित आईएलडी ग्रैंड सोसाइटी में आग से 42 साल की फरहाना की मौत के बाद पुलिस ने सोसाइटी के डेवलपर एमएस एएलएम प्राइवेट लिमिटेड और उसके ज़िम्मेदार अधिकारियों के खिलाफ़ एफआईआर दर्ज की है। मृतका के भाई ने आरोप लगाया है कि सोसाइटी में आग बुझाने के पर्याप्त उपकरण नहीं थे। मामले की जांच के लिए एसआईटी और हरियाणा सरकार की 4 सदस्यीय समिति बनाई गई है।"
-   },
-   "en": {
-    "title": "FIR against developer after woman's death in Gurugram fire, fire safety negligence alleged, SIT probe begins",
-    "summary": "Hours after 42-year-old Farhana died in the fire on the 16th floor of ILD Grand society in Gurugram's Sector 37, police have registered an FIR against the society's developer, M/s ALM Private Limited, and its responsible officials. The deceased's brother has alleged that the society lacked adequate firefighting equipment. An SIT and a 4-member Haryana government committee will probe the case."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gurugram-ild-grand-fire-fir-against-developer-alm-private-limited-sit-probe-farhana-death-december-21-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-ild-grand-fire-fir-against-developer-alm-private-limited-sit-probe-farhana-death-december-21-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-ild-grand-fire-fir-against-developer-alm-private-limited-sit-probe-farhana-death-december-21-2026-en.mp3"
   }
  ]
 }
