@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-23T17:29:49+05:30",
+ "updatedAt": "2026-12-23T17:38:24+05:30",
  "articles": [
+  {
+   "id": "vaishali-triple-murder-ssp-shubhank-mishra-suspended-negligence-december-23-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "वैशाली तिहरे हत्याकांड में एसएसपी शुभांक मिश्रा निलंबित, मौके पर न पहुँचने को लापरवाही माना",
+    "summary": "बिहार सरकार ने वैशाली के एसएसपी शुभांक मिश्रा को निलंबित कर दिया है। गृह विभाग के मुताबिक तिरहुत डीआईजी की रिपोर्ट में कहा गया कि निर्देश के बावजूद वे तिहरे हत्याकांड के घटनास्थल पर नहीं पहुँचे और जांच की निगरानी भी ठीक से नहीं की।"
+   },
+   "en": {
+    "title": "Vaishali SSP Shubhank Mishra suspended over triple murder, failure to reach spot called negligence",
+    "summary": "The Bihar government has suspended Vaishali SSP Shubhank Mishra. The Home Department said the Tirhut DIG's report found he did not reach the triple-murder spot despite directions and did not supervise the investigation properly."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vaishali-triple-murder-ssp-shubhank-mishra-suspended-negligence-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vaishali-triple-murder-ssp-shubhank-mishra-suspended-negligence-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vaishali-triple-murder-ssp-shubhank-mishra-suspended-negligence-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T17:38:24+05:30",
+   "district": "Vaishali",
+   "state": "Bihar"
+  },
+  {
+   "id": "jamnagar-dared-gidc-shivkrupa-industries-fire-goods-gutted-december-23-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "hi": {
+    "title": "जामनगर के दरेड जीआईडीसी में शिवकृपा इंडस्ट्रीज के कारखाने में आग, लाखों का सामान जलकर खाक",
+    "summary": "जामनगर के दरेड जीआईडीसी फेज-3 स्थित शिवकृपा इंडस्ट्रीज के कारखाने में अचानक आग लग गई। धुएं के गुबार उठते देख आसपास अफरातफरी मच गई। दमकल टीमों ने आग पर काबू पा लिया, लेकिन कारखाने में रखा सामान जलकर खाक हो गया और लाखों रुपये के नुकसान का अनुमान है।"
+   },
+   "en": {
+    "title": "Fire at Shivkrupa Industries factory in Jamnagar's Dared GIDC, goods worth lakhs gutted",
+    "summary": "A fire broke out at the Shivkrupa Industries factory in Dared GIDC Phase-3 in Jamnagar. Thick smoke rising from the premises triggered panic in the surrounding area. Fire teams brought the blaze under control, but goods stored inside were gutted and losses are estimated in lakhs of rupees."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jamnagar-dared-gidc-shivkrupa-industries-fire-goods-gutted-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamnagar-dared-gidc-shivkrupa-industries-fire-goods-gutted-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamnagar-dared-gidc-shivkrupa-industries-fire-goods-gutted-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T17:38:24+05:30",
+   "district": "Jamnagar",
+   "state": "Gujarat"
+  },
   {
    "id": "yadgir-hattikuni-rs-72-crore-pipeline-irrigation-5363-acres-6-months-december-23-2026",
    "category": "Agriculture",
@@ -3338,52 +3384,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dahod-court-10-years-rigorous-imprisonment-ankush-damor-stone-attack-pi-gavit-eye-december-22-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dahod-court-10-years-rigorous-imprisonment-ankush-damor-stone-attack-pi-gavit-eye-december-22-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dahod-court-10-years-rigorous-imprisonment-ankush-damor-stone-attack-pi-gavit-eye-december-22-2026-en.mp3"
-  },
-  {
-   "id": "lakhimpur-kheri-13-year-old-bilal-killed-cycle-fell-under-sugarcane-trolley-majhgai-cctv-december-22-2026",
-   "category": "State & Local",
-   "sub": "Uttar Pradesh",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Lakhimpur Kheri",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "लखीमपुर खीरी में साइकिल का संतुलन बिगड़ा, गन्ने से लदी ट्रॉली के पहिए के नीचे आकर 13 साल के बिलाल की मौत",
-    "summary": "लखीमपुर खीरी के मझगईं कस्बे में घर लौट रहे 13 साल के बिलाल की साइकिल का संतुलन बिगड़ गया और वह पास से गुजर रही गन्ने से लदी ट्रैक्टर-ट्रॉली के पहिए के नीचे आ गया। हादसा पास की दुकान के सीसीटीवी कैमरे में कैद हो गया है।"
-   },
-   "en": {
-    "title": "13-year-old Bilal killed in Lakhimpur Kheri after his cycle fell under a sugarcane-laden trolley, accident caught on CCTV",
-    "summary": "In Majhgai town of Lakhimpur Kheri, 13-year-old Bilal lost balance on his cycle while returning home and came under the wheel of a passing sugarcane-laden tractor-trolley. The accident was captured on a nearby shop's CCTV camera."
-   },
-   "publishedAt": "2026-12-23T04:30:34+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lakhimpur-kheri-13-year-old-bilal-killed-cycle-fell-under-sugarcane-trolley-majhgai-cctv-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakhimpur-kheri-13-year-old-bilal-killed-cycle-fell-under-sugarcane-trolley-majhgai-cctv-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakhimpur-kheri-13-year-old-bilal-killed-cycle-fell-under-sugarcane-trolley-majhgai-cctv-december-22-2026-en.mp3"
-  },
-  {
-   "id": "rayagada-92-government-schools-fewer-than-10-students-gudari-19-teacher-shortage-december-22-2026",
-   "category": "Education",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Rayagada",
-   "state": "Odisha",
-   "hi": {
-    "title": "रायगड़ा के 92 सरकारी स्कूलों में 10 से भी कम बच्चे, गुडारी में सबसे ज़्यादा 19 स्कूल ऐसे",
-    "summary": "ओडिशा के रायगड़ा जिले में मुफ़्त किताबें, यूनिफ़ॉर्म और मिड-डे मील के बावजूद 92 सरकारी स्कूलों में 10 से कम छात्र रह गए हैं। शिक्षकों की कमी, कमज़ोर ढांचा और दूर-दराज के इलाकों में आवागमन की दिक्कत इसके बड़े कारण बताए जा रहे हैं।"
-   },
-   "en": {
-    "title": "92 government schools in Rayagada have fewer than 10 students, Gudari tops list with 19",
-    "summary": "In Odisha's Rayagada district, 92 government schools have fewer than 10 students each despite free textbooks, uniforms and mid-day meals. Teacher shortages, poor infrastructure and difficult travel in remote areas are being cited as major reasons."
-   },
-   "publishedAt": "2026-12-23T04:20:47+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rayagada-92-government-schools-fewer-than-10-students-gudari-19-teacher-shortage-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rayagada-92-government-schools-fewer-than-10-students-gudari-19-teacher-shortage-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rayagada-92-government-schools-fewer-than-10-students-gudari-19-teacher-shortage-december-22-2026-en.mp3"
   }
  ]
 }
