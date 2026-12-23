@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-23T18:27:10+05:30",
+ "updatedAt": "2026-12-23T18:36:35+05:30",
  "articles": [
+  {
+   "id": "rohtak-haryana-cm-nayab-singh-saini-helicopter-emergency-landing-bad-weather-december-23-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-23T18:36:35+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rohtak-haryana-cm-nayab-singh-saini-helicopter-emergency-landing-bad-weather-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rohtak-haryana-cm-nayab-singh-saini-helicopter-emergency-landing-bad-weather-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rohtak-haryana-cm-nayab-singh-saini-helicopter-emergency-landing-bad-weather-december-23-2026-en.mp3",
+   "district": "Rohtak",
+   "state": "Haryana",
+   "hi": {
+    "title": "हरियाणा के मुख्यमंत्री नायब सिंह सैनी के हेलीकॉप्टर की रोहतक में आपात लैंडिंग, सभी सुरक्षित",
+    "summary": "यमुनानगर से गुरुग्राम जा रहे हरियाणा के मुख्यमंत्री नायब सिंह सैनी के हेलीकॉप्टर को खराब मौसम और कम दृश्यता के कारण बुधवार को रोहतक में उतारना पड़ा। मुख्यमंत्री और उनके साथ मौजूद सभी लोग सुरक्षित हैं, इसके बाद काफिला सड़क मार्ग से गुरुग्राम रवाना हो गया।"
+   },
+   "en": {
+    "title": "Haryana CM Nayab Singh Saini's helicopter makes emergency landing in Rohtak, all safe",
+    "summary": "Haryana Chief Minister Nayab Singh Saini's helicopter had to land in Rohtak on Wednesday due to bad weather and low visibility while he was travelling from Yamunanagar to Gurugram. The Chief Minister and everyone with him are safe, and his convoy proceeded to Gurugram by road."
+   }
+  },
+  {
+   "id": "hapur-mohammed-shami-pm-modi-hug-rld-politics-speculation-december-23-2026",
+   "category": "Politics",
+   "sub": "Regional Parties",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-23T18:36:35+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hapur-mohammed-shami-pm-modi-hug-rld-politics-speculation-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hapur-mohammed-shami-pm-modi-hug-rld-politics-speculation-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hapur-mohammed-shami-pm-modi-hug-rld-politics-speculation-december-23-2026-en.mp3",
+   "district": "Hapur",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "हापुड़ में पीएम मोदी ने मोहम्मद शमी को गले लगाया, राजनीति में आने पर शमी ने कहा, समय आने पर सब साफ होगा",
+    "summary": "हापुड़ के नूरपुर में चौधरी चरण सिंह की 125वीं जयंती के कार्यक्रम में प्रधानमंत्री नरेंद्र मोदी ने तेज गेंदबाज मोहम्मद शमी को गले लगाया। राष्ट्रीय लोक दल में शामिल होने और 2027 के विधानसभा चुनाव लड़ने की अटकलों पर शमी ने कोई पुष्टि नहीं की और कहा कि समय आने पर सब साफ हो जाएगा।"
+   },
+   "en": {
+    "title": "PM Modi hugs Mohammed Shami in Hapur, pacer says politics question will be clear in due course",
+    "summary": "Prime Minister Narendra Modi hugged fast bowler Mohammed Shami at the Chaudhary Charan Singh 125th birth anniversary event in Noorpur, Hapur. Shami neither confirmed nor denied speculation about joining the Rashtriya Lok Dal and contesting the 2027 Assembly elections, saying things will be made clear in due course."
+   }
+  },
   {
    "id": "hailakandi-railway-station-auto-driver-abed-ahmed-laskar-murder-accused-kaidul-alam-hunt-december-23-2026",
    "category": "Crime & Law",
@@ -1314,7 +1360,7 @@
    "category": "World",
    "sub": "Pakistan",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "hi": {
     "title": "अफगानिस्तान में पाकिस्तान के हवाई हमले: तालिबान ने 12 नागरिकों की मौत बताई, पाकिस्तान बोला 19 लड़ाके मारे गए",
@@ -3334,52 +3380,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/assam-16-sectoral-councils-143-appointments-debabrata-saikia-questions-costs-minister-of-state-status-december-22-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/assam-16-sectoral-councils-143-appointments-debabrata-saikia-questions-costs-minister-of-state-status-december-22-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/assam-16-sectoral-councils-143-appointments-debabrata-saikia-questions-costs-minister-of-state-status-december-22-2026-en.mp3"
-  },
-  {
-   "id": "kasganj-allahabad-high-court-peaceful-protest-traffic-jam-not-nsa-detention-sandeep-pandey-december-22-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Kasganj",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "शांतिपूर्ण प्रदर्शन में 2 घंटे का जाम एनएसए हिरासत का आधार नहीं, इलाहाबाद हाईकोर्ट ने कासगंज के संदीप पांडेय की हिरासत रद्द की",
-    "summary": "इलाहाबाद हाईकोर्ट ने कहा है कि शांतिपूर्ण प्रदर्शन से कुछ समय के लिए यातायात बाधित होना लोक व्यवस्था भंग करना नहीं है और यह राष्ट्रीय सुरक्षा कानून यानी एनएसए के तहत हिरासत का आधार नहीं बन सकता। कोर्ट ने कासगंज के जिलाधिकारी का हिरासत आदेश रद्द करके भारतीय किसान यूनियन (स्वराज) के पदाधिकारी संदीप पांडेय को तत्काल रिहा करने का निर्देश दिया।"
-   },
-   "en": {
-    "title": "2-hour traffic jam in peaceful protest no ground for NSA detention, Allahabad High Court quashes Kasganj detention of Sandeep Pandey",
-    "summary": "The Allahabad High Court has held that a temporary traffic disruption during a peaceful demonstration does not amount to a disturbance of public order and cannot be the basis for detention under the National Security Act (NSA). The court quashed the Kasganj District Magistrate's detention order and directed the immediate release of Bharatiya Kisan Union (Swaraj) functionary Sandeep Pandey."
-   },
-   "publishedAt": "2026-12-23T05:36:20+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kasganj-allahabad-high-court-peaceful-protest-traffic-jam-not-nsa-detention-sandeep-pandey-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kasganj-allahabad-high-court-peaceful-protest-traffic-jam-not-nsa-detention-sandeep-pandey-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kasganj-allahabad-high-court-peaceful-protest-traffic-jam-not-nsa-detention-sandeep-pandey-december-22-2026-en.mp3"
-  },
-  {
-   "id": "south-delhi-chhattarpur-angithi-19-year-old-sita-dies-three-family-members-hospitalised-december-22-2026",
-   "category": "State & Local",
-   "sub": "Delhi",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "South Delhi",
-   "state": "Delhi",
-   "hi": {
-    "title": "दिल्ली के छतरपुर में कमरे में अंगीठी जलाकर सोया परिवार, 19 साल की सीता की मौत, 3 अस्पताल में",
-    "summary": "दक्षिण दिल्ली के छतरपुर एन्क्लेव फेज-2 में ठंड से बचने के लिए कमरे में कोयले की अंगीठी जलाकर सोए एक परिवार के 4 सदस्य सुबह बेहोश मिले। अस्पताल में 19 साल की सीता की मौत हो गई, जबकि नरेश, उनकी पत्नी सीता और 15 साल के बेटे तिलक का इलाज चल रहा है। पुलिस को कार्बन मोनोऑक्साइड गैस की आशंका है।"
-   },
-   "en": {
-    "title": "Family slept with angithi burning in Delhi's Chhattarpur, 19-year-old Sita dies, 3 in hospital",
-    "summary": "Four members of a family who slept in a room with a coal-fired angithi burning to beat the cold in Chhattarpur Enclave Phase-2 in south Delhi were found unconscious in the morning. Nineteen-year-old Sita died in hospital, while Naresh, his wife Sita and their 15-year-old son Tilak are under treatment. Police suspect carbon monoxide poisoning."
-   },
-   "publishedAt": "2026-12-23T05:25:26+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/south-delhi-chhattarpur-angithi-19-year-old-sita-dies-three-family-members-hospitalised-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-delhi-chhattarpur-angithi-19-year-old-sita-dies-three-family-members-hospitalised-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-delhi-chhattarpur-angithi-19-year-old-sita-dies-three-family-members-hospitalised-december-22-2026-en.mp3"
   }
  ]
 }
