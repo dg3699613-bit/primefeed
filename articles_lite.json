@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-23T17:38:24+05:30",
+ "updatedAt": "2026-12-23T17:48:25+05:30",
  "articles": [
+  {
+   "id": "nagaon-cattle-theft-crackdown-35-arrested-over-200-cattle-rescued-december-23-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "नागांव में पशु चोरी पर बड़ा अभियान, 35 आरोपी गिरफ्तार, 200 से ज़्यादा मवेशी बरामद",
+    "summary": "असम के नागांव जिले में पशु चोरी के खिलाफ पुलिस के विशेष अभियान में 35 आरोपियों को गिरफ्तार किया गया और 200 से ज़्यादा मवेशी बरामद हुए। अलग-अलग जगहों से 81.2 किलो गोमांस भी जब्त किया गया है।"
+   },
+   "en": {
+    "title": "Nagaon cattle theft crackdown: 35 arrested, over 200 cattle rescued in district-wide operation",
+    "summary": "Police in Assam's Nagaon district arrested 35 accused and rescued over 200 cattle in a special operation against cattle theft. Police also seized 81.2 kg of beef from different locations."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nagaon-cattle-theft-crackdown-35-arrested-over-200-cattle-rescued-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagaon-cattle-theft-crackdown-35-arrested-over-200-cattle-rescued-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nagaon-cattle-theft-crackdown-35-arrested-over-200-cattle-rescued-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T17:48:25+05:30",
+   "district": "Nagaon",
+   "state": "Assam"
+  },
+  {
+   "id": "ongc-oil-discovery-assam-rudrasagar-gas-tripura-baramura-december-23-2026",
+   "category": "Business",
+   "sub": "Economy",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "ओएनजीसी को असम में तेल और त्रिपुरा में गैस की नई खोज, दोनों कुओं में व्यावसायिक मात्रा मिली",
+    "summary": "सार्वजनिक क्षेत्र की कंपनी ओएनजीसी ने असम-अराकान बेसिन में दो नई खोजों की घोषणा की है। असम के रुद्रसागर क्षेत्र में तेल और त्रिपुरा के उत्तरी बारामुरा क्षेत्र में प्राकृतिक गैस व्यावसायिक मात्रा में मिली है।"
+   },
+   "en": {
+    "title": "ONGC strikes oil in Assam and gas in Tripura, commercial quantities found in both wells",
+    "summary": "State-run ONGC has announced two new discoveries in the Assam-Arakan Basin, with commercial quantities of oil at the Rudrasagar field in Assam and natural gas in the North Baramura structure in Tripura."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ongc-oil-discovery-assam-rudrasagar-gas-tripura-baramura-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ongc-oil-discovery-assam-rudrasagar-gas-tripura-baramura-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ongc-oil-discovery-assam-rudrasagar-gas-tripura-baramura-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T17:48:25+05:30"
+  },
   {
    "id": "vaishali-triple-murder-ssp-shubhank-mishra-suspended-negligence-december-23-2026",
    "category": "Crime & Law",
@@ -3338,52 +3382,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/udaipur-uda-bulldozer-shobhagpura-100-feet-road-encroachments-zudio-shops-demolished-december-22-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/udaipur-uda-bulldozer-shobhagpura-100-feet-road-encroachments-zudio-shops-demolished-december-22-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/udaipur-uda-bulldozer-shobhagpura-100-feet-road-encroachments-zudio-shops-demolished-december-22-2026-en.mp3"
-  },
-  {
-   "id": "raigad-vikas-gogawale-future-mp-banners-mahad-sunil-tatkare-mahayuti-tension-december-22-2026",
-   "category": "Politics",
-   "sub": "Regional Parties",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Raigad",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "रायगड में विकास गोगावले के 'भावी सांसद' बैनर, सुनील तटकरे के गढ़ महाड में महायुति की खींचतान फिर सामने",
-    "summary": "रायगड लोकसभा क्षेत्र के महाड में मंत्री भरत गोगावले के बेटे विकास गोगावले को 'रायगडचे भावी खासदार' बताने वाले बैनर लग गए हैं। मौजूदा सांसद सुनील तटकरे के क्षेत्र में लगे इन बैनरों से शिवसेना और राष्ट्रवादी कांग्रेस के बीच पुरानी खींचतान फिर चर्चा में आ गई है।"
-   },
-   "en": {
-    "title": "'Future MP' banners for Vikas Gogawale in Raigad, Mahayuti tension resurfaces in Sunil Tatkare's Mahad stronghold",
-    "summary": "Banners describing minister Bharat Gogawale's son Vikas Gogawale as the future MP of Raigad have come up in Mahad in the Raigad Lok Sabha constituency. Put up in sitting MP Sunil Tatkare's area, the banners have revived talk of the old tug of war between the Shiv Sena and the NCP."
-   },
-   "publishedAt": "2026-12-23T04:39:51+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/raigad-vikas-gogawale-future-mp-banners-mahad-sunil-tatkare-mahayuti-tension-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raigad-vikas-gogawale-future-mp-banners-mahad-sunil-tatkare-mahayuti-tension-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/raigad-vikas-gogawale-future-mp-banners-mahad-sunil-tatkare-mahayuti-tension-december-22-2026-en.mp3"
-  },
-  {
-   "id": "dahod-court-10-years-rigorous-imprisonment-ankush-damor-stone-attack-pi-gavit-eye-december-22-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Dahod",
-   "state": "Gujarat",
-   "hi": {
-    "title": "दाहोद में पुलिस निरीक्षक पर पत्थर मारकर आंख खराब करने वाले को 10 साल की सख्त कैद, 3.50 लाख रुपये जुर्माना",
-    "summary": "दाहोद की अदालत ने कतवारा पुलिस निरीक्षक यू.एम. गावित पर पत्थर से जानलेवा हमला करने वाले अंकुश हेमराज डामोर को 10 साल की सख्त कैद और 3.50 लाख रुपये जुर्माने की सज़ा सुनाई है। जुर्माने की रकम पीड़ित अधिकारी को मुआवज़े के रूप में दी जाएगी।"
-   },
-   "en": {
-    "title": "Man who blinded Dahod police inspector in one eye with a stone gets 10 years' rigorous imprisonment, Rs 3.50 lakh fine",
-    "summary": "A Dahod court has sentenced Ankush Hemraj Damor to 10 years' rigorous imprisonment and a fine of Rs 3.50 lakh for the stone attack on Katvara Police Inspector U.M. Gavit. The fine amount will be paid to the injured officer as compensation."
-   },
-   "publishedAt": "2026-12-23T04:30:34+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dahod-court-10-years-rigorous-imprisonment-ankush-damor-stone-attack-pi-gavit-eye-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dahod-court-10-years-rigorous-imprisonment-ankush-damor-stone-attack-pi-gavit-eye-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dahod-court-10-years-rigorous-imprisonment-ankush-damor-stone-attack-pi-gavit-eye-december-22-2026-en.mp3"
   }
  ]
 }
