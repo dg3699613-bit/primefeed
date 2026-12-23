@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-23T11:57:12+05:30",
+ "updatedAt": "2026-12-23T12:10:00+05:30",
  "articles": [
+  {
+   "id": "durg-risali-jamul-bhilai-evm-malfunction-urban-body-polling-voting-hit-one-hour-december-23-2026",
+   "category": "Politics",
+   "sub": "Elections",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Durg",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "दुर्ग में रिसाली, जामुल और भिलाई में EVM खराब, करीब 1 घंटे तक मतदान प्रभावित, कई मतदाता बिना वोट डाले लौटे",
+    "summary": "छत्तीसगढ़ के नगरीय निकाय चुनाव में बुधवार सुबह दुर्ग ज़िले के रिसाली, जामुल और भिलाई के कई मतदान केंद्रों पर EVM खराब होने से करीब 1 घंटे तक मतदान प्रभावित रहा। रिसाली के वार्ड 34 में बदली गई दूसरी मशीन भी खराब निकली, जिसके बाद तीसरी EVM मंगानी पड़ी। सुबह ड्यूटी पर जाने से पहले वोट डालने पहुंचे कई मतदाता बिना मतदान किए लौट गए।"
+   },
+   "en": {
+    "title": "EVMs fail in Durg's Risali, Jamul and Bhilai during urban body polling, voting hit for about an hour, many voters return without casting vote",
+    "summary": "Voting was hit for about an hour on Wednesday morning after EVMs malfunctioned at several polling centres in Risali, Jamul and Bhilai in Chhattisgarh's Durg district during the urban body elections. In Risali's ward 34, the replacement machine also turned out faulty, forcing officials to call for a third EVM. Several voters who had arrived early before leaving for duty returned without casting their vote."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/durg-risali-jamul-bhilai-evm-malfunction-urban-body-polling-voting-hit-one-hour-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/durg-risali-jamul-bhilai-evm-malfunction-urban-body-polling-voting-hit-one-hour-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/durg-risali-jamul-bhilai-evm-malfunction-urban-body-polling-voting-hit-one-hour-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T12:10:00+05:30"
+  },
+  {
+   "id": "mohali-ed-search-gippy-grewal-sector-69-house-fema-overseas-transactions-probe-december-23-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "SAS Nagar",
+   "state": "Punjab",
+   "hi": {
+    "title": "मोहाली में गिप्पी ग्रेवाल के सेक्टर 69 स्थित घर पर ED की तलाशी, विदेशी लेनदेन मामले में कार्रवाई",
+    "summary": "प्रवर्तन निदेशालय (ED) ने बुधवार सुबह मोहाली के सेक्टर 69 स्थित पंजाबी गायक-अभिनेता गिप्पी ग्रेवाल के घर पर तलाशी ली। अधिकारियों के मुताबिक यह कार्रवाई विदेशी लेनदेन से जुड़े 2019 के एक पुराने मामले की जांच में हुई है, जिसमें ग्रेवाल से दिसंबर 2019 में भी पूछताछ हो चुकी है। ED ने अभी तलाशी में मिले सामान या आरोपों को लेकर कोई आधिकारिक बयान जारी नहीं किया है।"
+   },
+   "en": {
+    "title": "ED searches Gippy Grewal's Sector 69 house in Mohali in overseas transactions probe",
+    "summary": "The Enforcement Directorate (ED) searched Punjabi singer-actor Gippy Grewal's house in Sector 69, Mohali, on Wednesday morning. Officials said the action is part of an ongoing probe into a 2019 case related to overseas transactions, in which Grewal was also questioned in December 2019. The ED has not yet issued any official statement on what was found during the search or on any specific allegations."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mohali-ed-search-gippy-grewal-sector-69-house-fema-overseas-transactions-probe-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mohali-ed-search-gippy-grewal-sector-69-house-fema-overseas-transactions-probe-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mohali-ed-search-gippy-grewal-sector-69-house-fema-overseas-transactions-probe-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T12:10:00+05:30"
+  },
   {
    "id": "hojai-184-suspected-fake-rs-500-notes-rs-92000-seized-two-arrested-december-23-2026",
    "category": "Crime & Law",
@@ -3324,50 +3370,6 @@
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/howrah-bally-bridge-approach-bridge-closed-indefinitely-repair-nivedita-setu-diversion-december-22-2026-en.mp3",
    "district": "Howrah",
    "state": "West Bengal"
-  },
-  {
-   "id": "balaji-telefilms-firing-main-accused-himanshu-goswami-arrested-guwahati-hotel-transit-remand-december-22-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "बालाजी टेलीफिल्म्स फायरिंग: कथित मुख्य शूटर हिमांशु गोस्वामी गुवाहाटी के होटल से गिरफ्तार, कुल गिरफ्तारियां 7 हुईं",
-    "summary": "मुंबई में एकता कपूर की बालाजी टेलीफिल्म्स के दफ्तर के बाहर 15 दिसंबर को हुई फायरिंग के कथित मुख्य शूटर हिमांशु गोस्वामी को 21 दिसंबर को गुवाहाटी के एक होटल से गिरफ्तार कर ट्रांजिट रिमांड पर दिल्ली पुलिस की स्पेशल सेल को सौंप दिया गया। कथित तौर पर मदद पहुंचाने के आरोप में ग्वालियर से 3 और लोगों की गिरफ्तारी के साथ मामले में कुल गिरफ्तारियां 7 हो गई हैं।"
-   },
-   "en": {
-    "title": "Balaji Telefilms firing: alleged main shooter Himanshu Goswami arrested from Guwahati hotel, total arrests rise to 7",
-    "summary": "Himanshu Goswami, the alleged main shooter in the December 15 firing outside Ekta Kapoor's Balaji Telefilms office in Mumbai, was arrested from a Guwahati hotel on December 21 and handed to the Delhi Police Special Cell on transit remand. With 3 more men held from Gwalior for alleged logistical support, arrests in the case have risen to 7."
-   },
-   "publishedAt": "2026-12-22T22:34:08+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/balaji-telefilms-firing-main-accused-himanshu-goswami-arrested-guwahati-hotel-transit-remand-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balaji-telefilms-firing-main-accused-himanshu-goswami-arrested-guwahati-hotel-transit-remand-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/balaji-telefilms-firing-main-accused-himanshu-goswami-arrested-guwahati-hotel-transit-remand-december-22-2026-en.mp3"
-  },
-  {
-   "id": "jamnagar-tribal-boys-hostel-spider-dal-kitchen-shut-no-food-licence-december-22-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Jamnagar",
-   "state": "Gujarat",
-   "hi": {
-    "title": "जामनगर के सरकारी आदिवासी कुमार छात्रावास की दाल में मकड़ी, बिना फूड लाइसेंस चल रही रसोई बंद",
-    "summary": "जामनगर में आदिवासी विकास विभाग के सरकारी कुमार छात्रावास में दोपहर के भोजन की दाल में मकड़ी मिलने की शिकायत के बाद नगर निगम की खाद्य सुरक्षा टीम ने अचानक निरीक्षण किया। टीम को रसोई बिना वैध फूड लाइसेंस के चलती मिली, फ्रिज में मकड़ियां और भोजन कक्ष में गंदगी भी दिखी, जिसके बाद रसोई तत्काल बंद करने का आदेश दिया गया।"
-   },
-   "en": {
-    "title": "Spider in dal at Jamnagar government tribal boys hostel, kitchen shut after inspection finds no food licence",
-    "summary": "A surprise inspection by the Jamnagar Municipal Corporation's food safety team at a government tribal boys hostel, after a complaint that a spider was found in the dal served at lunch, found the kitchen running without a valid food licence, spiders inside the refrigerator and filth in the dining hall. Officials ordered the kitchen shut with immediate effect."
-   },
-   "publishedAt": "2026-12-22T22:25:15+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jamnagar-tribal-boys-hostel-spider-dal-kitchen-shut-no-food-licence-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamnagar-tribal-boys-hostel-spider-dal-kitchen-shut-no-food-licence-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamnagar-tribal-boys-hostel-spider-dal-kitchen-shut-no-food-licence-december-22-2026-en.mp3"
   }
  ]
 }
