@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-23T14:18:55+05:30",
+ "updatedAt": "2026-12-23T14:28:40+05:30",
  "articles": [
+  {
+   "id": "bastar-bird-flu-confirmed-jagdalpur-8774-chickens-culled-chicken-shops-closed-21-days-december-23-2026",
+   "category": "Health",
+   "sub": "Diseases",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "बस्तर में बर्ड फ्लू की पुष्टि, जगदलपुर में 8,774 मुर्गियां नष्ट की गईं, चिकन दुकानें 21 दिन बंद रहेंगी",
+    "summary": "छत्तीसगढ़ के बस्तर जिले के जगदलपुर स्थित सरकारी कुक्कुट प्रक्षेत्र में बर्ड फ्लू की पुष्टि हो गई है। भोपाल भेजे गए 2 सैंपल पॉजिटिव पाए गए, जिसके बाद प्रभावित क्षेत्र के 1 किलोमीटर के दायरे में 8,774 मुर्गियां नष्ट की गई हैं। प्रशासन ने चिकन दुकानों को कम से कम 21 दिन बंद रखने और बाहर से मुर्गियां लाने पर रोक के निर्देश दिए हैं।"
+   },
+   "en": {
+    "title": "Bird flu confirmed in Bastar, 8,774 chickens culled in Jagdalpur, chicken shops to stay shut for 21 days",
+    "summary": "Bird flu has been confirmed at the government poultry farm in Jagdalpur in Chhattisgarh's Bastar district. Two samples sent to Bhopal tested positive, after which 8,774 chickens were culled within a 1-kilometre radius of the affected area. The administration has ordered chicken shops to stay shut for at least 21 days and banned bringing in chickens from outside."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bastar-bird-flu-confirmed-jagdalpur-8774-chickens-culled-chicken-shops-closed-21-days-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bastar-bird-flu-confirmed-jagdalpur-8774-chickens-culled-chicken-shops-closed-21-days-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bastar-bird-flu-confirmed-jagdalpur-8774-chickens-culled-chicken-shops-closed-21-days-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T14:28:40+05:30",
+   "district": "Bastar",
+   "state": "Chhattisgarh"
+  },
+  {
+   "id": "jind-jail-3-undertrial-prisoners-escape-dense-fog-barrack-grill-dhoti-rope-december-23-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "जींद जेल से घने कोहरे का फायदा उठाकर 3 विचाराधीन बंदी फरार, बैरक की ग्रिल तोड़ धोती की रस्सी से फांदी दीवार",
+    "summary": "हरियाणा की जींद जिला जेल से मंगलवार देर रात घने कोहरे का फायदा उठाकर 3 विचाराधीन बंदी फरार हो गए। बैरक नंबर 4 में बंद आरोपियों ने पुराने रोशनदान की लोहे की ग्रिल तोड़ी, उससे कुंडी बनाकर धोती की रस्सी जोड़ी और जेल की दीवार फांदकर निकल गए। सुबह बंदियों की गिनती में 3 बंदी कम मिलने पर मामला सामने आया, जिसके बाद पुलिस की टीमें तलाश में जुटी हैं।"
+   },
+   "en": {
+    "title": "3 undertrial prisoners escape from Jind jail in dense fog, break barrack grill and climb wall with dhoti rope",
+    "summary": "Three undertrial prisoners escaped from Haryana's Jind district jail late on Tuesday night, taking advantage of dense fog. The accused, lodged in barrack number 4, broke the iron grill of an old ventilator, made a hook from it, tied a dhoti as a rope and climbed over the jail wall. The escape came to light during the morning count when 3 prisoners were found missing, after which police teams launched a search."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jind-jail-3-undertrial-prisoners-escape-dense-fog-barrack-grill-dhoti-rope-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jind-jail-3-undertrial-prisoners-escape-dense-fog-barrack-grill-dhoti-rope-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jind-jail-3-undertrial-prisoners-escape-dense-fog-barrack-grill-dhoti-rope-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T14:28:40+05:30",
+   "district": "Jind",
+   "state": "Haryana"
+  },
   {
    "id": "balangir-lower-suktel-chief-engineer-narendra-sitha-arrested-da-case-183-crore-deposits-479-grams-gold-2-contractors-held-december-23-2026",
    "category": "Crime & Law",
@@ -3324,52 +3370,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tiruttani-vadapalani-temples-online-paid-darshan-booking-trial-january-6-2027-tamil-nadu-december-22-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tiruttani-vadapalani-temples-online-paid-darshan-booking-trial-january-6-2027-tamil-nadu-december-22-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tiruttani-vadapalani-temples-online-paid-darshan-booking-trial-january-6-2027-tamil-nadu-december-22-2026-en.mp3"
-  },
-  {
-   "id": "barnala-police-arrest-3-accused-100-grams-heroin-5-firearms-numberless-car-december-22-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "hi": {
-    "title": "बरनाला में 100 ग्राम हेरोइन और 5 हथियारों के साथ 3 आरोपी गिरफ्तार, बिना नंबर की कार भी बरामद",
-    "summary": "बरनाला पुलिस ने नशे के खिलाफ चल रहे अभियान में 3 आरोपियों को गिरफ्तार कर उनके पास से 100 ग्राम हेरोइन, 5 अवैध हथियार, 5 जिंदा कारतूस और बिना नंबर प्लेट वाली सफेद वरना कार बरामद की है। पुलिस रिमांड के दौरान पूछताछ में 2 और हथियार मिले।"
-   },
-   "en": {
-    "title": "Barnala police arrest 3 accused with 100 grams of heroin and 5 firearms, numberless car seized",
-    "summary": "Barnala police arrested three accused in the anti-drug drive and seized 100 grams of heroin, five illegal firearms, five live cartridges and a white Verna car without a number plate. Two more weapons were recovered during police remand."
-   },
-   "publishedAt": "2026-12-23T00:48:55+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/barnala-police-arrest-3-accused-100-grams-heroin-5-firearms-numberless-car-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barnala-police-arrest-3-accused-100-grams-heroin-5-firearms-numberless-car-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barnala-police-arrest-3-accused-100-grams-heroin-5-firearms-numberless-car-december-22-2026-en.mp3",
-   "district": "Barnala",
-   "state": "Punjab"
-  },
-  {
-   "id": "champawat-cm-dhami-inaugurates-purnagiri-sharadotsav-187-projects-rs-1640-crore-december-22-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "hi": {
-    "title": "चम्पावत को 1,640 करोड़ रुपये की 187 विकास योजनाओं की सौगात, सीएम धामी ने टनकपुर में पूर्णागिरि शरदोत्सव का शुभारंभ किया",
-    "summary": "मुख्यमंत्री पुष्कर सिंह धामी ने मंगलवार को टनकपुर में मां पूर्णागिरि शरदोत्सव-2026 और दीदी-बैणी कौथिग का शुभारंभ किया। इस मौके पर चम्पावत जिले को करीब 1,640 करोड़ रुपये की 187 विकास योजनाएं मिलीं।"
-   },
-   "en": {
-    "title": "Champawat gets 187 development projects worth Rs 1,640 crore as CM Dhami inaugurates Purnagiri Sharadotsav in Tanakpur",
-    "summary": "Chief Minister Pushkar Singh Dhami on Tuesday inaugurated the Maa Purnagiri Sharadotsav-2026 and Didi-Baini Kauthig in Tanakpur, giving Champawat district 187 development projects worth about Rs 1,640 crore."
-   },
-   "publishedAt": "2026-12-23T00:40:11+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/champawat-cm-dhami-inaugurates-purnagiri-sharadotsav-187-projects-rs-1640-crore-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/champawat-cm-dhami-inaugurates-purnagiri-sharadotsav-187-projects-rs-1640-crore-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/champawat-cm-dhami-inaugurates-purnagiri-sharadotsav-187-projects-rs-1640-crore-december-22-2026-en.mp3",
-   "district": "Champawat",
-   "state": "Uttarakhand"
   }
  ]
 }
