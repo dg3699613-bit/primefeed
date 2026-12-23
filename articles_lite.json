@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-23T12:18:25+05:30",
+ "updatedAt": "2026-12-23T12:29:30+05:30",
  "articles": [
+  {
+   "id": "anantnag-dc-office-complex-fire-two-buildings-gutted-6-firefighters-injured-december-23-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Anantnag",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "अनंतनाग DC कार्यालय परिसर में रात भर धधकी आग, 2 इमारतें खाक, 6 दमकलकर्मी घायल",
+    "summary": "दक्षिण कश्मीर के अनंतनाग में मंगलवार-बुधवार की दरमियानी रात जिला उपायुक्त (DC) कार्यालय परिसर में लगी भीषण आग ने 2 इमारतों को खाक कर दिया। ADC और ACR समेत कई सरकारी दफ्तर जल गए और आग बुझाने में 6 दमकलकर्मी घायल हो गए। DC ने कहा है कि 4 प्रमुख दफ्तरों के नुकसान का आकलन हो रहा है और उनके लिए वैकल्पिक व्यवस्था की जा रही है ताकि कामकाज जल्द फिर शुरू हो सके।"
+   },
+   "en": {
+    "title": "Fire guts two buildings at Anantnag DC office complex overnight, 6 firefighters injured",
+    "summary": "A massive fire that broke out in the Deputy Commissioner's office complex in Anantnag in south Kashmir on the intervening night of Tuesday and Wednesday gutted two buildings. Several government offices, including those of the ADC and ACR, were burnt, and six firefighters were injured during the operation. The Deputy Commissioner said damage to four major offices is being assessed and alternative accommodation is being arranged so their work can resume at the earliest."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/anantnag-dc-office-complex-fire-two-buildings-gutted-6-firefighters-injured-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anantnag-dc-office-complex-fire-two-buildings-gutted-6-firefighters-injured-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anantnag-dc-office-complex-fire-two-buildings-gutted-6-firefighters-injured-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T12:29:30+05:30"
+  },
+  {
+   "id": "kalahandi-maa-manikeshwari-university-students-lock-gate-vc-confined-toilet-hostel-wifi-demands-december-23-2026",
+   "category": "Education",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Kalahandi",
+   "state": "Odisha",
+   "hi": {
+    "title": "कालाहांडी में छात्रों ने विश्वविद्यालय का गेट बंद किया, VC समेत अधिकारी अंदर फंसे, शौचालय-हॉस्टल-Wi-Fi की मांग",
+    "summary": "ओडिशा के कालाहांडी ज़िले के भवानीपटना स्थित मां माणिकेश्वरी विश्वविद्यालय में छात्र संघ ने मंगलवार को मुख्य गेट बंद कर धरना दिया, जिससे कुलपति समेत कई अधिकारी परिसर के अंदर फंस गए। छात्रों का आरोप है कि नवंबर की भूख हड़ताल के बाद 10 से 12 दिन में शौचालय मरम्मत, तेल छात्रावास खोलने और Wi-Fi बहाल करने का आश्वासन मिला था, लेकिन करीब 1 महीने बाद भी कोई कार्रवाई नहीं हुई।"
+   },
+   "en": {
+    "title": "Students lock Maa Manikeshwari University gate in Kalahandi, VC and officials confined over toilet, hostel and Wi-Fi demands",
+    "summary": "The students' union at Maa Manikeshwari University in Bhawanipatna in Odisha's Kalahandi district locked the main gate and staged a sit-in on Tuesday, leaving the vice-chancellor and several officials confined inside the campus. Students allege that after their hunger strike in November they were assured within 10 to 12 days that toilets would be repaired, the Tel hostel reopened and Wi-Fi restored, but nearly a month later no action has been taken."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kalahandi-maa-manikeshwari-university-students-lock-gate-vc-confined-toilet-hostel-wifi-demands-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kalahandi-maa-manikeshwari-university-students-lock-gate-vc-confined-toilet-hostel-wifi-demands-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kalahandi-maa-manikeshwari-university-students-lock-gate-vc-confined-toilet-hostel-wifi-demands-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T12:29:30+05:30"
+  },
   {
    "id": "ajmer-court-firing-narwar-encounter-2-shooters-ravi-rahul-leg-bullet-helper-injured-jln-hospital-december-23-2026",
    "category": "Crime & Law",
@@ -3328,50 +3374,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/davangere-jagalur-car-tipper-truck-collision-nh-50-constable-woman-killed-four-injured-december-22-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/davangere-jagalur-car-tipper-truck-collision-nh-50-constable-woman-killed-four-injured-december-22-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/davangere-jagalur-car-tipper-truck-collision-nh-50-constable-woman-killed-four-injured-december-22-2026-en.mp3"
-  },
-  {
-   "id": "arindam-bagchi-appointed-india-next-high-commissioner-sri-lanka-amit-kumar-geneva-december-22-2026",
-   "category": "India",
-   "sub": "National",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "अरिंदम बागची श्रीलंका में भारत के अगले उच्चायुक्त नियुक्त, विदेश मंत्रालय का ऐलान",
-    "summary": "विदेश मंत्रालय ने मंगलवार को वरिष्ठ राजनयिक अरिंदम बागची को श्रीलंका में भारत का अगला उच्चायुक्त नियुक्त किया। 1995 बैच के भारतीय विदेश सेवा अधिकारी बागची इस समय जेनेवा में संयुक्त राष्ट्र और अन्य अंतरराष्ट्रीय संगठनों में भारत के राजदूत और स्थायी प्रतिनिधि हैं और जल्द ही कोलंबो में नई जिम्मेदारी संभालेंगे।"
-   },
-   "en": {
-    "title": "Arindam Bagchi appointed India's next High Commissioner to Sri Lanka, MEA announces",
-    "summary": "The Ministry of External Affairs on Tuesday appointed senior diplomat Arindam Bagchi as India's next High Commissioner to Sri Lanka. Bagchi, a 1995-batch Indian Foreign Service officer currently serving as India's Ambassador and Permanent Representative to the United Nations and other international organisations in Geneva, is expected to take up the Colombo assignment shortly."
-   },
-   "publishedAt": "2026-12-22T22:56:16+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/arindam-bagchi-appointed-india-next-high-commissioner-sri-lanka-amit-kumar-geneva-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/arindam-bagchi-appointed-india-next-high-commissioner-sri-lanka-amit-kumar-geneva-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/arindam-bagchi-appointed-india-next-high-commissioner-sri-lanka-amit-kumar-geneva-december-22-2026-en.mp3"
-  },
-  {
-   "id": "mayurbhanj-odisha-santali-ol-chiki-schools-class-6-to-12-cm-majhi-pesa-december-22-2026",
-   "category": "Education",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "hi": {
-    "title": "ओडिशा में कक्षा 6 से 12 तक संताली भाषा ओल चिकी लिपि में पढ़ाई जाएगी, मयूरभंज में सीएम माझी का ऐलान",
-    "summary": "ओडिशा के मुख्यमंत्री मोहन चरण माझी ने ऐलान किया है कि 3 भाषा फॉर्मूले के तहत स्कूलों में कक्षा 6 से 12 तक संताली भाषा और ओल चिकी लिपि की पढ़ाई शुरू होगी और संताली में बीएड कोर्स शुरू करने के कदम भी उठाए जाएंगे। यह ऐलान उन्होंने मयूरभंज जिले के बिजातला में राज्य स्तरीय संताली भाषा दिवस समारोह में किया।"
-   },
-   "en": {
-    "title": "Odisha to teach Santali in Ol Chiki script from Class 6 to 12, CM Majhi announces in Mayurbhanj",
-    "summary": "Odisha Chief Minister Mohan Charan Majhi has announced that Santali language and the Ol Chiki script will be taught in schools from Class 6 to Class 12 under the three-language formula, with steps also to start a B.Ed course in Santali. He made the announcement at the state-level Santali Language Day celebration at Bijatala in Mayurbhanj district."
-   },
-   "publishedAt": "2026-12-22T22:44:24+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mayurbhanj-odisha-santali-ol-chiki-schools-class-6-to-12-cm-majhi-pesa-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mayurbhanj-odisha-santali-ol-chiki-schools-class-6-to-12-cm-majhi-pesa-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mayurbhanj-odisha-santali-ol-chiki-schools-class-6-to-12-cm-majhi-pesa-december-22-2026-en.mp3",
-   "district": "Mayurbhanj",
-   "state": "Odisha"
   }
  ]
 }
