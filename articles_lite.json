@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-23T07:30:29+05:30",
+ "updatedAt": "2026-12-23T07:40:32+05:30",
  "articles": [
+  {
+   "id": "imphal-irb-head-constable-tochallie-langhu-1-01-kg-brown-sugar-north-aoc-navin-kumar-513-grams-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/imphal-irb-head-constable-tochallie-langhu-1-01-kg-brown-sugar-north-aoc-navin-kumar-513-grams-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/imphal-irb-head-constable-tochallie-langhu-1-01-kg-brown-sugar-north-aoc-navin-kumar-513-grams-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/imphal-irb-head-constable-tochallie-langhu-1-01-kg-brown-sugar-north-aoc-navin-kumar-513-grams-december-22-2026-en.mp3",
+   "publishedAt": "2026-12-23T07:40:32+05:30",
+   "hi": {
+    "title": "इंफाल में 1.5 किलो से ज्यादा ब्राउन शुगर जब्त, महिला हेड कांस्टेबल समेत 2 आरोपी गिरफ्तार",
+    "summary": "मणिपुर में दो अलग-अलग अभियानों में 1.5 किलो से ज्यादा संदिग्ध ब्राउन शुगर जब्त हुई है। इंफाल ईस्ट में 9वीं आईआरबी की महिला हेड कांस्टेबल तोचाली लांगहू के पास से 1.010 किलो और इंफाल वेस्ट के नॉर्थ एओसी इलाके से बिहार के नवीन कुमार के पास से 513 ग्राम ब्राउन शुगर मिली, पुलिस ने बताया।"
+   },
+   "en": {
+    "title": "Over 1.5 kg brown sugar seized in Imphal, woman head constable among 2 arrested",
+    "summary": "More than 1.5 kg of suspected brown sugar was seized in two separate operations in Manipur. Police said 1.010 kg was recovered from Tochallie Langhu, a woman head constable of the 9th IRB, in Imphal East, and 513 grams from Navin Kumar of Bihar in the North AOC area of Imphal West."
+   }
+  },
   {
    "id": "clint-eastwood-dies-96-carmel-california-dirty-harry-unforgiven-december-22-2026",
    "category": "Entertainment",
@@ -3346,29 +3367,6 @@
    "en": {
     "title": "3 Iranians and Kataib Hezbollah commander killed in Iraq drone strike, Iran blames US and vows painful revenge",
     "summary": "Three Iranian nationals and a commander of the Iraqi armed group Kataib Hezbollah were killed in a drone strike on a vehicle in Iraq's Dhi Qar province on Monday night. Iran's foreign ministry on Tuesday blamed the United States and called it a terrorist attack. Iranian security chief Mohsen Rezaei has warned of painful revenge."
-   }
-  },
-  {
-   "id": "surat-pandesara-gidc-scrap-godown-fire-15-20-fire-tenders-loom-factories-no-casualties-december-22-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Surat",
-   "state": "Gujarat",
-   "publishedAt": "2026-12-22T17:32:59+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/surat-pandesara-gidc-scrap-godown-fire-15-20-fire-tenders-loom-factories-no-casualties-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surat-pandesara-gidc-scrap-godown-fire-15-20-fire-tenders-loom-factories-no-casualties-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surat-pandesara-gidc-scrap-godown-fire-15-20-fire-tenders-loom-factories-no-casualties-december-22-2026-en.mp3",
-   "hi": {
-    "title": "सूरत के पांडेसरा GIDC में स्क्रैप गोदाम में भीषण आग, 15 से 20 दमकल गाड़ियां जुटीं, आसपास की लूम फैक्ट्रियां भी प्रभावित",
-    "summary": "सूरत के पांडेसरा GIDC के पास साईं आशीर्वाद विभाग-1 में स्क्रैप गोदाम में भीषण आग लग गई। लोहे के स्क्रैप, कपड़े के कचरे, सिंथेटिक सामान और गत्ते में लगी आग से काले धुएं का गुबार दूर से दिखा। 15 से 20 दमकल गाड़ियां आग बुझाने में जुटी हैं और अब तक किसी के हताहत होने की खबर नहीं है।"
-   },
-   "en": {
-    "title": "Massive fire at scrap godown in Surat's Pandesara GIDC, 15 to 20 fire tenders deployed, nearby loom factories affected",
-    "summary": "A massive fire broke out at a scrap godown in Sai Ashirwad Vibhag-1 near Pandesara GIDC in Surat. Thick black smoke rose from burning iron scrap, textile waste, synthetic material and cardboard. Between 15 and 20 fire tenders are fighting the blaze and no casualties have been reported so far."
    }
   }
  ]
