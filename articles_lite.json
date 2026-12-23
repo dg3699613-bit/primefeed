@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-23T19:38:31+05:30",
+ "updatedAt": "2026-12-23T19:47:58+05:30",
  "articles": [
+  {
+   "id": "jhunjhunu-shankarlal-khatik-death-protest-market-bandh-call-december-24-trade-taxi-union-support-december-23-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Jhunjhunu",
+   "state": "Rajasthan",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jhunjhunu-shankarlal-khatik-death-protest-market-bandh-call-december-24-trade-taxi-union-support-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jhunjhunu-shankarlal-khatik-death-protest-market-bandh-call-december-24-trade-taxi-union-support-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jhunjhunu-shankarlal-khatik-death-protest-market-bandh-call-december-24-trade-taxi-union-support-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T19:47:58+05:30",
+   "hi": {
+    "title": "झुंझुनूं में बुजुर्ग की मौत पर दूसरे दिन भी धरना, 24 दिसंबर को शहर बंद का आह्वान; व्यापार संघ और टैक्सी यूनियन का समर्थन",
+    "summary": "झुंझुनूं के कर्बला मैदान में 70 वर्षीय शंकरलाल खटीक का शव मिलने के मामले में बीडीके अस्पताल की मोर्चरी के बाहर बुधवार को दूसरे दिन भी धरना जारी रहा। परिजनों और समाज के लोगों ने हत्या का आरोप लगाते हुए आरोपियों की गिरफ्तारी की मांग की और गुरुवार, 24 दिसंबर को शहर के बाजार बंद रखने का आह्वान किया। व्यापार संघ और टैक्सी यूनियन ने बंद को समर्थन दिया है।"
+   },
+   "en": {
+    "title": "Jhunjhunu protest over elderly man's death enters second day, market bandh called for December 24 with trade and taxi union support",
+    "summary": "The protest outside the mortuary of BDK Hospital in Jhunjhunu continued for a second day on Wednesday over the death of 70-year-old Shankarlal Khatik, whose body was found in Karbala Maidan. Family members and community representatives, alleging murder, demanded the arrest of the accused and called for a market bandh in the city on Thursday, December 24. The trade association and the taxi union have supported the bandh."
+   }
+  },
+  {
+   "id": "kollam-port-customs-custodianship-approval-vizhinjam-satellite-port-passenger-vessels-december-23-2026",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Kollam",
+   "state": "Kerala",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kollam-port-customs-custodianship-approval-vizhinjam-satellite-port-passenger-vessels-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kollam-port-customs-custodianship-approval-vizhinjam-satellite-port-passenger-vessels-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kollam-port-customs-custodianship-approval-vizhinjam-satellite-port-passenger-vessels-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T19:47:58+05:30",
+   "hi": {
+    "title": "कोल्लम बंदरगाह को कस्टम कस्टोडियनशिप की मंजूरी, विझिंजम के सैटेलाइट पोर्ट बनने की दिशा में बड़ा कदम",
+    "summary": "केंद्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड ने कोल्लम बंदरगाह को कस्टोडियनशिप देने की मंजूरी दे दी है। कोच्चि के सीमा शुल्क आयुक्त (निवारक) ने यह मंजूरी केरल मैरीटाइम बोर्ड को दी है, जिससे बंदरगाह को कस्टोडियन कोड और इलेक्ट्रॉनिक डेटा इंटरचेंज कनेक्टिविटी पाने का रास्ता खुल गया है। इसे कोल्लम को विझिंजम अंतरराष्ट्रीय बंदरगाह के सैटेलाइट पोर्ट के रूप में विकसित करने की दिशा में महत्वपूर्ण कदम माना जा रहा है।"
+   },
+   "en": {
+    "title": "Kollam port gets Customs custodianship approval, a major step towards becoming Vizhinjam's satellite port",
+    "summary": "The Central Board of Indirect Taxes and Customs has granted approval to confer custodianship on Kollam port. The Commissioner of Customs (Preventive), Kochi, accorded the approval to the Kerala Maritime Board, paving the way for obtaining a custodian code and Electronic Data Interchange connectivity. The move is seen as a significant step towards developing Kollam as a satellite port for the Vizhinjam international seaport."
+   }
+  },
   {
    "id": "kargil-iaf-an32-airlifts-27-stranded-passengers-srinagar-zojila-pass-snowfall-december-23-2026",
    "category": "State & Local",
@@ -3329,52 +3375,6 @@
    "en": {
     "title": "Spain's Supreme Court upholds Luis Rubiales' sexual assault conviction over non-consensual kiss on Jenni Hermoso",
     "summary": "Spain's Supreme Court dismissed former football federation chief Luis Rubiales' appeal. The court said a woman is not obliged to accept a kiss on the mouth without consent simply because the other person is in a good mood."
-   }
-  },
-  {
-   "id": "satara-man-life-imprisonment-sexual-assault-9-year-old-girl-pocso-rs-25000-compensation-december-22-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Satara",
-   "state": "Maharashtra",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/satara-man-life-imprisonment-sexual-assault-9-year-old-girl-pocso-rs-25000-compensation-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/satara-man-life-imprisonment-sexual-assault-9-year-old-girl-pocso-rs-25000-compensation-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/satara-man-life-imprisonment-sexual-assault-9-year-old-girl-pocso-rs-25000-compensation-december-22-2026-en.mp3",
-   "publishedAt": "2026-12-23T06:55:50+05:30",
-   "hi": {
-    "title": "9 साल की बच्ची से दुष्कर्म के दोषी को उम्रकैद, सातारा की अदालत ने 25,000 रुपये जुर्माना भी लगाया",
-    "summary": "वडूज की अतिरिक्त जिला एवं सत्र अदालत ने 55 साल के महादेव विठोबा जाधव को पॉक्सो कानून के तहत उम्रकैद की सजा सुनाई। जुर्माने की रकम पीड़ित बच्ची को मुआवजे के रूप में देने का आदेश दिया गया है।"
-   },
-   "en": {
-    "title": "Man gets life imprisonment for sexual assault of 9-year-old girl in Satara, court orders Rs 25,000 fine as compensation",
-    "summary": "The additional district and sessions court at Vaduj sentenced 55-year-old Mahadev Vithoba Jadhav to life imprisonment under the POCSO Act. The fine amount is to be paid to the victim as compensation."
-   }
-  },
-  {
-   "id": "ajmer-court-firing-bar-council-rajasthan-five-proposals-court-security-advocate-protection-act-december-22-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Ajmer",
-   "state": "Rajasthan",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ajmer-court-firing-bar-council-rajasthan-five-proposals-court-security-advocate-protection-act-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ajmer-court-firing-bar-council-rajasthan-five-proposals-court-security-advocate-protection-act-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ajmer-court-firing-bar-council-rajasthan-five-proposals-court-security-advocate-protection-act-december-22-2026-en.mp3",
-   "publishedAt": "2026-12-23T06:55:50+05:30",
-   "hi": {
-    "title": "अजमेर कोर्ट फायरिंग के बाद बार काउंसिल के 5 प्रस्ताव, अदालतों में पुलिस बल और एडवोकेट प्रोटेक्शन एक्ट लागू करने की मांग",
-    "summary": "बार काउंसिल ऑफ राजस्थान ने आपात बैठक में सर्वसम्मति से 5 प्रस्ताव पारित किए। घायल अधिवक्ता मोहम्मद को 1 लाख रुपये की आर्थिक सहायता देने का फैसला भी हुआ।"
-   },
-   "en": {
-    "title": "After Ajmer court firing, Bar Council of Rajasthan passes five proposals, seeks police force in courts and Advocate Protection Act",
-    "summary": "The Bar Council of Rajasthan unanimously passed five proposals at an emergency meeting. It also decided to give Rs 1 lakh as financial assistance to injured advocate Mohammad."
    }
   }
  ]
