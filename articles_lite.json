@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-23T11:42:07+05:30",
+ "updatedAt": "2026-12-23T11:50:44+05:30",
  "articles": [
+  {
+   "id": "salaya-vessel-noor-e-ahmed-drone-attack-oman-khasab-12-crew-safe-1-sailor-missing-december-23-2026",
+   "category": "World",
+   "sub": "Middle East",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-23T11:50:44+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/salaya-vessel-noor-e-ahmed-drone-attack-oman-khasab-12-crew-safe-1-sailor-missing-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/salaya-vessel-noor-e-ahmed-drone-attack-oman-khasab-12-crew-safe-1-sailor-missing-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/salaya-vessel-noor-e-ahmed-drone-attack-oman-khasab-12-crew-safe-1-sailor-missing-december-23-2026-en.mp3",
+   "district": "Devbhoomi Dwarka",
+   "state": "Gujarat",
+   "hi": {
+    "title": "ओमान के खसब बंदरगाह पर सलाया के जहाज़ 'नूरे अहमद' पर ड्रोन हमला, 12 खलासी सुरक्षित, 1 लापता",
+    "summary": "देवभूमि द्वारका के सलाया का 'नूरे अहमद' जहाज़ ओमान के खसब बंदरगाह पर लंगर डाले खड़ा था, तभी उस पर ड्रोन हमला हुआ और भीषण आग में करोड़ों रुपये का जहाज़ जलकर खाक हो गया। जहाज़ पर सवार 13 खलासियों में से 12 को ओमान तटरक्षक बल ने सुरक्षित बचा लिया, जबकि उमर फारूक अनवर भाया नाम का 1 खलासी अभी लापता है और उसकी तलाश जारी है।"
+   },
+   "en": {
+    "title": "Salaya vessel Noor-e-Ahmed hit in drone attack at Oman's Khasab port, 12 crew safe, 1 sailor missing",
+    "summary": "The Salaya vessel Noor-e-Ahmed, anchored at Oman's Khasab port, was hit in a drone attack and gutted in a fierce fire, destroying the vessel worth crores of rupees. Of the 13 crew members on board, 12 were rescued safely by the Oman Coast Guard, while 1 sailor, Umar Farooq Anwar Bhaya, is still missing and a search for him is under way."
+   }
+  },
+  {
+   "id": "kathua-barotho-kamad-nalla-search-operation-suspicious-movement-no-contact-december-23-2026",
+   "category": "India",
+   "sub": "Defence",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-23T11:50:44+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kathua-barotho-kamad-nalla-search-operation-suspicious-movement-no-contact-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kathua-barotho-kamad-nalla-search-operation-suspicious-movement-no-contact-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kathua-barotho-kamad-nalla-search-operation-suspicious-movement-no-contact-december-23-2026-en.mp3",
+   "district": "Kathua",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "कठुआ के बारोथो-कामड नाला जंगल में संदिग्ध हलचल के बाद तलाशी अभियान, अभी तक किसी से संपर्क नहीं",
+    "summary": "जम्मू-कश्मीर के कठुआ ज़िले में संदिग्ध हलचल की खबरों के बाद सुरक्षा बलों ने बिलावर इलाके के बारोथो और उससे लगे कामड नाला के जंगली क्षेत्र में तलाशी और कॉम्बिंग अभियान चलाया है। अधिकारियों के मुताबिक़ अभियान अभी जारी है और अभी तक किसी संदिग्ध व्यक्ति से संपर्क नहीं हुआ है। जम्मू के कानाचक सेक्टर में सीमा पार ड्रोन गतिविधि की सूचना पर भी अलग से तलाशी हुई।"
+   },
+   "en": {
+    "title": "Search operation in Kathua's Barotho-Kamad Nalla forest after suspicious movement, no contact yet",
+    "summary": "Security forces have launched a search and combing operation in the forested Barotho and adjoining Kamad Nalla area of Billawar in Jammu and Kashmir's Kathua district after reports of suspicious movement. Officials said the operation was still under way and no contact had been established with any suspicious person so far. A separate search was also carried out in Jammu's Kanachak sector after inputs about suspected cross-border drone activity."
+   }
+  },
   {
    "id": "pune-caratlane-showroom-theft-shutter-lifted-gold-diamond-platinum-jewellery-december-23-2026",
    "category": "Crime & Law",
@@ -3320,52 +3366,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/east-garo-hills-plea-restrict-heavy-trucks-christmas-festive-season-joshua-marak-dc-december-22-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-garo-hills-plea-restrict-heavy-trucks-christmas-festive-season-joshua-marak-dc-december-22-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-garo-hills-plea-restrict-heavy-trucks-christmas-festive-season-joshua-marak-dc-december-22-2026-en.mp3"
-  },
-  {
-   "id": "india-beat-sri-lanka-5-wickets-rajkot-first-t20i-abhishek-48-kishan-41-axar-4-26-december-22-2026",
-   "category": "Cricket & Sports",
-   "sub": "Cricket",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Rajkot",
-   "state": "Gujarat",
-   "hi": {
-    "title": "राजकोट में भारत ने श्रीलंका को 5 विकेट से हराया, अभिषेक के 48 और किशन के 41 रन से 169 का लक्ष्य हासिल",
-    "summary": "निरंजन शाह स्टेडियम में खेले गए पहले टी20 अंतरराष्ट्रीय मैच में भारत ने श्रीलंका के 168/8 के जवाब में 169/5 बनाकर 5 विकेट से जीत दर्ज की और 3 मैचों की सीरीज में 1-0 की बढ़त ली। अभिषेक शर्मा ने 19 गेंदों में 48 और ईशान किशन ने 22 गेंदों में 41 रन बनाए, जबकि अक्षर पटेल ने करियर के सर्वश्रेष्ठ 4/26 लिए।"
-   },
-   "en": {
-    "title": "India beat Sri Lanka by 5 wickets in Rajkot T20I opener, Abhishek 48 and Kishan 41 power chase of 169",
-    "summary": "India chased down Sri Lanka's 168/8 with 169/5 to win the first T20 International at the Niranjan Shah Stadium by 5 wickets and take a 1-0 lead in the three-match series. Abhishek Sharma smashed 48 off 19 balls and Ishan Kishan 41 off 22, after Axar Patel's career-best 4/26."
-   },
-   "publishedAt": "2026-12-22T22:16:55+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-beat-sri-lanka-5-wickets-rajkot-first-t20i-abhishek-48-kishan-41-axar-4-26-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-beat-sri-lanka-5-wickets-rajkot-first-t20i-abhishek-48-kishan-41-axar-4-26-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-beat-sri-lanka-5-wickets-rajkot-first-t20i-abhishek-48-kishan-41-axar-4-26-december-22-2026-en.mp3"
-  },
-  {
-   "id": "south-west-garo-hills-two-garudachal-vidyapeeth-school-buildings-ampati-belbari-inaugurated-december-22-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "South West Garo Hills",
-   "state": "Meghalaya",
-   "hi": {
-    "title": "साउथ वेस्ट गारो हिल्स में अम्पाती और बेलबारी के गरुडाचल विद्यापीठ स्कूलों की 2 नई इमारतों का उद्घाटन",
-    "summary": "मेघालय के साउथ वेस्ट गारो हिल्स जिले के अम्पाती और बेलबारी में गरुडाचल विद्यापीठ हायर सेकेंडरी स्कूलों की 2 नई इमारतों का उद्घाटन किया गया। इनके निर्माण के लिए उत्तर पूर्वी परिषद ने आर्थिक मदद दी, जबकि निर्माण कार्य एनपीसीसी ने किया।"
-   },
-   "en": {
-    "title": "Two new Garudachal Vidyapeeth school buildings inaugurated at Ampati and Belbari in South West Garo Hills",
-    "summary": "Two newly constructed buildings of the Garudachal Vidyapeeth Higher Secondary Schools at Ampati and Belbari in Meghalaya's South West Garo Hills district have been inaugurated. The North Eastern Council provided financial assistance for the construction, while the NPCC executed the work."
-   },
-   "publishedAt": "2026-12-22T22:00:25+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/south-west-garo-hills-two-garudachal-vidyapeeth-school-buildings-ampati-belbari-inaugurated-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-west-garo-hills-two-garudachal-vidyapeeth-school-buildings-ampati-belbari-inaugurated-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-west-garo-hills-two-garudachal-vidyapeeth-school-buildings-ampati-belbari-inaugurated-december-22-2026-en.mp3"
   }
  ]
 }
