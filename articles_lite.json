@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-23T09:20:14+05:30",
+ "updatedAt": "2026-12-23T09:29:21+05:30",
  "articles": [
+  {
+   "id": "parbhani-70-year-old-hanuman-babar-murdered-on-way-to-temple-chilli-powder-suspect-detained-december-23-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Parbhani",
+   "state": "Maharashtra",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/parbhani-70-year-old-hanuman-babar-murdered-on-way-to-temple-chilli-powder-suspect-detained-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/parbhani-70-year-old-hanuman-babar-murdered-on-way-to-temple-chilli-powder-suspect-detained-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/parbhani-70-year-old-hanuman-babar-murdered-on-way-to-temple-chilli-powder-suspect-detained-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T09:29:21+05:30",
+   "hi": {
+    "title": "परभणी में मंदिर जाते 70 साल के हनुमान बाबर की हत्या, आंखों में मिर्च पाउडर डालकर धारदार हथियार से वार, 1 संदिग्ध हिरासत में",
+    "summary": "परभणी तालुका के सूरपिंपरी में रोज़ की तरह हनुमान मंदिर दर्शन को जा रहे 70 साल के हनुमान मुंजाजी बाबर की अज्ञात हमलावर ने हत्या कर दी। आंखों में मिर्च पाउडर डालकर मुंह और सिर पर धारदार हथियार से वार किए गए। दैठणा पुलिस ने 1 संदिग्ध को हिरासत में लेकर पूछताछ शुरू की है, हत्या की वजह अभी साफ नहीं है।"
+   },
+   "en": {
+    "title": "70-year-old Hanuman Babar murdered on way to temple in Parbhani, chilli powder thrown in eyes, 1 suspect detained",
+    "summary": "In Surpimpri village of Parbhani taluka, 70-year-old Hanuman Munjaji Babar was murdered by an unknown attacker while on his daily walk to a Hanuman temple. Chilli powder was thrown in his eyes before he was struck on the face and head with a sharp weapon. Daithana police have detained 1 suspect for questioning, and the motive is still unclear."
+   }
+  },
+  {
+   "id": "chandigarh-municipal-corporation-polling-35-wards-175-candidates-bjp-congress-aap-counting-december-26-2026",
+   "category": "Politics",
+   "sub": "Elections",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Chandigarh",
+   "state": "Chandigarh",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chandigarh-municipal-corporation-polling-35-wards-175-candidates-bjp-congress-aap-counting-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandigarh-municipal-corporation-polling-35-wards-175-candidates-bjp-congress-aap-counting-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandigarh-municipal-corporation-polling-35-wards-175-candidates-bjp-congress-aap-counting-december-26-2026-en.mp3",
+   "publishedAt": "2026-12-23T09:29:21+05:30",
+   "hi": {
+    "title": "चंडीगढ़ नगर निगम के 35 वार्डों में मतदान जारी, 175 उम्मीदवारों की किस्मत का फैसला 4.73 लाख मतदाता करेंगे, गिनती 26 दिसंबर को",
+    "summary": "चंडीगढ़ नगर निगम के सभी 35 वार्डों में बुधवार सुबह 7 बजकर 30 मिनट से मतदान जारी है, जो शाम 5 बजे तक चलेगा। मैदान में 175 उम्मीदवार हैं और 4,73,291 मतदाता उनका फैसला करेंगे। भाजपा, कांग्रेस और आप के बीच त्रिकोणीय मुकाबला है। वोटों की गिनती 26 दिसंबर को 9 केंद्रों पर होगी और नया सदन जनवरी में मेयर चुनेगा।"
+   },
+   "en": {
+    "title": "Polling under way in all 35 Chandigarh Municipal Corporation wards, 4.73 lakh voters to decide 175 candidates, counting on 26 December",
+    "summary": "Voting began at 7.30 on Wednesday morning across all 35 wards of the Chandigarh Municipal Corporation and will continue till 5 in the evening. There are 175 candidates in the fray and 4,73,291 voters will decide their fate in a triangular contest between the BJP, the Congress and the AAP. Counting will be held on 26 December at nine centres, and the new House will elect the Mayor in January."
+   }
+  },
   {
    "id": "sonbhadra-new-road-surface-peels-off-shoe-scratch-minister-sanjeev-kumar-gond-stops-payment-december-23-2026",
    "category": "State & Local",
@@ -3321,50 +3367,6 @@
    "en": {
     "title": "Azim Premji to receive 2026 Indira Gandhi Peace Prize for ethical enterprise and philanthropy; award carries Rs 1 crore and a citation",
     "summary": "Eminent entrepreneur and philanthropist Azim Hashim Premji will be awarded the Indira Gandhi Prize for Peace, Disarmament and Development for 2026. The international jury chaired by Shivshankar Menon announced the decision on Tuesday. The prize carries a cash award of Rs 1 crore and a citation."
-   }
-  },
-  {
-   "id": "pathanamthitta-sabarimala-pilgrims-food-water-toilets-lighting-plappally-laha-special-exit-plan-december-22-2026",
-   "category": "Dharm-Astrology",
-   "sub": "Mandir & Teerth",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Pathanamthitta",
-   "state": "Kerala",
-   "publishedAt": "2026-12-22T19:51:59+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pathanamthitta-sabarimala-pilgrims-food-water-toilets-lighting-plappally-laha-special-exit-plan-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pathanamthitta-sabarimala-pilgrims-food-water-toilets-lighting-plappally-laha-special-exit-plan-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pathanamthitta-sabarimala-pilgrims-food-water-toilets-lighting-plappally-laha-special-exit-plan-december-22-2026-en.mp3",
-   "hi": {
-    "title": "शबरीमला में भारी भीड़ के बीच जाम में फंसे श्रद्धालुओं को मिलेगा खाना, पानी, शौचालय और रोशनी; प्लाप्पल्ली-लाहा मार्ग पर विशेष इंतज़ाम",
-    "summary": "केरल सरकार शबरीमला आने वाले श्रद्धालुओं की यात्रा आसान करने के लिए प्रमुख मार्गों पर पीने का पानी, खाना, शौचालय और रोशनी की व्यवस्था करेगी। संस्कृति मंत्री पी सी विष्णुनाथ ने पथानामथिट्टा कलेक्ट्रेट में समीक्षा बैठक के बाद यह जानकारी दी। वाहनों की वापसी के लिए विशेष निकास योजना भी बनाई गई है।"
-   },
-   "en": {
-    "title": "Sabarimala pilgrims stuck in traffic to get food, water, toilets and lighting; special arrangements on Plappally-Laha stretch",
-    "summary": "The Keralam government will ensure drinking water, food, toilets and lighting along key routes to ease the rush of pilgrims at Sabarimala. Cultural Affairs Minister P C Vishnunadh announced the measures after a review meeting at the Pathanamthitta Collectorate. A special exit plan has also been prepared for returning vehicles."
-   }
-  },
-  {
-   "id": "defence-ministry-bel-rs-440-crore-two-shakti-electronic-warfare-systems-indian-navy-december-22-2026",
-   "category": "India",
-   "sub": "Defence",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-22T19:51:59+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/defence-ministry-bel-rs-440-crore-two-shakti-electronic-warfare-systems-indian-navy-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/defence-ministry-bel-rs-440-crore-two-shakti-electronic-warfare-systems-indian-navy-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/defence-ministry-bel-rs-440-crore-two-shakti-electronic-warfare-systems-indian-navy-december-22-2026-en.mp3",
-   "hi": {
-    "title": "भारतीय नौसेना को मिलेंगे 2 स्वदेशी शक्ति इलेक्ट्रॉनिक वारफेयर सिस्टम, रक्षा मंत्रालय ने बीईएल से करीब 440 करोड़ रुपये का करार किया",
-    "summary": "रक्षा मंत्रालय ने भारतीय नौसेना के लिए स्वदेश में डिज़ाइन, विकसित और निर्मित 2 शक्ति इलेक्ट्रॉनिक वारफेयर सिस्टम खरीदने के लिए भारत इलेक्ट्रॉनिक्स लिमिटेड, हैदराबाद के साथ करीब 440 करोड़ रुपये का अनुबंध किया है। करार पर मंगलवार को नई दिल्ली में रक्षा सचिव राजेश कुमार सिंह की उपस्थिति में हस्ताक्षर हुए।"
-   },
-   "en": {
-    "title": "Indian Navy to get 2 indigenous Shakti electronic warfare systems as Defence Ministry signs Rs 440 crore deal with BEL",
-    "summary": "The Ministry of Defence has signed a contract worth approximately Rs 440 crore with Bharat Electronics Limited, Hyderabad, for two indigenously designed, developed and manufactured Shakti Electronic Warfare systems for the Indian Navy. The contract was inked in New Delhi on Tuesday in the presence of Defence Secretary Rajesh Kumar Singh."
    }
   }
  ]
