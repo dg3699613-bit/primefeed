@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-23T08:48:29+05:30",
+ "updatedAt": "2026-12-23T09:00:28+05:30",
  "articles": [
+  {
+   "id": "sawai-madhopur-phoolwati-devi-meena-murder-jewellery-loot-highway-blockade-lifted-seven-demands-december-23-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Sawai Madhopur",
+   "state": "Rajasthan",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sawai-madhopur-phoolwati-devi-meena-murder-jewellery-loot-highway-blockade-lifted-seven-demands-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sawai-madhopur-phoolwati-devi-meena-murder-jewellery-loot-highway-blockade-lifted-seven-demands-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sawai-madhopur-phoolwati-devi-meena-murder-jewellery-loot-highway-blockade-lifted-seven-demands-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T09:00:28+05:30",
+   "hi": {
+    "title": "सवाई माधोपुर में 55 वर्षीय महिला की हत्या कर गहने लूटे, 7 मांगों पर सहमति के बाद हाईवे जाम हटा",
+    "summary": "सवाई माधोपुर के दुब्बी बनास गांव में 55 वर्षीय फूलवती देवी मीणा की हत्या कर उनके सोने-चांदी के गहने लूट लिए गए। गुस्साए ग्रामीणों ने लालसोट-कोटा मेगा हाईवे पर शव रखकर जाम लगा दिया था। पुलिस-प्रशासन से 7 मांगों पर सहमति बनने के बाद मंगलवार देर रात करीब 12 बजे जाम हट गया और पुलिस ने 48 घंटे में आरोपियों को पकड़ने का आश्वासन दिया है।"
+   },
+   "en": {
+    "title": "55-year-old woman murdered for jewellery in Sawai Madhopur, highway blockade lifted after agreement on 7 demands",
+    "summary": "Phoolwati Devi Meena, 55, was murdered and her gold and silver jewellery looted in Dubbi Banas village of Sawai Madhopur. Angry villagers had blocked the Lalsot-Kota mega highway with her body. The blockade was lifted around midnight on Tuesday after an agreement on 7 demands, and police have assured the accused will be caught within 48 hours."
+   }
+  },
+  {
+   "id": "nayara-energy-cuts-petrol-rs-5-diesel-rs-3-per-litre-7200-outlets-december-23-2026",
+   "category": "Business",
+   "sub": "Economy",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nayara-energy-cuts-petrol-rs-5-diesel-rs-3-per-litre-7200-outlets-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nayara-energy-cuts-petrol-rs-5-diesel-rs-3-per-litre-7200-outlets-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nayara-energy-cuts-petrol-rs-5-diesel-rs-3-per-litre-7200-outlets-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T09:00:28+05:30",
+   "hi": {
+    "title": "नायरा एनर्जी के पंपों पर पेट्रोल 5 रुपये और डीजल 3 रुपये प्रति लीटर सस्ता",
+    "summary": "देश की सबसे बड़ी निजी ईंधन खुदरा कंपनी नायरा एनर्जी ने बुधवार को पेट्रोल के दाम 5 रुपये और डीजल के दाम 3 रुपये प्रति लीटर घटा दिए हैं। यह कटौती कंपनी के करीब 7,200 पेट्रोल पंपों पर लागू हो गई है। अंतरराष्ट्रीय बाजार में तेल के दाम नरम पड़ने पर कंपनी ने अक्टूबर में की गई बढ़ोतरी वापस ले ली है, जबकि सरकारी तेल कंपनियों ने अभी कोई बदलाव नहीं किया है।"
+   },
+   "en": {
+    "title": "Petrol cheaper by Rs 5 and diesel by Rs 3 a litre at Nayara Energy pumps",
+    "summary": "Nayara Energy, India's largest private fuel retailer, on Wednesday cut petrol prices by Rs 5 a litre and diesel prices by Rs 3 per litre. The cut has taken effect across the company's about 7,200 outlets. With international oil rates softening, the company has rolled back its October hike, while state-owned oil companies have made no change so far."
+   }
+  },
   {
    "id": "chandigarh-police-arrest-akashdeep-pannu-main-accused-kamal-kishore-sharma-murder-sarangpur-encounter-december-23-2026",
    "category": "Crime & Law",
@@ -341,7 +385,7 @@
    "category": "Entertainment",
    "sub": "Celebrity",
    "breaking": true,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "source": "PrimeFeed Desk",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/clint-eastwood-dies-96-carmel-california-dirty-harry-unforgiven-december-22-2026.jpg",
@@ -3321,52 +3365,6 @@
    "en": {
     "title": "Telangana final electoral roll after SIR out, electors fall from 3.38 crore to 2.70 crore; 67.91 lakh names fewer, a 20.08% drop",
     "summary": "Telangana's final electoral roll after the Special Intensive Revision (SIR) was published on Tuesday with a total of 2,70,35,152 electors. Before the revision the number was 3,38,26,448, a fall of 67.91 lakh electors or 20.08%. Women outnumber men in the final roll."
-   }
-  },
-  {
-   "id": "chandrapur-farmers-shetkari-sanghatana-dharna-collector-office-crop-insurance-fair-price-demands-december-22-2026",
-   "category": "Agriculture",
-   "sub": "Farming",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Chandrapur",
-   "state": "Maharashtra",
-   "publishedAt": "2026-12-22T19:17:47+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chandrapur-farmers-shetkari-sanghatana-dharna-collector-office-crop-insurance-fair-price-demands-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandrapur-farmers-shetkari-sanghatana-dharna-collector-office-crop-insurance-fair-price-demands-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandrapur-farmers-shetkari-sanghatana-dharna-collector-office-crop-insurance-fair-price-demands-december-22-2026-en.mp3",
-   "hi": {
-    "title": "चंद्रपुर में जिलाधिकारी कार्यालय के सामने किसानों का धरणा, फसल बीमा और उचित दाम की मांग पर अड़े शेतकरी संगठन के कार्यकर्ता",
-    "summary": "शेतकरी संगठन के कार्यकर्ताओं ने मंगलवार को चंद्रपुर जिलाधिकारी कार्यालय के सामने धरणा देकर सरकार का ध्यान किसानों के लंबित सवालों की ओर खींचा। संगठन ने फसल नुकसान का मुआवज़ा और लंबित फसल बीमा राशि तुरंत देने, खेती के लिए आधुनिक तकनीक उपलब्ध कराने और फसल का उचित बाज़ार भाव दिलाने की मांग की।"
-   },
-   "en": {
-    "title": "Farmers stage dharna outside Chandrapur collector office, Shetkari Sanghatana presses for crop insurance and fair prices",
-    "summary": "Shetkari Sanghatana workers staged a sit-in outside the Chandrapur collector office on Tuesday to draw the government's attention to farmers' pending issues. The organisation demanded immediate payment of crop-loss compensation and pending crop insurance amounts, access to modern technology for farming and fair market prices for produce."
-   }
-  },
-  {
-   "id": "prayagraj-pwd-employee-chhedilal-burnt-tubewell-room-petrol-family-allegation-four-detained-december-22-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Prayagraj",
-   "state": "Uttar Pradesh",
-   "publishedAt": "2026-12-22T19:17:47+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/prayagraj-pwd-employee-chhedilal-burnt-tubewell-room-petrol-family-allegation-four-detained-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/prayagraj-pwd-employee-chhedilal-burnt-tubewell-room-petrol-family-allegation-four-detained-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/prayagraj-pwd-employee-chhedilal-burnt-tubewell-room-petrol-family-allegation-four-detained-december-22-2026-en.mp3",
-   "hi": {
-    "title": "प्रयागराज में ट्यूबवेल के कमरे में सो रहे पीडब्ल्यूडी कर्मचारी की जलकर मौत, परिजनों का आरोप, बाहर से कुंडी बंद कर पेट्रोल डालकर लगाई आग; 4 संदिग्ध हिरासत में",
-    "summary": "प्रयागराज के नवाबगंज थाना क्षेत्र के पलये गांव में ट्यूबवेल के कमरे में सो रहे पीडब्ल्यूडी कर्मचारी छेदीलाल की आग से झुलसकर मौत हो गई। परिजनों का आरोप है कि हमलावरों ने दरवाज़ा बाहर से बंद कर खिड़की से पेट्रोल डालकर आग लगाई। पुलिस ने 4 संदिग्धों को हिरासत में लेकर पूछताछ शुरू की है और शॉर्ट सर्किट समेत हर पहलू की जांच कर रही है।"
-   },
-   "en": {
-    "title": "PWD employee dies of burns in tubewell room in Prayagraj, family alleges door was bolted and petrol poured in; 4 suspects detained",
-    "summary": "PWD employee Chhedilal died of burn injuries in a tubewell room in Palye village under Nawabganj police station in Prayagraj. His family alleges attackers bolted the door from outside and poured petrol through the window to set it ablaze. Police have detained 4 suspects for questioning and are probing every angle, including a short circuit."
    }
   }
  ]
