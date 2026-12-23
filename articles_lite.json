@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-23T23:42:55+05:30",
+ "updatedAt": "2026-12-23T23:52:16+05:30",
  "articles": [
+  {
+   "id": "morigaon-nellie-defence-park-gauhati-high-court-due-process-96-eviction-notices-december-23-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Morigaon",
+   "state": "Assam",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/morigaon-nellie-defence-park-gauhati-high-court-due-process-96-eviction-notices-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/morigaon-nellie-defence-park-gauhati-high-court-due-process-96-eviction-notices-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/morigaon-nellie-defence-park-gauhati-high-court-due-process-96-eviction-notices-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T23:52:16+05:30",
+   "hi": {
+    "title": "नेल्ली डिफेंस पार्क: गुवाहाटी हाई कोर्ट ने कहा, बिना कानूनी प्रक्रिया और मुआवज़े के निजी ज़मीन नहीं ली जाएगी",
+    "summary": "गुवाहाटी हाई कोर्ट ने असम सरकार को निर्देश दिया है कि मोरीगांव ज़िले के नेल्ली में प्रस्तावित डिफेंस पार्क के लिए निजी ज़मीन लेने से पहले पूरी कानूनी प्रक्रिया अपनाई जाए। कोर्ट ने 96 परिवारों को दिए गए बेदखली नोटिसों पर भी हर मामले में अलग-अलग तर्क सहित आदेश देने को कहा है।"
+   },
+   "en": {
+    "title": "Nellie Defence Park: Gauhati High Court says no private land without due process and compensation",
+    "summary": "The Gauhati High Court has directed the Assam government to follow due legal procedure before acquiring any private land for the proposed Defence Park at Nellie in Morigaon district. It has also ordered that eviction notices issued to 96 families be decided individually through reasoned orders."
+   }
+  },
+  {
+   "id": "paschim-bardhaman-chinakuri-coal-mine-nhrc-notices-42-workers-dead-report-one-week-december-23-2026",
+   "category": "India",
+   "sub": "National",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/paschim-bardhaman-chinakuri-coal-mine-nhrc-notices-42-workers-dead-report-one-week-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/paschim-bardhaman-chinakuri-coal-mine-nhrc-notices-42-workers-dead-report-one-week-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/paschim-bardhaman-chinakuri-coal-mine-nhrc-notices-42-workers-dead-report-one-week-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T23:52:16+05:30",
+   "hi": {
+    "title": "चिनाकुड़ी खदान हादसा: 42 मजदूरों की मौत पर एनएचआरसी ने केंद्र, बंगाल सरकार और ईसीएल को नोटिस भेजा, 1 हफ्ते में रिपोर्ट मांगी",
+    "summary": "राष्ट्रीय मानवाधिकार आयोग ने पश्चिम बर्धमान ज़िले की चिनाकुड़ी कोयला खदान में 42 मजदूरों की मौत को मानवाधिकार उल्लंघन का गंभीर मामला मानते हुए केंद्रीय कोयला मंत्रालय, पश्चिम बंगाल सरकार, ईसीएल और खान सुरक्षा महानिदेशालय को नोटिस जारी किया है। सभी से 1 हफ्ते के अंदर विस्तृत रिपोर्ट मांगी गई है।"
+   },
+   "en": {
+    "title": "Chinakuri mine tragedy: NHRC sends notices to Centre, Bengal government and ECL over 42 workers' deaths, seeks report in a week",
+    "summary": "The National Human Rights Commission has issued notices to the Union Coal Ministry, the West Bengal government, Eastern Coalfields Limited and the Directorate General of Mines Safety over the death of 42 workers in the Chinakuri coal mine in Paschim Bardhaman district, calling it a serious issue of human rights violation and seeking detailed reports within one week."
+   }
+  },
   {
    "id": "khordha-bhubaneswar-speeding-car-rams-dahi-bara-stall-owner-dies-two-injured-december-23-2026",
    "category": "Crime & Law",
@@ -3339,52 +3385,6 @@
    "en": {
     "title": "Accused friend arrested in KIIT student death case after father's complaint and note, police say",
     "summary": "Infocity police have arrested the accused friend from Sisupalgarh in the death of a 19-year-old BBA student from Lucknow at KIIT University in Bhubaneswar. Police said a case was registered under Sections 108 and 3(5) of the Bharatiya Nyaya Sanhita on the father's complaint."
-   }
-  },
-  {
-   "id": "amritsar-ajnala-nia-raids-3-houses-harad-khurd-chamiyari-police-outpost-petrol-bomb-blast-december-23-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Amritsar",
-   "state": "Punjab",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amritsar-ajnala-nia-raids-3-houses-harad-khurd-chamiyari-police-outpost-petrol-bomb-blast-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amritsar-ajnala-nia-raids-3-houses-harad-khurd-chamiyari-police-outpost-petrol-bomb-blast-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amritsar-ajnala-nia-raids-3-houses-harad-khurd-chamiyari-police-outpost-petrol-bomb-blast-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T11:02:03+05:30",
-   "hi": {
-    "title": "अजनाला के हरड़ खुर्द में एनआईए की 3 घरों में छापेमारी, चमियारी पुलिस चौकी पेट्रोल बम धमाके की जांच से जुड़ी कार्रवाई",
-    "summary": "राष्ट्रीय जांच एजेंसी की टीमों ने बुधवार सुबह अमृतसर के अजनाला क्षेत्र के हरड़ खुर्द गांव में एक साथ 3 घरों की तलाशी ली। सरपंच लवप्रीत सिंह के मुताबिक़ तलाशी उनकी मौजूदगी में हुई और किसी बड़ी बरामदगी की जानकारी सामने नहीं आई है।"
-   },
-   "en": {
-    "title": "NIA raids 3 houses in Ajnala's Harad Khurd in Chamiyari police outpost petrol bomb blast probe",
-    "summary": "National Investigation Agency teams searched 3 houses at the same time in Harad Khurd village in Amritsar's Ajnala area on Wednesday morning. Sarpanch Lovepreet Singh said the searches were carried out in his presence and no major recovery has been reported."
-   }
-  },
-  {
-   "id": "kochi-sreenath-bhasi-ndps-charge-drug-test-positive-car-crash-kannangatt-bridge-december-23-2026",
-   "category": "Entertainment",
-   "sub": "Celebrity",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Ernakulam",
-   "state": "Kerala",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kochi-sreenath-bhasi-ndps-charge-drug-test-positive-car-crash-kannangatt-bridge-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kochi-sreenath-bhasi-ndps-charge-drug-test-positive-car-crash-kannangatt-bridge-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kochi-sreenath-bhasi-ndps-charge-drug-test-positive-car-crash-kannangatt-bridge-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T11:02:03+05:30",
-   "hi": {
-    "title": "कोच्चि कार हादसे के बाद अभिनेता श्रीनाथ भासी पर एनडीपीएस की धारा भी लगी, ड्रग टेस्ट पॉजिटिव आने की रिपोर्ट",
-    "summary": "मंगलवार तड़के कोच्चि के कन्नंगट्ट पुल के पास कार डिवाइडर से टकराकर पलटने के मामले में पुलिस ने मलयालम अभिनेता श्रीनाथ भासी के ख़िलाफ़ एनडीपीएस क़ानून की धारा भी जोड़ दी है। रिपोर्टों के मुताबिक़ किट टेस्ट के बाद ख़ून के नमूने की जांच भी पॉजिटिव आई है।"
-   },
-   "en": {
-    "title": "Actor Sreenath Bhasi faces NDPS charge after Kochi car crash, drug tests reported positive",
-    "summary": "Police have added provisions of the NDPS Act against Malayalam actor Sreenath Bhasi in the case of his car hitting a median and overturning near Kannangatt Bridge in Kochi early on Tuesday. Reports say a blood sample test also returned positive after an initial kit test."
    }
   }
  ]
