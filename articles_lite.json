@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-23T09:49:32+05:30",
+ "updatedAt": "2026-12-23T09:59:01+05:30",
  "articles": [
+  {
+   "id": "amravati-chavrenagar-cylinder-blasts-12-houses-gutted-families-shifted-municipal-school-december-22-2026",
+   "category": "State & Local",
+   "sub": "Maharashtra",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Amravati",
+   "state": "Maharashtra",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amravati-chavrenagar-cylinder-blasts-12-houses-gutted-families-shifted-municipal-school-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amravati-chavrenagar-cylinder-blasts-12-houses-gutted-families-shifted-municipal-school-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amravati-chavrenagar-cylinder-blasts-12-houses-gutted-families-shifted-municipal-school-december-22-2026-en.mp3",
+   "publishedAt": "2026-12-23T09:59:01+05:30",
+   "hi": {
+    "title": "अमरावती के चवरेनगर में सिलेंडर धमाकों से 12 घर जले, परिवार नगर निगम स्कूल में ठहराए गए",
+    "summary": "अमरावती के चवरेनगर में मंगलवार रात गैस सिलेंडर फटने से लगी आग में करीब 12 घर जल गए और 20 से अधिक झोपड़ियों को नुकसान पहुंचा। लोग समय रहते घरों से बाहर निकल आए, जिससे जान का नुकसान टल गया। प्रभावित परिवारों को नगर निगम के स्कूल में ठहराया गया है।"
+   },
+   "en": {
+    "title": "Amravati Chavrenagar cylinder blasts gut 12 houses, families shifted to municipal school",
+    "summary": "A fire triggered by gas cylinder blasts in Amravati's Chavrenagar on Tuesday night gutted about 12 houses and damaged more than 20 huts. Residents ran out in time, averting loss of life. The affected families have been sheltered in a municipal school."
+   }
+  },
+  {
+   "id": "gandhinagar-former-collector-sk-langa-7-years-jail-rs-20-lakh-fine-pethapur-land-bribe-december-22-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Gandhinagar",
+   "state": "Gujarat",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gandhinagar-former-collector-sk-langa-7-years-jail-rs-20-lakh-fine-pethapur-land-bribe-december-22-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gandhinagar-former-collector-sk-langa-7-years-jail-rs-20-lakh-fine-pethapur-land-bribe-december-22-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gandhinagar-former-collector-sk-langa-7-years-jail-rs-20-lakh-fine-pethapur-land-bribe-december-22-2026-en.mp3",
+   "publishedAt": "2026-12-23T09:59:01+05:30",
+   "hi": {
+    "title": "गांधीनगर के पूर्व कलेक्टर एसके लांगा को 7 साल की जेल, पेठापुर जमीन मामले में 20 लाख रुपये जुर्माना",
+    "summary": "गांधीनगर की सत्र अदालत ने पूर्व कलेक्टर और सेवानिवृत्त आईएएस अधिकारी एसके लांगा को 1 करोड़ रुपये रिश्वत लेकर सरकारी जमीन निजी लोगों को देने के मामले में दोषी ठहराया है। अदालत ने उन्हें 7 साल कैद और कुल 20 लाख रुपये जुर्माने की सजा सुनाई है।"
+   },
+   "en": {
+    "title": "Former Gandhinagar collector SK Langa gets 7 years in jail, Rs 20 lakh fine in Pethapur land bribe case",
+    "summary": "A Gandhinagar sessions court has convicted former collector and retired IAS officer SK Langa for taking a Rs 1 crore bribe to hand government land to private individuals. The court sentenced him to 7 years in prison and imposed a total fine of Rs 20 lakh."
+   }
+  },
   {
    "id": "dhanbad-munidih-colliery-cable-blast-26-workers-brought-hospital-8-referred-rest-discharged-december-23-2026",
    "category": "State & Local",
@@ -3323,50 +3369,6 @@
    "en": {
     "title": "370 grams of suspected ambergris worth Rs 37 lakh seized in Vadodara, 2 Dahod men held",
     "summary": "JP Road police raided the Tandalja area of Vadodara and seized 370 grams of suspected ambergris worth about Rs 37 lakh. Two accused from Fatepura taluka of Dahod district were caught, and goods worth a total of Rs 37.22 lakh, including 3 mobile phones, were seized."
-   }
-  },
-  {
-   "id": "bilaspur-ghumarwin-telegram-online-trading-fraud-rs-70-lakh-globix-vault-fir-rs-1150-lakh-held-december-22-2026",
-   "category": "Crime & Law",
-   "sub": "Cyber Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Bilaspur",
-   "state": "Himachal Pradesh",
-   "publishedAt": "2026-12-22T20:19:34+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bilaspur-ghumarwin-telegram-online-trading-fraud-rs-70-lakh-globix-vault-fir-rs-1150-lakh-held-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-ghumarwin-telegram-online-trading-fraud-rs-70-lakh-globix-vault-fir-rs-1150-lakh-held-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-ghumarwin-telegram-online-trading-fraud-rs-70-lakh-globix-vault-fir-rs-1150-lakh-held-december-22-2026-en.mp3",
-   "hi": {
-    "title": "बिलासपुर के घुमारवीं में टेलीग्राम पर ट्रेडिंग का झांसा देकर करीब 70 लाख रुपये की ठगी, एफआईआर दर्ज; 11.50 लाख रुपये होल्ड करवाए",
-    "summary": "हिमाचल प्रदेश के बिलासपुर जिले के घुमारवीं निवासी एक व्यक्ति और उनके परिवार से ऑनलाइन ट्रेडिंग में मोटे मुनाफे का झांसा देकर करीब 70 लाख रुपये ठग लिए गए। साइबर क्राइम पुलिस स्टेशन सेंट्रल रेंज मंडी ने एफआईआर दर्ज कर जांच शुरू कर दी है और करीब 11.50 लाख रुपये होल्ड करवाए गए हैं।"
-   },
-   "en": {
-    "title": "Ghumarwin man in Bilaspur cheated of about Rs 70 lakh in Telegram online trading fraud, FIR registered; Rs 11.50 lakh held",
-    "summary": "A man from Ghumarwin in Himachal Pradesh's Bilaspur district and his family were cheated of about Rs 70 lakh after being lured with promises of high profits from online trading. The Cyber Crime police station, Central Range Mandi, has registered an FIR and begun an investigation, and about Rs 11.50 lakh has been held."
-   }
-  },
-  {
-   "id": "hyderabad-telangana-olympic-gold-rs-6-crore-reward-revanth-reddy-gachibowli-rs-1000-crore-sports-infrastructure-december-22-2026",
-   "category": "Cricket & Sports",
-   "sub": "Athletics",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-22T20:19:34+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hyderabad-telangana-olympic-gold-rs-6-crore-reward-revanth-reddy-gachibowli-rs-1000-crore-sports-infrastructure-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-telangana-olympic-gold-rs-6-crore-reward-revanth-reddy-gachibowli-rs-1000-crore-sports-infrastructure-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-telangana-olympic-gold-rs-6-crore-reward-revanth-reddy-gachibowli-rs-1000-crore-sports-infrastructure-december-22-2026-en.mp3",
-   "hi": {
-    "title": "तेलंगाना में ओलंपिक स्वर्ण पदक जीतने वाले खिलाड़ी को मिलेंगे 6 करोड़ रुपये, मुख्यमंत्री रेवंत रेड्डी ने विधानसभा में किया ऐलान",
-    "summary": "तेलंगाना के मुख्यमंत्री ए रेवंत रेड्डी ने कहा है कि राज्य सरकार ओलंपिक में स्वर्ण पदक जीतने वाले खिलाड़ियों को 6 करोड़ रुपये का नकद पुरस्कार देगी। उन्होंने खेलों में उत्कृष्ट प्रदर्शन करने वालों को सरकारी नौकरी और वित्तीय सहायता का भी आश्वासन दिया।"
-   },
-   "en": {
-    "title": "Telangana athletes winning Olympic gold to get Rs 6 crore, Chief Minister Revanth Reddy announces in Assembly",
-    "summary": "Telangana Chief Minister A Revanth Reddy has said the state government will offer a cash reward of Rs 6 crore to sportspersons who win gold medals at the Olympics. He also assured government jobs and financial assistance to those who excel in sports."
    }
   }
  ]
