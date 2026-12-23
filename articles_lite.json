@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-23T13:19:46+05:30",
+ "updatedAt": "2026-12-23T13:30:45+05:30",
  "articles": [
+  {
+   "id": "pakistan-airstrikes-afghanistan-paktika-12-civilians-killed-taliban-19-fighters-claim-december-23-2026",
+   "category": "World",
+   "sub": "Pakistan",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "hi": {
+    "title": "अफगानिस्तान में पाकिस्तान के हवाई हमले: तालिबान ने 12 नागरिकों की मौत बताई, पाकिस्तान बोला 19 लड़ाके मारे गए",
+    "summary": "अफगानिस्तान के पक्तिका प्रांत में पाकिस्तान के हवाई हमलों को लेकर दोनों देशों के दावे आमने-सामने हैं। तालिबान सरकार के उप-प्रवक्ता हमदुल्लाह फितरत ने कहा कि बरमल जिले में 3 नागरिक घरों पर हुए हमलों में 12 नागरिक मारे गए और 20 घायल हुए, जिनमें ज्यादातर महिलाएं और बच्चे हैं। वहीं पाकिस्तान के सूचना मंत्री अताउल्लाह तरार ने कहा कि 2 ठिकानों पर सटीक हमलों में वांछित कमांडरों समेत 19 लड़ाके मारे गए।"
+   },
+   "en": {
+    "title": "Pakistani airstrikes in Afghanistan: Taliban says 12 civilians killed, Pakistan claims 19 fighters dead",
+    "summary": "Pakistan and Afghanistan have given sharply different accounts of overnight Pakistani airstrikes in Paktika province. Afghan Taliban deputy spokesperson Hamdullah Fitrat said 12 civilians were killed and 20 injured when three civilian homes were hit in Barmal district, most of them women and children. Pakistan's Information Minister Attaullah Tarar said precision strikes on two locations killed 19 fighters, including wanted commanders."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pakistan-airstrikes-afghanistan-paktika-12-civilians-killed-taliban-19-fighters-claim-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pakistan-airstrikes-afghanistan-paktika-12-civilians-killed-taliban-19-fighters-claim-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pakistan-airstrikes-afghanistan-paktika-12-civilians-killed-taliban-19-fighters-claim-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T13:30:45+05:30"
+  },
+  {
+   "id": "madras-high-court-strikes-down-bc-mbc-quota-christian-converts-tamil-nadu-jobs-december-23-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Madurai",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "मद्रास हाईकोर्ट ने तमिलनाडु में ईसाई धर्मांतरित समुदायों का बीसी-एमबीसी आरक्षण रद्द किया, सरकारी नौकरियों पर असर",
+    "summary": "मद्रास हाईकोर्ट की मदुरै पीठ ने तमिलनाडु में कुछ ईसाई समुदायों और ईसाई धर्म अपनाने वालों को सरकारी नौकरियों में पिछड़ा वर्ग और अति पिछड़ा वर्ग का दर्जा देने वाले प्रावधान रद्द कर दिए हैं। न्यायमूर्ति जी.आर. स्वामीनाथन और न्यायमूर्ति एम.डी. सुमति की पीठ ने कहा कि इन समुदायों को सूची में शामिल करने के पीछे सामाजिक पिछड़ेपन और सरकारी सेवाओं में अपर्याप्त प्रतिनिधित्व का कोई मापने योग्य आंकड़ा नहीं था। पहले से हुई नियुक्तियां सुरक्षित रहेंगी, लेकिन आगे आरक्षण का लाभ नहीं मिलेगा।"
+   },
+   "en": {
+    "title": "Madras High Court strikes down BC, MBC quota for Christian converts in Tamil Nadu government jobs",
+    "summary": "The Madurai Bench of the Madras High Court has struck down provisions granting Backward Class and Most Backward Class status to certain Christian communities and converts to Christianity for Tamil Nadu government jobs. Justices G.R. Swaminathan and M.D. Sumathi held that their inclusion was not supported by quantifiable data on social backwardness and inadequate representation in public services. Appointments already made will remain protected, but reservation benefits cannot be claimed further."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/madras-high-court-strikes-down-bc-mbc-quota-christian-converts-tamil-nadu-jobs-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madras-high-court-strikes-down-bc-mbc-quota-christian-converts-tamil-nadu-jobs-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/madras-high-court-strikes-down-bc-mbc-quota-christian-converts-tamil-nadu-jobs-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T13:30:45+05:30"
+  },
   {
    "id": "lakhimpur-pocso-court-76-year-old-umeshwar-baruah-10-years-jail-rs-4000-fine-december-23-2026",
    "category": "Crime & Law",
@@ -824,7 +868,7 @@
    "category": "Agriculture",
    "sub": "Farming",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "hi": {
     "title": "तमिलनाडु के 24 जिले सूखा प्रभावित घोषित, मुख्यमंत्री विजय ने किसानों के लिए 1,000 करोड़ रुपये की राहत दी",
@@ -3326,52 +3370,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/meghalaya-assembly-permanent-building-mawdiangdiang-inaugurated-25-years-after-2001-fire-december-22-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/meghalaya-assembly-permanent-building-mawdiangdiang-inaugurated-25-years-after-2001-fire-december-22-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/meghalaya-assembly-permanent-building-mawdiangdiang-inaugurated-25-years-after-2001-fire-december-22-2026-en.mp3"
-  },
-  {
-   "id": "birbhum-pregnant-preeti-pandey-murder-husband-rahul-mandal-accomplice-tapas-pradhan-life-imprisonment-december-22-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Birbhum",
-   "state": "West Bengal",
-   "hi": {
-    "title": "बीरभूम में गर्भवती प्रीति पांडे की हत्या: पति राहुल मंडल और साथी तापस प्रधान को उम्रकैद, कोई प्रत्यक्षदर्शी नहीं था",
-    "summary": "पश्चिम बंगाल के बीरभूम जिले में गर्भवती प्रीति पांडे की हत्या के मामले में रामपुरहाट अदालत ने उनके पति राहुल मंडल और उसके साथी तापस प्रधान को उम्रकैद की सजा सुनाई है। दोनों को सोमवार को हत्या, सबूत मिटाने और आपराधिक साजिश का दोषी ठहराया गया था और मंगलवार को सजा का ऐलान हुआ। इस मामले में कोई प्रत्यक्षदर्शी नहीं था; सीसीटीवी फुटेज, फास्टैग रिकॉर्ड, मोबाइल लोकेशन, पेट्रोल खरीद के सुराग और एक रिकॉर्ड की गई फोन बातचीत ने पूरी साजिश खोल दी।"
-   },
-   "en": {
-    "title": "Birbhum pregnant woman Preeti Pandey murder: husband Rahul Mandal and accomplice Tapas Pradhan get life imprisonment, there was no eyewitness",
-    "summary": "A Rampurhat court has sentenced Rahul Mandal and his accomplice Tapas Pradhan to life imprisonment for the murder of pregnant Preeti Pandey in West Bengal's Birbhum district. The two were convicted on Monday of murder, destruction of evidence and criminal conspiracy, and the sentence was pronounced on Tuesday. There was no eyewitness in the case; CCTV footage, FASTag records, mobile locations, details of a petrol purchase and an intercepted phone call exposed the entire conspiracy."
-   },
-   "publishedAt": "2026-12-22T23:48:11+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/birbhum-pregnant-preeti-pandey-murder-husband-rahul-mandal-accomplice-tapas-pradhan-life-imprisonment-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/birbhum-pregnant-preeti-pandey-murder-husband-rahul-mandal-accomplice-tapas-pradhan-life-imprisonment-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/birbhum-pregnant-preeti-pandey-murder-husband-rahul-mandal-accomplice-tapas-pradhan-life-imprisonment-december-22-2026-en.mp3"
-  },
-  {
-   "id": "fc-goa-beat-mohun-bagan-super-giant-2-1-isl-chiki-nemil-goals-subhasish-bose-red-card-december-22-2026",
-   "category": "Cricket & Sports",
-   "sub": "Football",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "South Goa",
-   "state": "Goa",
-   "hi": {
-    "title": "एफसी गोवा ने मोहन बागान को 2-1 से हराया, चिकी और नेमिल के गोल से खिताब की दौड़ और कड़ी हुई",
-    "summary": "एफसी गोवा ने इंडियन सुपर लीग में मोहन बागान सुपर जायंट के दूसरे हाफ के जोरदार पलटवार को रोकते हुए मडगांव में 2-1 से जीत दर्ज की। चिकी ने 7वें मिनट और मुहम्मद नेमिल ने पहले हाफ के इंजरी टाइम में गोल किए, जबकि देयान द्राजिच ने 51वें मिनट में मोहन बागान के लिए एक गोल लौटाया। इस जीत से पांचवें स्थान पर मौजूद गोवा 10 मैचों में 18 अंक पर पहुंच गया, जबकि मोहन बागान 11 मैचों में 20 अंक के साथ दूसरे स्थान पर ही रहा।"
-   },
-   "en": {
-    "title": "FC Goa beat Mohun Bagan Super Giant 2-1, Chiki and Nemil goals tighten ISL title race",
-    "summary": "FC Goa survived a spirited second-half fightback from Mohun Bagan Super Giant to secure a 2-1 victory in the Indian Super League in Margao. Chiki scored in the 7th minute and Muhammed Nemil in first-half stoppage time, before Dejan Drazic pulled one back for Mohun Bagan in the 51st minute. The win took fifth-placed Goa to 18 points from 10 matches, while Mohun Bagan remained second with 20 points from 11 games."
-   },
-   "publishedAt": "2026-12-22T23:48:11+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/fc-goa-beat-mohun-bagan-super-giant-2-1-isl-chiki-nemil-goals-subhasish-bose-red-card-december-22-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/fc-goa-beat-mohun-bagan-super-giant-2-1-isl-chiki-nemil-goals-subhasish-bose-red-card-december-22-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/fc-goa-beat-mohun-bagan-super-giant-2-1-isl-chiki-nemil-goals-subhasish-bose-red-card-december-22-2026-en.mp3"
   }
  ]
 }
