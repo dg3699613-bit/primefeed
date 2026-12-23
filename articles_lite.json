@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-23T21:29:57+05:30",
+ "updatedAt": "2026-12-23T21:39:43+05:30",
  "articles": [
+  {
+   "id": "bilaspur-missing-brothers-yash-8-vasu-6-bodies-found-water-filled-pit-sarkanda-december-23-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Bilaspur",
+   "state": "Chhattisgarh",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bilaspur-missing-brothers-yash-8-vasu-6-bodies-found-water-filled-pit-sarkanda-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-missing-brothers-yash-8-vasu-6-bodies-found-water-filled-pit-sarkanda-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bilaspur-missing-brothers-yash-8-vasu-6-bodies-found-water-filled-pit-sarkanda-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T21:39:43+05:30",
+   "hi": {
+    "title": "बिलासपुर में खेलने निकले 8 साल के यश और 6 साल के वासु के शव पानी भरे गड्ढे में मिले, मां ने जताई थी अपहरण की आशंका",
+    "summary": "छत्तीसगढ़ के बिलासपुर में सरकंडा के बंधवापारा से लापता दो सगे भाइयों के शव बुधवार शाम सुपर स्पेशिलिटी अस्पताल के पीछे पानी भरे गड्ढे में मिले। दोनों मंगलवार दोपहर घर से खेलने निकले थे। पुलिस को शुरुआती तौर पर डूबने की आशंका है, लेकिन मौत की असली वजह पोस्टमार्टम रिपोर्ट से साफ होगी।"
+   },
+   "en": {
+    "title": "Bodies of missing brothers Yash, 8, and Vasu, 6, found in water-filled pit in Bilaspur; mother had feared kidnapping",
+    "summary": "The bodies of two brothers missing from Bandhwapara in Bilaspur's Sarkanda area were found on Wednesday evening in a water-filled pit behind the super speciality hospital. Both had left home to play on Tuesday afternoon. Police initially suspect drowning, but the post-mortem report will establish the cause of death."
+   }
+  },
+  {
+   "id": "india-condemns-pakistan-airstrikes-afghanistan-heinous-acts-aggression-mea-december-23-2026",
+   "category": "World",
+   "sub": "Pakistan",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-condemns-pakistan-airstrikes-afghanistan-heinous-acts-aggression-mea-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-condemns-pakistan-airstrikes-afghanistan-heinous-acts-aggression-mea-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-condemns-pakistan-airstrikes-afghanistan-heinous-acts-aggression-mea-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T21:39:43+05:30",
+   "hi": {
+    "title": "पाकिस्तान के अफगानिस्तान पर हवाई हमलों की भारत ने कड़ी निंदा की, कहा- यह घिनौनी आक्रामकता की लगातार कड़ी है",
+    "summary": "भारत ने बुधवार को अफगान क्षेत्र पर पाकिस्तान के हवाई हमलों की कड़ी निंदा करते हुए इसे अंतरराष्ट्रीय कानून का उल्लंघन और क्षेत्र की शांति व सुरक्षा के लिए खतरा बताया। विदेश मंत्रालय ने अफगानिस्तान की संप्रभुता, क्षेत्रीय अखंडता और स्वतंत्रता के समर्थन की बात दोहराई।"
+   },
+   "en": {
+    "title": "India strongly condemns Pakistan's airstrikes on Afghanistan, calls them part of persistent series of heinous acts of aggression",
+    "summary": "India on Wednesday strongly condemned Pakistan's airstrikes on Afghan territory, calling them a violation of international law and a threat to regional peace and security. The Ministry of External Affairs reiterated its support for Afghanistan's sovereignty, territorial integrity and independence."
+   }
+  },
   {
    "id": "gopalganj-phulwaria-block-chief-rani-devi-son-rajan-kumar-singh-shot-dead-bike-borne-attackers-december-23-2026",
    "category": "Crime & Law",
@@ -165,7 +209,7 @@
    "category": "Politics",
    "sub": "Congress",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "source": "PrimeFeed Desk",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bihar-congress-rajesh-ram-alliance-rjd-over-no-confusion-sadaqat-ashram-december-23-2026.jpg",
@@ -3343,52 +3387,6 @@
    "en": {
     "title": "Main accused Akashdeep Pannu in Congress leader Kamal Kishore Sharma murder arrested after Chandigarh encounter",
     "summary": "Chandigarh Police have arrested Akashdeep Singh alias Pannu, the main accused in the murder of Mohali Congress president Kamal Kishore Sharma, after an encounter in Sarangpur early on Wednesday. Police say the accused fired 5 shots at the team and was hit in both legs in retaliatory fire. Two pistols and 10 cartridges were recovered from him."
-   }
-  },
-  {
-   "id": "amit-shah-ayodhya-ram-temple-hutatma-smarak-shaurya-stambh-inauguration-kar-sevaks-december-23-2026",
-   "category": "Dharm-Astrology",
-   "sub": "Mandir & Teerth",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Ayodhya",
-   "state": "Uttar Pradesh",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amit-shah-ayodhya-ram-temple-hutatma-smarak-shaurya-stambh-inauguration-kar-sevaks-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amit-shah-ayodhya-ram-temple-hutatma-smarak-shaurya-stambh-inauguration-kar-sevaks-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amit-shah-ayodhya-ram-temple-hutatma-smarak-shaurya-stambh-inauguration-kar-sevaks-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T08:48:29+05:30",
-   "hi": {
-    "title": "अयोध्या राम मंदिर परिसर में आज हुतात्मा स्मारक और शौर्य स्तंभ का लोकार्पण करेंगे अमित शाह, बलिदानी कारसेवकों को मिलेगी स्थायी पहचान",
-    "summary": "केंद्रीय गृह मंत्री अमित शाह आज बुधवार को अयोध्या के श्रीराम जन्मभूमि मंदिर परिसर में बलिदानी कारसेवकों की स्मृति में बने हुतात्मा स्मारक और शौर्य स्तंभ का लोकार्पण करेंगे। वह सुबह 10:30 बजे रामलला के दर्शन और पूजा-अर्चना करेंगे, इसके बाद 11 बजे लोकार्पण होगा। समारोह में 3000 से ज्यादा अतिथि आमंत्रित हैं।"
-   },
-   "en": {
-    "title": "Amit Shah to inaugurate Hutatma Smarak and Shaurya Stambh at Ayodhya Ram Temple complex today, martyred kar sevaks to get lasting memorial",
-    "summary": "Union Home Minister Amit Shah will inaugurate the Hutatma Smarak and Shaurya Stambh, built in memory of martyred kar sevaks, at the Shri Ram Janmabhoomi temple complex in Ayodhya on Wednesday. He will offer prayers and have darshan of Ram Lalla at 10:30 am, followed by the inauguration at 11 am. More than 3,000 guests have been invited to the ceremony."
-   }
-  },
-  {
-   "id": "npp-suspends-manipur-mla-sheikh-noorul-hassan-bjp-meetings-indiscipline-kshetrigao-december-23-2026",
-   "category": "Politics",
-   "sub": "Regional Parties",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Imphal East",
-   "state": "Manipur",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/npp-suspends-manipur-mla-sheikh-noorul-hassan-bjp-meetings-indiscipline-kshetrigao-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/npp-suspends-manipur-mla-sheikh-noorul-hassan-bjp-meetings-indiscipline-kshetrigao-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/npp-suspends-manipur-mla-sheikh-noorul-hassan-bjp-meetings-indiscipline-kshetrigao-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T08:40:31+05:30",
-   "hi": {
-    "title": "एनपीपी ने मणिपुर के विधायक शेख नूरुल हसन को निलंबित किया, भाजपा नेताओं से बिना अनुमति संपर्क का आरोप",
-    "summary": "नेशनल पीपल्स पार्टी (एनपीपी) ने मणिपुर के क्षत्रिगाओ से विधायक शेख नूरुल हसन को पार्टी की प्राथमिक सदस्यता से निलंबित कर दिया है। पार्टी ने उन पर बिना अनुमति भाजपा नेताओं से राजनीतिक संपर्क, पार्टी की नीति के खिलाफ सार्वजनिक बयान और संगठनात्मक बैठकों से लगातार गैरहाजिर रहने के आरोप लगाए हैं।"
-   },
-   "en": {
-    "title": "NPP suspends Manipur MLA Sheikh Noorul Hassan, alleges unauthorised contact with BJP leaders",
-    "summary": "The National People's Party (NPP) has suspended Sheikh Noorul Hassan, its MLA from Kshetrigao in Manipur, from the party's primary membership. The party has accused him of political engagements with BJP leaders without authorisation, public statements against the party line and repeated absence from organisational meetings."
    }
   }
  ]
