@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-23T23:12:41+05:30",
+ "updatedAt": "2026-12-23T23:21:06+05:30",
  "articles": [
+  {
+   "id": "dhenkanal-ngt-quashes-stone-quarry-environmental-clearance-seiaa-rs-1-lakh-cost-december-23-2026",
+   "category": "Science",
+   "sub": "Environment",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Dhenkanal",
+   "state": "Odisha",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dhenkanal-ngt-quashes-stone-quarry-environmental-clearance-seiaa-rs-1-lakh-cost-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhenkanal-ngt-quashes-stone-quarry-environmental-clearance-seiaa-rs-1-lakh-cost-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhenkanal-ngt-quashes-stone-quarry-environmental-clearance-seiaa-rs-1-lakh-cost-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T23:21:06+05:30",
+   "hi": {
+    "title": "ढेंकानाल की पत्थर खदान की पर्यावरण मंजूरी एनजीटी ने रद्द की, प्राधिकरण पर 1 लाख रुपये का खर्च",
+    "summary": "राष्ट्रीय हरित अधिकरण ने ढेंकानाल जिले की एक पत्थर खदान को दी गई पर्यावरण मंजूरी रद्द कर दी है। अधिकरण ने कहा कि राज्य पर्यावरण प्रभाव आकलन प्राधिकरण ने बिना मंजूर जिला सर्वेक्षण रिपोर्ट के आधार पर हरी झंडी देकर जरूरी नियम तोड़े। प्राधिकरण को अपीलकर्ता को 3 महीने के भीतर 1 लाख रुपये मुकदमे का खर्च देना होगा।"
+   },
+   "en": {
+    "title": "NGT quashes environmental clearance for Dhenkanal stone quarry, imposes Rs 1 lakh cost on Odisha SEIAA",
+    "summary": "The National Green Tribunal has quashed the environmental clearance granted to a stone quarry in Dhenkanal district, holding that the State Environment Impact Assessment Authority violated mandatory norms by approving it on the basis of an unapproved District Survey Report. The authority must pay Rs 1 lakh in litigation costs to the appellant within three months."
+   }
+  },
+  {
+   "id": "hyderabad-metro-phase-two-revanth-reddy-seeks-centre-nod-rs-38595-crore-122-9-km-december-23-2026",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Hyderabad",
+   "state": "Telangana",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hyderabad-metro-phase-two-revanth-reddy-seeks-centre-nod-rs-38595-crore-122-9-km-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-metro-phase-two-revanth-reddy-seeks-centre-nod-rs-38595-crore-122-9-km-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-metro-phase-two-revanth-reddy-seeks-centre-nod-rs-38595-crore-122-9-km-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T23:21:06+05:30",
+   "hi": {
+    "title": "हैदराबाद मेट्रो फेज 2 को तुरंत मंजूरी दें, रेवंत रेड्डी ने केंद्र से कहा; देरी से हर साल 2,000 करोड़ रुपये बढ़ेगी लागत",
+    "summary": "तेलंगाना के मुख्यमंत्री ए. रेवंत रेड्डी ने केंद्र से हैदराबाद मेट्रो रेल फेज 2 परियोजना को तुरंत मंजूरी देने की मांग की है। उन्होंने चेतावनी दी कि देरी के हर साल से परियोजना की लागत करीब 2,000 करोड़ रुपये बढ़ जाएगी। 122.9 किलोमीटर की यह परियोजना 38,595 करोड़ रुपये की है और केंद्र व राज्य की 50:50 साझेदारी में प्रस्तावित है।"
+   },
+   "en": {
+    "title": "Revanth Reddy seeks immediate Centre nod for Hyderabad Metro Phase-II, warns delay adds Rs 2,000 crore a year",
+    "summary": "Telangana Chief Minister A. Revanth Reddy has urged the Centre to accord immediate approval to the Hyderabad Metro Rail Phase-II project, warning that every year of delay would add nearly Rs 2,000 crore to its cost. The 122.9 km project is estimated at Rs 38,595 crore and is proposed as a 50:50 joint venture between the Centre and the State."
+   }
+  },
   {
    "id": "prayagraj-allahabad-high-court-bail-seven-activists-noida-workers-protest-eight-months-december-23-2026",
    "category": "Crime & Law",
@@ -3343,50 +3389,6 @@
    "en": {
     "title": "Three coaches of DEMU train derail at Waraseoni in Balaghat, no passengers in derailed coaches, major accident averted",
     "summary": "DEMU passenger train 68812 from Katangi to Gondia was reaching Waraseoni about 5 hours late when three of its coaches derailed about 500 metres before the station. Only 2 to 3 passengers were on the train and none was in the derailed coaches, so no one was hurt."
-   }
-  },
-  {
-   "id": "serchhip-154-kg-methamphetamine-rs-124-crore-seized-four-arrested-myanmar-tiau-december-23-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Serchhip",
-   "state": "Mizoram",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/serchhip-154-kg-methamphetamine-rs-124-crore-seized-four-arrested-myanmar-tiau-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/serchhip-154-kg-methamphetamine-rs-124-crore-seized-four-arrested-myanmar-tiau-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/serchhip-154-kg-methamphetamine-rs-124-crore-seized-four-arrested-myanmar-tiau-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T10:30:24+05:30",
-   "hi": {
-    "title": "सेरछिप में 124 करोड़ रुपये की 154 किलो मेथाम्फेटामिन जब्त, तंबाकू की बोरियों में छिपी थीं 150 ईंटें, 4 आरोपी गिरफ्तार",
-    "summary": "मिजोरम के सेरछिप जिले में पुलिस ने करीब 124 करोड़ रुपये कीमत की 154 किलो मेथाम्फेटामिन जब्त की है। यह राज्य की सबसे बड़ी मेथाम्फेटामिन बरामदगियों में से एक है। मामले में अब तक 4 आरोपियों को गिरफ्तार किया गया है।"
-   },
-   "en": {
-    "title": "154 kg methamphetamine worth Rs 124 crore seized in Serchhip, 150 bricks hidden in tobacco bags, 4 arrested",
-    "summary": "Police in Mizoram's Serchhip district have seized 154 kg of methamphetamine worth around Rs 124 crore. It is one of the biggest methamphetamine hauls in the state. Four accused have been arrested in the case so far."
-   }
-  },
-  {
-   "id": "karnataka-human-wildlife-conflict-state-natural-disaster-three-elephant-centres-shivakumar-december-23-2026",
-   "category": "Science",
-   "sub": "Environment",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/karnataka-human-wildlife-conflict-state-natural-disaster-three-elephant-centres-shivakumar-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karnataka-human-wildlife-conflict-state-natural-disaster-three-elephant-centres-shivakumar-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karnataka-human-wildlife-conflict-state-natural-disaster-three-elephant-centres-shivakumar-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T10:30:24+05:30",
-   "hi": {
-    "title": "कर्नाटक में इंसान-वन्यजीव टकराव अब राज्य प्राकृतिक आपदा माना जाएगा, हाथियों के लिए 3 सॉफ्ट रिलीज केंद्र बनेंगे",
-    "summary": "कर्नाटक सरकार ने इंसान और वन्यजीवों के टकराव को राज्य-विशिष्ट प्राकृतिक आपदा घोषित करने का फैसला किया है। मुख्यमंत्री डीके शिवकुमार ने बेंगलुरु दक्षिण, मंड्या और मैसूरु में हाथियों के 3 सॉफ्ट रिलीज केंद्र बनाने और मुआवजा बढ़ाने की भी घोषणा की।"
-   },
-   "en": {
-    "title": "Karnataka to treat human-wildlife conflict as state natural disaster, 3 elephant soft release centres to be set up",
-    "summary": "The Karnataka government has decided to declare human-wildlife conflict a state-specific natural disaster. Chief Minister DK Shivakumar also announced 3 elephant soft release centres in Bengaluru South, Mandya and Mysuru, and higher compensation for affected families."
    }
   }
  ]
