@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-24T04:00:23+05:30",
+ "updatedAt": "2026-12-24T04:11:43+05:30",
  "articles": [
+  {
+   "id": "kalaburagi-student-anand-patil-missing-germany-since-december-8-mp-jaishankar-december-23-2026",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Kalaburagi",
+   "state": "Karnataka",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kalaburagi-student-anand-patil-missing-germany-since-december-8-mp-jaishankar-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kalaburagi-student-anand-patil-missing-germany-since-december-8-mp-jaishankar-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kalaburagi-student-anand-patil-missing-germany-since-december-8-mp-jaishankar-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-24T04:11:43+05:30",
+   "hi": {
+    "title": "जर्मनी में 8 दिसंबर से लापता कलबुरगी के छात्र आनंद पाटिल का अब तक सुराग नहीं, सांसद ने जयशंकर से तुरंत दखल मांगा",
+    "summary": "कर्नाटक के कलबुरगी के 26 साल के छात्र आनंद बसवराजगौड़ा पाटिल जर्मनी के कार्ल्सरुहे से 8 दिसंबर से लापता हैं। वह वहां कार्ल्सरुहे इंस्टीट्यूट ऑफ टेक्नोलॉजी में मास्टर्स की पढ़ाई कर रहे थे। परिवार का उनसे कोई संपर्क नहीं हो पाया है और कलबुरगी के सांसद राधाकृष्ण दोड्डमणि ने विदेश मंत्री एस जयशंकर से जर्मन अधिकारियों के साथ तालमेल कर छात्र को खोजने की अपील की है।"
+   },
+   "en": {
+    "title": "Kalaburagi student Anand Patil missing in Germany since December 8, MP asks Jaishankar to intervene urgently",
+    "summary": "Anand Basavarajgouda Patil, a 26-year-old student from Kalaburagi in Karnataka, has been missing from Karlsruhe in Germany since December 8. He was pursuing a master's degree at the Karlsruhe Institute of Technology. With the family unable to contact him, Kalaburagi MP Radhakrishna Doddamani has urged External Affairs Minister S Jaishankar to coordinate with the German authorities to trace him."
+   }
+  },
+  {
+   "id": "tawang-pamakhar-seva-aapke-dwar-camp-643-beneficiaries-december-23-2026",
+   "category": "Government Schemes",
+   "sub": "State Schemes",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Tawang",
+   "state": "Arunachal Pradesh",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tawang-pamakhar-seva-aapke-dwar-camp-643-beneficiaries-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tawang-pamakhar-seva-aapke-dwar-camp-643-beneficiaries-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tawang-pamakhar-seva-aapke-dwar-camp-643-beneficiaries-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-24T04:11:43+05:30",
+   "hi": {
+    "title": "तवांग के दूरदराज पमाखर गांव तक पहुंची सरकार, सेवा आपके द्वार कैंप में करीब 643 लोगों को मिलीं सेवाएं",
+    "summary": "अरुणाचल प्रदेश के तवांग जिले के दूरदराज पमाखर गांव में सुशासन सप्ताह के साथ तीसरा सेवा आपके द्वार कैंप लगाया गया। प्रभारी उपायुक्त रिंचिन लेटा ने कैंप का उद्घाटन किया और करीब 643 लाभार्थियों ने एक ही जगह प्रमाण पत्र, आधार, स्वास्थ्य जांच समेत कई सरकारी सेवाओं का लाभ लिया।"
+   },
+   "en": {
+    "title": "Government reaches remote Pamakhar village in Tawang, around 643 people get services at Seva Aapke Dwar camp",
+    "summary": "The third Seva Aapke Dwar camp, held with Good Governance Week, was organised at remote Pamakhar village in Arunachal Pradesh's Tawang district. In-charge Deputy Commissioner Rinchin Leta inaugurated the camp, where around 643 beneficiaries received certificates, Aadhaar services, health check-ups and other government services at one place."
+   }
+  },
   {
    "id": "new-delhi-assembly-public-safety-bill-cctv-mandatory-500-footfall-30-day-footage-december-23-2026",
    "category": "State & Local",
@@ -3335,52 +3381,6 @@
    "en": {
     "title": "Elephant Monika dies at Udgaon in Kolhapur, Vantara team had been treating her for 2 months",
     "summary": "Elephant Monika, who lived at the Kunjvan of the Shri Brahmanath Puratan Digambar Jain Mandir Trust at Udgaon in Shirol taluka of Maharashtra's Kolhapur district, died on Wednesday. Monika had a fracture in her left hind leg and her right leg was also injured. A 6-member specialist medical team from Vantara in Jamnagar, Gujarat, had been treating her at Udgaon itself for about 2 months. She was being given hydrotherapy in water to reduce the weight on her legs, but despite all efforts she could not be saved. Monika had been at Kunjvan since 2010."
-   }
-  },
-  {
-   "id": "washim-teacher-shivcharan-shinde-kidnapped-rs-20-lakh-ransom-2-accused-arrested-taking-rs-5-lakh-december-23-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/washim-teacher-shivcharan-shinde-kidnapped-rs-20-lakh-ransom-2-accused-arrested-taking-rs-5-lakh-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/washim-teacher-shivcharan-shinde-kidnapped-rs-20-lakh-ransom-2-accused-arrested-taking-rs-5-lakh-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/washim-teacher-shivcharan-shinde-kidnapped-rs-20-lakh-ransom-2-accused-arrested-taking-rs-5-lakh-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T15:37:54+05:30",
-   "district": "Washim",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "वाशिम में शिक्षक का अपहरण कर मांगे 20 लाख, 5 लाख लेते 2 आरोपी रंगेहाथ गिरफ्तार, शिक्षक सुरक्षित छुड़ाया गया",
-    "summary": "महाराष्ट्र के वाशिम जिले में शिक्षक शिवचरण शिंदे का अपहरण कर उनके परिवार से 20 लाख रुपये की फिरौती मांगी गई। पुलिस ने जाल बिछाकर पिंपरी गांव के पास 5 लाख रुपये लेते हुए 2 आरोपियों, सूरज पडघाड और राजू वानखेडे, को रंगेहाथ गिरफ्तार कर लिया और शिक्षक को सुरक्षित छुड़ा लिया। इस मामले के अन्य 3 आरोपी अभी फरार हैं, जिनकी तलाश जारी है। शिंदे 21 दिसंबर को जिला परिषद का काम निपटाकर गांव लौट रहे थे, तभी वाशिम शहर के पास चिखली इलाके में उन्हें रोकर कार में डालकर अगवा कर लिया गया था।"
-   },
-   "en": {
-    "title": "Teacher kidnapped in Washim, Rs 20 lakh demanded; 2 accused caught red-handed taking Rs 5 lakh, teacher rescued safely",
-    "summary": "In Maharashtra's Washim district, teacher Shivcharan Shinde was kidnapped and a ransom of Rs 20 lakh was demanded from his family. Police laid a trap and caught 2 accused, Suraj Padghad and Raju Wankhede, red-handed while taking Rs 5 lakh near Pimpri village, and rescued the teacher safely. The other 3 accused in the case are still absconding and a search for them is on. Shinde was returning to his village on 21 December after finishing work at the Zilla Parishad when he was stopped near the Chikhli area close to Washim city, put into a car and abducted."
-   }
-  },
-  {
-   "id": "chamba-chuwari-nag-bintru-road-rahul-sherpur-bike-accident-death-gothana-nal-december-23-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chamba-chuwari-nag-bintru-road-rahul-sherpur-bike-accident-death-gothana-nal-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chamba-chuwari-nag-bintru-road-rahul-sherpur-bike-accident-death-gothana-nal-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chamba-chuwari-nag-bintru-road-rahul-sherpur-bike-accident-death-gothana-nal-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T15:27:50+05:30",
-   "district": "Chamba",
-   "state": "Himachal Pradesh",
-   "hi": {
-    "title": "चंबा के चुवाड़ी-नाग बिंतरू मार्ग पर बाइक हादसे में शेरपुर के राहुल की मौत, गोठाना नाल के पास मिला शव",
-    "summary": "हिमाचल प्रदेश के चंबा जिले में बुधवार सुबह चुवाड़ी-नाग बिंतरू मार्ग पर गोठाना नाल के पास बाइक हादसे में शेरपुर निवासी राहुल की मौत हो गई। मार्ग से गुजर रहे राहगीरों ने क्षतिग्रस्त बाइक के पास युवक को पड़ा देखा और पुलिस को सूचना दी। पुलिस ने शव कब्जे में लेकर पोस्टमार्टम के लिए भेज दिया है। हादसा किन परिस्थितियों में हुआ, यह अभी स्पष्ट नहीं है। पुलिस अधीक्षक विजय सकलानी ने कहा कि जांच पूरी होने के बाद ही दुर्घटना के वास्तविक कारण पता चलेंगे।"
-   },
-   "en": {
-    "title": "Sherpur youth Rahul dies in bike accident on Chuwari-Nag Bintru road in Chamba, body found near Gothana Nal",
-    "summary": "A youth from Sherpur, Rahul, died in a bike accident near Gothana Nal on the Chuwari-Nag Bintru road in Himachal Pradesh's Chamba district on Wednesday morning. Passersby saw the youth lying near the damaged bike and informed the police. Police took the body into custody and sent it for post-mortem. The circumstances in which the accident happened are not yet clear. Superintendent of Police Vijay Saklani said the real causes of the accident will be known only after the investigation is complete."
    }
   }
  ]
