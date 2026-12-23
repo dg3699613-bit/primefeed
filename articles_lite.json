@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-23T19:28:19+05:30",
+ "updatedAt": "2026-12-23T19:38:31+05:30",
  "articles": [
+  {
+   "id": "kargil-iaf-an32-airlifts-27-stranded-passengers-srinagar-zojila-pass-snowfall-december-23-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Kargil",
+   "state": "Ladakh",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kargil-iaf-an32-airlifts-27-stranded-passengers-srinagar-zojila-pass-snowfall-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kargil-iaf-an32-airlifts-27-stranded-passengers-srinagar-zojila-pass-snowfall-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kargil-iaf-an32-airlifts-27-stranded-passengers-srinagar-zojila-pass-snowfall-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T19:38:31+05:30",
+   "hi": {
+    "title": "जोजिला दर्रा बंद होने पर वायुसेना ने कारगिल से 27 फंसे यात्रियों को श्रीनगर पहुंचाया, एएन-32 ने भरी 2 उड़ानें",
+    "summary": "बर्फबारी से श्रीनगर-लेह राजमार्ग पर जोजिला दर्रा बंद होने के बाद भारतीय वायुसेना ने बुधवार को कारगिल से 27 फंसे यात्रियों को एएन-32 विमान की 2 उड़ानों से श्रीनगर पहुंचाया। इनमें मरीज, छात्र, मजदूर और बुजुर्ग शामिल थे। सीमा सड़क संगठन का कहना है कि दर्रे से बर्फ हटाकर रास्ता खोलने में करीब 48 घंटे लग सकते हैं।"
+   },
+   "en": {
+    "title": "IAF airlifts 27 stranded passengers from Kargil to Srinagar in two AN-32 sorties as snowfall shuts Zojila Pass",
+    "summary": "After snowfall shut the Zojila Pass on the Srinagar-Leh highway, the Indian Air Force on Wednesday airlifted 27 stranded passengers from Kargil to Srinagar in two AN-32 sorties. Those evacuated included medical patients, students, labourers and elderly citizens. The Border Roads Organisation says clearing the snow and reopening the pass may take about 48 hours."
+   }
+  },
+  {
+   "id": "manipur-two-mlas-sheikh-noorul-hassan-sapam-nishikanta-join-bjp-imphal-december-23-2026",
+   "category": "Politics",
+   "sub": "BJP",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/manipur-two-mlas-sheikh-noorul-hassan-sapam-nishikanta-join-bjp-imphal-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-two-mlas-sheikh-noorul-hassan-sapam-nishikanta-join-bjp-imphal-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-two-mlas-sheikh-noorul-hassan-sapam-nishikanta-join-bjp-imphal-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-23T19:38:31+05:30",
+   "hi": {
+    "title": "मणिपुर के 2 विधायक भाजपा में शामिल, एनपीपी के शेख नूरुल हसन और निर्दलीय सपाम निशिकांता ने थामा दामन",
+    "summary": "मणिपुर में अगले साल होने वाले विधानसभा चुनाव से पहले केशेत्रिगाओ के एनपीपी विधायक शेख नूरुल हसन और केशामथोंग के निर्दलीय विधायक सपाम निशिकांता सिंह बुधवार को इम्फाल में भाजपा में शामिल हो गए। कार्यक्रम में मुख्यमंत्री युमनाम खेमचंद सिंह, केंद्रीय मंत्री नित्यानंद राय और भाजपा के राष्ट्रीय प्रवक्ता संबित पात्रा मौजूद थे।"
+   },
+   "en": {
+    "title": "Two Manipur MLAs join BJP in Imphal: NPP's Sheikh Noorul Hassan and Independent Sapam Nishikanta switch sides",
+    "summary": "Ahead of next year's Manipur Assembly election, NPP MLA Sheikh Noorul Hassan of Kshetrigao and Independent MLA Sapam Nishikanta Singh of Keishamthong joined the BJP in Imphal on Wednesday. Chief Minister Yumnam Khemchand Singh, Union minister Nityanand Rai and BJP national spokesperson Sambit Patra were present at the programme."
+   }
+  },
   {
    "id": "bahraich-geeta-imran-bodies-found-separate-trees-family-opposition-police-suspect-suicide-december-23-2026",
    "category": "Crime & Law",
@@ -3331,50 +3375,6 @@
    "en": {
     "title": "After Ajmer court firing, Bar Council of Rajasthan passes five proposals, seeks police force in courts and Advocate Protection Act",
     "summary": "The Bar Council of Rajasthan unanimously passed five proposals at an emergency meeting. It also decided to give Rs 1 lakh as financial assistance to injured advocate Mohammad."
-   }
-  },
-  {
-   "id": "kanyakumari-kalaiselvi-andiappan-srinagar-kanyakumari-cycle-4000-km-after-major-surgery-december-9-2026",
-   "category": "State & Local",
-   "sub": "South India",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Kanyakumari",
-   "state": "Tamil Nadu",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kanyakumari-kalaiselvi-andiappan-srinagar-kanyakumari-cycle-4000-km-after-major-surgery-december-9-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanyakumari-kalaiselvi-andiappan-srinagar-kanyakumari-cycle-4000-km-after-major-surgery-december-9-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanyakumari-kalaiselvi-andiappan-srinagar-kanyakumari-cycle-4000-km-after-major-surgery-december-9-2026-en.mp3",
-   "publishedAt": "2026-12-23T06:47:47+05:30",
-   "hi": {
-    "title": "बड़ी सर्जरी के कुछ महीने बाद श्रीनगर से कन्याकुमारी तक साइकिल चलाकर पहुंचीं हैदराबाद की कलैसेल्वी",
-    "summary": "गर्भाशय और अंडाशय निकालने की बड़ी सर्जरी के 3 महीने बाद साइकिल पर लौटीं हैदराबाद की कलैसेल्वी अंडियप्पन ने 21 दिन में श्रीनगर से कन्याकुमारी तक का सफर पूरा किया। 10 साइकिल सवारों के दल में वह अकेली महिला थीं और 9 दिसंबर को देश के दक्षिणी छोर कन्याकुमारी पहुंचीं।"
-   },
-   "en": {
-    "title": "Months after major surgery, Hyderabad's Kalaiselvi cycles from Srinagar to Kanyakumari",
-    "summary": "Three months after surgery to remove her uterus and ovaries, Hyderabad resident Kalaiselvi Andiappan was back on a cycle. She then rode from Srinagar to Kanyakumari in 21 days, the only woman among 10 riders, reaching India's southern tip on December 9."
-   }
-  },
-  {
-   "id": "shah-rukh-khan-king-advance-booking-rs-44-29-crore-four-days-december-24-release-2026",
-   "category": "Entertainment",
-   "sub": "Bollywood",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/shah-rukh-khan-king-advance-booking-rs-44-29-crore-four-days-december-24-release-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shah-rukh-khan-king-advance-booking-rs-44-29-crore-four-days-december-24-release-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shah-rukh-khan-king-advance-booking-rs-44-29-crore-four-days-december-24-release-2026-en.mp3",
-   "publishedAt": "2026-12-23T06:47:47+05:30",
-   "hi": {
-    "title": "रिलीज से पहले ही शाहरुख खान की किंग की एडवांस बुकिंग 44.29 करोड़ रुपये के पार, पहले 4 दिन के टिकट बिक रहे हैं",
-    "summary": "शाहरुख खान की फिल्म किंग 24 दिसंबर को सिनेमाघरों में आएगी, लेकिन टिकट खिड़की पहले ही गर्म है। ट्रेड अनुमानों के मुताबिक भारत में पहले 4 दिन की एडवांस बुकिंग ब्लॉक सीटों समेत 44.29 करोड़ रुपये ग्रॉस के पार पहुंच गई है, जिसमें पहले दिन का हिस्सा 19.27 करोड़ रुपये है।"
-   },
-   "en": {
-    "title": "Shah Rukh Khan's King crosses Rs 44.29 crore in advance booking before December 24 release",
-    "summary": "Shah Rukh Khan's King opens in theatres on December 24, but the ticket counters are already busy. Trade estimates put India's four-day advance booking at over Rs 44.29 crore gross including blocked seats, with the opening day alone at Rs 19.27 crore."
    }
   }
  ]
