@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-24T20:43:00+05:30",
+ "updatedAt": "2026-12-24T20:52:36+05:30",
  "articles": [
+  {
+   "id": "north-garo-hills-14-metric-tonnes-ginger-odisha-42-farmers-rs-40-per-kg-december-24-2026",
+   "category": "Agriculture",
+   "sub": "Crops",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "North Garo Hills",
+   "state": "Meghalaya",
+   "hi": {
+    "title": "नॉर्थ गारो हिल्स के 42 किसानों की 14 मीट्रिक टन अदरक ओडिशा रवाना, 40 रुपये प्रति किलो तय दाम मिला",
+    "summary": "मेघालय के नॉर्थ गारो हिल्स जिले के खारखूटा से गुरुवार को 14 मीट्रिक टन ताजा अदरक की खेप ओडिशा के लिए रवाना की गई। डिजाको एग्रो फार्मर प्रोड्यूसर कंपनी के जरिए 42 किसानों से 40 रुपये प्रति किलो के तय दाम पर खरीदी गई यह अदरक ओडिशा की अरिहंत एंटरप्राइज को भेजी जा रही है। इस पहल को एमएनआरईडीए और एशियाई विकास बैंक का सहयोग मिला है।"
+   },
+   "en": {
+    "title": "14 metric tonnes of ginger from 42 North Garo Hills farmers sent to Odisha at fixed Rs 40 per kg",
+    "summary": "A consignment of 14 metric tonnes of fresh ginger was flagged off from Kharkhoota in Meghalaya's North Garo Hills district to Odisha on Thursday. Procured from 42 farmers at a fixed price of Rs 40 per kg through the Dijako Agro Farmer Producer Company, the ginger is being supplied to Arihant Enterprise in Odisha. The initiative is supported by MNREDA and the Asian Development Bank."
+   },
+   "publishedAt": "2026-12-24T20:52:36+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/north-garo-hills-14-metric-tonnes-ginger-odisha-42-farmers-rs-40-per-kg-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-garo-hills-14-metric-tonnes-ginger-odisha-42-farmers-rs-40-per-kg-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/north-garo-hills-14-metric-tonnes-ginger-odisha-42-farmers-rs-40-per-kg-december-24-2026-en.mp3"
+  },
+  {
+   "id": "ishan-kishan-breaks-mohammad-rizwan-record-most-t20i-runs-calendar-year-1327-december-24-2026",
+   "category": "Cricket & Sports",
+   "sub": "Cricket",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "ईशान किशन ने तोड़ा मोहम्मद रिजवान का रिकॉर्ड, एक साल में सबसे ज्यादा टी20 अंतरराष्ट्रीय रन बनाने वाले बल्लेबाज बने",
+    "summary": "कटक में श्रीलंका के खिलाफ दूसरे टी20 अंतरराष्ट्रीय मैच में ईशान किशन ने एक कैलेंडर वर्ष में सबसे ज्यादा टी20 अंतरराष्ट्रीय रन बनाने का रिकॉर्ड अपने नाम कर लिया। 66 रन पर पहुंचते ही उनके 2026 में 1,327 रन पूरे हो गए और उन्होंने पाकिस्तान के मोहम्मद रिजवान के 2021 में बनाए 1,326 रनों को पीछे छोड़ दिया। यह रिकॉर्ड पूर्ण सदस्य देशों के बल्लेबाजों के बीच बना है।"
+   },
+   "en": {
+    "title": "Ishan Kishan breaks Mohammad Rizwan's record, becomes batter with most T20I runs in a calendar year",
+    "summary": "Ishan Kishan set the record for the most T20I runs in a calendar year during the second T20I against Sri Lanka in Cuttack. On reaching 66, his tally for 2026 rose to 1,327 runs, taking him past Pakistan's Mohammad Rizwan, who had scored 1,326 runs in 2021. The record is for batters from Full Member nations."
+   },
+   "publishedAt": "2026-12-24T20:52:36+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ishan-kishan-breaks-mohammad-rizwan-record-most-t20i-runs-calendar-year-1327-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ishan-kishan-breaks-mohammad-rizwan-record-most-t20i-runs-calendar-year-1327-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ishan-kishan-breaks-mohammad-rizwan-record-most-t20i-runs-calendar-year-1327-december-24-2026-en.mp3"
+  },
   {
    "id": "nadia-school-van-crash-lorry-driver-rubel-sheikh-10-days-police-custody-mosharaf-14-days-judicial-december-24-2026",
    "category": "Crime & Law",
@@ -3329,52 +3373,6 @@
    "en": {
     "title": "Sirohi collector orders crackdown on illegal mining and encroachment, rural camps from January 2",
     "summary": "Sirohi District Collector Rohitashva Singh Tomar has ordered strict action against illegal mining and encroachments on grazing and public land, time-bound disposal of Sampark Portal cases, and early completion of the Oran and wetland survey. Rural problem-resolution camps will begin on January 2, 2027."
-   }
-  },
-  {
-   "id": "dhanbad-bird-flu-confirmed-dead-crows-h5n1-jharkhand-alert-poultry-3-km-destroyed-december-23-2026",
-   "category": "Health",
-   "sub": "Diseases",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-24T07:57:47+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dhanbad-bird-flu-confirmed-dead-crows-h5n1-jharkhand-alert-poultry-3-km-destroyed-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhanbad-bird-flu-confirmed-dead-crows-h5n1-jharkhand-alert-poultry-3-km-destroyed-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhanbad-bird-flu-confirmed-dead-crows-h5n1-jharkhand-alert-poultry-3-km-destroyed-december-23-2026-en.mp3",
-   "district": "Dhanbad",
-   "state": "Jharkhand",
-   "hi": {
-    "title": "धनबाद में कौवों में बर्ड फ्लू की पुष्टि, झारखंड में अलर्ट, 3 किलोमीटर के दायरे की मुर्गियां-अंडे नष्ट होंगे",
-    "summary": "धनबाद के सीएसआईआर-सिंफर और आईआईटी-आईएसएम परिसरों में मिले मृत कौवों के दोनों नमूनों में एच5एन1 वायरस की पुष्टि हुई है। पूरे झारखंड में अलर्ट जारी है, रैपिड रिस्पांस टीमें बनाई गई हैं और संक्रमित क्षेत्र के 3 किलोमीटर के दायरे की मुर्गियां व अंडे नष्ट किए जाएंगे।"
-   },
-   "en": {
-    "title": "Bird flu confirmed in Dhanbad crows, Jharkhand on alert, poultry within 3 km to be destroyed",
-    "summary": "H5N1 virus has been confirmed in both samples from dead crows found on the CSIR-CIMFR and IIT (ISM) campuses in Dhanbad. An alert has been issued across Jharkhand, rapid response teams have been formed, and poultry and eggs within 3 kilometres of the infected area will be destroyed."
-   }
-  },
-  {
-   "id": "east-jaintia-hills-ksu-43-79-per-cent-poverty-10-cement-factories-shree-cement-december-23-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "East Jaintia Hills",
-   "state": "Meghalaya",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/east-jaintia-hills-ksu-43-79-per-cent-poverty-10-cement-factories-shree-cement-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-jaintia-hills-ksu-43-79-per-cent-poverty-10-cement-factories-shree-cement-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-jaintia-hills-ksu-43-79-per-cent-poverty-10-cement-factories-shree-cement-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-24T07:46:21+05:30",
-   "hi": {
-    "title": "10 सीमेंट फैक्ट्रियां, फिर भी 43.79% लोग गरीबी में: ईस्ट जयंतिया हिल्स को क्या मिला, KSU का सवाल",
-    "summary": "ईस्ट जयंतिया हिल्स में करीब 10 सीमेंट फैक्ट्रियों के बावजूद 43.79% आबादी बहुआयामी गरीबी में है। KSU ने विधायक के जनसमर्थन दावे पर सवाल उठाकर कंपनियों से नौकरियों और राजस्व का हिसाब मांगा है।"
-   },
-   "en": {
-    "title": "10 cement factories, yet 43.79% in poverty: KSU asks what East Jaintia Hills gained",
-    "summary": "Nearly 10 cement factories run in East Jaintia Hills, yet 43.79 per cent of its people live in multidimensional poverty. The KSU has questioned the MLA's claim of public support for Shree Cement and demanded job and revenue details from the companies."
    }
   }
  ]
