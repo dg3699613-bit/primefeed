@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-24T11:27:51+05:30",
+ "updatedAt": "2026-12-24T11:37:21+05:30",
  "articles": [
+  {
+   "id": "solan-baddi-new-model-public-school-bus-brake-failure-overturns-children-injured-girl-referred-pgi-december-24-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Solan",
+   "state": "Himachal Pradesh",
+   "hi": {
+    "title": "बद्दी में ब्रेक फेल होने से पलटी स्कूल बस, कई बच्चे घायल, गंभीर बच्ची पीजीआई चंडीगढ़ रेफर",
+    "summary": "हिमाचल प्रदेश के सोलन जिले के बद्दी में हरिपुर-कोटला रोड पर न्यू मॉडल पब्लिक स्कूल बरोटीवाला की बस ब्रेक फेल होने से पलट गई। बस में करीब 15 से 20 बच्चे सवार थे। कई बच्चों को चोटें आईं और गंभीर रूप से घायल एक बच्ची को प्राथमिक उपचार के बाद पीजीआई चंडीगढ़ रेफर किया गया है।"
+   },
+   "en": {
+    "title": "School bus overturns after brake failure in Baddi, several children injured, seriously hurt girl referred to PGI Chandigarh",
+    "summary": "A New Model Public School bus from Barotiwala overturned on the Haripur-Kotla road in Baddi, Solan district, after its brakes reportedly failed. Around 15 to 20 children were on board. Several children were injured and a seriously hurt girl was referred to PGI Chandigarh after first aid."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/solan-baddi-new-model-public-school-bus-brake-failure-overturns-children-injured-girl-referred-pgi-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/solan-baddi-new-model-public-school-bus-brake-failure-overturns-children-injured-girl-referred-pgi-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/solan-baddi-new-model-public-school-bus-brake-failure-overturns-children-injured-girl-referred-pgi-december-24-2026-en.mp3",
+   "publishedAt": "2026-12-24T11:37:21+05:30"
+  },
+  {
+   "id": "sunny-leone-pa-rs-10-crore-extortion-threat-caller-ritik-boxer-claims-bishnoi-gang-link-no-fir-december-24-2026",
+   "category": "Entertainment",
+   "sub": "Bollywood",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "सनी लियोनी के पीए को 10 करोड़ की फिरौती की धमकी, कॉलर ने खुद को बिश्नोई गैंग का रितिक बॉक्सर बताया, अभी एफआईआर नहीं",
+    "summary": "बॉलीवुड अभिनेत्री सनी लियोनी के पर्सनल असिस्टेंट को 10 करोड़ रुपये की फिरौती की धमकी मिली है। कॉलर ने खुद को लॉरेंस बिश्नोई गैंग से जुड़ा रितिक बॉक्सर बताया। मुंबई पुलिस कॉलर की पहचान और उसके दावे की जांच कर रही है, अभी इस मामले में कोई एफआईआर दर्ज नहीं हुई है।"
+   },
+   "en": {
+    "title": "Sunny Leone's PA gets Rs 10 crore extortion threat, caller claims to be Bishnoi gang's Ritik Boxer, no FIR yet",
+    "summary": "Bollywood actor Sunny Leone's personal assistant has received an extortion threat demanding Rs 10 crore. The caller identified himself as Ritik Boxer and claimed links with the Lawrence Bishnoi gang. Mumbai Police are verifying the caller's identity and his claim, and no FIR has been registered so far."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sunny-leone-pa-rs-10-crore-extortion-threat-caller-ritik-boxer-claims-bishnoi-gang-link-no-fir-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sunny-leone-pa-rs-10-crore-extortion-threat-caller-ritik-boxer-claims-bishnoi-gang-link-no-fir-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sunny-leone-pa-rs-10-crore-extortion-threat-caller-ritik-boxer-claims-bishnoi-gang-link-no-fir-december-24-2026-en.mp3",
+   "publishedAt": "2026-12-24T11:37:21+05:30"
+  },
   {
    "id": "sambalpur-khinda-codeine-cough-syrup-smuggler-shot-leg-police-encounter-12-cartons-seized-december-24-2026",
    "category": "Crime & Law",
@@ -3320,52 +3364,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lower-subansiri-habung-lapung-takes-charge-deputy-commissioner-oli-perme-18-month-tenure-december-23-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lower-subansiri-habung-lapung-takes-charge-deputy-commissioner-oli-perme-18-month-tenure-december-23-2026-en.mp3",
    "publishedAt": "2026-12-23T22:28:45+05:30"
-  },
-  {
-   "id": "malda-chanchal-si-bhaskar-ghosh-suspended-lokayukta-midnight-raid-woman-mobile-december-23-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Malda",
-   "state": "West Bengal",
-   "hi": {
-    "title": "मालदा में आधी रात को महिला के घर छापा मारने वाले एसआई भास्कर घोष सस्पेंड, लोकायुक्त की जांच में खुली पोल",
-    "summary": "मालदा के चांचल थाने में तैनात सब-इंस्पेक्टर भास्कर घोष को सस्पेंड कर दिया गया है। उन पर आरोप है कि उन्होंने बिना अनुमति आधी रात को एक महिला के घर तलाशी ली और जब्ती सूची बनाए बिना उसका मोबाइल फोन ले गए। लोकायुक्त के आदेश पर हुई जांच में आरोप सही पाए गए।"
-   },
-   "en": {
-    "title": "Malda SI Bhaskar Ghosh suspended after Lokayukta probe into midnight raid on woman's home",
-    "summary": "Sub-inspector Bhaskar Ghosh, attached to Chanchal police station in Malda, has been suspended after a Lokayukta-ordered probe found he had raided a woman's home around midnight without authorisation and taken her mobile phone without preparing a seizure list. Departmental proceedings have also begun against him."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/malda-chanchal-si-bhaskar-ghosh-suspended-lokayukta-midnight-raid-woman-mobile-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/malda-chanchal-si-bhaskar-ghosh-suspended-lokayukta-midnight-raid-woman-mobile-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/malda-chanchal-si-bhaskar-ghosh-suspended-lokayukta-midnight-raid-woman-mobile-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T22:28:45+05:30"
-  },
-  {
-   "id": "pathanamthitta-sabarimala-tirupati-model-advance-booking-cm-satheesan-113956-pilgrims-december-23-2026",
-   "category": "Dharm-Astrology",
-   "sub": "Mandir & Teerth",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Pathanamthitta",
-   "state": "Kerala",
-   "hi": {
-    "title": "सबरीमाला में 1 दिन में 1,13,956 श्रद्धालु, मुख्यमंत्री सतीशन बोले- अब तिरुपति मॉडल पर होगा विचार, सिर्फ बुकिंग वालों को मिलेगी एंट्री",
-    "summary": "केरल के मुख्यमंत्री वी. डी. सतीशन ने सबरीमाला में अभूतपूर्व भीड़ को लेकर कहा कि सरकार तिरुपति मॉडल की तरह सिर्फ अग्रिम बुकिंग वाले श्रद्धालुओं को ऊपर जाने देने की व्यवस्था पर विचार कर रही है। 14 दिसंबर को 1,13,956 श्रद्धालु 18 पवित्र सीढ़ियां चढ़े, जबकि पिछले साल इसी दिन यह संख्या 65,632 थी।"
-   },
-   "en": {
-    "title": "1,13,956 pilgrims at Sabarimala in a day, CM Satheesan says Tirupati model under study, only booked pilgrims may be allowed up",
-    "summary": "Kerala Chief Minister V. D. Satheesan said the government is examining a Tirupati-style system under which only pilgrims with advance bookings would be allowed up to Sabarimala, after an unprecedented rush this season. On December 14, 1,13,956 pilgrims climbed the 18 holy steps, against 65,632 on the same day last year."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pathanamthitta-sabarimala-tirupati-model-advance-booking-cm-satheesan-113956-pilgrims-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pathanamthitta-sabarimala-tirupati-model-advance-booking-cm-satheesan-113956-pilgrims-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pathanamthitta-sabarimala-tirupati-model-advance-booking-cm-satheesan-113956-pilgrims-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T22:20:06+05:30"
   }
  ]
 }
