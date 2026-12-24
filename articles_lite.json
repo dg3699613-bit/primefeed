@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-24T07:18:04+05:30",
+ "updatedAt": "2026-12-24T07:32:40+05:30",
  "articles": [
+  {
+   "id": "ri-bhoi-meghalaya-police-404-constables-43rd-batch-passing-out-umran-december-23-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Ri Bhoi",
+   "state": "Meghalaya",
+   "hi": {
+    "title": "मेघालय पुलिस में 404 नए कांस्टेबल शामिल, उमरान में 43वें बैच की पासिंग आउट परेड",
+    "summary": "री भोई जिले के उमरान स्थित मेघालय पुलिस अकादमी में बुधवार को 43वें बैच के 404 भर्ती कांस्टेबल प्रशिक्षण पूरा कर पुलिस बल में शामिल हुए। मुख्यमंत्री कॉनराड के संगमा ने परेड की सलामी ली और नए जवानों से हर नागरिक के साथ निष्पक्षता और सम्मान से पेश आने को कहा।"
+   },
+   "en": {
+    "title": "404 new constables join Meghalaya Police as 43rd batch passes out at Umran",
+    "summary": "A total of 404 recruit constables of the 43rd batch completed their training and joined the Meghalaya Police at a passing out parade at Umran in Ri Bhoi district on Wednesday. Chief Minister Conrad K. Sangma reviewed the parade and asked the new personnel to treat every citizen with fairness and dignity."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ri-bhoi-meghalaya-police-404-constables-43rd-batch-passing-out-umran-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ri-bhoi-meghalaya-police-404-constables-43rd-batch-passing-out-umran-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ri-bhoi-meghalaya-police-404-constables-43rd-batch-passing-out-umran-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-24T07:32:40+05:30"
+  },
+  {
+   "id": "delhi-dense-fog-red-alert-11-districts-igi-airport-advisory-flights-december-24-2026",
+   "category": "Weather",
+   "sub": "IMD Alerts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "दिल्ली में घने कोहरे का रेड अलर्ट, आईजीआई एयरपोर्ट पर उड़ानें प्रभावित, यात्रियों को एडवाइजरी",
+    "summary": "दिल्ली-एनसीआर गुरुवार सुबह घने कोहरे की चादर में लिपटा रहा। मौसम विभाग ने दिल्ली के 11 जिलों में घने से बहुत घने कोहरे का रेड अलर्ट जारी किया है, जबकि आईजीआई एयरपोर्ट और एयर इंडिया व इंडिगो ने यात्रियों को घर से निकलने से पहले उड़ान की स्थिति जांचने की सलाह दी है।"
+   },
+   "en": {
+    "title": "Red alert for dense fog in Delhi, flights hit at IGI Airport, advisories issued",
+    "summary": "Delhi-NCR woke up under a thick blanket of dense fog on Thursday. The IMD has issued a red alert for dense to very dense fog across 11 districts of Delhi, while Delhi Airport, Air India and IndiGo have advised passengers to check their flight status before leaving for the airport."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-dense-fog-red-alert-11-districts-igi-airport-advisory-flights-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-dense-fog-red-alert-11-districts-igi-airport-advisory-flights-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-dense-fog-red-alert-11-districts-igi-airport-advisory-flights-december-24-2026-en.mp3",
+   "publishedAt": "2026-12-24T07:32:40+05:30"
+  },
   {
    "id": "imphal-west-manipur-pm-vikas-launch-3020-artisans-nine-traditional-crafts-december-23-2026",
    "category": "Government Schemes",
@@ -3326,50 +3370,6 @@
     "title": "PM Modi hugs Mohammed Shami in Hapur, pacer says politics question will be clear in due course",
     "summary": "Prime Minister Narendra Modi hugged fast bowler Mohammed Shami at the Chaudhary Charan Singh 125th birth anniversary event in Noorpur, Hapur. Shami neither confirmed nor denied speculation about joining the Rashtriya Lok Dal and contesting the 2027 Assembly elections, saying things will be made clear in due course."
    }
-  },
-  {
-   "id": "hailakandi-railway-station-auto-driver-abed-ahmed-laskar-murder-accused-kaidul-alam-hunt-december-23-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "हैलाकांडी रेलवे स्टेशन पर ऑटो चालक की हत्या, आरोपी साथी चालक की तलाश में पुलिस",
-    "summary": "हैलाकांडी रेलवे स्टेशन की पार्किंग के पास मंगलवार देर रात ऑटो चालक आबेद अहमद लस्कर पर चाकू से हमला हुआ और अस्पताल ले जाते समय उनकी मौत हो गई। पुलिस ने आरोपी कैदुल आलम की पहचान कर ली है और उसकी तलाश जारी है।"
-   },
-   "en": {
-    "title": "Auto driver murdered at Hailakandi railway station, police hunt for accused fellow driver",
-    "summary": "Auto-rickshaw driver Abed Ahmed Laskar was allegedly stabbed near the parking area of Hailakandi railway station late on Tuesday night and died on the way to hospital. Police have identified the accused, Kaidul Alam, and a hunt is on for him."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hailakandi-railway-station-auto-driver-abed-ahmed-laskar-murder-accused-kaidul-alam-hunt-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hailakandi-railway-station-auto-driver-abed-ahmed-laskar-murder-accused-kaidul-alam-hunt-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hailakandi-railway-station-auto-driver-abed-ahmed-laskar-murder-accused-kaidul-alam-hunt-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T18:27:10+05:30",
-   "district": "Hailakandi",
-   "state": "Assam"
-  },
-  {
-   "id": "assam-matak-moran-autonomous-council-elections-january-9-2027-counting-january-11-december-23-2026",
-   "category": "Politics",
-   "sub": "Elections",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "असम में मटक और मोरान स्वायत्त परिषद चुनाव 9 जनवरी को, 60 सीटों पर मतदान, 11 जनवरी को गिनती",
-    "summary": "असम राज्य निर्वाचन आयोग ने मटक और मोरान स्वायत्त परिषदों के चुनाव का कार्यक्रम घोषित कर दिया है। दोनों परिषदों की 30-30 सीटों पर 9 जनवरी 2027 को मतदान होगा और 11 जनवरी को मतगणना होगी। नामांकन की आखिरी तारीख 30 दिसंबर है।"
-   },
-   "en": {
-    "title": "Assam Matak and Moran autonomous council elections on January 9, counting on January 11 for 60 seats",
-    "summary": "The Assam State Election Commission has announced the schedule for the Matak and Moran Autonomous Council elections. Polling for 30 seats each in the two councils will be held on January 9, 2027, with counting on January 11. The last date for nominations is December 30."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/assam-matak-moran-autonomous-council-elections-january-9-2027-counting-january-11-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/assam-matak-moran-autonomous-council-elections-january-9-2027-counting-january-11-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/assam-matak-moran-autonomous-council-elections-january-9-2027-counting-january-11-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T18:27:10+05:30"
   }
  ]
 }
