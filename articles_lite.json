@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-24T08:05:24+05:30",
+ "updatedAt": "2026-12-24T08:12:55+05:30",
  "articles": [
+  {
+   "id": "lakhimpur-kheri-bjp-leader-ram-shankar-shukla-dies-car-hits-tree-catches-fire-nephew-ladi-critical-december-23-2026",
+   "category": "State & Local",
+   "sub": "Uttar Pradesh",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Lakhimpur Kheri",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "लखीमपुर खीरी में पेड़ से टकराकर कार में लगी आग, भाजपा नेता राम शंकर शुक्ला की मौत, भतीजा समेत 2 गंभीर",
+    "summary": "गोला में पार्टी बैठक से लौट रहे पूर्व प्रधान और भाजपा नेता राम शंकर शुक्ला की कार बुधवार रात मोहम्मदी क्षेत्र में पेड़ से टकराकर आग का गोला बन गई। शुक्ला कार से बाहर नहीं निकल सके और उनकी मौत हो गई, जबकि उनके भतीजे शीलू और इंद्रजीत सिंह लाडी गंभीर रूप से झुलस गए।"
+   },
+   "en": {
+    "title": "BJP leader Ram Shankar Shukla dies as car hits tree and catches fire in Lakhimpur Kheri, two critical",
+    "summary": "Former village head and BJP leader Ram Shankar Shukla died on Wednesday night after his car hit a tree and burst into flames in the Mohammadi area while returning from a party meeting in Gola. His nephew Sheelu and Indrajeet Singh Ladi suffered serious burn injuries."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lakhimpur-kheri-bjp-leader-ram-shankar-shukla-dies-car-hits-tree-catches-fire-nephew-ladi-critical-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakhimpur-kheri-bjp-leader-ram-shankar-shukla-dies-car-hits-tree-catches-fire-nephew-ladi-critical-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakhimpur-kheri-bjp-leader-ram-shankar-shukla-dies-car-hits-tree-catches-fire-nephew-ladi-critical-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-24T08:12:55+05:30"
+  },
+  {
+   "id": "karimnagar-gangadhara-300000-year-old-palaeolithic-stone-axe-found-government-college-doorstop-december-23-2026",
+   "category": "Science",
+   "sub": "Research",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Karimnagar",
+   "state": "Telangana",
+   "hi": {
+    "title": "कॉलेज के दरवाजे पर टिका पत्थर निकला 3,00,000 साल पुरानी कुल्हाड़ी, करीमनगर के गंगाधरा में पहचान",
+    "summary": "करीमनगर जिले के गंगाधरा स्थित सरकारी जूनियर और डिग्री कॉलेज में दरवाजों को रोकने के लिए इस्तेमाल हो रहा एक पत्थर करीब 3,00,000 साल पुराने पुरापाषाण काल के औजार के रूप में पहचाना गया है। 4.44 किलो वजन की इस क्वार्ट्ज पत्थर की कुल्हाड़ी को विशेषज्ञों ने मध्य पुरापाषाण काल का बताया है।"
+   },
+   "en": {
+    "title": "Stone used as college doorstop identified as 300,000-year-old axe in Karimnagar's Gangadhara",
+    "summary": "A stone used to hold classroom doors at the government junior and degree college in Gangadhara, Karimnagar district, has been identified as a Palaeolithic tool about 300,000 years old. Experts have described the 4.44 kg quartz stone axe as belonging to the Middle Palaeolithic period."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/karimnagar-gangadhara-300000-year-old-palaeolithic-stone-axe-found-government-college-doorstop-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karimnagar-gangadhara-300000-year-old-palaeolithic-stone-axe-found-government-college-doorstop-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/karimnagar-gangadhara-300000-year-old-palaeolithic-stone-axe-found-government-college-doorstop-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-24T08:12:55+05:30"
+  },
   {
    "id": "mumbai-balaji-telefilms-accused-tushar-khokharia-shot-right-leg-police-firing-bhabha-hospital-december-24-2026",
    "category": "Crime & Law",
@@ -3328,50 +3374,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patna-ed-arrests-contractor-rishu-shri-beur-jail-bihar-tender-scam-money-laundering-december-23-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patna-ed-arrests-contractor-rishu-shri-beur-jail-bihar-tender-scam-money-laundering-december-23-2026-en.mp3",
    "publishedAt": "2026-12-23T19:17:31+05:30"
-  },
-  {
-   "id": "bhilwara-forest-minister-sanjay-sharma-panchayat-defeat-introspection-50-crore-saplings-target-december-23-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Bhilwara",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "भीलवाड़ा में वन मंत्री संजय शर्मा बोले, पंचायत चुनाव की हार चिंताजनक, पार्टी में गंभीर मंथन होगा; 5 साल में 50 करोड़ पौधों का लक्ष्य",
-    "summary": "राजस्थान के वन मंत्री संजय शर्मा बुधवार को भीलवाड़ा दौरे पर पहुंचे और हरणी महादेव स्मृति वन में पौधारोपण किया। उन्होंने पंचायती राज चुनाव में भाजपा की हार को चिंताजनक बताते हुए कहा कि परिणामों पर पार्टी में गंभीरता से मंथन किया जाएगा। मंत्री के मुताबिक प्रदेश में 3 साल में करीब 30 करोड़ पौधे लगाए जा चुके हैं और 5 साल में 50 करोड़ का लक्ष्य है।"
-   },
-   "en": {
-    "title": "In Bhilwara, Forest Minister Sanjay Sharma calls panchayat poll defeat worrying, says BJP will introspect; 50 crore saplings target in 5 years",
-    "summary": "Rajasthan Forest Minister Sanjay Sharma reached Bhilwara on Wednesday and planted a sapling at the Harni Mahadev Smriti Van. Calling the BJP's defeat in the Panchayati Raj elections worrying, he said the party would introspect seriously on the results. According to the minister, nearly 30 crore saplings have been planted in the state in 3 years, with a target of 50 crore in 5 years."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhilwara-forest-minister-sanjay-sharma-panchayat-defeat-introspection-50-crore-saplings-target-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhilwara-forest-minister-sanjay-sharma-panchayat-defeat-introspection-50-crore-saplings-target-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhilwara-forest-minister-sanjay-sharma-panchayat-defeat-introspection-50-crore-saplings-target-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T19:07:42+05:30"
-  },
-  {
-   "id": "naman-dhir-fined-15-percent-match-fee-demerit-point-icc-send-off-kamindu-mendis-rajkot-december-23-2026",
-   "category": "Cricket & Sports",
-   "sub": "Cricket",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "नमन धीर पर आईसीसी का एक्शन, मैच फीस का 15% जुर्माना और 1 डिमेरिट पॉइंट; कामिंदु मेंडिस को सेंड-ऑफ देना पड़ा भारी",
-    "summary": "भारत के ऑलराउंडर नमन धीर को राजकोट में श्रीलंका के खिलाफ पहले टी20 मैच में आचार संहिता के उल्लंघन पर मैच फीस का 15% जुर्माना लगाया गया है और उनके खाते में 1 डिमेरिट पॉइंट भी जुड़ा है। धीर ने कामिंदु मेंडिस को आउट करने के बाद उन्हें सेंड-ऑफ दिया था। उन्होंने गलती मान ली, इसलिए औपचारिक सुनवाई नहीं हुई।"
-   },
-   "en": {
-    "title": "ICC fines Naman Dhir 15% of match fee, adds demerit point for send-off to Kamindu Mendis in Rajkot T20I",
-    "summary": "India all-rounder Naman Dhir has been fined 15% of his match fee and handed one demerit point for breaching the ICC Code of Conduct during the first T20I against Sri Lanka in Rajkot. Dhir had given Kamindu Mendis a send-off after dismissing him. He admitted the offence, so no formal hearing was needed."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/naman-dhir-fined-15-percent-match-fee-demerit-point-icc-send-off-kamindu-mendis-rajkot-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/naman-dhir-fined-15-percent-match-fee-demerit-point-icc-send-off-kamindu-mendis-rajkot-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/naman-dhir-fined-15-percent-match-fee-demerit-point-icc-send-off-kamindu-mendis-rajkot-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T19:07:42+05:30"
   }
  ]
 }
