@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-24T09:48:15+05:30",
+ "updatedAt": "2026-12-24T09:57:25+05:30",
  "articles": [
+  {
+   "id": "hoshiarpur-mahilpur-class-8-student-manav-singh-killed-car-hits-bike-returning-with-milk-december-23-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Hoshiarpur",
+   "state": "Punjab",
+   "hi": {
+    "title": "दूध लेकर लौट रहे 8वीं के छात्र मानव सिंह की मौत, माहिलपुर में तेज रफ्तार कार ने बाइक को मारी टक्कर, कार पलटी",
+    "summary": "पंजाब के होशियारपुर जिले के माहिलपुर में बाजार से दूध लेकर लौट रहे 8वीं कक्षा के छात्र मानव सिंह की सड़क हादसे में मौत हो गई। पीछे से आई तेज रफ्तार कार ने उनकी बाइक को टक्कर मार दी, जिसमें बाइक चला रहे बलबीर सिंह गंभीर रूप से घायल हो गए और कार भी पलट गई।"
+   },
+   "en": {
+    "title": "Class 8 student Manav Singh killed as speeding car hits bike returning with milk in Mahilpur, Hoshiarpur; car overturns",
+    "summary": "Class 8 student Manav Singh died in a road accident in Mahilpur in Punjab's Hoshiarpur district while returning home with milk from the market. A speeding car hit the motorcycle from behind, seriously injuring rider Balbir Singh, and the car itself overturned."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hoshiarpur-mahilpur-class-8-student-manav-singh-killed-car-hits-bike-returning-with-milk-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hoshiarpur-mahilpur-class-8-student-manav-singh-killed-car-hits-bike-returning-with-milk-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hoshiarpur-mahilpur-class-8-student-manav-singh-killed-car-hits-bike-returning-with-milk-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-24T09:57:25+05:30"
+  },
+  {
+   "id": "durg-bhilai-mla-devendra-yadav-cross-firs-bjp-congress-clash-overnight-dharna-december-24-2026",
+   "category": "Politics",
+   "sub": "Elections",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Durg",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "भिलाई में भाजपा-कांग्रेस भिड़ंत पर दोनों पक्षों पर एफआईआर, विधायक देवेंद्र यादव समेत 4 पर केस, रातभर धरने के बाद सुबह दर्ज हुई कांग्रेस की रिपोर्ट",
+    "summary": "छत्तीसगढ़ के दुर्ग जिले के भिलाई में नगरीय निकाय चुनाव के मतदान के बाद भाजपा और कांग्रेस कार्यकर्ताओं की मारपीट के मामले में दोनों पक्षों के खिलाफ एफआईआर दर्ज हो गई है। भाजपा की शिकायत पर विधायक देवेंद्र यादव समेत 4 लोगों पर केस दर्ज हुआ, वहीं करीब 12 घंटे के धरने के बाद सुबह कांग्रेस पक्ष की रिपोर्ट भी दर्ज की गई।"
+   },
+   "en": {
+    "title": "Cross FIRs in Bhilai BJP-Congress clash: case against MLA Devendra Yadav and 3 others, Congress report filed in morning after overnight dharna",
+    "summary": "In Bhilai in Chhattisgarh's Durg district, FIRs have been registered against both sides in the clash between BJP and Congress workers after voting for urban local bodies. On the BJP's complaint, a case was registered against MLA Devendra Yadav and three others, while after a dharna of about 12 hours, the Congress side's report was also registered in the morning."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/durg-bhilai-mla-devendra-yadav-cross-firs-bjp-congress-clash-overnight-dharna-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/durg-bhilai-mla-devendra-yadav-cross-firs-bjp-congress-clash-overnight-dharna-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/durg-bhilai-mla-devendra-yadav-cross-firs-bjp-congress-clash-overnight-dharna-december-24-2026-en.mp3",
+   "publishedAt": "2026-12-24T09:57:25+05:30"
+  },
   {
    "id": "golaghat-numaligarh-daigrung-tea-estate-worker-dhiren-mura-seriously-injured-wild-animal-attack-december-23-2026",
    "category": "State & Local",
@@ -3322,52 +3368,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bihar-congress-rajesh-ram-alliance-rjd-over-no-confusion-sadaqat-ashram-december-23-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bihar-congress-rajesh-ram-alliance-rjd-over-no-confusion-sadaqat-ashram-december-23-2026-en.mp3",
    "publishedAt": "2026-12-23T21:00:39+05:30"
-  },
-  {
-   "id": "kollam-bird-flu-h5n1-1435-birds-culled-chadayamangalam-167-eggs-destroyed-december-23-2026",
-   "category": "Health",
-   "sub": "Diseases",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Kollam",
-   "state": "Kerala",
-   "hi": {
-    "title": "कोल्लम में बर्ड फ्लू के बाद पहले दिन 1435 पक्षी मारे गए, 167 अंडे और 215.5 किलो मुर्गी दाना भी नष्ट",
-    "summary": "केरल के कोल्लम जिले के चडयमंगलम में एच5एन1 बर्ड फ्लू की पुष्टि के बाद बुधवार को संक्रमण केंद्र के 1 किलोमीटर दायरे में 1435 पालतू पक्षी मारे गए। साथ में 167 अंडे और 215.5 किलो मुर्गी दाना नष्ट किया गया। 10 किलोमीटर के निगरानी क्षेत्र में मुर्गी, बत्तख और बटेर के मांस व अंडों की बिक्री पर रोक है।"
-   },
-   "en": {
-    "title": "1,435 birds culled on day one after bird flu confirmed in Kollam, 167 eggs and 215.5 kg feed destroyed",
-    "summary": "After H5N1 bird flu was confirmed at Chadayamangalam in Kerala's Kollam district, authorities on Wednesday culled 1,435 domestic birds within a 1-km radius of the epicentre. Alongside, 167 eggs and 215.5 kg of poultry feed were destroyed. Sale of chicken, duck and quail meat and eggs is banned in the 10-km surveillance zone."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kollam-bird-flu-h5n1-1435-birds-culled-chadayamangalam-167-eggs-destroyed-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kollam-bird-flu-h5n1-1435-birds-culled-chadayamangalam-167-eggs-destroyed-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kollam-bird-flu-h5n1-1435-birds-culled-chadayamangalam-167-eggs-destroyed-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T20:49:50+05:30"
-  },
-  {
-   "id": "leh-thoise-civil-airport-terminal-mou-15-acres-defence-land-nubra-valley-flights-december-23-2026",
-   "category": "Lifestyle",
-   "sub": "Travel",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Leh",
-   "state": "Ladakh",
-   "hi": {
-    "title": "नुब्रा घाटी को मिलेगी हवाई उड़ान: थोइस में सिविल एयरपोर्ट टर्मिनल के लिए 1.5 एकड़ रक्षा भूमि सौंपने का समझौता",
-    "summary": "लद्दाख के थोइस वायु सेना स्टेशन पर सिविल एयरपोर्ट टर्मिनल बनाने के लिए बुधवार को लेह में 4 पक्षों के बीच समझौता हुआ। इसके तहत 1.5 एकड़ रक्षा भूमि सौंपी जाएगी, जिससे नुब्रा घाटी में उड़ान योजना के तहत घरेलू उड़ानों का रास्ता खुलेगा।"
-   },
-   "en": {
-    "title": "Nubra Valley set for flights: MoU signed to hand over 1.5 acres of defence land for civil airport terminal at Thoise",
-    "summary": "A quadripartite MoU was signed in Leh on Wednesday to hand over 1.5 acres of defence land at Air Force Station Thoise for a civil airport terminal. The move paves the way for domestic flights to the Nubra Valley under the UDAN regional connectivity scheme."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/leh-thoise-civil-airport-terminal-mou-15-acres-defence-land-nubra-valley-flights-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/leh-thoise-civil-airport-terminal-mou-15-acres-defence-land-nubra-valley-flights-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/leh-thoise-civil-airport-terminal-mou-15-acres-defence-land-nubra-valley-flights-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T20:49:50+05:30"
   }
  ]
 }
