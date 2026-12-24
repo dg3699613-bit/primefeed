@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-24T19:11:19+05:30",
+ "updatedAt": "2026-12-24T19:12:56+05:30",
  "articles": [
+  {
+   "id": "kupwara-machil-three-month-old-infant-dies-snow-blocked-road-delayed-treatment-december-23-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Kupwara",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "कुपवाड़ा के माचिल में बर्फ से बंद सड़क के बीच 3 महीने के बच्चे की मौत, इलाज में देरी का आरोप",
+    "summary": "उत्तर कश्मीर के कुपवाड़ा जिले के माचिल इलाके में बुधवार को 3 महीने के बच्चे दनियाल की मौत हो गई। परिवार और स्थानीय लोगों का आरोप है कि भारी बर्फबारी से बंद सड़क के कारण बच्चे को समय पर अस्पताल नहीं पहुंचाया जा सका, जबकि प्रशासन का कहना है कि लगातार बर्फबारी और हिमस्खलन की चेतावनी के चलते बर्फ हटाने का काम रुका था।"
+   },
+   "en": {
+    "title": "3-month-old infant dies in Kupwara's snowbound Machil, residents blame blocked road for delayed treatment",
+    "summary": "A 3-month-old infant, Danyal, died on Wednesday in the remote Machil area of north Kashmir's Kupwara district. Residents allege the snow-blocked road prevented the family from reaching medical help in time, while the administration says snow clearance was suspended because of continuous snowfall and an avalanche warning."
+   },
+   "publishedAt": "2026-12-24T19:12:56+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kupwara-machil-three-month-old-infant-dies-snow-blocked-road-delayed-treatment-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kupwara-machil-three-month-old-infant-dies-snow-blocked-road-delayed-treatment-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kupwara-machil-three-month-old-infant-dies-snow-blocked-road-delayed-treatment-december-23-2026-en.mp3"
+  },
   {
    "id": "cachar-18-kg-yaba-tablets-rs-36-crore-seized-three-suspected-traffickers-arrested-rongpur-december-24-2026",
    "category": "Crime & Law",
@@ -3357,27 +3380,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/canada-removal-list-10883-indians-top-49495-cbsa-4970-removed-december-23-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/canada-removal-list-10883-indians-top-49495-cbsa-4970-removed-december-23-2026-en.mp3",
    "publishedAt": "2026-12-24T06:09:23+05:30"
-  },
-  {
-   "id": "afghanistan-airstrikes-pakistan-north-waziristan-60-present-retaliation-paktika-december-23-2026",
-   "category": "World",
-   "sub": "Pakistan",
-   "breaking": true,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "अफ़ग़ानिस्तान ने पाकिस्तान के उत्तरी वज़ीरिस्तान में हवाई हमले किए, 60 लोगों के मारे या घायल होने का दावा",
-    "summary": "अफ़ग़ानिस्तान के रक्षा मंत्रालय ने कहा है कि उसकी सेना ने पाकिस्तान के उत्तरी वज़ीरिस्तान में एक ठिकाने पर हवाई हमले किए। मंत्रालय के मुताबिक वहां करीब 60 लोग मौजूद थे, जिनमें से ज़्यादातर के मारे जाने या घायल होने की आशंका है। काबुल ने इसे पक्तिका में पाकिस्तानी हवाई हमलों का जवाब बताया है।"
-   },
-   "en": {
-    "title": "Afghanistan strikes facility in Pakistan's North Waziristan, says 60 present were mostly killed or wounded",
-    "summary": "Afghanistan's defence ministry said its forces carried out airstrikes on a facility in Pakistan's North Waziristan district. Around 60 people were present there and most were believed killed or wounded, the ministry said, calling the strikes retaliation for Pakistani airstrikes in Paktika province."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/afghanistan-airstrikes-pakistan-north-waziristan-60-present-retaliation-paktika-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/afghanistan-airstrikes-pakistan-north-waziristan-60-present-retaliation-paktika-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/afghanistan-airstrikes-pakistan-north-waziristan-60-present-retaliation-paktika-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-24T05:57:47+05:30"
   }
  ]
 }
