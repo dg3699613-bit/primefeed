@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-24T08:40:08+05:30",
+ "updatedAt": "2026-12-24T08:48:34+05:30",
  "articles": [
+  {
+   "id": "lakshadweep-kadmat-hartal-today-28-protesters-arrested-cargo-restrictions-december-24-2026",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Lakshadweep",
+   "state": "Lakshadweep",
+   "hi": {
+    "title": "लक्षद्वीप के कदमत में आज हड़ताल, कार्गो रोक के विरोध में 28 प्रदर्शनकारी गिरफ्तार, कवरत्ती में भी गिरफ्तारी",
+    "summary": "कार्गो जहाजों पर रोक के खिलाफ लक्षद्वीप में विरोध बुधवार को और तेज हो गया। कदमत द्वीप पर 28 लोगों को गिरफ्तार किया गया, जिसके विरोध में गुरुवार को द्वीपव्यापी हड़ताल का आह्वान किया गया है। कवरत्ती में भी करीब 9 प्रदर्शनकारियों को हिरासत में लिया गया।"
+   },
+   "en": {
+    "title": "Hartal in Lakshadweep's Kadmat today after 28 protesters arrested over cargo restrictions, arrests in Kavaratti too",
+    "summary": "Protests against cargo restrictions in Lakshadweep intensified on Wednesday. Police arrested 28 people on Kadmat island, prompting a call for an island-wide hartal on Thursday, while around nine protesters were also taken away in Kavaratti."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lakshadweep-kadmat-hartal-today-28-protesters-arrested-cargo-restrictions-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakshadweep-kadmat-hartal-today-28-protesters-arrested-cargo-restrictions-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakshadweep-kadmat-hartal-today-28-protesters-arrested-cargo-restrictions-december-24-2026-en.mp3",
+   "publishedAt": "2026-12-24T08:48:34+05:30"
+  },
+  {
+   "id": "strait-hormuz-four-tankers-fire-naval-mines-irgc-claim-december-23-2026",
+   "category": "World",
+   "sub": "Middle East",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "hi": {
+    "title": "होर्मुज जलडमरूमध्य में 4 तेल टैंकरों में आग का ईरान का दावा, नौसैनिक सुरंगों से टकराने की बात, अमेरिका से तनाव और बढ़ा",
+    "summary": "ईरान के इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स की नौसेना ने दावा किया है कि बुधवार को होर्मुज जलडमरूमध्य में 4 तेल टैंकर नौसैनिक सुरंगों से टकराकर आग की चपेट में आ गए। ईरान ने जहाजों को बिना तालमेल के जलडमरूमध्य पार न करने की चेतावनी दी है। जहाजों की पहचान और हताहतों की जानकारी सामने नहीं आई है।"
+   },
+   "en": {
+    "title": "Iran says 4 oil tankers caught fire after hitting naval mines in Strait of Hormuz, warns ships against unauthorised routes",
+    "summary": "Iran's Islamic Revolutionary Guard Corps Navy has claimed that four oil tankers caught fire after striking naval mines in the Strait of Hormuz on Wednesday. Iran has warned vessels against transiting the strait without coordination. The ships' identities and any casualties have not been disclosed."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/strait-hormuz-four-tankers-fire-naval-mines-irgc-claim-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/strait-hormuz-four-tankers-fire-naval-mines-irgc-claim-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/strait-hormuz-four-tankers-fire-naval-mines-irgc-claim-december-23-2026-en.mp3",
+   "publishedAt": "2026-12-24T08:48:34+05:30"
+  },
   {
    "id": "ayodhya-bikapur-cruiser-pickup-collision-five-karnataka-devotees-killed-15-injured-december-24-2026",
    "category": "State & Local",
@@ -705,7 +749,7 @@
    "category": "World",
    "sub": "Pakistan",
    "breaking": true,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "hi": {
     "title": "अफ़ग़ानिस्तान ने पाकिस्तान के उत्तरी वज़ीरिस्तान में हवाई हमले किए, 60 लोगों के मारे या घायल होने का दावा",
@@ -3326,52 +3370,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mysuru-south-karnataka-postal-region-headquarters-10-divisions-january-1-2027-december-23-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mysuru-south-karnataka-postal-region-headquarters-10-divisions-january-1-2027-december-23-2026-en.mp3",
    "publishedAt": "2026-12-23T19:57:42+05:30"
-  },
-  {
-   "id": "jhunjhunu-shankarlal-khatik-death-protest-market-bandh-call-december-24-trade-taxi-union-support-december-23-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Jhunjhunu",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "झुंझुनूं में बुजुर्ग की मौत पर दूसरे दिन भी धरना, 24 दिसंबर को शहर बंद का आह्वान; व्यापार संघ और टैक्सी यूनियन का समर्थन",
-    "summary": "झुंझुनूं के कर्बला मैदान में 70 वर्षीय शंकरलाल खटीक का शव मिलने के मामले में बीडीके अस्पताल की मोर्चरी के बाहर बुधवार को दूसरे दिन भी धरना जारी रहा। परिजनों और समाज के लोगों ने हत्या का आरोप लगाते हुए आरोपियों की गिरफ्तारी की मांग की और गुरुवार, 24 दिसंबर को शहर के बाजार बंद रखने का आह्वान किया। व्यापार संघ और टैक्सी यूनियन ने बंद को समर्थन दिया है।"
-   },
-   "en": {
-    "title": "Jhunjhunu protest over elderly man's death enters second day, market bandh called for December 24 with trade and taxi union support",
-    "summary": "The protest outside the mortuary of BDK Hospital in Jhunjhunu continued for a second day on Wednesday over the death of 70-year-old Shankarlal Khatik, whose body was found in Karbala Maidan. Family members and community representatives, alleging murder, demanded the arrest of the accused and called for a market bandh in the city on Thursday, December 24. The trade association and the taxi union have supported the bandh."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jhunjhunu-shankarlal-khatik-death-protest-market-bandh-call-december-24-trade-taxi-union-support-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jhunjhunu-shankarlal-khatik-death-protest-market-bandh-call-december-24-trade-taxi-union-support-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jhunjhunu-shankarlal-khatik-death-protest-market-bandh-call-december-24-trade-taxi-union-support-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T19:47:58+05:30"
-  },
-  {
-   "id": "kollam-port-customs-custodianship-approval-vizhinjam-satellite-port-passenger-vessels-december-23-2026",
-   "category": "State & Local",
-   "sub": "South India",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Kollam",
-   "state": "Kerala",
-   "hi": {
-    "title": "कोल्लम बंदरगाह को कस्टम कस्टोडियनशिप की मंजूरी, विझिंजम के सैटेलाइट पोर्ट बनने की दिशा में बड़ा कदम",
-    "summary": "केंद्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड ने कोल्लम बंदरगाह को कस्टोडियनशिप देने की मंजूरी दे दी है। कोच्चि के सीमा शुल्क आयुक्त (निवारक) ने यह मंजूरी केरल मैरीटाइम बोर्ड को दी है, जिससे बंदरगाह को कस्टोडियन कोड और इलेक्ट्रॉनिक डेटा इंटरचेंज कनेक्टिविटी पाने का रास्ता खुल गया है। इसे कोल्लम को विझिंजम अंतरराष्ट्रीय बंदरगाह के सैटेलाइट पोर्ट के रूप में विकसित करने की दिशा में महत्वपूर्ण कदम माना जा रहा है।"
-   },
-   "en": {
-    "title": "Kollam port gets Customs custodianship approval, a major step towards becoming Vizhinjam's satellite port",
-    "summary": "The Central Board of Indirect Taxes and Customs has granted approval to confer custodianship on Kollam port. The Commissioner of Customs (Preventive), Kochi, accorded the approval to the Kerala Maritime Board, paving the way for obtaining a custodian code and Electronic Data Interchange connectivity. The move is seen as a significant step towards developing Kollam as a satellite port for the Vizhinjam international seaport."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kollam-port-customs-custodianship-approval-vizhinjam-satellite-port-passenger-vessels-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kollam-port-customs-custodianship-approval-vizhinjam-satellite-port-passenger-vessels-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kollam-port-customs-custodianship-approval-vizhinjam-satellite-port-passenger-vessels-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T19:47:58+05:30"
   }
  ]
 }
