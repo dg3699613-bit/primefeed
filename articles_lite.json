@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-25T05:16:03+05:30",
+ "updatedAt": "2026-12-25T05:24:21+05:30",
  "articles": [
+  {
+   "id": "lakshadweep-administration-denies-blockade-cargo-eight-islands-december-24-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Lakshadweep",
+   "state": "Lakshadweep",
+   "hi": {
+    "title": "लक्षद्वीप पर 'नाकेबंदी' का आरोप खारिज, प्रशासन बोला- 8 द्वीपों पर सामान पहुंचा, रोक नहीं, सिर्फ नियम लगे हैं",
+    "summary": "प्रियंका गांधी के 'घेराबंदी' वाले आरोप के अगले दिन लक्षद्वीप प्रशासन ने कहा कि 19 से 22 दिसंबर के बीच 8 द्वीपों पर माल उतरा है। कांग्रेस का कहना है कि करीब 40 जहाज रुके हैं और 65,000 लोग समुद्री परिवहन पर निर्भर हैं।"
+   },
+   "en": {
+    "title": "Lakshadweep administration denies blockade, says cargo reached 8 islands and only rules were tightened",
+    "summary": "A day after Priyanka Gandhi alleged a siege, the Lakshadweep administration said cargo was handled on 8 islands between December 19 and 22. The Congress says about 40 vessels are held up and 65,000 people depend on sea transport."
+   },
+   "publishedAt": "2026-12-25T05:24:21+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lakshadweep-administration-denies-blockade-cargo-eight-islands-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakshadweep-administration-denies-blockade-cargo-eight-islands-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakshadweep-administration-denies-blockade-cargo-eight-islands-december-24-2026-en.mp3"
+  },
+  {
+   "id": "netherlands-court-bans-meta-smart-glasses-sales-privacy-100000-euros-penalty-december-24-2026",
+   "category": "Technology",
+   "sub": "Gadgets",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "नीदरलैंड में मेटा के स्मार्ट चश्मों की बिक्री पर रोक, कोर्ट बोला- छिपकर फिल्म बनाने का खतरा, रोज 100,000 यूरो जुर्माना लगेगा",
+    "summary": "एम्स्टर्डम की कोर्ट ने मेटा को नीदरलैंड में कैमरे वाले स्मार्ट चश्मे तुरंत बेचना बंद करने को कहा है। रिकॉर्डिंग से एआई को ट्रेन करने पर भी रोक है और 18 जनवरी से रोज 100,000 यूरो तक का जुर्माना लग सकता है। मेटा अपील करेगा।"
+   },
+   "en": {
+    "title": "Netherlands court bans Meta smart glasses sales over privacy, with 100,000 euros daily penalty",
+    "summary": "An Amsterdam court has told Meta to immediately stop selling its camera-equipped smart glasses in the Netherlands. Using recordings to train AI is also barred, with penalties of 100,000 euros a day from January 18. Meta will appeal."
+   },
+   "publishedAt": "2026-12-25T05:24:21+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/netherlands-court-bans-meta-smart-glasses-sales-privacy-100000-euros-penalty-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/netherlands-court-bans-meta-smart-glasses-sales-privacy-100000-euros-penalty-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/netherlands-court-bans-meta-smart-glasses-sales-privacy-100000-euros-penalty-december-24-2026-en.mp3"
+  },
   {
    "id": "shimla-christmas-rush-21000-vehicles-hotels-90-percent-occupancy-snowfall-forecast-december-25-2026",
    "category": "Lifestyle",
@@ -3314,52 +3358,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/udupi-malpe-fishermen-harbour-bandh-december-26-island-tourism-tender-protest-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/udupi-malpe-fishermen-harbour-bandh-december-26-island-tourism-tender-protest-december-24-2026-en.mp3",
    "publishedAt": "2026-12-24T16:45:27+05:30"
-  },
-  {
-   "id": "kochi-st-marys-cathedral-basilica-christmas-midnight-mass-returns-four-years-december-24-2026",
-   "category": "Dharm-Astrology",
-   "sub": "Katha & Dharm News",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Ernakulam",
-   "state": "Kerala",
-   "hi": {
-    "title": "कोच्चि के सेंट मैरी कैथेड्रल बेसिलिका में 4 साल बाद क्रिसमस की आधी रात की प्रार्थना, राफेल थट्टिल करेंगे नेतृत्व",
-    "summary": "एर्नाकुलम-अंगमाली आर्चडायोसिस की प्रमुख चर्च सेंट मैरी कैथेड्रल बेसिलिका में गुरुवार रात 11:30 बजे क्रिसमस की आधी रात की प्रार्थना होगी। प्रार्थना पद्धति को लेकर लंबे विवाद के बाद यह 4 साल में पहला पूर्ण क्रिसमस आयोजन है।"
-   },
-   "en": {
-    "title": "Christmas midnight Mass returns to Kochi's St Mary's Cathedral Basilica after 4 years, Raphael Thattil to lead",
-    "summary": "The Christmas midnight Mass will be held at 11:30 pm on Thursday at St Mary's Cathedral Basilica in Kochi, the seat of the Ernakulam-Angamaly Archdiocese. After a long dispute over the mode of Mass, this is the first full Christmas service there in 4 years."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kochi-st-marys-cathedral-basilica-christmas-midnight-mass-returns-four-years-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kochi-st-marys-cathedral-basilica-christmas-midnight-mass-returns-four-years-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kochi-st-marys-cathedral-basilica-christmas-midnight-mass-returns-four-years-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T16:45:27+05:30"
-  },
-  {
-   "id": "jamtara-yono-app-cyber-fraud-three-accused-arrested-8-mobiles-10-sim-cards-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Cyber Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Jamtara",
-   "state": "Jharkhand",
-   "hi": {
-    "title": "जामताड़ा में योनो ऐप चालू कराने के नाम पर ठगी का आरोप, 3 आरोपी गिरफ्तार, 8 मोबाइल और 10 सिम कार्ड बरामद",
-    "summary": "जामताड़ा साइबर पुलिस ने नारायणपुर थाना क्षेत्र के बियाजोरी गांव के पास पलाश की झाड़ियों में छापा मारकर 3 आरोपियों को गिरफ्तार किया है। पुलिस के मुताबिक आरोपी योनो ऐप चालू कराने के नाम पर लोगों से स्क्रीन शेयर करवाकर बैंक खातों से पैसे निकालते थे।"
-   },
-   "en": {
-    "title": "3 accused arrested in Jamtara over alleged YONO app cyber fraud, 8 mobiles and 10 SIM cards seized",
-    "summary": "Jamtara cyber police raided bushes near Biyajori village in the Narayanpur police station area and arrested 3 accused. Police say the accused allegedly got victims to share their phone screens on the pretext of activating the YONO app and withdrew money from bank accounts."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jamtara-yono-app-cyber-fraud-three-accused-arrested-8-mobiles-10-sim-cards-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamtara-yono-app-cyber-fraud-three-accused-arrested-8-mobiles-10-sim-cards-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jamtara-yono-app-cyber-fraud-three-accused-arrested-8-mobiles-10-sim-cards-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T16:35:14+05:30"
   }
  ]
 }
