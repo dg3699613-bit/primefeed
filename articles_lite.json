@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-24T11:47:51+05:30",
+ "updatedAt": "2026-12-24T12:03:18+05:30",
  "articles": [
+  {
+   "id": "coimbatore-it-employee-swathi-found-dead-singanallur-crematorium-four-special-teams-december-24-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Coimbatore",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "कोयंबटूर में जन्मदिन की रात के बाद आईटी कर्मचारी स्वाती का शव मिला, सिर की तलाश में 50 से ज़्यादा पुलिसकर्मी, 4 टीमें जांच में जुटीं",
+    "summary": "कोयंबटूर के सिंगानल्लूर स्थित रामानुजा नगर श्मशान परिसर में गुरुवार सुबह आईटी कंपनी में काम करने वाली युवती स्वाती का शव मिला। पुलिस के मुताबिक बुधवार रात वहीं दोस्तों के साथ उसका जन्मदिन मनाया गया था। सिर की तलाश जारी है और हत्या की जांच के लिए 4 विशेष टीमें बनाई गई हैं।"
+   },
+   "en": {
+    "title": "IT employee Swathi found dead at Coimbatore crematorium after birthday night, over 50 police search for missing head, 4 special teams formed",
+    "summary": "The body of Swathi, a young woman working at an IT company, was found on Thursday morning at the Ramanuja Nagar crematorium in Singanallur, Coimbatore. Police say her birthday had reportedly been celebrated with friends at the spot on Wednesday night. A search for the missing head is under way and four special teams have been formed to investigate the murder."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/coimbatore-it-employee-swathi-found-dead-singanallur-crematorium-four-special-teams-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/coimbatore-it-employee-swathi-found-dead-singanallur-crematorium-four-special-teams-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/coimbatore-it-employee-swathi-found-dead-singanallur-crematorium-four-special-teams-december-24-2026-en.mp3",
+   "publishedAt": "2026-12-24T12:03:18+05:30"
+  },
+  {
+   "id": "bangladesh-earthquake-51-magnitude-netrakona-tremors-assam-meghalaya-december-24-2026",
+   "category": "World",
+   "sub": "Asia",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "बांग्लादेश में 5.1 तीव्रता का भूकंप, ढाका से असम-मेघालय तक महसूस हुए झटके, नुकसान की खबर नहीं",
+    "summary": "बांग्लादेश में गुरुवार सुबह 5.1 तीव्रता का भूकंप आया, जिसका केंद्र नेत्रकोना जिले के पूर्वधला इलाके में रहा। झटके राजधानी ढाका समेत कई इलाकों और भारत के असम व मेघालय में भी महसूस किए गए। फिलहाल किसी जान-माल के नुकसान की खबर नहीं है।"
+   },
+   "en": {
+    "title": "5.1 magnitude earthquake strikes Bangladesh, tremors felt from Dhaka to Assam and Meghalaya, no damage reported",
+    "summary": "A 5.1 magnitude earthquake struck Bangladesh on Thursday morning, with its epicentre in Purbadhala upazila of Netrakona district. Tremors were felt in the capital Dhaka and several other areas, and also in India's Assam and Meghalaya. There were no immediate reports of casualties or damage."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bangladesh-earthquake-51-magnitude-netrakona-tremors-assam-meghalaya-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bangladesh-earthquake-51-magnitude-netrakona-tremors-assam-meghalaya-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bangladesh-earthquake-51-magnitude-netrakona-tremors-assam-meghalaya-december-24-2026-en.mp3",
+   "publishedAt": "2026-12-24T12:03:18+05:30"
+  },
   {
    "id": "jammu-kashmir-national-conference-moves-high-court-lg-manoj-sinha-nomination-five-mlas-farooq-abdullah-december-24-2026",
    "category": "Politics",
@@ -3318,50 +3362,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-warns-ai-chip-export-bill-china-large-scale-trade-war-blackwell-december-23-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-warns-ai-chip-export-bill-china-large-scale-trade-war-blackwell-december-23-2026-en.mp3",
    "publishedAt": "2026-12-23T22:50:12+05:30"
-  },
-  {
-   "id": "anantnag-syed-mohd-farid-chargesheeted-rs-18-lakh-job-fraud-fake-jk-bank-orders-december-23-2026",
-   "category": "Crime & Law",
-   "sub": "Scams & Fraud",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Anantnag",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "फर्जी जम्मू-कश्मीर बैंक आदेश देकर 18 लाख रुपये की नौकरी ठगी का आरोप, अनंतनाग के आरोपी पर चार्जशीट",
-    "summary": "क्राइम ब्रांच जम्मू की विशेष अपराध शाखा ने अनंतनाग के नौगाम वेरिनाग निवासी सैयद मोहम्मद फरीद के खिलाफ 18 लाख रुपये की नौकरी ठगी के मामले में जम्मू की मुंसिफ अदालत में चार्जशीट दाखिल की है। आरोपी पर 3 लोगों को बैंक में नौकरी का झांसा देकर फर्जी नियुक्ति आदेश देने का आरोप है।"
-   },
-   "en": {
-    "title": "Anantnag man chargesheeted in Rs 18 lakh job fraud, accused of giving fake J&K Bank appointment orders",
-    "summary": "The Special Crime Wing of Crime Branch Jammu has filed a chargesheet before the Court of Munsiff Judge, Jammu, against Syed Mohd Farid of Nowgam Verinag in Anantnag in an Rs 18 lakh job fraud case. He is accused of handing fake J&K Bank appointment orders to 3 people after taking Rs 4 lakh each."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/anantnag-syed-mohd-farid-chargesheeted-rs-18-lakh-job-fraud-fake-jk-bank-orders-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anantnag-syed-mohd-farid-chargesheeted-rs-18-lakh-job-fraud-fake-jk-bank-orders-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anantnag-syed-mohd-farid-chargesheeted-rs-18-lakh-job-fraud-fake-jk-bank-orders-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T22:38:42+05:30"
-  },
-  {
-   "id": "bihar-14-ias-officers-transferred-vinay-kumar-cm-samrat-chaudhary-principal-secretary-december-23-2026",
-   "category": "State & Local",
-   "sub": "Bihar",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "बिहार में 14 आईएएस अधिकारियों का तबादला, विनय कुमार बने मुख्यमंत्री सम्राट चौधरी के प्रधान सचिव",
-    "summary": "बिहार सरकार ने बुधवार को 14 वरिष्ठ आईएएस अधिकारियों के तबादले की अधिसूचना जारी की। 1999 बैच के विनय कुमार को मुख्यमंत्री सम्राट चौधरी का प्रधान सचिव बनाया गया है, जबकि तिरहुत, कोसी और भागलपुर समेत 3 प्रमंडलों के आयुक्त भी बदले गए हैं।"
-   },
-   "en": {
-    "title": "14 IAS officers transferred in Bihar, Vinay Kumar made Principal Secretary to CM Samrat Chaudhary",
-    "summary": "The Bihar government on Wednesday issued a notification transferring 14 senior IAS officers. Vinay Kumar of the 1999 batch has been made Principal Secretary to Chief Minister Samrat Chaudhary, while the commissioners of 3 divisions, including Tirhut, Kosi and Bhagalpur, have also been changed."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bihar-14-ias-officers-transferred-vinay-kumar-cm-samrat-chaudhary-principal-secretary-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bihar-14-ias-officers-transferred-vinay-kumar-cm-samrat-chaudhary-principal-secretary-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bihar-14-ias-officers-transferred-vinay-kumar-cm-samrat-chaudhary-principal-secretary-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-23T22:38:42+05:30"
   }
  ]
 }
