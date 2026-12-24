@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-25T00:39:10+05:30",
+ "updatedAt": "2026-12-25T00:48:00+05:30",
  "articles": [
+  {
+   "id": "gurugram-ild-grand-fire-builder-aleemuddin-son-salman-arrested-amritsar-farhana-khan-december-24-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Gurugram",
+   "state": "Haryana",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gurugram-ild-grand-fire-builder-aleemuddin-son-salman-arrested-amritsar-farhana-khan-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-ild-grand-fire-builder-aleemuddin-son-salman-arrested-amritsar-farhana-khan-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-ild-grand-fire-builder-aleemuddin-son-salman-arrested-amritsar-farhana-khan-december-24-2026-en.mp3",
+   "publishedAt": "2026-12-25T00:48:00+05:30",
+   "hi": {
+    "title": "गुरुग्राम आईएलडी ग्रैंड आग: महिला की मौत के 3 दिन बाद बिल्डर अलीमुद्दीन और बेटा सलमान अमृतसर से गिरफ्तार",
+    "summary": "गुरुग्राम के सेक्टर 37डी स्थित आईएलडी ग्रैंड सोसाइटी में आग से 42 साल की फरहाना खान की मौत के 3 दिन बाद पुलिस ने बिल्डर अलीमुद्दीन रफ़ी अहमद और उनके बेटे सलमान जलालुद्दीन अकबर को पंजाब के अमृतसर से गिरफ्तार किया। दोनों घटना के बाद से फरार थे। सोसाइटी के एस्टेट मैनेजर और असिस्टेंट सेक्रेटरी पहले ही गिरफ्तार हो चुके हैं।"
+   },
+   "en": {
+    "title": "Gurugram ILD Grand fire: builder Aleemuddin and son Salman arrested from Amritsar 3 days after woman's death",
+    "summary": "Three days after 42-year-old Farhana Khan died in the fire at ILD Grand Society in Gurugram's Sector 37D, police arrested builder Aleemuddin Rafi Ahmed and his son Salman Jalaluddin Akbar from Amritsar in Punjab. The two had been untraceable since the blaze. The society's estate manager and assistant secretary were arrested earlier."
+   }
+  },
+  {
+   "id": "kinshasa-congo-floods-115-killed-81-wednesday-thursday-5600-households-12-missing-december-24-2026",
+   "category": "World",
+   "sub": "Others",
+   "breaking": true,
+   "featured": true,
+   "trending": true,
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kinshasa-congo-floods-115-killed-81-wednesday-thursday-5600-households-12-missing-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kinshasa-congo-floods-115-killed-81-wednesday-thursday-5600-households-12-missing-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kinshasa-congo-floods-115-killed-81-wednesday-thursday-5600-households-12-missing-december-24-2026-en.mp3",
+   "publishedAt": "2026-12-25T00:48:00+05:30",
+   "hi": {
+    "title": "कांगो की राजधानी किन्शासा में बाढ़ से 115 की मौत, 12 लापता, 5600 से ज़्यादा परिवार प्रभावित",
+    "summary": "कांगो की राजधानी किन्शासा में कई दिन से जारी भारी बारिश और बाढ़ ने कम से कम 115 लोगों की जान ले ली है। स्वास्थ्य मंत्रालय की रिपोर्ट के मुताबिक 81 मौतें बुधवार और गुरुवार के बीच हुईं, 12 लोग लापता हैं और 5600 से ज़्यादा परिवार प्रभावित हुए हैं। कम से कम 10 स्वास्थ्य केंद्रों को भी नुकसान पहुंचा है।"
+   },
+   "en": {
+    "title": "Floods kill 115 in Congo capital Kinshasa, 12 missing and over 5,600 households affected",
+    "summary": "Days of flooding in Congo's capital Kinshasa have killed at least 115 people. According to a health ministry report, 81 of the deaths occurred between Wednesday and Thursday, 12 people are missing and more than 5,600 households have been affected. At least 10 health facilities have also been damaged."
+   }
+  },
   {
    "id": "south-andaman-hut-bay-70-405-kg-suspected-methamphetamine-66-packets-three-coastal-recoveries-december-24-2026",
    "category": "Crime & Law",
@@ -525,7 +569,7 @@
    "category": "Cricket & Sports",
    "sub": "Cricket",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "source": "PrimeFeed Desk",
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-beat-sri-lanka-30-runs-second-t20i-cuttack-series-2-0-2000th-match-december-24-2026.jpg",
@@ -3333,52 +3377,6 @@
    "en": {
     "title": "Mahakal darshan without long queues in Ujjain: free QR-code slot booking trialled for Simhastha 2028",
     "summary": "A free slot-booking system with QR-code passes has been trialled at the Mahakal temple in Ujjain for devotees arriving during Simhastha 2028. Devotees would register at a kiosk or counter and enter at an allotted time. The system is still at the testing stage."
-   }
-  },
-  {
-   "id": "gurugram-sushant-university-gate-firing-two-students-arrested-old-rivalry-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Gurugram",
-   "state": "Haryana",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gurugram-sushant-university-gate-firing-two-students-arrested-old-rivalry-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-sushant-university-gate-firing-two-students-arrested-old-rivalry-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurugram-sushant-university-gate-firing-two-students-arrested-old-rivalry-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T12:12:40+05:30",
-   "hi": {
-    "title": "गुरुग्राम में सुशांत यूनिवर्सिटी के गेट पर झगड़े में चली गोली, पुरानी रंजिश के मामले में 2 छात्र गिरफ्तार",
-    "summary": "गुरुग्राम के सेक्टर 56 स्थित सुशांत यूनिवर्सिटी के प्रवेश द्वार के बाहर छात्रों के 2 गुटों के झगड़े में गोली चलने के मामले में पुलिस ने 2 छात्रों को गिरफ्तार किया है। दोनों जांच में शामिल होने के बाद जमानत पर छूट गए हैं, जबकि बाकी आरोपियों की तलाश जारी है।"
-   },
-   "en": {
-    "title": "Firing during clash at Gurugram's Sushant University gate, 2 students arrested in old-rivalry case",
-    "summary": "Police have arrested 2 students in the firing during a clash between two groups of students outside the entrance of Sushant University in Sector 56, Gurugram. Both were released on bail after joining the investigation, while the search for the other accused continues."
-   }
-  },
-  {
-   "id": "coimbatore-it-employee-swathi-found-dead-singanallur-crematorium-four-special-teams-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Coimbatore",
-   "state": "Tamil Nadu",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/coimbatore-it-employee-swathi-found-dead-singanallur-crematorium-four-special-teams-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/coimbatore-it-employee-swathi-found-dead-singanallur-crematorium-four-special-teams-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/coimbatore-it-employee-swathi-found-dead-singanallur-crematorium-four-special-teams-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T12:03:18+05:30",
-   "hi": {
-    "title": "कोयंबटूर में जन्मदिन की रात के बाद आईटी कर्मचारी स्वाती का शव मिला, सिर की तलाश में 50 से ज़्यादा पुलिसकर्मी, 4 टीमें जांच में जुटीं",
-    "summary": "कोयंबटूर के सिंगानल्लूर स्थित रामानुजा नगर श्मशान परिसर में गुरुवार सुबह आईटी कंपनी में काम करने वाली युवती स्वाती का शव मिला। पुलिस के मुताबिक बुधवार रात वहीं दोस्तों के साथ उसका जन्मदिन मनाया गया था। सिर की तलाश जारी है और हत्या की जांच के लिए 4 विशेष टीमें बनाई गई हैं।"
-   },
-   "en": {
-    "title": "IT employee Swathi found dead at Coimbatore crematorium after birthday night, over 50 police search for missing head, 4 special teams formed",
-    "summary": "The body of Swathi, a young woman working at an IT company, was found on Thursday morning at the Ramanuja Nagar crematorium in Singanallur, Coimbatore. Police say her birthday had reportedly been celebrated with friends at the spot on Wednesday night. A search for the missing head is under way and four special teams have been formed to investigate the murder."
    }
   }
  ]
