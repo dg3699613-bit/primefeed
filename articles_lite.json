@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-24T18:39:58+05:30",
+ "updatedAt": "2026-12-24T18:48:51+05:30",
  "articles": [
+  {
+   "id": "noida-79-malaysian-nationals-found-two-houses-without-c-form-three-accused-fir-december-24-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Gautam Buddha Nagar",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "नोएडा के 2 मकानों में बिना C-Form ठहराए गए 79 मलेशियाई नागरिक, 3 आरोपियों पर केस दर्ज",
+    "summary": "नोएडा के सेक्टर-104 और सेक्टर-105 के 2 मकानों में 79 मलेशियाई नागरिक बिना अनिवार्य C-Form जमा कराए ठहराए गए थे। पुलिस जांच में सभी के पासपोर्ट और वीजा वैध मिले, लेकिन उनके ठहरने की सूचना प्रशासन को नहीं दी गई थी। ठहरने का इंतजाम करने वाले अमित कुमार और दोनों मकान मालिकों आनंद व विनय सचदेवा के खिलाफ आव्रजन एवं विदेशी अधिनियम, 2025 के तहत केस दर्ज किया गया है।"
+   },
+   "en": {
+    "title": "79 Malaysian nationals found housed in 2 Noida homes without C-Form, case registered against 3 accused",
+    "summary": "79 Malaysian nationals were housed in 2 homes in Noida's Sector-104 and Sector-105 without the mandatory C-Form being submitted. A police check found all their passports and visas valid, but the administration had not been informed about their stay. A case has been registered under the Immigration and Foreigners Act, 2025 against Amit Kumar, who arranged the stay, and the two house owners, Anand and Vinay Sachdeva."
+   },
+   "publishedAt": "2026-12-24T18:48:51+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/noida-79-malaysian-nationals-found-two-houses-without-c-form-three-accused-fir-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/noida-79-malaysian-nationals-found-two-houses-without-c-form-three-accused-fir-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/noida-79-malaysian-nationals-found-two-houses-without-c-form-three-accused-fir-december-24-2026-en.mp3"
+  },
   {
    "id": "jaipur-badi-chaupar-protest-mayank-gopaliya-justice-barricades-broken-police-scuffle-december-24-2026",
    "category": "State & Local",
@@ -3356,27 +3379,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dhenkanal-ngt-quashes-stone-quarry-environmental-clearance-seiaa-rs-1-lakh-cost-december-23-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhenkanal-ngt-quashes-stone-quarry-environmental-clearance-seiaa-rs-1-lakh-cost-december-23-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhenkanal-ngt-quashes-stone-quarry-environmental-clearance-seiaa-rs-1-lakh-cost-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-24T05:31:03+05:30"
-  },
-  {
-   "id": "scoutop-instagram-live-1-million-concurrent-viewers-record-bigg-boss-20-december-23-2026",
-   "category": "Entertainment",
-   "sub": "TV",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "बिग बॉस 20 के बाद स्काउटओपी के इंस्टाग्राम लाइव में 10 लाख लोग एक साथ जुड़े, एल्विश यादव का रिकॉर्ड टूटा",
-    "summary": "बिग बॉस 20 में तीसरे स्थान पर रहे गेमर तन्मय सिंह उर्फ स्काउटओपी ने बुधवार रात इंस्टाग्राम लाइव में एक साथ 10 लाख दर्शक जुटाकर नया रिकॉर्ड बनाया। रिपोर्टों के मुताबिक यह आंकड़ा एल्विश यादव के 5.95 लाख के पुराने भारतीय रिकॉर्ड से कहीं आगे निकल गया।"
-   },
-   "en": {
-    "title": "ScoutOP draws 1 million concurrent viewers on Instagram Live after Bigg Boss 20, breaks Elvish Yadav's record",
-    "summary": "Gamer Tanmay Singh, known as ScoutOP, who finished third in Bigg Boss 20, drew 1 million concurrent viewers on his Instagram Live on Wednesday night, reportedly breaking Elvish Yadav's Indian record of 5.95 lakh live viewers."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/scoutop-instagram-live-1-million-concurrent-viewers-record-bigg-boss-20-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/scoutop-instagram-live-1-million-concurrent-viewers-record-bigg-boss-20-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/scoutop-instagram-live-1-million-concurrent-viewers-record-bigg-boss-20-december-23-2026-en.mp3",
    "publishedAt": "2026-12-24T05:31:03+05:30"
   }
  ]
