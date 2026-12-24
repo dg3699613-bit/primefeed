@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-24T20:23:49+05:30",
+ "updatedAt": "2026-12-24T20:33:57+05:30",
  "articles": [
+  {
+   "id": "barpeta-court-orders-seizure-rs-4-lakh-assets-cybercrime-accused-ariful-kabir-december-24-2026",
+   "category": "Crime & Law",
+   "sub": "Cyber Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Barpeta",
+   "state": "Assam",
+   "hi": {
+    "title": "बरपेटा कोर्ट का पहला ऐसा आदेश, साइबर अपराध के आरोपी अरिफुल कबीर की ₹4 लाख की संपत्ति ज़ब्त होगी",
+    "summary": "असम के बरपेटा में मुख्य न्यायिक मजिस्ट्रेट की अदालत ने साइबर अपराध के आरोपी अरिफुल कबीर की ₹4 लाख मूल्य की संपत्ति ज़ब्त करने का आदेश दिया है। पुलिस के मुताबिक जिले में साइबर अपराध के किसी मामले में यह पहला ऐसा आदेश है। आरोपी पर ओमान के एक कैफ़े से असम में साइबर अपराध नेटवर्क चलाने का आरोप है।"
+   },
+   "en": {
+    "title": "Barpeta court orders seizure of Rs 4 lakh assets of cybercrime accused Ariful Kabir, first such order in district",
+    "summary": "The Chief Judicial Magistrate's Court in Assam's Barpeta has ordered the seizure of assets worth Rs 4 lakh belonging to cybercrime accused Ariful Kabir. Police said it is the first such order in a cybercrime case in the district. The accused is alleged to have operated a cybercrime network in Assam from a cafe in Oman."
+   },
+   "publishedAt": "2026-12-24T20:33:57+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/barpeta-court-orders-seizure-rs-4-lakh-assets-cybercrime-accused-ariful-kabir-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barpeta-court-orders-seizure-rs-4-lakh-assets-cybercrime-accused-ariful-kabir-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/barpeta-court-orders-seizure-rs-4-lakh-assets-cybercrime-accused-ariful-kabir-december-24-2026-en.mp3"
+  },
+  {
+   "id": "tamil-nadu-cabinet-clears-17-industrial-projects-rs-97060-crore-40335-jobs-december-24-2026",
+   "category": "Business",
+   "sub": "Economy",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "तमिलनाडु कैबिनेट ने ₹97,060 करोड़ के 17 औद्योगिक प्रोजेक्ट मंज़ूर किए, 40,335 नौकरियां बनेंगी",
+    "summary": "मुख्यमंत्री सी. जोसेफ विजय की अध्यक्षता में तमिलनाडु कैबिनेट ने ₹97,060.13 करोड़ के 17 नए औद्योगिक निवेश प्रस्तावों को मंज़ूरी दी है, जिनसे 40,335 लोगों को रोज़गार मिलने की उम्मीद है। इन प्रोजेक्टों को ₹54,783.64 करोड़ के प्रोत्साहन दिए जाएंगे। प्रोजेक्ट 12 जिलों में लगेंगे, जिनमें पिछड़े जिले भी शामिल हैं।"
+   },
+   "en": {
+    "title": "Tamil Nadu Cabinet clears 17 industrial projects worth Rs 97,060 crore, to create 40,335 jobs",
+    "summary": "The Tamil Nadu Cabinet chaired by Chief Minister C. Joseph Vijay has approved 17 new industrial investment projects worth Rs 97,060.13 crore, expected to generate employment for 40,335 people. The projects will receive incentives worth Rs 54,783.64 crore. They will come up across 12 districts, including industrially backward ones."
+   },
+   "publishedAt": "2026-12-24T20:33:57+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tamil-nadu-cabinet-clears-17-industrial-projects-rs-97060-crore-40335-jobs-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tamil-nadu-cabinet-clears-17-industrial-projects-rs-97060-crore-40335-jobs-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tamil-nadu-cabinet-clears-17-industrial-projects-rs-97060-crore-40335-jobs-december-24-2026-en.mp3"
+  },
   {
    "id": "palakkad-council-bjp-udf-clash-woman-councillor-vismaya-hand-fractured-178-agenda-december-24-2026",
    "category": "State & Local",
@@ -3332,50 +3376,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ri-bhoi-meghalaya-police-404-constables-43rd-batch-passing-out-umran-december-23-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ri-bhoi-meghalaya-police-404-constables-43rd-batch-passing-out-umran-december-23-2026-en.mp3",
    "publishedAt": "2026-12-24T07:32:40+05:30"
-  },
-  {
-   "id": "delhi-dense-fog-red-alert-11-districts-igi-airport-advisory-flights-december-24-2026",
-   "category": "Weather",
-   "sub": "IMD Alerts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "दिल्ली में घने कोहरे का रेड अलर्ट, आईजीआई एयरपोर्ट पर उड़ानें प्रभावित, यात्रियों को एडवाइजरी",
-    "summary": "दिल्ली-एनसीआर गुरुवार सुबह घने कोहरे की चादर में लिपटा रहा। मौसम विभाग ने दिल्ली के 11 जिलों में घने से बहुत घने कोहरे का रेड अलर्ट जारी किया है, जबकि आईजीआई एयरपोर्ट और एयर इंडिया व इंडिगो ने यात्रियों को घर से निकलने से पहले उड़ान की स्थिति जांचने की सलाह दी है।"
-   },
-   "en": {
-    "title": "Red alert for dense fog in Delhi, flights hit at IGI Airport, advisories issued",
-    "summary": "Delhi-NCR woke up under a thick blanket of dense fog on Thursday. The IMD has issued a red alert for dense to very dense fog across 11 districts of Delhi, while Delhi Airport, Air India and IndiGo have advised passengers to check their flight status before leaving for the airport."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-dense-fog-red-alert-11-districts-igi-airport-advisory-flights-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-dense-fog-red-alert-11-districts-igi-airport-advisory-flights-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-dense-fog-red-alert-11-districts-igi-airport-advisory-flights-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T07:32:40+05:30"
-  },
-  {
-   "id": "imphal-west-manipur-pm-vikas-launch-3020-artisans-nine-traditional-crafts-december-23-2026",
-   "category": "Government Schemes",
-   "sub": "Centre Schemes",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Imphal West",
-   "state": "Manipur",
-   "hi": {
-    "title": "मणिपुर में पीएम-विकास शुरू, 3,020 कारीगरों को 9 पारंपरिक हुनर का प्रशिक्षण मिलेगा",
-    "summary": "मुख्यमंत्री युमनाम खेमचंद सिंह ने इंफाल में पीएम-विकास पारंपरिक कौशल योजना शुरू की। अल्पसंख्यक कार्य मंत्रालय की इस योजना के तहत मणिपुर भर के 3,020 लाभार्थियों को हथकरघा और हस्तशिल्प के 9 हुनर में प्रशिक्षण दिया जाएगा।"
-   },
-   "en": {
-    "title": "Manipur launches PM-VIKAS to train 3,020 artisans in 9 traditional crafts",
-    "summary": "Chief Minister Yumnam Khemchand Singh launched the PM-VIKAS traditional skilling scheme in Imphal. Under the Minority Affairs Ministry scheme, 3,020 beneficiaries across Manipur will be trained in nine handloom and handicraft trades."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/imphal-west-manipur-pm-vikas-launch-3020-artisans-nine-traditional-crafts-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/imphal-west-manipur-pm-vikas-launch-3020-artisans-nine-traditional-crafts-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/imphal-west-manipur-pm-vikas-launch-3020-artisans-nine-traditional-crafts-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-24T07:18:04+05:30"
   }
  ]
 }
