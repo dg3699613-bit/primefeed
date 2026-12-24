@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-24T22:40:14+05:30",
+ "updatedAt": "2026-12-24T22:51:31+05:30",
  "articles": [
+  {
+   "id": "kangra-earthquake-48-magnitude-people-rush-out-homes-tremors-chandigarh-december-24-2026",
+   "category": "Weather",
+   "sub": "IMD Alerts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Kangra",
+   "state": "Himachal Pradesh",
+   "hi": {
+    "title": "कांगड़ा में रात 9:53 बजे 4.8 तीव्रता का भूकंप, लोग घरों से बाहर निकले, चंडीगढ़ तक झटके",
+    "summary": "हिमाचल प्रदेश के कांगड़ा जिले में गुरुवार रात 9:53 बजे 4.8 तीव्रता का भूकंप आया। केंद्र जमीन से सिर्फ 5 किलोमीटर गहराई पर था, इसलिए झटके तेज महसूस हुए और कई लोग एहतियातन घरों से बाहर निकल आए। चंबा, डलहौजी, धर्मशाला और चंडीगढ़ तक झटके महसूस किए गए। फिलहाल जान-माल के नुकसान की कोई आधिकारिक जानकारी नहीं है।"
+   },
+   "en": {
+    "title": "4.8 magnitude earthquake hits Kangra at 9:53 pm, people rush out of homes, tremors felt in Chandigarh",
+    "summary": "An earthquake of magnitude 4.8 struck Himachal Pradesh's Kangra district at 9:53 pm on Thursday. The epicentre was only 5 km deep, so the tremors were felt strongly and many people rushed out of their homes as a precaution. Tremors were felt in Chamba, Dalhousie, Dharamshala and as far as Chandigarh. There is no official information so far of any loss of life or property."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kangra-earthquake-48-magnitude-people-rush-out-homes-tremors-chandigarh-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangra-earthquake-48-magnitude-people-rush-out-homes-tremors-chandigarh-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangra-earthquake-48-magnitude-people-rush-out-homes-tremors-chandigarh-december-24-2026-en.mp3",
+   "publishedAt": "2026-12-24T22:51:31+05:30"
+  },
+  {
+   "id": "india-beat-sri-lanka-30-runs-second-t20i-cuttack-series-2-0-2000th-match-december-24-2026",
+   "category": "Cricket & Sports",
+   "sub": "Cricket",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "hi": {
+    "title": "भारत ने श्रीलंका को 30 रन से हराकर सीरीज 2-0 से अपने नाम की, 2000वें मैच में रिकॉर्ड जीत",
+    "summary": "कटक में भारत ने दूसरे टी20 मैच में श्रीलंका को 30 रन से हराकर तीन मैचों की सीरीज में 2-0 की अजेय बढ़त बना ली। भारत के 191/8 के जवाब में श्रीलंका 20 ओवर में 161/7 ही बना सकी। यह भारत का 2000वां अंतरराष्ट्रीय मैच था। ईशान किशन के 82 रन भारत की जीत की नींव बने, जबकि अर्शदीप सिंह और शिवम दुबे ने 2-2 विकेट लिए।"
+   },
+   "en": {
+    "title": "India beat Sri Lanka by 30 runs to seal series 2-0, record win in 2,000th match",
+    "summary": "India beat Sri Lanka by 30 runs in the second T20I in Cuttack to take an unassailable 2-0 lead in the three-match series. Chasing India's 191/8, Sri Lanka could manage only 161/7 in 20 overs. This was India's 2,000th international match. Ishan Kishan's 82 laid the foundation of India's win, while Arshdeep Singh and Shivam Dube took 2 wickets each."
+   },
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-beat-sri-lanka-30-runs-second-t20i-cuttack-series-2-0-2000th-match-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-beat-sri-lanka-30-runs-second-t20i-cuttack-series-2-0-2000th-match-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-beat-sri-lanka-30-runs-second-t20i-cuttack-series-2-0-2000th-match-december-24-2026-en.mp3",
+   "publishedAt": "2026-12-24T22:51:31+05:30"
+  },
   {
    "id": "kanpur-rajiv-nagar-gas-cylinder-blast-shanti-path-10-injured-december-24-2026",
    "category": "State & Local",
@@ -1352,7 +1396,7 @@
    "category": "World",
    "sub": "Pakistan",
    "breaking": true,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "hi": {
     "title": "पाकिस्तान के खैबर में जनाजे की नमाज के दौरान आत्मघाती धमाका, मरने वालों की संख्या बढ़कर 27 हुई, दर्जनों घायल",
@@ -3332,52 +3376,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hoshiarpur-mahilpur-class-8-student-manav-singh-killed-car-hits-bike-returning-with-milk-december-23-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hoshiarpur-mahilpur-class-8-student-manav-singh-killed-car-hits-bike-returning-with-milk-december-23-2026-en.mp3",
    "publishedAt": "2026-12-24T09:57:25+05:30"
-  },
-  {
-   "id": "durg-bhilai-mla-devendra-yadav-cross-firs-bjp-congress-clash-overnight-dharna-december-24-2026",
-   "category": "Politics",
-   "sub": "Elections",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Durg",
-   "state": "Chhattisgarh",
-   "hi": {
-    "title": "भिलाई में भाजपा-कांग्रेस भिड़ंत पर दोनों पक्षों पर एफआईआर, विधायक देवेंद्र यादव समेत 4 पर केस, रातभर धरने के बाद सुबह दर्ज हुई कांग्रेस की रिपोर्ट",
-    "summary": "छत्तीसगढ़ के दुर्ग जिले के भिलाई में नगरीय निकाय चुनाव के मतदान के बाद भाजपा और कांग्रेस कार्यकर्ताओं की मारपीट के मामले में दोनों पक्षों के खिलाफ एफआईआर दर्ज हो गई है। भाजपा की शिकायत पर विधायक देवेंद्र यादव समेत 4 लोगों पर केस दर्ज हुआ, वहीं करीब 12 घंटे के धरने के बाद सुबह कांग्रेस पक्ष की रिपोर्ट भी दर्ज की गई।"
-   },
-   "en": {
-    "title": "Cross FIRs in Bhilai BJP-Congress clash: case against MLA Devendra Yadav and 3 others, Congress report filed in morning after overnight dharna",
-    "summary": "In Bhilai in Chhattisgarh's Durg district, FIRs have been registered against both sides in the clash between BJP and Congress workers after voting for urban local bodies. On the BJP's complaint, a case was registered against MLA Devendra Yadav and three others, while after a dharna of about 12 hours, the Congress side's report was also registered in the morning."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/durg-bhilai-mla-devendra-yadav-cross-firs-bjp-congress-clash-overnight-dharna-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/durg-bhilai-mla-devendra-yadav-cross-firs-bjp-congress-clash-overnight-dharna-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/durg-bhilai-mla-devendra-yadav-cross-firs-bjp-congress-clash-overnight-dharna-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T09:57:25+05:30"
-  },
-  {
-   "id": "golaghat-numaligarh-daigrung-tea-estate-worker-dhiren-mura-seriously-injured-wild-animal-attack-december-23-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Golaghat",
-   "state": "Assam",
-   "hi": {
-    "title": "गोलाघाट के चाय बागान में काम कर रहे मजदूर पर जंगली जानवर का हमला, धीरेन मुरा गंभीर रूप से घायल",
-    "summary": "असम के गोलाघाट जिले के नुमालीगढ़ स्थित दाइग्रुंग चाय बागान में काम कर रहे मजदूर धीरेन मुरा पर जंगली जानवर ने अचानक हमला कर दिया। साथी मजदूरों ने किसी तरह उन्हें बचाया और गंभीर हालत में गोलाघाट सिविल अस्पताल ले जाया गया।"
-   },
-   "en": {
-    "title": "Tea estate worker Dhiren Mura seriously injured in wild animal attack at Numaligarh in Golaghat",
-    "summary": "Tea garden worker Dhiren Mura was seriously injured when a wild animal suddenly attacked him at the Daigrung Tea Estate in Numaligarh in Assam's Golaghat district. Fellow workers rescued him and he was taken to Golaghat Civil Hospital in a serious condition."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/golaghat-numaligarh-daigrung-tea-estate-worker-dhiren-mura-seriously-injured-wild-animal-attack-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/golaghat-numaligarh-daigrung-tea-estate-worker-dhiren-mura-seriously-injured-wild-animal-attack-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/golaghat-numaligarh-daigrung-tea-estate-worker-dhiren-mura-seriously-injured-wild-animal-attack-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-24T09:48:15+05:30"
   }
  ]
 }
