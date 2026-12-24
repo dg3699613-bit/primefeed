@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-24T18:10:28+05:30",
+ "updatedAt": "2026-12-24T18:21:04+05:30",
  "articles": [
+  {
+   "id": "bhilai-two-booths-repoll-december-26-deleted-voters-allowed-vote-state-election-commission-december-24-2026",
+   "category": "Politics",
+   "sub": "Elections",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Durg",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "भिलाई के 2 बूथों पर 26 दिसंबर को दोबारा मतदान, सूची से हटे मतदाताओं को वोट डालने दिया गया था",
+    "summary": "छत्तीसगढ़ राज्य निर्वाचन आयोग ने भिलाई नगर निगम के मतदान केंद्र क्रमांक 26 और 351 पर 26 दिसंबर को सुबह 8 बजे से शाम 5 बजे तक पुनर्मतदान का आदेश दिया है। जिला निर्वाचन अधिकारी की रिपोर्ट में सामने आया कि इन दोनों केंद्रों पर मतदाता सूची से विलोपित किए जा चुके लोगों को भी मतदान करने दिया गया, जिससे मतदान प्रक्रिया दूषित हो गई। दोनों केंद्रों पर महापौर और पार्षद पद के लिए दोबारा वोट डाले जाएंगे।"
+   },
+   "en": {
+    "title": "Repolling at 2 Bhilai booths on December 26 after deleted voters were allowed to cast votes",
+    "summary": "The Chhattisgarh State Election Commission has ordered repolling at polling stations number 26 and 351 of the Bhilai Municipal Corporation on December 26 from 8 am to 5 pm. The District Election Officer's report found that people whose names had been deleted from the voter list were also allowed to vote at both centres, vitiating the polling process. Fresh votes will be cast for both the mayor and councillor posts at the two centres."
+   },
+   "publishedAt": "2026-12-24T18:21:04+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhilai-two-booths-repoll-december-26-deleted-voters-allowed-vote-state-election-commission-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhilai-two-booths-repoll-december-26-deleted-voters-allowed-vote-state-election-commission-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhilai-two-booths-repoll-december-26-deleted-voters-allowed-vote-state-election-commission-december-24-2026-en.mp3"
+  },
+  {
+   "id": "banking-bill-fdi-public-sector-banks-49-percent-sitharaman-lok-sabha-standing-committee-december-24-2026",
+   "category": "Business",
+   "sub": "Banking & Finance",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "सरकारी बैंकों में विदेशी निवेश की सीमा 20% से बढ़ाकर 49% करने का बिल लोकसभा में पेश, स्थायी समिति को भेजा गया",
+    "summary": "वित्त मंत्री निर्मला सीतारमण ने गुरुवार को लोकसभा में बैंकिंग कॉरपोरेट गवर्नेंस सुधार बिल, 2026 पेश किया, जिसमें सरकारी बैंकों में विदेशी प्रत्यक्ष निवेश की सीमा मौजूदा 20% से बढ़ाकर 49% करने का प्रस्ताव है। किसी भी व्यक्ति को केंद्र सरकार और उसके उपक्रमों को छोड़कर 5% या उससे अधिक हिस्सेदारी या मतदान अधिकार लेने के लिए रिज़र्व बैंक की पूर्व अनुमति लेनी होगी। विपक्ष के विरोध के बीच बिल को वित्त संबंधी स्थायी समिति के पास भेज दिया गया है।"
+   },
+   "en": {
+    "title": "Bill to raise FDI limit in public sector banks from 20% to 49% introduced in Lok Sabha, sent to Standing Committee",
+    "summary": "Finance Minister Nirmala Sitharaman on Thursday introduced the Banking Corporate Governance Reforms Bill, 2026 in the Lok Sabha, proposing to raise the foreign direct investment limit in public sector banks from the existing 20% to 49%. Any person other than the central government and its undertakings will need prior approval of the Reserve Bank to acquire 5% or more of the paid-up capital or voting rights. Amid opposition protests, the Bill has been referred to the Standing Committee on Finance."
+   },
+   "publishedAt": "2026-12-24T18:21:04+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/banking-bill-fdi-public-sector-banks-49-percent-sitharaman-lok-sabha-standing-committee-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/banking-bill-fdi-public-sector-banks-49-percent-sitharaman-lok-sabha-standing-committee-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/banking-bill-fdi-public-sector-banks-49-percent-sitharaman-lok-sabha-standing-committee-december-24-2026-en.mp3"
+  },
   {
    "id": "hapur-contractual-lineman-shadab-electrocuted-dead-sagar-seriously-injured-garh-road-december-24-2026",
    "category": "State & Local",
@@ -3334,48 +3378,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thiruvananthapuram-mayor-vv-rajesh-rs-30-lakh-luxury-vehicle-council-approves-opposition-protest-december-23-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thiruvananthapuram-mayor-vv-rajesh-rs-30-lakh-luxury-vehicle-council-approves-opposition-protest-december-23-2026-en.mp3",
    "publishedAt": "2026-12-24T05:02:20+05:30"
-  },
-  {
-   "id": "ahaan-panday-beparwah-new-poster-bloodied-look-29th-birthday-sharvari-march-26-2027-december-23-2026",
-   "category": "Entertainment",
-   "sub": "Bollywood",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "जन्मदिन पर सामने आया अहान पांडे का 'बेपरवाह' वाला खून से सना लुक, शरवरी के साथ फिल्म 26 मार्च 2027 को आएगी",
-    "summary": "यश राज फ़िल्म्स ने अहान पांडे के 29वें जन्मदिन पर उनकी फिल्म 'बेपरवाह' का नया पोस्टर जारी किया है, जिसमें उनका चेहरा खून और चोट के निशानों के साथ बेहद सख्त अंदाज में दिख रहा है। अली अब्बास ज़फ़र के निर्देशन वाली यह रोमांटिक एक्शन फिल्म 26 मार्च 2027 को सिनेमाघरों में आएगी।"
-   },
-   "en": {
-    "title": "Ahaan Panday's bloodied Beparwah look unveiled on his 29th birthday, film with Sharvari to release on March 26, 2027",
-    "summary": "Yash Raj Films unveiled a new poster of Beparwah on Ahaan Panday's 29th birthday, showing his face bruised and bloodied in an intense close-up. The Ali Abbas Zafar romantic action drama, co-starring Sharvari, will release in cinemas on March 26, 2027."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ahaan-panday-beparwah-new-poster-bloodied-look-29th-birthday-sharvari-march-26-2027-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahaan-panday-beparwah-new-poster-bloodied-look-29th-birthday-sharvari-march-26-2027-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahaan-panday-beparwah-new-poster-bloodied-look-29th-birthday-sharvari-march-26-2027-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-24T05:02:20+05:30"
-  },
-  {
-   "id": "pg-medical-seats-2498-approved-seven-states-uts-5000-target-phase-three-december-23-2026",
-   "category": "Education",
-   "sub": "Admissions",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "hi": {
-    "title": "देश में 5000 नई पीजी मेडिकल सीटों की तैयारी, 7 राज्यों और केंद्र शासित प्रदेशों में 2498 सीटों के प्रस्ताव मंजूर",
-    "summary": "केंद्र की योजना के तीसरे चरण में सरकारी मेडिकल कॉलेजों और अस्पतालों में 5000 स्नातकोत्तर यानी पीजी सीटें जोड़ने का लक्ष्य है। स्वास्थ्य राज्य मंत्री अनुप्रिया पटेल ने राज्यसभा में बताया कि 7 राज्यों और केंद्र शासित प्रदेशों में 2498 पीजी सीटों के प्रस्ताव अब तक मंजूर हो चुके हैं, जो लक्ष्य का करीब आधा हिस्सा है।"
-   },
-   "en": {
-    "title": "2,498 new PG medical seats cleared in 7 states and UTs, nearly half of 5,000-seat target approved",
-    "summary": "Proposals to add 2,498 postgraduate medical seats across 7 states and Union Territories have been approved under Phase III of the centrally sponsored scheme, Minister of State for Health Anupriya Patel told the Rajya Sabha. That is nearly half of the 5,000 PG seats targeted by 2028-29, with a cost ceiling of Rs 1.5 crore per seat."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pg-medical-seats-2498-approved-seven-states-uts-5000-target-phase-three-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pg-medical-seats-2498-approved-seven-states-uts-5000-target-phase-three-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pg-medical-seats-2498-approved-seven-states-uts-5000-target-phase-three-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-24T04:52:39+05:30"
   }
  ]
 }
