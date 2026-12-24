@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-24T21:51:36+05:30",
+ "updatedAt": "2026-12-24T21:59:17+05:30",
  "articles": [
+  {
+   "id": "kargil-iaf-airlifts-171-passengers-srinagar-c17-an32-zojila-highway-closed-snowfall-december-24-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Kargil",
+   "state": "Ladakh",
+   "hi": {
+    "title": "जोजिला पर बर्फ से बंद हाईवे, वायुसेना ने कारगिल से श्रीनगर पहुंचाए 171 यात्री",
+    "summary": "जोजिला दर्रे पर भारी बर्फबारी से कारगिल-श्रीनगर हाईवे बंद रहने के बीच भारतीय वायुसेना ने गुरुवार को कारगिल से श्रीनगर तक 171 यात्रियों को हवाई मार्ग से पहुंचाया। सी-17 विमानों की 2 उड़ानों में 112 और एएन-32 की 2 उड़ानों में 59 यात्री ले जाए गए। पिछले 2 दिनों में वायुसेना 200 से अधिक लोगों को निकाल चुकी है, जबकि सीमा सड़क संगठन बर्फ हटाने में जुटा है।"
+   },
+   "en": {
+    "title": "Zojila highway shut by snow, IAF flies 171 passengers from Kargil to Srinagar",
+    "summary": "With the Kargil-Srinagar highway closed by heavy snowfall at the Zojila Pass, the Indian Air Force on Thursday airlifted 171 passengers from Kargil to Srinagar. Two C-17 sorties carried 112 passengers and two AN-32 sorties carried 59. The IAF has evacuated over 200 people in two days while the Border Roads Organisation works to clear the snow."
+   },
+   "publishedAt": "2026-12-24T21:59:17+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kargil-iaf-airlifts-171-passengers-srinagar-c17-an32-zojila-highway-closed-snowfall-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kargil-iaf-airlifts-171-passengers-srinagar-c17-an32-zojila-highway-closed-snowfall-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kargil-iaf-airlifts-171-passengers-srinagar-c17-an32-zojila-highway-closed-snowfall-december-24-2026-en.mp3"
+  },
+  {
+   "id": "visakhapatnam-madhavadhara-underground-pipeline-bursts-road-flooded-woman-injured-december-24-2026",
+   "category": "State & Local",
+   "sub": "South India",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "hi": {
+    "title": "विशाखापत्तनम में फटी भूमिगत पाइपलाइन, माधवधारा की सड़क नदी बनी, महिला घायल",
+    "summary": "विशाखापत्तनम के माधवधारा मेन रोड पर गुरुवार को भूमिगत पानी की पाइपलाइन फट गई, जिससे तेज दबाव के साथ पानी सड़क पर फैल गया और व्यस्त सड़क कुछ ही देर में जलमग्न हो गई। पानी के बहाव से खड़े दोपहिया वाहन गिर पड़े, सड़क क्षतिग्रस्त होकर गड्ढा बन गया और पास के घरों व दुकानों में पानी घुस गया। रिपोर्टों के मुताबिक इस घटना में एक महिला घायल हुई है।"
+   },
+   "en": {
+    "title": "Underground pipeline bursts in Visakhapatnam, Madhavadhara road turns into a river, woman injured",
+    "summary": "An underground water pipeline burst on Madhavadhara Main Road in Visakhapatnam on Thursday, sending water gushing across the busy road and flooding it within moments. Parked two-wheelers were knocked over by the flow, the road surface broke up leaving a large crater, and water entered nearby houses and shops. Reports say a woman was injured in the incident."
+   },
+   "publishedAt": "2026-12-24T21:59:17+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/visakhapatnam-madhavadhara-underground-pipeline-bursts-road-flooded-woman-injured-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/visakhapatnam-madhavadhara-underground-pipeline-bursts-road-flooded-woman-injured-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/visakhapatnam-madhavadhara-underground-pipeline-bursts-road-flooded-woman-injured-december-24-2026-en.mp3"
+  },
   {
    "id": "kozhikode-inspector-abhilash-david-suspended-shafi-parambil-mp-lathi-assault-perambra-december-24-2026",
    "category": "Crime & Law",
@@ -3330,52 +3376,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-24-parganas-gangasagar-mv-chakra-ferry-stranded-342-pilgrims-rescued-coast-guard-hovercraft-105-december-23-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-24-parganas-gangasagar-mv-chakra-ferry-stranded-342-pilgrims-rescued-coast-guard-hovercraft-105-december-23-2026-en.mp3",
    "publishedAt": "2026-12-24T09:08:14+05:30"
-  },
-  {
-   "id": "sepahijala-bishalgarh-jail-vigilance-probe-seven-officials-suspended-cctv-cyber-team-december-23-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Sepahijala",
-   "state": "Tripura",
-   "hi": {
-    "title": "सेपाहीजला जेल में कैदियों से मारपीट और वसूली के आरोपों की विजिलेंस जांच, 7 अधिकारी निलंबित, सीसीटीवी खंगालेगी साइबर टीम",
-    "summary": "त्रिपुरा सरकार ने सेपाहीजला जिले के केंद्रीय सुधार गृह में कैदियों के साथ मारपीट और वित्तीय गड़बड़ी के आरोपों की विजिलेंस जांच के आदेश दिए हैं। 9 दिसंबर को उप-जेलर समेत 7 कर्मचारियों को निलंबित किया जा चुका है और हटाए गए सीसीटीवी फुटेज को निकालने के लिए साइबर फॉरेंसिक टीम लगाई गई है।"
-   },
-   "en": {
-    "title": "Vigilance probe ordered into alleged torture and extortion at Sepahijala jail, 7 officials suspended, cyber team to scan CCTV",
-    "summary": "The Tripura government has ordered a vigilance investigation into allegations of physical torture of inmates and financial irregularities at the Central Correctional Home in Sepahijala district. Seven jail staff, including a sub-jailer, were suspended on December 9, and a cyber forensic team will examine CCTV recorders for deleted footage."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sepahijala-bishalgarh-jail-vigilance-probe-seven-officials-suspended-cctv-cyber-team-december-23-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sepahijala-bishalgarh-jail-vigilance-probe-seven-officials-suspended-cctv-cyber-team-december-23-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sepahijala-bishalgarh-jail-vigilance-probe-seven-officials-suspended-cctv-cyber-team-december-23-2026-en.mp3",
-   "publishedAt": "2026-12-24T09:00:09+05:30"
-  },
-  {
-   "id": "lakshadweep-kadmat-hartal-today-28-protesters-arrested-cargo-restrictions-december-24-2026",
-   "category": "State & Local",
-   "sub": "South India",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Lakshadweep",
-   "state": "Lakshadweep",
-   "hi": {
-    "title": "लक्षद्वीप के कदमत में आज हड़ताल, कार्गो रोक के विरोध में 28 प्रदर्शनकारी गिरफ्तार, कवरत्ती में भी गिरफ्तारी",
-    "summary": "कार्गो जहाजों पर रोक के खिलाफ लक्षद्वीप में विरोध बुधवार को और तेज हो गया। कदमत द्वीप पर 28 लोगों को गिरफ्तार किया गया, जिसके विरोध में गुरुवार को द्वीपव्यापी हड़ताल का आह्वान किया गया है। कवरत्ती में भी करीब 9 प्रदर्शनकारियों को हिरासत में लिया गया।"
-   },
-   "en": {
-    "title": "Hartal in Lakshadweep's Kadmat today after 28 protesters arrested over cargo restrictions, arrests in Kavaratti too",
-    "summary": "Protests against cargo restrictions in Lakshadweep intensified on Wednesday. Police arrested 28 people on Kadmat island, prompting a call for an island-wide hartal on Thursday, while around nine protesters were also taken away in Kavaratti."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lakshadweep-kadmat-hartal-today-28-protesters-arrested-cargo-restrictions-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakshadweep-kadmat-hartal-today-28-protesters-arrested-cargo-restrictions-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lakshadweep-kadmat-hartal-today-28-protesters-arrested-cargo-restrictions-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T08:48:34+05:30"
   }
  ]
 }
