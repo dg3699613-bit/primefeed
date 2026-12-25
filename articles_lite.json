@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-25T11:39:53+05:30",
+ "updatedAt": "2026-12-25T11:47:48+05:30",
  "articles": [
+  {
+   "id": "gonda-solitaire-resort-unlicensed-liquor-party-raid-black-label-fir-operator-two-managers-december-25-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Gonda",
+   "state": "Uttar Pradesh",
+   "publishedAt": "2026-12-25T11:47:48+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "गोंडा के सैलिटेयर रिजॉर्ट में बिना लाइसेंस शराब पार्टी पर छापा, ब्लैक लेबल समेत शराब-बीअर बरामद, संचालक और 2 मैनेजरों पर FIR",
+    "summary": "गोंडा में आबकारी विभाग ने बहराइच रोड स्थित सैलिटेयर रिजॉर्ट में देर रात छापा मारकर बिना लाइसेंस चल रही शराब पार्टी पकड़ी है। मौके से ब्लैक लेबल की 12 भरी बोतलें समेत शराब और बीअर बरामद हुई और संचालक व 2 मैनेजरों के खिलाफ मुकदमा दर्ज किया गया है।"
+   },
+   "en": {
+    "title": "Excise raid on unlicensed liquor party at Gonda's Solitaire Resort, Black Label seized, FIR against operator and 2 managers",
+    "summary": "The excise department raided Solitaire Resort on Bahraich Road in Gonda late on Thursday night and caught an unlicensed liquor party in progress. Twelve full bottles of Black Label and other liquor and beer were seized, and a case was registered against the operator and 2 managers."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gonda-solitaire-resort-unlicensed-liquor-party-raid-black-label-fir-operator-two-managers-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-solitaire-resort-unlicensed-liquor-party-raid-black-label-fir-operator-two-managers-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-solitaire-resort-unlicensed-liquor-party-raid-black-label-fir-operator-two-managers-december-25-2026-en.mp3"
+  },
+  {
+   "id": "almora-dwarahat-block-pramukh-aarti-kirola-alleges-harassment-two-youths-beaten-compromise-december-25-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Almora",
+   "state": "Uttarakhand",
+   "publishedAt": "2026-12-25T11:47:48+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "अल्मोड़ा में द्वाराहाट ब्लॉक प्रमुख से अभद्रता का आरोप, कार सवार 2 युवकों की पिटाई के बाद समझौते में छूटे",
+    "summary": "कांग्रेस की टिकट स्क्रीनिंग से लौट रहीं द्वाराहाट ब्लॉक प्रमुख डॉ. आरती किरौला ने राजस्थान नंबर की कार में सवार 2 युवकों पर कोसी में अभद्र टिप्पणी और छेड़खानी का आरोप लगाया है। लोगों ने युवकों की पिटाई कर पुलिस के हवाले किया, लेकिन बाद में समझौते की बात कहकर उन्हें छोड़ दिया गया।"
+   },
+   "en": {
+    "title": "Dwarahat block pramukh alleges harassment in Almora, 2 youths beaten by crowd, released after compromise",
+    "summary": "Dwarahat block pramukh Dr Aarti Kirola, returning from the Congress ticket screening, has accused 2 youths in a Rajasthan-number car of lewd comments and harassment at Kosi. Locals beat the youths and handed them to the police, but they were later released after what was described as a compromise."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/almora-dwarahat-block-pramukh-aarti-kirola-alleges-harassment-two-youths-beaten-compromise-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/almora-dwarahat-block-pramukh-aarti-kirola-alleges-harassment-two-youths-beaten-compromise-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/almora-dwarahat-block-pramukh-aarti-kirola-alleges-harassment-two-youths-beaten-compromise-december-25-2026-en.mp3"
+  },
   {
    "id": "anakapalli-vro-chekka-srinivasa-rao-caught-acb-rs-15000-bribe-pattadar-passbook-december-25-2026",
    "category": "Crime & Law",
@@ -3322,52 +3368,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanpur-rajiv-nagar-gas-cylinder-blast-shanti-path-10-injured-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanpur-rajiv-nagar-gas-cylinder-blast-shanti-path-10-injured-december-24-2026-en.mp3",
    "publishedAt": "2026-12-24T22:40:14+05:30"
-  },
-  {
-   "id": "allahabad-high-court-e-manu-portal-delay-up-government-rs-9-crore-political-largesse-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Prayagraj",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "इलाहाबाद हाई कोर्ट ने यूपी सरकार को फटकारा: राजनीतिक खैरात पर हजारों करोड़, 9 करोड़ का ई-मनु पोर्टल भारी",
-    "summary": "इलाहाबाद हाई कोर्ट ने ई-मनु पोर्टल बनाने में देरी पर उत्तर प्रदेश सरकार की कड़ी आलोचना की है। अदालत ने कहा कि राज्य राजनीतिक खैरात पर हजारों करोड़ रुपये खर्च करता है, लेकिन न्यायिक ढांचे के लिए 9 करोड़ रुपये उसे भारी रकम लगती है। यह टिप्पणी जमानत अर्जी पर सुनवाई के दौरान आई, जिसमें पुलिस की लापरवाही से आरोपी को 1 महीना अतिरिक्त जेल में रहना पड़ा था।"
-   },
-   "en": {
-    "title": "Allahabad HC raps UP govt: thousands of crores for political largesse, Rs 9 crore e-Manu portal too huge",
-    "summary": "The Allahabad High Court has sharply criticised the Uttar Pradesh government over the delay in setting up the e-Manu portal. The court said the state spends thousands of crores of rupees on political largesse, but Rs 9 crore becomes a huge amount when it comes to judicial infrastructure. The remarks came during a bail hearing in which police negligence had kept the accused in jail for an extra month."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/allahabad-high-court-e-manu-portal-delay-up-government-rs-9-crore-political-largesse-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/allahabad-high-court-e-manu-portal-delay-up-government-rs-9-crore-political-largesse-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/allahabad-high-court-e-manu-portal-delay-up-government-rs-9-crore-political-largesse-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T22:40:14+05:30"
-  },
-  {
-   "id": "kaushambi-kurai-woman-6-year-old-son-strangulation-postmortem-husband-murder-case-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Kaushambi",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "कौशाम्बी में मां और 6 साल के बेटे की गला दबाकर हत्या का आरोप, पति के खिलाफ मुकदमा",
-    "summary": "कौशाम्बी के कुरई गांव में 32 साल की काजल और उनके 6 साल के बेटे वंश की मौत का मामला पोस्टमार्टम रिपोर्ट के बाद हत्या में बदल गया है। रिपोर्ट में दोनों की मौत गला दबाने से बताई गई है। मृतका के भाई की तहरीर पर पुलिस ने आरोपी पति संतोष कुमार के खिलाफ हत्या का मुकदमा दर्ज किया है।"
-   },
-   "en": {
-    "title": "Kaushambi woman and 6-year-old son strangled, post-mortem finds; murder case against husband",
-    "summary": "The deaths of Kajal, 32, and her 6-year-old son Vansh in Kurai village of Kaushambi have turned into a murder case after the post-mortem report. The report says both died of strangulation. On her brother's complaint, police have registered a murder case against the accused husband, Santosh Kumar."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kaushambi-kurai-woman-6-year-old-son-strangulation-postmortem-husband-murder-case-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kaushambi-kurai-woman-6-year-old-son-strangulation-postmortem-husband-murder-case-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kaushambi-kurai-woman-6-year-old-son-strangulation-postmortem-husband-murder-case-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T22:29:12+05:30"
   }
  ]
 }
