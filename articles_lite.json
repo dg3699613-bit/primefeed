@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-25T19:37:37+05:30",
+ "updatedAt": "2026-12-25T19:48:52+05:30",
  "articles": [
+  {
+   "id": "paschim-bardhaman-chinakuri-mine-all-36-bodies-identified-dna-handed-over-families-december-25-2026",
+   "category": "State & Local",
+   "sub": "West Bengal",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T19:48:52+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Paschim Bardhaman",
+   "state": "West Bengal",
+   "hi": {
+    "title": "चिनाकुड़ी खदान से निकले सभी 36 शवों की डीएनए से पहचान, परिजनों को सौंपे गए, 6 शव अभी भी अंदर",
+    "summary": "पश्चिम बर्धमान की चिनाकुड़ी नंबर 3 खदान से अब तक निकाले गए सभी 36 मजदूरों के शवों की डीएनए प्रोफाइलिंग से पहचान हो गई है और शव परिजनों को सौंप दिए गए हैं। जिलाधिकारी ने बताया कि 6 अन्य मजदूरों के शव अभी बाहर लाए जाने बाकी हैं और कम से कम 20 मजदूरों के अंदर फंसे होने की आशंका बनी हुई है।"
+   },
+   "en": {
+    "title": "All 36 bodies recovered from Chinakuri mine identified through DNA, handed over to families, 6 remains still inside",
+    "summary": "All 36 bodies of workers recovered so far from the Chinakuri No. 3 mine in Paschim Bardhaman have been identified through DNA profiling and handed over to their families. The District Magistrate said the remains of 6 other workers are yet to be brought out, while at least 20 workers are still feared trapped inside."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/paschim-bardhaman-chinakuri-mine-all-36-bodies-identified-dna-handed-over-families-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/paschim-bardhaman-chinakuri-mine-all-36-bodies-identified-dna-handed-over-families-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/paschim-bardhaman-chinakuri-mine-all-36-bodies-identified-dna-handed-over-families-december-25-2026-en.mp3"
+  },
+  {
+   "id": "nigeria-calabar-christmas-rice-crowd-crush-19-killed-12-injured-december-25-2026",
+   "category": "World",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T19:48:52+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "नाइजीरिया में क्रिसमस पर चावल बंटने की खबर से जुटी भीड़ में भगदड़, 19 लोगों की मौत, 12 घायल",
+    "summary": "नाइजीरिया के दक्षिणी शहर कालाबार में क्रिसमस के दिन चावल वितरण की गलत जानकारी फैलने के बाद जुटी भीड़ में भगदड़ मच गई, जिसमें 19 लोगों की मौत हो गई और 12 घायल हो गए। पुलिस के मुताबिक मरने वालों में 15 महिलाएं और 4 पुरुष हैं, जिनमें एक नाबालिग भी शामिल है।"
+   },
+   "en": {
+    "title": "Crowd crush in Nigeria's Calabar after Christmas rice handout report kills 19, injures 12",
+    "summary": "At least 19 people were killed and 12 injured in a crowd crush in Nigeria's southern city of Calabar on Christmas Day, after erroneous information circulated about a Christmas rice distribution. Police said the dead included 15 females and 4 males, one of them a minor."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nigeria-calabar-christmas-rice-crowd-crush-19-killed-12-injured-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nigeria-calabar-christmas-rice-crowd-crush-19-killed-12-injured-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nigeria-calabar-christmas-rice-crowd-crush-19-killed-12-injured-december-25-2026-en.mp3"
+  },
   {
    "id": "saharsa-anand-mohan-meets-supporters-sardih-surrender-december-26-mandal-kara-december-25-2026",
    "category": "Politics",
@@ -3348,50 +3392,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jharkhand-20-ips-officers-transferred-6-promoted-prabhat-kumar-ranchi-ig-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jharkhand-20-ips-officers-transferred-6-promoted-prabhat-kumar-ranchi-ig-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jharkhand-20-ips-officers-transferred-6-promoted-prabhat-kumar-ranchi-ig-december-25-2026-en.mp3"
-  },
-  {
-   "id": "kottayam-mg-university-syndicate-probe-computer-cloud-contracts-ldf-tenure-december-25-2026",
-   "category": "State & Local",
-   "sub": "South India",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Kottayam",
-   "state": "Kerala",
-   "hi": {
-    "title": "कोट्टायम: एमजी यूनिवर्सिटी में पिछले सिंडिकेट के कंप्यूटर और क्लाउड सौदों की जांच, 2 समितियां बनीं",
-    "summary": "महात्मा गांधी यूनिवर्सिटी की नई सिंडिकेट ने पिछले एलडीएफ-नेतृत्व वाले सिंडिकेट के कार्यकाल में मंजूर लाखों रुपये के लेनदेन में कथित वित्तीय गड़बड़ी की जांच के आदेश दिए हैं। 300 कंप्यूटरों की खरीद और क्लाउड सर्वर सेवा के ठेके के लिए अलग-अलग समितियां बनाई गई हैं।"
-   },
-   "en": {
-    "title": "Kottayam: MG University orders probe into computer and cloud contracts from previous LDF Syndicate tenure, 2 panels set up",
-    "summary": "Mahatma Gandhi University's newly constituted Syndicate has ordered investigations into alleged financial irregularities in transactions worth several lakhs approved during the previous LDF-led Syndicate's tenure. Separate panels will examine the purchase of 300 computers and a cloud server contract."
-   },
-   "publishedAt": "2026-12-25T06:59:22+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kottayam-mg-university-syndicate-probe-computer-cloud-contracts-ldf-tenure-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kottayam-mg-university-syndicate-probe-computer-cloud-contracts-ldf-tenure-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kottayam-mg-university-syndicate-probe-computer-cloud-contracts-ldf-tenure-december-25-2026-en.mp3"
-  },
-  {
-   "id": "ibps-clerk-vacancies-raised-14353-2690-more-posts-mains-december-27-2026",
-   "category": "Rozgar",
-   "sub": "Bank Jobs",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "आईबीपीएस क्लर्क की नौकरियां बढ़कर 14,353 हुईं, मुख्य परीक्षा से पहले 2,690 पद और जुड़े",
-    "summary": "आईबीपीएस ने क्लर्क यानी कस्टमर सर्विस एसोसिएट के पदों की संख्या 11,663 से बढ़ाकर 14,353 कर दी है। 23 दिसंबर को जारी संशोधित सूची के बाद मुख्य परीक्षा 27 दिसंबर को होगी, और प्रारंभिक परीक्षा के अंक 30 दिसंबर तक देखे जा सकते हैं।"
-   },
-   "en": {
-    "title": "IBPS Clerk vacancies raised to 14,353, 2,690 more posts added days before mains exam on December 27",
-    "summary": "IBPS has raised Customer Service Associate posts from 11,663 to 14,353 in a revised list dated December 23. The mains exam is expected on December 27, and prelims scores can be seen till December 30."
-   },
-   "publishedAt": "2026-12-25T06:59:22+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ibps-clerk-vacancies-raised-14353-2690-more-posts-mains-december-27-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ibps-clerk-vacancies-raised-14353-2690-more-posts-mains-december-27-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ibps-clerk-vacancies-raised-14353-2690-more-posts-mains-december-27-2026-en.mp3"
   }
  ]
 }
