@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-25T17:48:14+05:30",
+ "updatedAt": "2026-12-25T17:57:34+05:30",
  "articles": [
+  {
+   "id": "jaipur-christmas-tourist-rush-amer-11000-hawa-mahal-10000-hotels-full-december-25-2026",
+   "category": "Lifestyle",
+   "sub": "Travel",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T17:57:34+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Jaipur",
+   "state": "Rajasthan",
+   "hi": {
+    "title": "क्रिसमस पर जयपुर में पर्यटकों का सैलाब, आमेर में 11 हजार से ज्यादा और हवामहल में 10 हजार से अधिक सैलानी, होटल फुल",
+    "summary": "क्रिसमस की छुट्टी और पर्यटन सीजन के चलते जयपुर के स्मारकों पर शुक्रवार को भारी भीड़ रही। पर्यटन विभाग और स्मारकों से मिले आंकड़ों के मुताबिक शाम तक आमेर महल में 11 हजार से ज्यादा और हवामहल में 10 हजार से अधिक पर्यटक पहुंचे, जबकि जंतर-मंतर पर लंबी कतार लगी रही और शहर के होटलों की बुकिंग फुल बताई गई।"
+   },
+   "en": {
+    "title": "Christmas tourist rush in Jaipur, over 11,000 at Amer and more than 10,000 at Hawa Mahal, hotels full",
+    "summary": "Jaipur's monuments saw heavy crowds on Friday as the Christmas holiday and peak tourism season brought in visitors in large numbers. According to figures from the tourism department and the monuments, over 11,000 tourists reached Amer Mahal and more than 10,000 visited Hawa Mahal by evening, while long queues formed at Jantar Mantar and hotels in the city were reported full."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jaipur-christmas-tourist-rush-amer-11000-hawa-mahal-10000-hotels-full-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-christmas-tourist-rush-amer-11000-hawa-mahal-10000-hotels-full-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-christmas-tourist-rush-amer-11000-hawa-mahal-10000-hotels-full-december-25-2026-en.mp3"
+  },
+  {
+   "id": "bharat-forge-led-consortium-selected-l1-bidder-amca-fifth-generation-fighter-december-25-2026",
+   "category": "India",
+   "sub": "Defence",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-25T17:57:34+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "भारत के 5वीं पीढ़ी के लड़ाकू विमान एएमसीए की कमान निजी कंसोर्टियम को, भारत फोर्ज के नेतृत्व वाला समूह एल1 बोलीदाता चुना गया",
+    "summary": "एरोनॉटिकल डेवलपमेंट एजेंसी ने भारत फोर्ज के नेतृत्व वाले कंसोर्टियम को देश के पहले स्वदेशी 5वीं पीढ़ी के लड़ाकू विमान एएमसीए के लिए सबसे कम बोलीदाता यानी एल1 चुने जाने की औपचारिक जानकारी दी है। कंसोर्टियम में बीईएमएल और डेटा पैटर्न्स भी शामिल हैं और सक्षम प्राधिकारी ने कंसोर्टियम की बनाई जाने वाली नई कंपनी को खरीद आदेश देने की मंजूरी दे दी है।"
+   },
+   "en": {
+    "title": "Private consortium to lead India's fifth-generation AMCA fighter as Bharat Forge-led group selected L1 bidder",
+    "summary": "The Aeronautical Development Agency has formally informed the Bharat Forge-led consortium that it has been selected as the lowest bidder, or L1, for the AMCA, India's first indigenous fifth-generation fighter aircraft. The consortium also includes BEML and Data Patterns, and the competent authority has approved placement of the purchase order on a new company to be set up by the consortium."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bharat-forge-led-consortium-selected-l1-bidder-amca-fifth-generation-fighter-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bharat-forge-led-consortium-selected-l1-bidder-amca-fifth-generation-fighter-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bharat-forge-led-consortium-selected-l1-bidder-amca-fifth-generation-fighter-december-25-2026-en.mp3"
+  },
   {
    "id": "thiruvananthapuram-anchuthengu-8-year-old-rihan-stray-dog-attack-ambulance-crash-death-december-25-2026",
    "category": "State & Local",
@@ -165,7 +209,7 @@
    "category": "Weather",
    "sub": "IMD Alerts",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "publishedAt": "2026-12-25T17:17:31+05:30",
    "source": "PrimeFeed Desk",
@@ -3342,50 +3386,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/puri-sudarsan-pattnaik-130-foot-santa-sand-13000-roses-world-peace-december-24-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puri-sudarsan-pattnaik-130-foot-santa-sand-13000-roses-world-peace-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puri-sudarsan-pattnaik-130-foot-santa-sand-13000-roses-world-peace-december-24-2026-en.mp3"
-  },
-  {
-   "id": "modi-nepal-pm-balendra-shah-phone-call-review-november-visit-decisions-december-24-2026",
-   "category": "India",
-   "sub": "National",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "मोदी ने नेपाल के प्रधानमंत्री बालेन शाह से फोन पर बात की, नवंबर यात्रा के फैसलों की प्रगति पर चर्चा",
-    "summary": "प्रधानमंत्री नरेंद्र मोदी ने गुरुवार को नेपाल के प्रधानमंत्री बालेंद्र शाह से फोन पर बात की और पिछले महीने शाह की भारत यात्रा के दौरान लिए गए फैसलों पर हुई प्रगति की समीक्षा की। मोदी ने नेपाल को क्रिकेट क्वालीफायर में जगह बनाने पर बधाई भी दी।"
-   },
-   "en": {
-    "title": "Modi speaks to Nepal PM Balendra Shah, reviews progress on decisions from November visit",
-    "summary": "Prime Minister Narendra Modi on Thursday held a telephone conversation with Nepal Prime Minister Balendra Shah and reviewed progress in implementing the decisions taken during Shah's visit to India last month. Modi also congratulated Nepal on qualifying for the ICC Cricket Qualifiers."
-   },
-   "publishedAt": "2026-12-25T04:52:15+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/modi-nepal-pm-balendra-shah-phone-call-review-november-visit-decisions-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/modi-nepal-pm-balendra-shah-phone-call-review-november-visit-decisions-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/modi-nepal-pm-balendra-shah-phone-call-review-november-visit-decisions-december-24-2026-en.mp3"
-  },
-  {
-   "id": "kurukshetra-two-cng-cars-catch-fire-collision-nh-44-dense-fog-six-escape-december-24-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Kurukshetra",
-   "state": "Haryana",
-   "hi": {
-    "title": "कुरुक्षेत्र में घने कोहरे में टकराकर आग का गोला बनीं 2 सीएनजी कारें, 6 सवार बाल-बाल बचे",
-    "summary": "हरियाणा के कुरुक्षेत्र में राष्ट्रीय राजमार्ग-44 पर गुरुवार सुबह घने कोहरे के बीच 2 सीएनजी कारें आपस में टकरा गईं और दोनों में आग लग गई। दोनों गाड़ियों में सवार 6 लोग समय रहते बाहर निकल गए। एक व्यक्ति घायल हुआ और उसे अस्पताल में भर्ती कराया गया।"
-   },
-   "en": {
-    "title": "Two CNG cars catch fire after collision in dense fog on NH-44 in Kurukshetra, all 6 occupants escape",
-    "summary": "Two CNG cars collided amid dense fog on National Highway 44 in Kurukshetra, Haryana, on Thursday morning and both caught fire. All 6 occupants got out in time. One person was injured and admitted to hospital."
-   },
-   "publishedAt": "2026-12-25T04:42:46+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kurukshetra-two-cng-cars-catch-fire-collision-nh-44-dense-fog-six-escape-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kurukshetra-two-cng-cars-catch-fire-collision-nh-44-dense-fog-six-escape-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kurukshetra-two-cng-cars-catch-fire-collision-nh-44-dense-fog-six-escape-december-24-2026-en.mp3"
   }
  ]
 }
