@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-25T17:57:34+05:30",
+ "updatedAt": "2026-12-25T18:07:36+05:30",
  "articles": [
+  {
+   "id": "manipur-five-suspected-militants-arrested-imphal-valley-ammunition-recovered-december-25-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T18:07:36+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "मणिपुर में इम्फाल घाटी में 5 संदिग्ध उग्रवादी गिरफ्तार, एक आरोपी के पास से 20 राउंड गोला-बारूद बरामद",
+    "summary": "मणिपुर में सुरक्षा बलों ने गुरुवार को इम्फाल घाटी में अलग-अलग खुफिया अभियानों में प्रतिबंधित संगठनों के 5 संदिग्ध सक्रिय सदस्य गिरफ्तार किए। पुलिस के मुताबिक गिरफ्तार आरोपियों में आरपीएफ/पीएलए के 4 कथित कैडर और एनआरएफएम की एक महिला कैडर शामिल है, जबकि एक आरोपी के पास से 20 राउंड गोला-बारूद बरामद हुआ।"
+   },
+   "en": {
+    "title": "Five suspected militants arrested in Manipur's Imphal valley, 20 rounds of ammunition recovered from one accused",
+    "summary": "Security forces arrested five suspected active members of proscribed outfits in separate intelligence-based operations across Manipur's Imphal valley on Thursday. Police said those arrested include four alleged RPF/PLA cadres and a woman cadre of the NRFM, while 20 rounds of ammunition were recovered from one accused."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/manipur-five-suspected-militants-arrested-imphal-valley-ammunition-recovered-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-five-suspected-militants-arrested-imphal-valley-ammunition-recovered-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/manipur-five-suspected-militants-arrested-imphal-valley-ammunition-recovered-december-25-2026-en.mp3"
+  },
+  {
+   "id": "jk-spos-monthly-honorarium-hiked-3000-mha-january-1-2027-december-25-2026",
+   "category": "India",
+   "sub": "Government & Policy",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T18:07:36+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "जम्मू-कश्मीर के एसपीओ को हर महीने 3,000 रुपये ज्यादा मिलेंगे, 1 जनवरी 2027 से नई दरें लागू, 15 साल सेवा वालों को 21,000 रुपये",
+    "summary": "केंद्रीय गृह मंत्रालय ने जम्मू-कश्मीर में तैनात स्पेशल पुलिस ऑफिसर यानी एसपीओ के मासिक मानदेय में 3,000 रुपये की बढ़ोतरी मंजूर कर दी है। नई दरें 1 जनवरी 2027 से लागू होंगी और सेवा अवधि के हिसाब से मानदेय 9,000 रुपये से 21,000 रुपये प्रति माह तक होगा। यह बढ़ोतरी केवल जम्मू-कश्मीर के एसपीओ पर लागू होगी और पिछली अवधि का कोई बकाया नहीं मिलेगा।"
+   },
+   "en": {
+    "title": "J&K SPOs to get Rs 3,000 more every month, new rates from January 1, 2027, Rs 21,000 for those with 15 years of service",
+    "summary": "The Union Ministry of Home Affairs has approved a Rs 3,000 hike in the monthly honorarium of Special Police Officers, or SPOs, engaged in Jammu and Kashmir. The revised rates will take effect from January 1, 2027, with the honorarium ranging from Rs 9,000 to Rs 21,000 a month depending on length of service. The hike applies only to SPOs in Jammu and Kashmir and no arrears will be paid for the earlier period."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jk-spos-monthly-honorarium-hiked-3000-mha-january-1-2027-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jk-spos-monthly-honorarium-hiked-3000-mha-january-1-2027-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jk-spos-monthly-honorarium-hiked-3000-mha-january-1-2027-december-25-2026-en.mp3"
+  },
   {
    "id": "jaipur-christmas-tourist-rush-amer-11000-hawa-mahal-10000-hotels-full-december-25-2026",
    "category": "Lifestyle",
@@ -3342,50 +3384,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gwalior-jitu-patwari-model-code-case-main-witness-hostile-court-december-24-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gwalior-jitu-patwari-model-code-case-main-witness-hostile-court-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gwalior-jitu-patwari-model-code-case-main-witness-hostile-court-december-24-2026-en.mp3"
-  },
-  {
-   "id": "us-christmas-eve-winter-storm-5857-flights-delayed-1178-cancelled-flooding-december-24-2026",
-   "category": "World",
-   "sub": "USA",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "क्रिसमस की पूर्व संध्या पर अमेरिका में तूफ़ान का कहर: 5,857 उड़ानें लेट, 1,178 रद्द, न्यूयॉर्क में बाढ़ जैसे हालात",
-    "summary": "क्रिसमस की पूर्व संध्या पर पूरे अमेरिका में फैले शीतकालीन तूफ़ान ने हवाई यात्रा ठप कर दी है। फ्लाइटअवेयर के मुताबिक गुरुवार शाम तक 5,857 उड़ानें देर से चलीं और 1,178 रद्द हुईं, जबकि करीब 2,50,000 घरों और प्रतिष्ठानों की बिजली गुल रही और पूर्वी तट पर बाढ़ की चेतावनी जारी रही।"
-   },
-   "en": {
-    "title": "Christmas Eve winter storm batters US: 5,857 flights delayed, 1,178 cancelled, flooding in New York region",
-    "summary": "A cross-country winter storm has disrupted Christmas Eve travel across the United States. FlightAware reported 5,857 delayed flights and 1,178 cancellations by Thursday evening, while nearly 250,000 homes and businesses were without power and flood warnings continued along the East Coast."
-   },
-   "publishedAt": "2026-12-25T05:00:46+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/us-christmas-eve-winter-storm-5857-flights-delayed-1178-cancelled-flooding-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-christmas-eve-winter-storm-5857-flights-delayed-1178-cancelled-flooding-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/us-christmas-eve-winter-storm-5857-flights-delayed-1178-cancelled-flooding-december-24-2026-en.mp3"
-  },
-  {
-   "id": "puri-sudarsan-pattnaik-130-foot-santa-sand-13000-roses-world-peace-december-24-2026",
-   "category": "Viral & Trending",
-   "sub": "Trending Now",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Puri",
-   "state": "Odisha",
-   "hi": {
-    "title": "पुरी बीच पर रेत और 13,000 गुलाबों से बना 130 फीट का सैंटा, विश्व शांति का संदेश लेकर आया",
-    "summary": "पद्म श्री से सम्मानित रेत कलाकार सुदर्शन पटनायक ने क्रिसमस से पहले पुरी समुद्र तट पर रेत और करीब 13,000 ताजे गुलाबों से 130 फीट लंबा सैंटा क्लॉज़ बनाया है। इसे रेत और गुलाबों से बना दुनिया का सबसे बड़ा सैंटा बताकर विश्व रिकॉर्ड के लिए भेजा गया है।"
-   },
-   "en": {
-    "title": "130-foot Santa made of sand and 13,000 roses rises on Puri beach with a message of world peace",
-    "summary": "Padma Shri sand artist Sudarsan Pattnaik has created a 130-foot Santa Claus from sand and around 13,000 fresh roses at Puri Sea Beach ahead of Christmas. The work has been submitted for a world record as the biggest Santa Claus made with sand and roses."
-   },
-   "publishedAt": "2026-12-25T04:52:15+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/puri-sudarsan-pattnaik-130-foot-santa-sand-13000-roses-world-peace-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puri-sudarsan-pattnaik-130-foot-santa-sand-13000-roses-world-peace-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/puri-sudarsan-pattnaik-130-foot-santa-sand-13000-roses-world-peace-december-24-2026-en.mp3"
   }
  ]
 }
