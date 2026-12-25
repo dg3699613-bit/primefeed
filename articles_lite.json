@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-26T04:19:24+05:30",
+ "updatedAt": "2026-12-26T04:34:27+05:30",
  "articles": [
+  {
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Tonk",
+   "en": {
+    "summary": "Mor police station has busted a gang stealing wire from electricity lines and arrested 5 accused. Around 800 metres of electric wire was recovered from them and the pickup vehicle used in the thefts was also seized.",
+    "title": "Electricity wire theft gang busted in Tonk, 5 arrested, 800 metres of wire and pickup seized"
+   },
+   "featured": false,
+   "hi": {
+    "summary": "मोर थाना पुलिस ने बिजली लाइनों से तार चोरी करने वाले गिरोह का भंडाफोड़ कर 5 आरोपियों को गिरफ्तार किया है। आरोपियों के कब्जे से करीब 800 मीटर विद्युत तार बरामद हुआ और वारदात में इस्तेमाल पिकअप गाड़ी भी जब्त की गई है।",
+    "title": "टोंक में 33 केवी लाइन से तार चोरी करने वाला गिरोह पकड़ा गया, 5 आरोपी गिरफ्तार, 800 मीटर तार और पिकअप जब्त"
+   },
+   "id": "tonk-electricity-wire-theft-gang-five-arrested-800-metres-wire-pickup-seized-december-25-2026",
+   "publishedAt": "2026-12-26T04:34:27+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Rajasthan",
+   "sub": "Police & Crime",
+   "trending": false,
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tonk-electricity-wire-theft-gang-five-arrested-800-metres-wire-pickup-seized-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tonk-electricity-wire-theft-gang-five-arrested-800-metres-wire-pickup-seized-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tonk-electricity-wire-theft-gang-five-arrested-800-metres-wire-pickup-seized-december-25-2026-en.mp3"
+  },
+  {
+   "breaking": false,
+   "category": "World",
+   "en": {
+    "summary": "Finland's defence ministry said late on Friday that a suspected Russian military aircraft violated Finnish airspace over the Gulf of Finland off Porvoo, near Helsinki. It came hours after Finland said an object shot down on December 23 was highly likely a Russian cruise missile carrying explosives.",
+    "title": "Hours after downing suspected Russian missile, Finland reports another suspected Russian airspace violation"
+   },
+   "featured": false,
+   "hi": {
+    "summary": "फिनलैंड के रक्षा मंत्रालय ने शुक्रवार देर रात कहा कि एक संदिग्ध रूसी सैन्य विमान ने हेलसिंकी के पास पोरवो के सामने फिनलैंड की खाड़ी के ऊपर देश के हवाई क्षेत्र का उल्लंघन किया। यह घटना उस घोषणा के कुछ घंटों बाद हुई, जिसमें 23 दिसंबर को गिराई गई वस्तु को संभवतः रूसी क्रूज मिसाइल बताया गया था।",
+    "title": "संदिग्ध रूसी मिसाइल गिराने के कुछ घंटों बाद फिनलैंड के हवाई क्षेत्र में फिर संदिग्ध रूसी विमान घुसा"
+   },
+   "id": "finland-reports-another-suspected-russian-airspace-violation-off-porvoo-hours-after-missile-announcement-december-25-2026",
+   "publishedAt": "2026-12-26T04:34:27+05:30",
+   "source": "PrimeFeed Desk",
+   "sub": "Europe",
+   "trending": true,
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/finland-reports-another-suspected-russian-airspace-violation-off-porvoo-hours-after-missile-announcement-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/finland-reports-another-suspected-russian-airspace-violation-off-porvoo-hours-after-missile-announcement-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/finland-reports-another-suspected-russian-airspace-violation-off-porvoo-hours-after-missile-announcement-december-25-2026-en.mp3"
+  },
   {
    "id": "pulwama-police-rescue-mother-newborn-stranded-rahmoo-heavy-snowfall-jcb-clears-road-december-25-2026",
    "category": "Weather",
@@ -3344,52 +3388,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kamrup-topabori-weekly-market-banned-december-26-30-dokonia-eviction-drive-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kamrup-topabori-weekly-market-banned-december-26-30-dokonia-eviction-drive-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kamrup-topabori-weekly-market-banned-december-26-30-dokonia-eviction-drive-december-25-2026-en.mp3"
-  },
-  {
-   "id": "sukma-scorpio-falls-40-feet-phool-river-bridge-nisha-rao-dead-husband-infant-injured-december-25-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T15:28:01+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Sukma",
-   "state": "Chhattisgarh",
-   "hi": {
-    "title": "सुकमा में फूल नदी पुल से 40 फीट नीचे गिरी स्कॉर्पियो, महिला की मौत, पति और 1 साल के बच्चे समेत 3 घायल",
-    "summary": "छत्तीसगढ़ के सुकमा जिले के छिंदगढ़ में जगदलपुर से आ रही स्कॉर्पियो फूल नदी पुल से करीब 40 फीट नीचे जा गिरी। हादसे में 28 साल की निशा राव की मौके पर मौत हो गई, जबकि उनके पति अर्जुन राव, हरिश भुआर्य और 1 साल के ध्रुवित राव घायल हो गए। पुलिस और ग्रामीणों ने जेसीबी और गैस कटर से तीनों को बाहर निकालकर जिला अस्पताल पहुंचाया।"
-   },
-   "en": {
-    "title": "Scorpio falls 40 feet from Phool river bridge in Sukma, woman dead, husband and 1-year-old among 3 injured",
-    "summary": "A Scorpio coming from Jagdalpur fell about 40 feet from the Phool river bridge at Chhindgarh in Chhattisgarh's Sukma district. Nisha Rao, 28, died on the spot, while her husband Arjun Rao, Harish Bhuarya and 1-year-old Dhruvit Rao were injured. Police and villagers used a JCB and a gas cutter to pull the three out and take them to the district hospital."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sukma-scorpio-falls-40-feet-phool-river-bridge-nisha-rao-dead-husband-infant-injured-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sukma-scorpio-falls-40-feet-phool-river-bridge-nisha-rao-dead-husband-infant-injured-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sukma-scorpio-falls-40-feet-phool-river-bridge-nisha-rao-dead-husband-infant-injured-december-25-2026-en.mp3"
-  },
-  {
-   "id": "pune-bank-of-maharashtra-rs-92-crore-cyber-fraud-30-questioned-60000-accounts-bihar-wifi-december-25-2026",
-   "category": "Crime & Law",
-   "sub": "Cyber Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T15:28:01+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Pune",
-   "state": "Maharashtra",
-   "hi": {
-    "title": "बैंक ऑफ महाराष्ट्र के 92.54 करोड़ रुपये साइबर फ्रॉड में 30 लोगों से पूछताछ, 60,000 खातों की जांच, बिहार कनेक्शन खंगाल रही पुणे पुलिस",
-    "summary": "बैंक ऑफ महाराष्ट्र से 92.54 करोड़ रुपये निकालने के साइबर फ्रॉड मामले में पुणे पुलिस अब तक करीब 30 लोगों से पूछताछ कर चुकी है, जिनमें 10 से अधिक पुणे के हैं। अभी किसी की गिरफ्तारी नहीं हुई है। पुलिस को 50,000 से 60,000 खातों का डेटा जांचना है, जबकि कुछ आईपी पते बिहार के एक सरकारी संस्थान के वाई-फाई से जुड़े मिले हैं, हालांकि पुलिस ने इन्हें प्रॉक्सी से छिपाया गया होने की संभावना भी जताई है।"
-   },
-   "en": {
-    "title": "30 questioned in Bank of Maharashtra Rs 92.54 crore cyber fraud, 60,000 accounts to be examined, Pune police probe Bihar link",
-    "summary": "Pune police have so far questioned about 30 people in the cyber fraud case in which Rs 92.54 crore was siphoned from Bank of Maharashtra, more than 10 of them from Pune. No arrests have been made yet. Police have to examine data of 50,000 to 60,000 accounts, while some IP addresses were found linked to the Wi-Fi of a government institution in Bihar, though police have also raised the possibility that these were masked through proxy services."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pune-bank-of-maharashtra-rs-92-crore-cyber-fraud-30-questioned-60000-accounts-bihar-wifi-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pune-bank-of-maharashtra-rs-92-crore-cyber-fraud-30-questioned-60000-accounts-bihar-wifi-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pune-bank-of-maharashtra-rs-92-crore-cyber-fraud-30-questioned-60000-accounts-bihar-wifi-december-25-2026-en.mp3"
   }
  ]
 }
