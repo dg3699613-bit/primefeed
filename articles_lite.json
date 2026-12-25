@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-25T11:13:39+05:30",
+ "updatedAt": "2026-12-25T11:23:55+05:30",
  "articles": [
+  {
+   "id": "central-delhi-christmas-traffic-diversions-churches-india-gate-december-25-2026",
+   "category": "State & Local",
+   "sub": "Delhi",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Central Delhi",
+   "state": "Delhi",
+   "hi": {
+    "title": "क्रिसमस पर मध्य दिल्ली में ट्रैफिक डायवर्जन, चर्चों और इंडिया गेट के आसपास भीड़ की चेतावनी",
+    "summary": "क्रिसमस के मौके पर दिल्ली ट्रैफिक पुलिस ने मध्य दिल्ली के कई रास्तों पर डायवर्जन और प्रतिबंध लागू किए हैं। गोल डाक खाना, मंदिर मार्ग, बाबा खड़क सिंह मार्ग और संसद मार्ग से गैर-ज़रूरी यात्रा टालने की सलाह दी गई है।"
+   },
+   "en": {
+    "title": "Christmas traffic diversions in central Delhi, congestion warning around churches and India Gate",
+    "summary": "Delhi Traffic Police has put diversions and restrictions in place on several central Delhi roads for Christmas, advising commuters to avoid unnecessary travel through Gol Dak Khana, Mandir Marg, Baba Kharak Singh Marg and Sansad Marg."
+   },
+   "publishedAt": "2026-12-25T11:23:55+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/central-delhi-christmas-traffic-diversions-churches-india-gate-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/central-delhi-christmas-traffic-diversions-churches-india-gate-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/central-delhi-christmas-traffic-diversions-churches-india-gate-december-25-2026-en.mp3"
+  },
+  {
+   "id": "delhi-high-court-justice-girish-kathpalia-collegium-opacity-farewell-december-25-2026",
+   "category": "Crime & Law",
+   "sub": "Courts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "'कॉलेजियम की वजह से नहीं, उसके बावजूद यहां हूं', विदाई पर दिल्ली हाई कोर्ट के जस्टिस कथपालिया का तीखा हमला",
+    "summary": "सेवानिवृत्त हो रहे दिल्ली हाई कोर्ट के जस्टिस गिरीश कथपालिया ने अपनी विदाई में कॉलेजियम व्यवस्था पर 'पूरी अपारदर्शिता और मनमानी' का आरोप लगाया और कहा कि 2019 में सुपरसीड किए जाने के बाद उन्होंने और साथी न्यायिक अधिकारियों ने खुद को खत्म करने तक का सोचा था।"
+   },
+   "en": {
+    "title": "'I am here despite the Collegium, not because of it': Justice Kathpalia's sharp attack at Delhi High Court farewell",
+    "summary": "Retiring Delhi High Court Justice Girish Kathpalia alleged total opacity and arbitrariness in the Collegium system at his farewell, saying he and fellow judicial officers had once thought of killing themselves after being superseded in 2019."
+   },
+   "publishedAt": "2026-12-25T11:23:55+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-high-court-justice-girish-kathpalia-collegium-opacity-farewell-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-high-court-justice-girish-kathpalia-collegium-opacity-farewell-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-high-court-justice-girish-kathpalia-collegium-opacity-farewell-december-25-2026-en.mp3"
+  },
   {
    "id": "central-delhi-president-murmu-pm-modi-floral-tributes-atal-bihari-vajpayee-102nd-birth-anniversary-sadaiv-atal-december-25-2026",
    "category": "India",
@@ -3324,52 +3368,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/meerut-arun-govil-threat-call-fake-home-secretary-amit-shah-osd-rs-15000-cyber-case-december-24-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/meerut-arun-govil-threat-call-fake-home-secretary-amit-shah-osd-rs-15000-cyber-case-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/meerut-arun-govil-threat-call-fake-home-secretary-amit-shah-osd-rs-15000-cyber-case-december-24-2026-en.mp3"
-  },
-  {
-   "id": "kathua-ngt-joint-committee-probe-illegal-mining-stone-crushers-officials-nexus-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Kathua",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "कठुआ में अवैध खनन और स्टोन क्रशरों पर NGT सख्त, अधिकारियों की मिलीभगत समेत हर आरोप की जांच के लिए संयुक्त समिति",
-    "summary": "राष्ट्रीय हरित अधिकरण (NGT) ने जम्मू-कश्मीर के कठुआ जिले में बड़े पैमाने पर अवैध खनन, बिना अनुमति चल रहे स्टोन क्रशरों और सरकारी अधिकारियों की संभावित मिलीभगत के आरोपों की जांच के लिए उच्चस्तरीय संयुक्त समिति बनाई है। 23 दिसंबर के आदेश में समिति को 3 महीने में जांच पूरी करने और जम्मू-कश्मीर प्रदूषण नियंत्रण समिति को निष्कर्षों के आधार पर पर्यावरण क्षति का मुआवजा तय कर वसूलने को कहा गया है।"
-   },
-   "en": {
-    "title": "NGT orders joint committee probe into illegal mining, stone crushers and alleged officials' nexus in Kathua",
-    "summary": "The National Green Tribunal has constituted a high-level joint committee to investigate allegations of large-scale illegal mining, unauthorised operation of stone crushers and possible involvement of government officials in Jammu and Kashmir's Kathua district. In its December 23 order, the tribunal directed the committee to complete the investigation within three months and asked the Jammu and Kashmir Pollution Control Committee to assess and impose environmental damage compensation on violators based on its findings."
-   },
-   "publishedAt": "2026-12-24T22:10:22+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kathua-ngt-joint-committee-probe-illegal-mining-stone-crushers-officials-nexus-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kathua-ngt-joint-committee-probe-illegal-mining-stone-crushers-officials-nexus-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kathua-ngt-joint-committee-probe-illegal-mining-stone-crushers-officials-nexus-december-24-2026-en.mp3"
-  },
-  {
-   "id": "kargil-iaf-airlifts-171-passengers-srinagar-c17-an32-zojila-highway-closed-snowfall-december-24-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Kargil",
-   "state": "Ladakh",
-   "hi": {
-    "title": "जोजिला पर बर्फ से बंद हाईवे, वायुसेना ने कारगिल से श्रीनगर पहुंचाए 171 यात्री",
-    "summary": "जोजिला दर्रे पर भारी बर्फबारी से कारगिल-श्रीनगर हाईवे बंद रहने के बीच भारतीय वायुसेना ने गुरुवार को कारगिल से श्रीनगर तक 171 यात्रियों को हवाई मार्ग से पहुंचाया। सी-17 विमानों की 2 उड़ानों में 112 और एएन-32 की 2 उड़ानों में 59 यात्री ले जाए गए। पिछले 2 दिनों में वायुसेना 200 से अधिक लोगों को निकाल चुकी है, जबकि सीमा सड़क संगठन बर्फ हटाने में जुटा है।"
-   },
-   "en": {
-    "title": "Zojila highway shut by snow, IAF flies 171 passengers from Kargil to Srinagar",
-    "summary": "With the Kargil-Srinagar highway closed by heavy snowfall at the Zojila Pass, the Indian Air Force on Thursday airlifted 171 passengers from Kargil to Srinagar. Two C-17 sorties carried 112 passengers and two AN-32 sorties carried 59. The IAF has evacuated over 200 people in two days while the Border Roads Organisation works to clear the snow."
-   },
-   "publishedAt": "2026-12-24T21:59:17+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kargil-iaf-airlifts-171-passengers-srinagar-c17-an32-zojila-highway-closed-snowfall-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kargil-iaf-airlifts-171-passengers-srinagar-c17-an32-zojila-highway-closed-snowfall-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kargil-iaf-airlifts-171-passengers-srinagar-c17-an32-zojila-highway-closed-snowfall-december-24-2026-en.mp3"
   }
  ]
 }
