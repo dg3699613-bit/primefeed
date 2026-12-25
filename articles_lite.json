@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-25T20:38:57+05:30",
+ "updatedAt": "2026-12-25T20:48:00+05:30",
  "articles": [
+  {
+   "id": "jaipur-chomu-bus-car-collision-fire-transformer-people-feared-trapped-december-25-2026",
+   "category": "State & Local",
+   "sub": "Rajasthan",
+   "breaking": true,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-25T20:48:00+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Jaipur",
+   "state": "Rajasthan",
+   "hi": {
+    "title": "जयपुर के चौमूं में बस और कार की टक्कर के बाद भीषण आग, कार में फंसे लोगों के जलने की आशंका",
+    "summary": "जयपुर जिले के चौमूं में शुक्रवार देर शाम बस और कार की टक्कर के बाद आग लग गई और कार बस के नीचे फंस गई। कार सवार लोगों के जलने की आशंका जताई जा रही है, लेकिन हताहतों की संख्या और पहचान की आधिकारिक पुष्टि अभी नहीं हुई है। पुलिस और दमकल टीमें मौके पर राहत कार्य में जुटी हैं।"
+   },
+   "en": {
+    "title": "Bus and car collide and catch fire in Jaipur's Chomu, people feared trapped in car",
+    "summary": "A bus and a car collided in Chomu in Jaipur district on Friday evening and caught fire, with the car trapped under the bus. People in the car are feared to have been burnt, but the number of casualties and their identities have not been officially confirmed yet. Police and fire teams are carrying out rescue work at the spot."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jaipur-chomu-bus-car-collision-fire-transformer-people-feared-trapped-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-chomu-bus-car-collision-fire-transformer-people-feared-trapped-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-chomu-bus-car-collision-fire-transformer-people-feared-trapped-december-25-2026-en.mp3"
+  },
+  {
+   "id": "araria-jogbani-ssb-detains-3-bangladeshi-nationals-indian-man-nepal-border-december-25-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T20:48:00+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Araria",
+   "state": "Bihar",
+   "hi": {
+    "title": "अररिया के जोगबनी बॉर्डर पर एसएसबी ने 3 बांग्लादेशी नागरिकों और 1 भारतीय को पकड़ा, वीजा चेन्नई के अस्पताल का था",
+    "summary": "भारत-नेपाल सीमा पर अररिया के जोगबनी में एसएसबी की 56वीं वाहिनी ने 3 बांग्लादेशी नागरिकों समेत 4 लोगों को पकड़ा है। तलाशी में 3 पासपोर्ट, 3 वीजा, 1 आधार कार्ड, 30,720 रुपये भारतीय मुद्रा और 11,200 बांग्लादेशी टका बरामद हुए। पुलिस के मुताबिक वीजा चेन्नई के आंख अस्पताल के लिए जारी थे और चारों को जोगबनी थाना पुलिस को सौंप दिया गया है।"
+   },
+   "en": {
+    "title": "SSB detains 3 Bangladeshi nationals and an Indian man at Jogbani border in Araria, visas were for a Chennai hospital",
+    "summary": "The 56th Battalion of the SSB detained four people, including three Bangladeshi nationals, at Jogbani in Araria on the India-Nepal border. Three passports, three visas, an Aadhaar card, Rs 30,720 in Indian currency and 11,200 Bangladeshi taka were recovered in the search. Police said the visas were issued for an eye hospital in Chennai, and all four were handed over to Jogbani police."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/araria-jogbani-ssb-detains-3-bangladeshi-nationals-indian-man-nepal-border-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/araria-jogbani-ssb-detains-3-bangladeshi-nationals-indian-man-nepal-border-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/araria-jogbani-ssb-detains-3-bangladeshi-nationals-indian-man-nepal-border-december-25-2026-en.mp3"
+  },
   {
    "id": "mathura-58-bangladeshi-nationals-2-years-jail-illegal-entry-stay-rs-500-fine-december-25-2026",
    "category": "Crime & Law",
@@ -211,7 +257,7 @@
    "category": "World",
    "sub": "Asia",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "publishedAt": "2026-12-25T19:57:55+05:30",
    "source": "PrimeFeed Desk",
@@ -3352,50 +3398,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nizamabad-excise-seizes-56-kg-chloral-hydrate-200-kg-crystals-adulterated-toddy-rs-12-80-lakh-one-arrested-december-24-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nizamabad-excise-seizes-56-kg-chloral-hydrate-200-kg-crystals-adulterated-toddy-rs-12-80-lakh-one-arrested-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nizamabad-excise-seizes-56-kg-chloral-hydrate-200-kg-crystals-adulterated-toddy-rs-12-80-lakh-one-arrested-december-24-2026-en.mp3"
-  },
-  {
-   "id": "haryana-sugarcane-farmers-talks-cm-saini-fail-rs-600-quintal-demand-stir-continue-kurukshetra-december-26-2026",
-   "category": "Agriculture",
-   "sub": "MSP",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "गन्ने के 600 रुपये भाव पर नहीं बनी बात, मुख्यमंत्री से 2 घंटे की वार्ता बेनतीजा, किसान आंदोलन जारी रखेंगे",
-    "summary": "हरियाणा निवास में मुख्यमंत्री नायब सिंह सैनी के साथ बैठक में किसान नेता बोनस बढ़ोतरी के प्रस्ताव से संतुष्ट नहीं हुए। अब 26 दिसंबर को कुरुक्षेत्र में संगठन आगे की रणनीति तय करेंगे।"
-   },
-   "en": {
-    "title": "No deal on Rs 600 sugarcane price as 2-hour talks with Haryana CM fail, farmers to continue stir",
-    "summary": "Farmer leaders were not satisfied with the bonus hike offered at the Haryana Niwas meeting with Chief Minister Nayab Singh Saini. Unions will decide their next move at Kurukshetra on December 26."
-   },
-   "publishedAt": "2026-12-25T08:14:14+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/haryana-sugarcane-farmers-talks-cm-saini-fail-rs-600-quintal-demand-stir-continue-kurukshetra-december-26-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/haryana-sugarcane-farmers-talks-cm-saini-fail-rs-600-quintal-demand-stir-continue-kurukshetra-december-26-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/haryana-sugarcane-farmers-talks-cm-saini-fail-rs-600-quintal-demand-stir-continue-kurukshetra-december-26-2026-en.mp3"
-  },
-  {
-   "id": "gonda-missing-e-rickshaw-driver-ram-vilas-tiwari-body-found-pit-wife-alleges-murder-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Gonda",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "गोंडा में 3 दिन से लापता ई-रिक्शा चालक का शव गड्ढे में मिला, पत्नी ने भाई पर हत्या का आरोप लगाया",
-    "summary": "गोंडा में 3 दिन से लापता 38 साल के ई-रिक्शा चालक राम विलास तिवारी का शव बुटहना लिंक मार्ग के किनारे खाई में मिला। चेहरे और शरीर पर चोट के निशान थे। पत्नी ने जमीन विवाद में मृतक के भाई पर हत्या का आरोप लगाकर तहरीर दी है, जबकि पुलिस प्रथम दृष्टया शराब के नशे में गड्ढे में गिरने से मौत की आशंका जता रही है।"
-   },
-   "en": {
-    "title": "Gonda e-rickshaw driver missing for 3 days found dead in a pit, wife alleges murder by his brother",
-    "summary": "Ram Vilas Tiwari, a 38-year-old e-rickshaw driver missing for 3 days in Gonda, was found dead in a ditch beside the Butahna link road with injury marks on his face and body. His wife has accused his brother of murder over a land dispute, while police suspect he fell into the pit under the influence of alcohol."
-   },
-   "publishedAt": "2026-12-25T08:05:05+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gonda-missing-e-rickshaw-driver-ram-vilas-tiwari-body-found-pit-wife-alleges-murder-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-missing-e-rickshaw-driver-ram-vilas-tiwari-body-found-pit-wife-alleges-murder-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-missing-e-rickshaw-driver-ram-vilas-tiwari-body-found-pit-wife-alleges-murder-december-24-2026-en.mp3"
   }
  ]
 }
