@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-25T07:28:03+05:30",
+ "updatedAt": "2026-12-25T07:39:59+05:30",
  "articles": [
+  {
+   "id": "bhel-vande-bharat-sleeper-propulsion-test-bhopal-80-trains-december-24-2026",
+   "category": "India",
+   "sub": "Railways",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Bhopal",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "80 वंदे भारत स्लीपर ट्रेनों का रास्ता साफ, भोपाल में बीएचईएल ने पास किया सबसे कठिन प्रोपल्शन टेस्ट",
+    "summary": "बीएचईएल ने भोपाल में वंदे भारत स्लीपर के पूरे प्रोपल्शन सिस्टम का कंबाइंड सिस्टम टेस्ट पूरा किया। टिटागढ़ रेल सिस्टम्स के साथ मिलकर कंपनी को 80 स्लीपर ट्रेनसेट बनाने हैं।"
+   },
+   "en": {
+    "title": "Road clears for 80 Vande Bharat Sleeper trains as BHEL passes toughest propulsion test in Bhopal",
+    "summary": "BHEL has completed Combined System Testing of the full Vande Bharat Sleeper propulsion system in Bhopal. Its consortium with Titagarh Rail Systems has to build 80 sleeper trainsets."
+   },
+   "publishedAt": "2026-12-25T07:39:59+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhel-vande-bharat-sleeper-propulsion-test-bhopal-80-trains-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhel-vande-bharat-sleeper-propulsion-test-bhopal-80-trains-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhel-vande-bharat-sleeper-propulsion-test-bhopal-80-trains-december-24-2026-en.mp3"
+  },
+  {
+   "id": "indian-navy-ssc-officer-270-posts-january-2028-apply-january-1-february-4-2027",
+   "category": "Rozgar",
+   "sub": "Sarkari Naukri",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "भारतीय नौसेना में 270 अधिकारी पद, बिना लिखित परीक्षा के होगा चयन, 1 जनवरी से आवेदन",
+    "summary": "नौसेना ने जनवरी 2028 कोर्स के लिए शॉर्ट सर्विस कमीशन अधिकारी के 270 पदों का नोटिफिकेशन जारी किया है। अविवाहित पुरुष और महिला उम्मीदवार 1 जनवरी से 4 फरवरी 2027 तक ऑनलाइन आवेदन कर सकेंगे।"
+   },
+   "en": {
+    "title": "Indian Navy opens 270 officer posts, selection without written exam, apply from January 1",
+    "summary": "The Navy has issued the notification for 270 Short Service Commission officer posts for the January 2028 course. Unmarried men and women can apply online from January 1 to February 4, 2027."
+   },
+   "publishedAt": "2026-12-25T07:39:59+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/indian-navy-ssc-officer-270-posts-january-2028-apply-january-1-february-4-2027.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indian-navy-ssc-officer-270-posts-january-2028-apply-january-1-february-4-2027-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indian-navy-ssc-officer-270-posts-january-2028-apply-january-1-february-4-2027-en.mp3"
+  },
   {
    "id": "bhojpur-sand-mafia-attack-police-saripur-ghat-4-injured-2-arrested-75-fir-december-24-2026",
    "category": "Crime & Law",
@@ -3310,52 +3354,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sri-lanka-win-toss-bowl-first-india-unchanged-xi-second-t20i-cuttack-december-24-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sri-lanka-win-toss-bowl-first-india-unchanged-xi-second-t20i-cuttack-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sri-lanka-win-toss-bowl-first-india-unchanged-xi-second-t20i-cuttack-december-24-2026-en.mp3"
-  },
-  {
-   "id": "noida-79-malaysian-nationals-found-two-houses-without-c-form-three-accused-fir-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Gautam Buddha Nagar",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "नोएडा के 2 मकानों में बिना C-Form ठहराए गए 79 मलेशियाई नागरिक, 3 आरोपियों पर केस दर्ज",
-    "summary": "नोएडा के सेक्टर-104 और सेक्टर-105 के 2 मकानों में 79 मलेशियाई नागरिक बिना अनिवार्य C-Form जमा कराए ठहराए गए थे। पुलिस जांच में सभी के पासपोर्ट और वीजा वैध मिले, लेकिन उनके ठहरने की सूचना प्रशासन को नहीं दी गई थी। ठहरने का इंतजाम करने वाले अमित कुमार और दोनों मकान मालिकों आनंद व विनय सचदेवा के खिलाफ आव्रजन एवं विदेशी अधिनियम, 2025 के तहत केस दर्ज किया गया है।"
-   },
-   "en": {
-    "title": "79 Malaysian nationals found housed in 2 Noida homes without C-Form, case registered against 3 accused",
-    "summary": "79 Malaysian nationals were housed in 2 homes in Noida's Sector-104 and Sector-105 without the mandatory C-Form being submitted. A police check found all their passports and visas valid, but the administration had not been informed about their stay. A case has been registered under the Immigration and Foreigners Act, 2025 against Amit Kumar, who arranged the stay, and the two house owners, Anand and Vinay Sachdeva."
-   },
-   "publishedAt": "2026-12-24T18:48:51+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/noida-79-malaysian-nationals-found-two-houses-without-c-form-three-accused-fir-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/noida-79-malaysian-nationals-found-two-houses-without-c-form-three-accused-fir-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/noida-79-malaysian-nationals-found-two-houses-without-c-form-three-accused-fir-december-24-2026-en.mp3"
-  },
-  {
-   "id": "jaipur-badi-chaupar-protest-mayank-gopaliya-justice-barricades-broken-police-scuffle-december-24-2026",
-   "category": "State & Local",
-   "sub": "Rajasthan",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Jaipur",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "जयपुर की बड़ी चौपड़ पर प्रदर्शन, बैरिकेड तोड़े, पुलिस से धक्का-मुक्की; मयंक गोपालिया को न्याय की मांग",
-    "summary": "जयपुर की बड़ी चौपड़ पर गुरुवार को हिंदूवादी संगठनों ने प्रदेश में हिंदू युवकों की हत्या के मामलों को लेकर बड़ा प्रदर्शन किया। प्रदर्शनकारियों ने बैरिकेड तोड़कर आगे बढ़ने की कोशिश की, जिससे पुलिस के साथ धक्का-मुक्की हुई। कैफे संचालक मयंक गोपालिया को न्याय, परिवार को मुआवजा और नौकरी तथा मामले की फास्ट ट्रैक सुनवाई की मांग उठाई गई।"
-   },
-   "en": {
-    "title": "Protest at Jaipur's Badi Chaupar, barricades broken, scuffle with police; justice demanded for Mayank Gopaliya",
-    "summary": "Hindu organisations held a big protest at Badi Chaupar in Jaipur on Thursday over cases of murders of Hindu youths in the state. Protesters tried to push ahead by breaking barricades, leading to a scuffle with the police. Demands raised included justice for cafe operator Mayank Gopaliya, compensation and a job for his family, and a fast-track hearing in the case."
-   },
-   "publishedAt": "2026-12-24T18:39:58+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jaipur-badi-chaupar-protest-mayank-gopaliya-justice-barricades-broken-police-scuffle-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-badi-chaupar-protest-mayank-gopaliya-justice-barricades-broken-police-scuffle-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-badi-chaupar-protest-mayank-gopaliya-justice-barricades-broken-police-scuffle-december-24-2026-en.mp3"
   }
  ]
 }
