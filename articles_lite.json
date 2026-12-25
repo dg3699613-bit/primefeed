@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-25T14:17:41+05:30",
+ "updatedAt": "2026-12-25T14:28:54+05:30",
  "articles": [
+  {
+   "id": "east-delhi-madhu-vihar-17-year-old-class-11-student-beaten-shot-dead-christmas-eve-december-25-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "East Delhi",
+   "state": "Delhi",
+   "publishedAt": "2026-12-25T14:28:54+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "पूर्वी दिल्ली में क्रिसमस की पूर्व संध्या पर 17 साल के छात्र की हत्या, थार के पास मिला शव, रीढ़ टूटने का आरोप",
+    "summary": "पूर्वी दिल्ली के मधु विहार में कक्षा 11 के 17 वर्षीय छात्र सक्षम का शव उत्सव ग्राउंड के पास एक काली थार के बगल में मिला। परिवार का आरोप है कि उसे पीटा गया, उसकी रीढ़ की हड्डी टूटी और सिर में गोली मारी गई। पुलिस ने हत्या का मामला दर्ज कर 2 दोस्तों समेत कई लोगों से पूछताछ शुरू कर दी है।"
+   },
+   "en": {
+    "title": "17-year-old Class 11 student beaten and shot dead in East Delhi on Christmas Eve, body found near Thar",
+    "summary": "The body of Saksham, a 17-year-old Class 11 student, was found beside a black Thar near Utsav Ground in East Delhi's Madhu Vihar. His family alleges he was beaten, his spine was broken and he was shot in the head. Police have registered a murder case and detained two of his friends for questioning."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/east-delhi-madhu-vihar-17-year-old-class-11-student-beaten-shot-dead-christmas-eve-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-delhi-madhu-vihar-17-year-old-class-11-student-beaten-shot-dead-christmas-eve-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-delhi-madhu-vihar-17-year-old-class-11-student-beaten-shot-dead-christmas-eve-december-25-2026-en.mp3"
+  },
+  {
+   "id": "jammu-srinagar-nh44-traffic-stopped-snow-navyug-tunnel-ramban-december-25-2026",
+   "category": "Weather",
+   "sub": "IMD Alerts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Ramban",
+   "state": "Jammu and Kashmir",
+   "publishedAt": "2026-12-25T14:28:54+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "बर्फबारी से जम्मू-श्रीनगर हाईवे NH-44 पर यातायात रोका गया, नेवीयुग टनल के पास सड़क फिसलन भरी",
+    "summary": "ताज़ा बर्फबारी के बाद नेवीयुग टनल के पास बर्फ जमा होने और सड़क फिसलन भरी होने से शुक्रवार को जम्मू-श्रीनगर राष्ट्रीय राजमार्ग NH-44 पर वाहनों की आवाजाही रोक दी गई। ट्रैफिक पुलिस ने यात्रियों से अगले आदेश तक हाईवे पर यात्रा न करने की सलाह दी है।"
+   },
+   "en": {
+    "title": "Traffic stopped on Jammu-Srinagar highway NH-44 after snowfall near Navyug Tunnel, road slippery",
+    "summary": "Vehicular movement on the Jammu-Srinagar National Highway NH-44 was suspended on Friday after snow accumulation near the Navyug Tunnel made the road slippery. Traffic Police have advised commuters to avoid travelling on the highway until further notice."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jammu-srinagar-nh44-traffic-stopped-snow-navyug-tunnel-ramban-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jammu-srinagar-nh44-traffic-stopped-snow-navyug-tunnel-ramban-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jammu-srinagar-nh44-traffic-stopped-snow-navyug-tunnel-ramban-december-25-2026-en.mp3"
+  },
   {
    "id": "bengaluru-new-year-20300-police-2201-cctv-cameras-metro-till-3-am-december-25-2026",
    "category": "State & Local",
@@ -3330,50 +3376,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/punjab-congress-consensus-70-80-seats-cec-first-list-after-december-27-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/punjab-congress-consensus-70-80-seats-cec-first-list-after-december-27-december-24-2026-en.mp3",
    "publishedAt": "2026-12-25T01:11:04+05:30"
-  },
-  {
-   "id": "bengaluru-priyank-kharge-police-sop-condiment-shops-68000-small-businesses-december-24-2026",
-   "category": "State & Local",
-   "sub": "South India",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Bengaluru Urban",
-   "state": "Karnataka",
-   "hi": {
-    "title": "बेंगलुरु की 68,000 छोटी दुकानों के लिए पुलिस एसओपी बनेगी, गृह मंत्री प्रियांक खड़गे का निर्देश",
-    "summary": "कर्नाटक के गृह मंत्री प्रियांक खड़गे ने बेंगलुरु में कंडिमेंट दुकानों के संचालन के लिए पुलिस को एक मानक संचालन प्रक्रिया यानी एसओपी बनाने का निर्देश दिया है। यह कदम शहर की करीब 68,000 कंडिमेंट दुकानों और अन्य छोटे कारोबारों के मालिकों की शिकायतों के बाद उठाया गया है।"
-   },
-   "en": {
-    "title": "Bengaluru police to frame SOP for condiment shops after 68,000 small businesses flag harassment",
-    "summary": "Karnataka Home Minister Priyank Kharge has directed police officials to frame a Standard Operating Procedure for condiment shops in Bengaluru, after owners of nearly 68,000 condiment shops and other small businesses in the city raised their difficulties before him."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bengaluru-priyank-kharge-police-sop-condiment-shops-68000-small-businesses-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bengaluru-priyank-kharge-police-sop-condiment-shops-68000-small-businesses-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bengaluru-priyank-kharge-police-sop-condiment-shops-68000-small-businesses-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-25T01:00:25+05:30"
-  },
-  {
-   "id": "bangladesh-china-20-j-10ce-fighter-jets-2-3-billion-deal-catic-dhaka-december-24-2026",
-   "category": "World",
-   "sub": "Asia",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "पाकिस्तान के बाद बांग्लादेश ने भी चीन से 20 जे-10सीई लड़ाकू विमान खरीदने का सौदा किया, करीब 230 करोड़ डॉलर का पैकेज",
-    "summary": "बांग्लादेश ने गुरुवार को चीन के साथ करीब 20 चेंगदू जे-10सीई बहुउद्देशीय लड़ाकू विमान खरीदने का समझौता किया। यह ढाका की दशकों की सबसे बड़ी सैन्य खरीदों में से एक है। योजना दस्तावेजों में पूरे पैकेज की अनुमानित कीमत करीब 230 करोड़ डॉलर बताई गई है, हालांकि हस्ताक्षर समारोह में अंतिम कीमत आधिकारिक तौर पर नहीं बताई गई।"
-   },
-   "en": {
-    "title": "After Pakistan, Bangladesh signs deal with China for 20 J-10CE fighter jets in $2.3 billion package",
-    "summary": "Bangladesh on Thursday signed a deal with China to buy around 20 Chengdu J-10CE multirole combat aircraft for its air force, in one of Dhaka's largest military acquisitions in decades. Planning documents estimate the total package at $2.3 billion, though the final contract value was not disclosed at the signing ceremony."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bangladesh-china-20-j-10ce-fighter-jets-2-3-billion-deal-catic-dhaka-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bangladesh-china-20-j-10ce-fighter-jets-2-3-billion-deal-catic-dhaka-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bangladesh-china-20-j-10ce-fighter-jets-2-3-billion-deal-catic-dhaka-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-25T01:00:25+05:30"
   }
  ]
 }
