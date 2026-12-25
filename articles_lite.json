@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-25T06:19:45+05:30",
+ "updatedAt": "2026-12-25T06:38:59+05:30",
  "articles": [
+  {
+   "id": "kolkata-no-hawker-zones-expand-beyond-1892-fresh-survey-footpaths-december-25-2026",
+   "category": "State & Local",
+   "sub": "West Bengal",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Kolkata",
+   "state": "West Bengal",
+   "hi": {
+    "title": "कोलकाता में बढ़ेंगे 'नो हॉकर ज़ोन', 1892 इलाकों के बाद नए सिरे से होगा सर्वे, फुटपाथ खाली कराना है मकसद",
+    "summary": "कोलकाता में अभी 1892 नो हॉकर ज़ोन हैं। टाउन वेंडिंग कमेटी ने नए इलाकों को चिह्नित करने के लिए नए साल की शुरुआत से सर्वे कराने का फैसला किया है, ताकि फुटपाथ पैदल चलने वालों के लिए खाली रह सकें।"
+   },
+   "en": {
+    "title": "Kolkata to expand no-hawker zones beyond 1,892 areas, fresh survey from new year to clear footpaths",
+    "summary": "Kolkata already has 1,892 no-hawker zones. The Town Vending Committee has decided to survey fresh areas from the start of the new year so footpaths can be kept clear for pedestrians."
+   },
+   "publishedAt": "2026-12-25T06:38:59+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kolkata-no-hawker-zones-expand-beyond-1892-fresh-survey-footpaths-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-no-hawker-zones-expand-beyond-1892-fresh-survey-footpaths-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-no-hawker-zones-expand-beyond-1892-fresh-survey-footpaths-december-25-2026-en.mp3"
+  },
+  {
+   "id": "cuet-pg-2027-drops-43-papers-subjects-157-to-109-separate-llb-paper-december-25-2026",
+   "category": "Education",
+   "sub": "Admissions",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "hi": {
+    "title": "CUET PG 2027 में 43 पेपर बंद, 157 से घटकर 109 विषय रह गए, 3 साल के LLB के लिए अलग पेपर",
+    "summary": "सीयूईटी पीजी 2027 में 43 नॉन-लैंग्वेज पेपर हटा दिए गए हैं, जिनमें 500 से कम आवेदन आते थे। सभी 41 भाषा पेपर बरकरार हैं और 3 साल के एलएलबी के लिए अलग पेपर जोड़ा गया है। आवेदन 11 जनवरी 2027 तक किए जा सकते हैं।"
+   },
+   "en": {
+    "title": "CUET PG 2027 drops 43 papers, subjects fall from 157 to 109, separate paper for 3-year LLB",
+    "summary": "CUET PG 2027 has dropped 43 non-language papers that drew fewer than 500 applicants each. All 41 language papers stay, a separate paper has been added for the 3-year LLB, and applications are open until January 11, 2027."
+   },
+   "publishedAt": "2026-12-25T06:38:59+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cuet-pg-2027-drops-43-papers-subjects-157-to-109-separate-llb-paper-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuet-pg-2027-drops-43-papers-subjects-157-to-109-separate-llb-paper-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuet-pg-2027-drops-43-papers-subjects-157-to-109-separate-llb-paper-december-25-2026-en.mp3"
+  },
   {
    "id": "ambedkar-nagar-lawyer-vikas-tripathi-sonia-gandhi-voter-list-fir-complaint-december-25-2026",
    "category": "Crime & Law",
@@ -3314,50 +3358,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hamirpur-sujanpur-hunting-shot-amit-kumar-dead-friend-karan-arrested-murder-arms-act-december-24-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hamirpur-sujanpur-hunting-shot-amit-kumar-dead-friend-karan-arrested-murder-arms-act-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hamirpur-sujanpur-hunting-shot-amit-kumar-dead-friend-karan-arrested-murder-arms-act-december-24-2026-en.mp3"
-  },
-  {
-   "id": "pakistan-khyber-funeral-suicide-blast-death-toll-rises-27-dozens-injured-december-24-2026",
-   "category": "World",
-   "sub": "Pakistan",
-   "breaking": true,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "पाकिस्तान के खैबर में जनाजे की नमाज के दौरान आत्मघाती धमाका, मरने वालों की संख्या बढ़कर 27 हुई, दर्जनों घायल",
-    "summary": "पाकिस्तान के खैबर पख्तूनख्वा प्रांत के खैबर जिले के बाड़ा तहसील में जनाजे की नमाज के दौरान हुए आत्मघाती धमाके में मरने वालों की संख्या बढ़कर कम से कम 27 हो गई है। पहले 13 मौतों की पुष्टि की गई थी, बाद में अधिकारियों ने संख्या बढ़ाकर 27 बताई। घायलों की संख्या को लेकर रिपोर्टों में अंतर है, डॉन ने 37 और जियो न्यूज़ ने 52 घायल बताए हैं। धमाका कंबर खेल इलाके में एक स्थानीय निवासी के जनाजे की नमाज के दौरान हुआ। राष्ट्रपति आसिफ अली जरदारी और प्रधानमंत्री शहबाज शरीफ ने हमले की निंदा की है और घायलों के इलाज व जांच के निर्देश दिए हैं।"
-   },
-   "en": {
-    "title": "Death toll in suicide blast during funeral prayers in Pakistan's Khyber rises to 27, dozens injured",
-    "summary": "The death toll in the suicide blast during funeral prayers in Bara tehsil of Khyber district in Pakistan's Khyber Pakhtunkhwa province has risen to at least 27. Earlier 13 deaths had been confirmed, but officials later revised the toll to 27. Reports differ on the number of injured, with Dawn reporting 37 injured and Geo News reporting 52. The blast took place in the Qambar Khel area during funeral prayers for a local resident. President Asif Ali Zardari and Prime Minister Shehbaz Sharif have condemned the attack and directed treatment for the injured and an investigation."
-   },
-   "publishedAt": "2026-12-24T17:53:35+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pakistan-khyber-funeral-suicide-blast-death-toll-rises-27-dozens-injured-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pakistan-khyber-funeral-suicide-blast-death-toll-rises-27-dozens-injured-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pakistan-khyber-funeral-suicide-blast-death-toll-rises-27-dozens-injured-december-24-2026-en.mp3"
-  },
-  {
-   "id": "bijnor-insurance-fraud-cancer-death-shown-heart-attack-rs-30-lakh-claim-3-arrested-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Scams & Fraud",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Bijnor",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "बिजनौर में कैंसर से मौत को हार्ट अटैक दिखाकर 30 लाख का बीमा क्लेम हड़पा, गंभीर मरीज तलाशने वाले गिरोह के 3 आरोपी गिरफ्तार",
-    "summary": "उत्तर प्रदेश के बिजनौर में पुलिस ने बीमा क्लेम के नाम पर धोखाधड़ी करने वाले एक अंतरराज्यीय गिरोह का पर्दाफाश किया है। पुलिस के मुताबिक आरोपी गांवों और अस्पतालों में घूमकर कैंसर जैसे गंभीर रोगों से जूझ रहे मरीजों की तलाश करते थे, परिजनों को रकम में हिस्सा देने का लालच देकर पॉलिसी कराते थे और मौत के बाद बीमारी छिपाकर हार्ट अटैक से मौत दिखाकर क्लेम पास करा लेते थे। नागेंद्र सिंह के मामले में करीब 30 लाख रुपये का क्लेम हासिल किया गया, जबकि उनकी मौत कैंसर से हुई थी। पुलिस ने 3 आरोपियों को गिरफ्तार कर 33 सिम कार्ड, 11 मोबाइल फोन, 9 डेबिट कार्ड और एक स्कॉर्पियो बरामद की है।"
-   },
-   "en": {
-    "title": "Cancer death shown as heart attack to grab Rs 30 lakh insurance claim in Bijnor, 3 accused of gang hunting seriously ill patients arrested",
-    "summary": "Police in Uttar Pradesh's Bijnor have busted an inter-state gang accused of cheating through insurance claims. According to police, the accused would visit villages and hospitals to identify patients suffering from serious illnesses such as cancer, lure families with a share of the money to get policies issued, and after the patient's death hide the illness and show the death as a heart attack to get the claim passed. In Nagendra Singh's case, a claim of around Rs 30 lakh was obtained even though he had died of cancer. Police have arrested 3 accused and recovered 33 SIM cards, 11 mobile phones, 9 debit cards and a Scorpio."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bijnor-insurance-fraud-cancer-death-shown-heart-attack-rs-30-lakh-claim-3-arrested-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bijnor-insurance-fraud-cancer-death-shown-heart-attack-rs-30-lakh-claim-3-arrested-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bijnor-insurance-fraud-cancer-death-shown-heart-attack-rs-30-lakh-claim-3-arrested-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T17:44:30+05:30"
   }
  ]
 }
