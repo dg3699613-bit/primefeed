@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-25T13:52:43+05:30",
+ "updatedAt": "2026-12-25T14:07:15+05:30",
  "articles": [
+  {
+   "id": "man-beaten-by-mns-workers-at-raj-thackeray-event-in-pune-handed-to-police-december-25-2026",
+   "category": "Politics",
+   "sub": "Regional Parties",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Pune",
+   "state": "Maharashtra",
+   "publishedAt": "2026-12-25T14:07:15+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "पुणे में राज ठाकरे के पास पहुंचे युवक को मनसे कार्यकर्ताओं ने पीटा, पुलिस के हवाले किया",
+    "summary": "पुणे के बालगंधर्व रंगमंदिर में शुक्रवार को मनसे प्रमुख राज ठाकरे के कार्यक्रम के दौरान उनके पास पहुंचे एक युवक को मनसे कार्यकर्ताओं ने पीट दिया और बाद में पुलिस के हवाले कर दिया। युवक ने पुलिस को बताया कि वह राज ठाकरे के साथ फोटो खिंचवाने आया था और खुद को शिवसेना (उद्धव बालासाहेब ठाकरे) का कार्यकर्ता बताया।"
+   },
+   "en": {
+    "title": "Man who approached Raj Thackeray at Pune event beaten by MNS workers, handed to police",
+    "summary": "A young man who walked up to MNS chief Raj Thackeray during a programme at Balgandharva Rangmandir in Pune on Friday was beaten by MNS workers and handed over to the police. The man told police he had come to take a photograph with Thackeray and described himself as a Shiv Sena (Uddhav Balasaheb Thackeray) worker."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/man-beaten-by-mns-workers-at-raj-thackeray-event-in-pune-handed-to-police-december-25-2026.jpg",
+   "audioHi": null,
+   "audioEn": null
+  },
+  {
+   "id": "sebi-announces-184-assistant-manager-posts-applications-from-january-29-december-25-2026",
+   "category": "Rozgar",
+   "sub": "Sarkari Naukri",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T14:07:15+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "सेबी में असिस्टेंट मैनेजर के 184 पद, 29 जनवरी से ऑनलाइन आवेदन",
+    "summary": "भारतीय प्रतिभूति और विनिमय बोर्ड (सेबी) ने ऑफिसर ग्रेड ए (असिस्टेंट मैनेजर) के 184 पदों पर भर्ती की घोषणा की है। विस्तृत विज्ञापन और ऑनलाइन आवेदन का लिंक 29 जनवरी 2027 को सेबी की वेबसाइट पर उपलब्ध होगा और आवेदन सिर्फ ऑनलाइन माध्यम से स्वीकार किए जाएंगे।"
+   },
+   "en": {
+    "title": "SEBI announces 184 Assistant Manager posts, online applications from January 29",
+    "summary": "The Securities and Exchange Board of India (SEBI) has announced 184 vacancies for Officer Grade A (Assistant Manager) posts across seven streams. The detailed advertisement and online application link will be available on the SEBI website on January 29, 2027, and applications will be accepted only through the online mode."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sebi-announces-184-assistant-manager-posts-applications-from-january-29-december-25-2026.jpg",
+   "audioHi": null,
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sebi-announces-184-assistant-manager-posts-applications-from-january-29-december-25-2026-en.mp3"
+  },
   {
    "id": "thangsko-coal-mine-accident-several-labourers-feared-trapped-east-jaintia-hills-december-25-2026",
    "category": "State & Local",
@@ -3328,52 +3372,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kinshasa-congo-floods-115-killed-81-wednesday-thursday-5600-households-12-missing-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kinshasa-congo-floods-115-killed-81-wednesday-thursday-5600-households-12-missing-december-24-2026-en.mp3",
    "publishedAt": "2026-12-25T00:48:00+05:30"
-  },
-  {
-   "id": "south-andaman-hut-bay-70-405-kg-suspected-methamphetamine-66-packets-three-coastal-recoveries-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "South Andaman",
-   "state": "Andaman and Nicobar Islands",
-   "hi": {
-    "title": "दक्षिण अंडमान के हट बे तट पर 2 दिन में 70.405 किलो संदिग्ध मेथामफेटामाइन बरामद, 3 जगहों से मिले 66 पैकेट",
-    "summary": "दक्षिण अंडमान जिले के लिटिल अंडमान स्थित हट बे के तट पर 22 और 23 दिसंबर को 3 अलग-अलग बरामदगियों में पुलिस ने कुल 70.405 किलो संदिग्ध मेथामफेटामाइन जब्त किया। फटे प्लास्टिक के बोरों में रखे 66 पैकेटों में से कई पर रिफाइंड चाइनीज टी बिंग दाओ लिखा था। अज्ञात लोगों के खिलाफ एनडीपीएस अधिनियम के तहत मामले दर्ज हैं और अंतिम पुष्टि एफएसएल जांच से होगी।"
-   },
-   "en": {
-    "title": "70.405 kg suspected methamphetamine seized in 3 coastal recoveries at Hut Bay in South Andaman, 66 packets found",
-    "summary": "Police seized a total of 70.405 kg of suspected methamphetamine in three separate recoveries along the Hut Bay coast in Little Andaman, South Andaman district, on December 22 and 23. The 66 packets, kept in torn plastic gunny bags, included many labelled Refined Chinese Tea Bing Dao. Cases under the NDPS Act have been registered against unknown persons, and final confirmation will depend on the FSL examination."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/south-andaman-hut-bay-70-405-kg-suspected-methamphetamine-66-packets-three-coastal-recoveries-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-andaman-hut-bay-70-405-kg-suspected-methamphetamine-66-packets-three-coastal-recoveries-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/south-andaman-hut-bay-70-405-kg-suspected-methamphetamine-66-packets-three-coastal-recoveries-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-25T00:39:10+05:30"
-  },
-  {
-   "id": "patan-kimbuva-missing-19-year-old-girl-patidar-protest-mla-kirit-patel-dysp-clash-saraswati-police-station-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Patan",
-   "state": "Gujarat",
-   "hi": {
-    "title": "पाटण में 19 साल की युवती लापता, पुलिस पर लापरवाही का आरोप; विधायक और पाटीदार समाज का थाने में धरना, डीवाईएसपी से तीखी बहस",
-    "summary": "पाटण जिले के किम्बुवा गांव की 19 साल की युवती 21 दिसंबर से लापता है। परिवार और पाटीदार समाज का आरोप है कि सूचना देने के बावजूद पुलिस ने शुरुआत में केवल आवेदन लिया और मोबाइल लोकेशन व सीडीआर की जांच में देरी की। विधायक डॉ. किरीट पटेल और समाज के अगुवाओं ने एसपी कार्यालय और सरस्वती पुलिस थाने में धरना दिया, जहां डीवाईएसपी के. के. पंड्या से तीखी बहस हो गई।"
-   },
-   "en": {
-    "title": "19-year-old girl missing in Patan, family alleges police delay; MLA and Patidar leaders stage sit-in, heated clash with DySP at police station",
-    "summary": "A 19-year-old girl from Kimbuva village in Patan district has been missing since December 21. Her family and Patidar community leaders allege that despite being informed in time, police initially accepted only an application and delayed checking her mobile location and call detail records. MLA Dr Kirit Patel and community leaders staged sit-ins at the SP office and Saraswati police station, where a heated argument broke out with DySP K. K. Pandya."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/patan-kimbuva-missing-19-year-old-girl-patidar-protest-mla-kirit-patel-dysp-clash-saraswati-police-station-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patan-kimbuva-missing-19-year-old-girl-patidar-protest-mla-kirit-patel-dysp-clash-saraswati-police-station-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patan-kimbuva-missing-19-year-old-girl-patidar-protest-mla-kirit-patel-dysp-clash-saraswati-police-station-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-25T00:39:10+05:30"
   }
  ]
 }
