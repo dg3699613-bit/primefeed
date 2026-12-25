@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-25T05:43:31+05:30",
+ "updatedAt": "2026-12-25T05:51:42+05:30",
  "articles": [
+  {
+   "id": "gonda-school-bus-sugarcane-tractor-trolley-collision-fog-six-injured-december-24-2026",
+   "category": "State & Local",
+   "sub": "Uttar Pradesh",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Gonda",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "गोंडा में कोहरे के बीच स्कूल बस और गन्ना लदी ट्रैक्टर-ट्रॉली भिड़ीं, 3 बच्चों समेत 6 घायल, ट्रैक्टर 2 हिस्सों में बंटा",
+    "summary": "धानेपुर-दतौली मार्ग पर राजापुर के पास गुरुवार सुबह करीब 8 बजे न्यू इंडियन इंटर कॉलेज की बस और गन्ना लदी ट्रैक्टर-ट्रॉली की आमने-सामने टक्कर हो गई। 3 बच्चे और ट्रैक्टर पर सवार 3 लोग घायल हुए, एक को मेडिकल कॉलेज रेफर किया गया।"
+   },
+   "en": {
+    "title": "School bus and sugarcane-laden tractor-trolley collide in fog in Gonda, 6 injured including 3 children, tractor splits in two",
+    "summary": "The bus of New Indian Inter College and a sugarcane-laden tractor-trolley collided head-on near Rajapur on the Dhanepur-Datauli road around 8 am on Thursday. Three children and three people on the tractor were injured, and one was referred to the medical college."
+   },
+   "publishedAt": "2026-12-25T05:51:42+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gonda-school-bus-sugarcane-tractor-trolley-collision-fog-six-injured-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-school-bus-sugarcane-tractor-trolley-collision-fog-six-injured-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-school-bus-sugarcane-tractor-trolley-collision-fog-six-injured-december-24-2026-en.mp3"
+  },
+  {
+   "id": "rajasthan-government-websites-offline-suspected-ransomware-attack-december-24-2026",
+   "category": "Crime & Law",
+   "sub": "Cyber Crime",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "hi": {
+    "title": "राजस्थान सरकार की 100 से ज्यादा वेबसाइटें संदिग्ध रैंसमवेयर हमले के बाद बंद, रजिस्ट्री और ई-फाइलिंग ठप, डेटा सुरक्षित होने का दावा",
+    "summary": "भामाशाह स्टेट डेटा सेंटर की साइबर सुरक्षा टीम ने हमले के शुरुआती संकेत पकड़कर एहतियातन विभागों के पोर्टल डाउन कर दिए। सूचना प्रौद्योगिकी विभाग का कहना है कि कोई डेटा नुकसान नहीं हुआ और वेबसाइटें सुरक्षा जांच के बाद चरणबद्ध तरीके से बहाल की जा रही हैं।"
+   },
+   "en": {
+    "title": "Over 100 Rajasthan government websites taken offline after suspected ransomware attack, registry and e-filing hit, data said to be safe",
+    "summary": "The cybersecurity team at the Bhamashah State Data Centre caught early signs of the attack and shut down department portals as a precaution. The Information Technology Department says no data was lost and websites are being restored in phases after security checks."
+   },
+   "publishedAt": "2026-12-25T05:51:42+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajasthan-government-websites-offline-suspected-ransomware-attack-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajasthan-government-websites-offline-suspected-ransomware-attack-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajasthan-government-websites-offline-suspected-ransomware-attack-december-24-2026-en.mp3"
+  },
   {
    "id": "leh-ibex-poaching-sit-six-member-ten-years-wildlife-cases-hotelier-arrested-december-24-2026",
    "category": "Crime & Law",
@@ -99,12 +143,12 @@
    "district": "Lakshadweep",
    "state": "Lakshadweep",
    "hi": {
-    "summary": "प्रियंका गांधी के 'घेराबंदी' वाले आरोप के अगले दिन लक्षद्वीप प्रशासन ने कहा कि 19 से 22 दिसंबर के बीच 8 द्वीपों पर माल उतरा है। कांग्रेस का कहना है कि करीब 40 जहाज रुके हैं और 65,000 लोग समुद्री परिवहन पर निर्भर हैं।",
-    "title": "लक्षद्वीप पर 'नाकेबंदी' का आरोप खारिज, प्रशासन बोला- 8 द्वीपों पर सामान पहुंचा, रोक नहीं, सिर्फ नियम लगे हैं"
+    "title": "लक्षद्वीप पर 'नाकेबंदी' का आरोप खारिज, प्रशासन बोला- 8 द्वीपों पर सामान पहुंचा, रोक नहीं, सिर्फ नियम लगे हैं",
+    "summary": "प्रियंका गांधी के 'घेराबंदी' वाले आरोप के अगले दिन लक्षद्वीप प्रशासन ने कहा कि 19 से 22 दिसंबर के बीच 8 द्वीपों पर माल उतरा है। कांग्रेस का कहना है कि करीब 40 जहाज रुके हैं और 65,000 लोग समुद्री परिवहन पर निर्भर हैं।"
    },
    "en": {
-    "summary": "A day after Priyanka Gandhi alleged a siege, the Lakshadweep administration said cargo was handled on 8 islands between December 19 and 22. The Congress says about 40 vessels are held up and 65,000 people depend on sea transport.",
-    "title": "Lakshadweep administration denies blockade, says cargo reached 8 islands and only rules were tightened"
+    "title": "Lakshadweep administration denies blockade, says cargo reached 8 islands and only rules were tightened",
+    "summary": "A day after Priyanka Gandhi alleged a siege, the Lakshadweep administration said cargo was handled on 8 islands between December 19 and 22. The Congress says about 40 vessels are held up and 65,000 people depend on sea transport."
    },
    "publishedAt": "2026-12-25T05:24:21+05:30",
    "source": "PrimeFeed Desk",
@@ -120,12 +164,12 @@
    "featured": false,
    "trending": true,
    "hi": {
-    "summary": "एम्स्टर्डम की कोर्ट ने मेटा को नीदरलैंड में कैमरे वाले स्मार्ट चश्मे तुरंत बेचना बंद करने को कहा है। रिकॉर्डिंग से एआई को ट्रेन करने पर भी रोक है और 18 जनवरी से रोज 100,000 यूरो तक का जुर्माना लग सकता है। मेटा अपील करेगा।",
-    "title": "नीदरलैंड में मेटा के स्मार्ट चश्मों की बिक्री पर रोक, कोर्ट बोला- छिपकर फिल्म बनाने का खतरा, रोज 100,000 यूरो जुर्माना लगेगा"
+    "title": "नीदरलैंड में मेटा के स्मार्ट चश्मों की बिक्री पर रोक, कोर्ट बोला- छिपकर फिल्म बनाने का खतरा, रोज 100,000 यूरो जुर्माना लगेगा",
+    "summary": "एम्स्टर्डम की कोर्ट ने मेटा को नीदरलैंड में कैमरे वाले स्मार्ट चश्मे तुरंत बेचना बंद करने को कहा है। रिकॉर्डिंग से एआई को ट्रेन करने पर भी रोक है और 18 जनवरी से रोज 100,000 यूरो तक का जुर्माना लग सकता है। मेटा अपील करेगा।"
    },
    "en": {
-    "summary": "An Amsterdam court has told Meta to immediately stop selling its camera-equipped smart glasses in the Netherlands. Using recordings to train AI is also barred, with penalties of 100,000 euros a day from January 18. Meta will appeal.",
-    "title": "Netherlands court bans Meta smart glasses sales over privacy, with 100,000 euros daily penalty"
+    "title": "Netherlands court bans Meta smart glasses sales over privacy, with 100,000 euros daily penalty",
+    "summary": "An Amsterdam court has told Meta to immediately stop selling its camera-equipped smart glasses in the Netherlands. Using recordings to train AI is also barred, with penalties of 100,000 euros a day from January 18. Meta will appeal."
    },
    "publishedAt": "2026-12-25T05:24:21+05:30",
    "source": "PrimeFeed Desk",
@@ -143,12 +187,12 @@
    "district": "Shimla",
    "state": "Himachal Pradesh",
    "hi": {
-    "summary": "क्रिसमस के लंबे सप्ताहांत पर शिमला, कुल्लू और मनाली में पर्यटकों की भारी भीड़ उमड़ रही है। शिमला पुलिस के मुताबिक पिछले सप्ताहांत शोघी बैरियर से 21,000 से ज्यादा 4 पहिया वाहन शहर में घुसे, बड़े होटलों में बुकिंग करीब 90% तक पहुंच गई है और मौसम विभाग ने 25 से 28 दिसंबर तक बारिश-बर्फबारी का अनुमान जताया है।",
-    "title": "शिमला में क्रिसमस की भीड़: पिछले सप्ताहांत 21,000 गाड़ियां घुसीं, होटल 90% तक भरे, आज से बर्फबारी का अनुमान"
+    "title": "शिमला में क्रिसमस की भीड़: पिछले सप्ताहांत 21,000 गाड़ियां घुसीं, होटल 90% तक भरे, आज से बर्फबारी का अनुमान",
+    "summary": "क्रिसमस के लंबे सप्ताहांत पर शिमला, कुल्लू और मनाली में पर्यटकों की भारी भीड़ उमड़ रही है। शिमला पुलिस के मुताबिक पिछले सप्ताहांत शोघी बैरियर से 21,000 से ज्यादा 4 पहिया वाहन शहर में घुसे, बड़े होटलों में बुकिंग करीब 90% तक पहुंच गई है और मौसम विभाग ने 25 से 28 दिसंबर तक बारिश-बर्फबारी का अनुमान जताया है।"
    },
    "en": {
-    "summary": "Tourists are thronging Shimla, Kullu and Manali for the Christmas long weekend. Shimla Police say more than 21,000 four-wheelers entered the town through the Shoghi barrier last weekend, bookings at major hotels have reached nearly 90 per cent, and the IMD has forecast rain and snowfall from December 25 to 28.",
-    "title": "Shimla Christmas rush: 21,000 vehicles entered last weekend, hotels up to 90% full, snowfall forecast from today"
+    "title": "Shimla Christmas rush: 21,000 vehicles entered last weekend, hotels up to 90% full, snowfall forecast from today",
+    "summary": "Tourists are thronging Shimla, Kullu and Manali for the Christmas long weekend. Shimla Police say more than 21,000 four-wheelers entered the town through the Shoghi barrier last weekend, bookings at major hotels have reached nearly 90 per cent, and the IMD has forecast rain and snowfall from December 25 to 28."
    },
    "publishedAt": "2026-12-25T05:16:03+05:30",
    "source": "PrimeFeed Desk",
@@ -166,12 +210,12 @@
    "district": "Gwalior",
    "state": "Madhya Pradesh",
    "hi": {
-    "summary": "आदर्श आचार संहिता उल्लंघन के मामले में मध्यप्रदेश कांग्रेस अध्यक्ष जीतू पटवारी को राहत मिलती नजर आ रही है। ग्वालियर की विशेष एमपी-एमएलए कोर्ट में गुरुवार को अभियोजन का मुख्य गवाह रणवीर सिंह अपने पुराने बयान से मुकर गया, जिसके बाद कोर्ट ने उसे पक्षद्रोही घोषित कर दिया।",
-    "title": "ग्वालियर कोर्ट में जीतू पटवारी केस का मुख्य गवाह पलटा, बोला- न आरोपी को पहचानता हूं, न शिकायतकर्ता को"
+    "title": "ग्वालियर कोर्ट में जीतू पटवारी केस का मुख्य गवाह पलटा, बोला- न आरोपी को पहचानता हूं, न शिकायतकर्ता को",
+    "summary": "आदर्श आचार संहिता उल्लंघन के मामले में मध्यप्रदेश कांग्रेस अध्यक्ष जीतू पटवारी को राहत मिलती नजर आ रही है। ग्वालियर की विशेष एमपी-एमएलए कोर्ट में गुरुवार को अभियोजन का मुख्य गवाह रणवीर सिंह अपने पुराने बयान से मुकर गया, जिसके बाद कोर्ट ने उसे पक्षद्रोही घोषित कर दिया।"
    },
    "en": {
-    "summary": "Madhya Pradesh Congress president Jitu Patwari appears set for relief in the model code of conduct violation case. On Thursday, the prosecution's main witness Ranvir Singh retracted his earlier statement in Gwalior's special MP-MLA court, following which the court declared him hostile.",
-    "title": "Main witness turns hostile in Jitu Patwari case in Gwalior court, says he knows neither accused nor complainant"
+    "title": "Main witness turns hostile in Jitu Patwari case in Gwalior court, says he knows neither accused nor complainant",
+    "summary": "Madhya Pradesh Congress president Jitu Patwari appears set for relief in the model code of conduct violation case. On Thursday, the prosecution's main witness Ranvir Singh retracted his earlier statement in Gwalior's special MP-MLA court, following which the court declared him hostile."
    },
    "publishedAt": "2026-12-25T05:16:03+05:30",
    "source": "PrimeFeed Desk",
@@ -1277,7 +1321,7 @@
    "category": "World",
    "sub": "Others",
    "breaking": true,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "hi": {
     "title": "कांगो की राजधानी किन्शासा में बाढ़ से 115 की मौत, 12 लापता, 5600 से ज़्यादा परिवार प्रभावित",
@@ -3312,52 +3356,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gwalior-asia-first-telecom-manufacturing-zone-foundation-amit-shah-3611-crore-proposals-15000-jobs-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gwalior-asia-first-telecom-manufacturing-zone-foundation-amit-shah-3611-crore-proposals-15000-jobs-december-24-2026-en.mp3",
    "publishedAt": "2026-12-24T17:27:40+05:30"
-  },
-  {
-   "id": "poonch-dgp-approves-attachment-11-kanals-land-six-pakistan-based-terror-accused-uapa-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Poonch",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "पुंछ के 6 पाकिस्तान-आधारित आतंकी आरोपियों की करीब 11 कनाल जमीन कुर्क होगी, डीजीपी ने UAPA के तहत दी मंजूरी",
-    "summary": "जम्मू-कश्मीर के पुलिस महानिदेशक नलिन प्रभात ने पुंछ जिले के रहने वाले 6 पाकिस्तान-आधारित आतंकी आरोपियों की करीब 11 कनाल जमीन कुर्क करने की पूर्व मंजूरी दे दी है। पुलिस आदेश के मुताबिक आरोपी हथियारों की ट्रेनिंग के लिए पाकिस्तान गए थे और वहां से इलाके में आतंकी गतिविधियां फिर शुरू करने की कोशिश में लगे थे। जांच में सामने आया कि आरोपी अपनी जमीन बेचकर उस पैसे से आतंकी गतिविधियों को फंड करने की कोशिश कर रहे थे। यह कार्रवाई UAPA की धारा 25 के तहत पुंछ थाने की FIR संख्या 32/24 में की जा रही है।"
-   },
-   "en": {
-    "title": "Poonch: DGP approves attachment of around 11 kanals of land of 6 Pakistan-based terror accused under UAPA",
-    "summary": "Jammu and Kashmir Director General of Police Nalin Prabhat has approved the attachment of around 11 kanals of land belonging to 6 Pakistan-based terror accused originally from Poonch district. According to the police order, the accused had crossed over to Pakistan for arms training and were trying to revive terrorist activities in the area from there. The investigation found they were attempting to sell their land, with the proceeds allegedly meant to fund terrorist activities. The action is being taken under Section 25 of the UAPA in FIR No. 32/24 of Poonch police station."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/poonch-dgp-approves-attachment-11-kanals-land-six-pakistan-based-terror-accused-uapa-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/poonch-dgp-approves-attachment-11-kanals-land-six-pakistan-based-terror-accused-uapa-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/poonch-dgp-approves-attachment-11-kanals-land-six-pakistan-based-terror-accused-uapa-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T17:27:40+05:30"
-  },
-  {
-   "id": "tamil-nadu-cabinet-scraps-parandur-airport-project-1800-acres-land-committee-december-24-2026",
-   "category": "State & Local",
-   "sub": "South India",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Kanchipuram",
-   "state": "Tamil Nadu",
-   "hi": {
-    "title": "तमिलनाडु कैबिनेट ने पारंदूर एयरपोर्ट परियोजना रद्द की, अधिग्रहीत 1,800 एकड़ जमीन के इस्तेमाल पर समिति बनेगी",
-    "summary": "मुख्यमंत्री सी. जोसेफ विजय की अध्यक्षता में हुई तमिलनाडु कैबिनेट की बैठक में कांचीपुरम जिले के पारंदूर में प्रस्तावित ग्रीनफील्ड एयरपोर्ट परियोजना को रद्द करने की मंजूरी दे दी गई। सरकार मंत्रियों और अधिकारियों की उच्चस्तरीय समिति बनाएगी, जो करीब 1,800 एकड़ अधिग्रहीत जमीन के दूसरे इस्तेमाल पर सुझाव देगी। समिति किसानों की आजीविका, जलाशयों और पर्यावरण की सुरक्षा का भी ध्यान रखेगी। उसी बैठक में 97,060.13 करोड़ रुपये के 17 औद्योगिक निवेश प्रस्ताव भी मंजूर हुए, जिनसे 40,335 लोगों को रोजगार मिलने की उम्मीद है।"
-   },
-   "en": {
-    "title": "Tamil Nadu Cabinet scraps Parandur airport project, committee to decide use of 1,800 acres acquired",
-    "summary": "The Tamil Nadu Cabinet chaired by Chief Minister C. Joseph Vijay has approved scrapping the proposed greenfield airport project at Parandur in Kanchipuram district. The government will set up a high-level committee of Ministers and officials to examine how nearly 1,800 acres of land already acquired can be used for other projects. The committee will also look at protecting farmers' livelihoods, waterbodies and the environment. In the same meeting, 17 industrial investment proposals worth Rs 97,060.13 crore were approved, expected to generate jobs for 40,335 persons."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tamil-nadu-cabinet-scraps-parandur-airport-project-1800-acres-land-committee-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tamil-nadu-cabinet-scraps-parandur-airport-project-1800-acres-land-committee-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tamil-nadu-cabinet-scraps-parandur-airport-project-1800-acres-land-committee-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T17:08:13+05:30"
   }
  ]
 }
