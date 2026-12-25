@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-26T04:34:27+05:30",
+ "updatedAt": "2026-12-26T04:42:50+05:30",
  "articles": [
+  {
+   "breaking": false,
+   "category": "Lifestyle",
+   "district": "Bankura",
+   "en": {
+    "summary": "Tourists crowded Susunia Hill and its foothills in Bankura on December 25. Families arrived by bus, car, auto and toto for picnics, while many also climbed the hill.",
+    "title": "Christmas crowds throng Bankura's Susunia Hill for picnics and the climb"
+   },
+   "featured": false,
+   "hi": {
+    "summary": "25 दिसंबर को बांकुड़ा के सुसुनिया पहाड़ और उसकी तलहटी में सैलानियों की भारी भीड़ रही। बस, छोटी गाड़ियों, ऑटो और टोटो से पहुंचे परिवारों ने पिकनिक मनाई और कई लोग पहाड़ पर भी चढ़े।",
+    "title": "बांकुड़ा की सुसुनिया पहाड़ी पर क्रिसमस की भीड़, पिकनिक और पहाड़ चढ़ने का मज़ा लेने पहुंचे सैलानी"
+   },
+   "id": "bankura-susunia-hill-christmas-tourists-picnic-crowd-december-25-2026",
+   "publishedAt": "2026-12-26T04:42:50+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "West Bengal",
+   "sub": "Travel",
+   "trending": false,
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bankura-susunia-hill-christmas-tourists-picnic-crowd-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bankura-susunia-hill-christmas-tourists-picnic-crowd-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bankura-susunia-hill-christmas-tourists-picnic-crowd-december-25-2026-en.mp3"
+  },
+  {
+   "breaking": false,
+   "category": "State & Local",
+   "district": "Jaipur",
+   "en": {
+    "summary": "On NH-52 near the Morija culvert, a contractual Roadways bus from Churu to Jaipur first hit a vehicle, then dragged a parked car carrying a family returning from Khatu Shyam into an electricity pole. Two women and a child in the car died in the fire and one of the injured died in hospital.",
+    "title": "Roadways bus rams parked car in Jaipur's Chomu, hits transformer and catches fire, 4 killed"
+   },
+   "featured": false,
+   "hi": {
+    "summary": "एनएच 52 पर मोरिजा पुलिया के पास चूरू से जयपुर आ रही अनुबंधित रोडवेज बस पहले 1 वाहन से टकराई, फिर खाटू श्याम दर्शन से लौट रहे परिवार की खड़ी कार को घसीटते हुए बिजली के खंभे से जा टकराई। कार में बैठी 2 महिलाएं और 1 बच्चा आग में जल गए और घायलों में से 1 की अस्पताल में मौत हो गई।",
+    "title": "जयपुर के चौमूं में रोडवेज बस ने खड़ी कार को रौंदा, ट्रांसफार्मर से टकराकर लगी आग में 4 की मौत"
+   },
+   "id": "jaipur-chomu-roadways-bus-parked-car-transformer-fire-four-killed-december-25-2026",
+   "publishedAt": "2026-12-26T04:42:50+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Rajasthan",
+   "sub": "Rajasthan",
+   "trending": true,
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jaipur-chomu-roadways-bus-parked-car-transformer-fire-four-killed-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-chomu-roadways-bus-parked-car-transformer-fire-four-killed-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jaipur-chomu-roadways-bus-parked-car-transformer-fire-four-killed-december-25-2026-en.mp3"
+  },
   {
    "breaking": false,
    "category": "Crime & Law",
@@ -3342,52 +3388,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jhalawar-mahuakhokh-police-operation-150-personnel-2-drones-5-wanted-caught-47-bikes-seized-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jhalawar-mahuakhokh-police-operation-150-personnel-2-drones-5-wanted-caught-47-bikes-seized-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jhalawar-mahuakhokh-police-operation-150-personnel-2-drones-5-wanted-caught-47-bikes-seized-december-25-2026-en.mp3"
-  },
-  {
-   "id": "rajkot-pradhyuman-park-zoo-closed-leopard-spotted-ostrich-enclosure-8-cages-december-25-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T15:37:51+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Rajkot",
-   "state": "Gujarat",
-   "hi": {
-    "title": "राजकोट के प्रद्युमन पार्क चिड़ियाघर में घुसा तेंदुआ, क्रिसमस के दिन बंद करना पड़ा ज़ू, पकड़ने के लिए लगाए 8 पिंजरे",
-    "summary": "राजकोट के लालपरी इलाके स्थित प्रद्युमन पार्क चिड़ियाघर में गुरुवार रात करीब 11:30 से 12 बजे के बीच शुतुरमुर्ग के बाड़े के पीछे तेंदुआ दिखा। सुरक्षा गार्ड और ज़ू कीपर ने टॉर्च की रोशनी में उसे देखा, जिसके बाद चिड़ियाघर को आगंतुकों के लिए बंद कर दिया गया। वन विभाग और ज़ू कर्मचारियों ने तेंदुए को सुरक्षित पकड़ने के लिए परिसर में 7 से 8 पिंजरे लगाए हैं।"
-   },
-   "en": {
-    "title": "Leopard enters Rajkot's Pradhyuman Park zoo, zoo shut on Christmas Day, 8 cages placed to trap it",
-    "summary": "A leopard was spotted behind the ostrich enclosure at Pradhyuman Park zoo in Rajkot's Lalpari area between about 11:30 pm and midnight on Thursday. A security guard and a zoo keeper saw it in torchlight, after which the zoo was closed to visitors. Forest department and zoo staff have placed 7 to 8 cages in the premises to capture the leopard safely."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajkot-pradhyuman-park-zoo-closed-leopard-spotted-ostrich-enclosure-8-cages-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajkot-pradhyuman-park-zoo-closed-leopard-spotted-ostrich-enclosure-8-cages-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajkot-pradhyuman-park-zoo-closed-leopard-spotted-ostrich-enclosure-8-cages-december-25-2026-en.mp3"
-  },
-  {
-   "id": "kamrup-topabori-weekly-market-banned-december-26-30-dokonia-eviction-drive-december-25-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-25T15:37:51+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Kamrup",
-   "state": "Assam",
-   "hi": {
-    "title": "कामरूप में 27 और 28 दिसंबर के बेदखली अभियान से पहले टोपाबोरी साप्ताहिक बाज़ार पर रोक, 26 से 30 दिसंबर तक लागू रहेगा आदेश",
-    "summary": "असम के कामरूप जिला प्रशासन ने हाजो राजस्व मंडल के टोपाबोरी गांव में लगने वाले साप्ताहिक सोमबोरिया बाज़ार को 26 से 30 दिसंबर तक रोक दिया है। यह कदम डोकोनिया चरागाह आरक्षित क्षेत्र में 27 और 28 दिसंबर को होने वाले बेदखली अभियान से पहले उठाया गया है। जिला मजिस्ट्रेट देबा कुमार मिश्रा ने 24 दिसंबर को भारतीय नागरिक सुरक्षा संहिता की धारा 163 के तहत निषेधाज्ञा जारी की।"
-   },
-   "en": {
-    "title": "Kamrup bans Topabori weekly market from December 26 to 30 ahead of December 27-28 Dokonia eviction drive",
-    "summary": "The Kamrup district administration in Assam has prohibited the weekly Somboriya Bazar at Topabori village under Hajo Revenue Circle from December 26 to 30. The step comes ahead of an eviction drive at Dokonia Grazing Reserve scheduled for December 27 and 28. District Magistrate Deba Kumar Mishra issued the prohibitory order on December 24 under Section 163 of the Bharatiya Nagarik Suraksha Sanhita."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kamrup-topabori-weekly-market-banned-december-26-30-dokonia-eviction-drive-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kamrup-topabori-weekly-market-banned-december-26-30-dokonia-eviction-drive-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kamrup-topabori-weekly-market-banned-december-26-30-dokonia-eviction-drive-december-25-2026-en.mp3"
   }
  ]
 }
