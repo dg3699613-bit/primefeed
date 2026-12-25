@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-25T23:49:20+05:30",
+ "updatedAt": "2026-12-25T23:57:00+05:30",
  "articles": [
+  {
+   "id": "patna-kargil-chowk-mobile-shop-owner-shahzad-shot-dead-300-metres-police-station-december-25-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T23:57:00+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Patna",
+   "state": "Bihar",
+   "hi": {
+    "title": "पटना में थाने से 300 मीटर दूर मोबाइल दुकानदार शहजाद की गोली मारकर हत्या, कार धोते समय चलीं 3 गोलियां",
+    "summary": "पटना के कारगिल चौक के पास शुक्रवार शाम बाकरगंज निवासी मोबाइल दुकानदार शहजाद की गोली मारकर हत्या कर दी गई। वह सड़क पर कार धो रहा था, तभी पैदल आए हमलावरों ने उस पर गोलियां चलाईं। पिता ने रुपयों के विवाद को लेकर सिम्मी नाम के व्यक्ति पर आरोप लगाया है, पुलिस जांच में जुटी है।"
+   },
+   "en": {
+    "title": "Mobile shop owner Shahzad shot dead 300 metres from police station in Patna, 3 shots fired while he was washing a car",
+    "summary": "Mobile shop owner Shahzad, a resident of Bakarganj, was shot dead near Kargil Chowk in Patna on Friday evening. He was washing a car on the road when attackers who arrived on foot opened fire on him. His father has alleged a money dispute involving a man named Simmi, and police are investigating."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/patna-kargil-chowk-mobile-shop-owner-shahzad-shot-dead-300-metres-police-station-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patna-kargil-chowk-mobile-shop-owner-shahzad-shot-dead-300-metres-police-station-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patna-kargil-chowk-mobile-shop-owner-shahzad-shot-dead-300-metres-police-station-december-25-2026-en.mp3"
+  },
+  {
+   "id": "panchkula-professor-shubha-umb-mrs-india-fourth-runner-up-selected-mrs-universe-december-25-2026",
+   "category": "Lifestyle",
+   "sub": "Fashion",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-25T23:57:00+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Panchkula",
+   "state": "Haryana",
+   "hi": {
+    "title": "पंचकूला की प्रोफेसर डॉ. शुभा बनीं यूएमबी मिसेज इंडिया की चौथी रनर-अप, अब मिसेज यूनिवर्स में भारत का प्रतिनिधित्व करेंगी",
+    "summary": "यूएमबी मिसेज इंडिया में चौथी रनर-अप का खिताब जीतकर प्रोफेसर डॉ. शुभा शुक्रवार को पंचकूला लौटीं, जहां सेक्टर-5 में फूलों की वर्षा और केक काटकर उनका स्वागत हुआ। अब उनका चयन मिसेज यूनिवर्स प्रतियोगिता में भारत का प्रतिनिधित्व करने के लिए हुआ है। उन्होंने महिलाओं से अपनी खुशी और आत्मनिर्भरता को प्राथमिकता देने को कहा।"
+   },
+   "en": {
+    "title": "Panchkula professor Dr Shubha becomes fourth runner-up at UMB Mrs India, will now represent India at Mrs Universe",
+    "summary": "Professor Dr Shubha returned to Panchkula on Friday after winning the fourth runner-up title at UMB Mrs India, where she was welcomed in Sector-5 with a shower of flowers and a cake-cutting ceremony. She has now been selected to represent India at the Mrs Universe pageant. She told women to give priority to their own happiness and self-reliance."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/panchkula-professor-shubha-umb-mrs-india-fourth-runner-up-selected-mrs-universe-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/panchkula-professor-shubha-umb-mrs-india-fourth-runner-up-selected-mrs-universe-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/panchkula-professor-shubha-umb-mrs-india-fourth-runner-up-selected-mrs-universe-december-25-2026-en.mp3"
+  },
   {
    "id": "fatehabad-krishan-bedi-removes-hooter-government-car-rs-139-15-crore-projects-inaugurated-december-25-2026",
    "category": "State & Local",
@@ -3356,50 +3402,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/champawat-dumper-falls-50-metre-gorge-amru-band-driver-kamal-joshi-dies-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/champawat-dumper-falls-50-metre-gorge-amru-band-driver-kamal-joshi-dies-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/champawat-dumper-falls-50-metre-gorge-amru-band-driver-kamal-joshi-dies-december-25-2026-en.mp3"
-  },
-  {
-   "id": "central-delhi-christmas-traffic-diversions-churches-india-gate-december-25-2026",
-   "category": "State & Local",
-   "sub": "Delhi",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Central Delhi",
-   "state": "Delhi",
-   "hi": {
-    "title": "क्रिसमस पर मध्य दिल्ली में ट्रैफिक डायवर्जन, चर्चों और इंडिया गेट के आसपास भीड़ की चेतावनी",
-    "summary": "क्रिसमस के मौके पर दिल्ली ट्रैफिक पुलिस ने मध्य दिल्ली के कई रास्तों पर डायवर्जन और प्रतिबंध लागू किए हैं। गोल डाक खाना, मंदिर मार्ग, बाबा खड़क सिंह मार्ग और संसद मार्ग से गैर-ज़रूरी यात्रा टालने की सलाह दी गई है।"
-   },
-   "en": {
-    "title": "Christmas traffic diversions in central Delhi, congestion warning around churches and India Gate",
-    "summary": "Delhi Traffic Police has put diversions and restrictions in place on several central Delhi roads for Christmas, advising commuters to avoid unnecessary travel through Gol Dak Khana, Mandir Marg, Baba Kharak Singh Marg and Sansad Marg."
-   },
-   "publishedAt": "2026-12-25T11:23:55+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/central-delhi-christmas-traffic-diversions-churches-india-gate-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/central-delhi-christmas-traffic-diversions-churches-india-gate-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/central-delhi-christmas-traffic-diversions-churches-india-gate-december-25-2026-en.mp3"
-  },
-  {
-   "id": "delhi-high-court-justice-girish-kathpalia-collegium-opacity-farewell-december-25-2026",
-   "category": "Crime & Law",
-   "sub": "Courts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "'कॉलेजियम की वजह से नहीं, उसके बावजूद यहां हूं', विदाई पर दिल्ली हाई कोर्ट के जस्टिस कथपालिया का तीखा हमला",
-    "summary": "सेवानिवृत्त हो रहे दिल्ली हाई कोर्ट के जस्टिस गिरीश कथपालिया ने अपनी विदाई में कॉलेजियम व्यवस्था पर 'पूरी अपारदर्शिता और मनमानी' का आरोप लगाया और कहा कि 2019 में सुपरसीड किए जाने के बाद उन्होंने और साथी न्यायिक अधिकारियों ने खुद को खत्म करने तक का सोचा था।"
-   },
-   "en": {
-    "title": "'I am here despite the Collegium, not because of it': Justice Kathpalia's sharp attack at Delhi High Court farewell",
-    "summary": "Retiring Delhi High Court Justice Girish Kathpalia alleged total opacity and arbitrariness in the Collegium system at his farewell, saying he and fellow judicial officers had once thought of killing themselves after being superseded in 2019."
-   },
-   "publishedAt": "2026-12-25T11:23:55+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-high-court-justice-girish-kathpalia-collegium-opacity-farewell-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-high-court-justice-girish-kathpalia-collegium-opacity-farewell-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-high-court-justice-girish-kathpalia-collegium-opacity-farewell-december-25-2026-en.mp3"
   }
  ]
 }
