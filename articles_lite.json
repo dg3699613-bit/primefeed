@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-26T04:52:53+05:30",
+ "updatedAt": "2026-12-26T05:02:39+05:30",
  "articles": [
+  {
+   "id": "budgam-newlywed-couple-pregnant-woman-rescued-heavy-snowfall-khansahib-beerwah-december-25-2026",
+   "category": "Weather",
+   "sub": "IMD Alerts",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-26T05:02:39+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/budgam-newlywed-couple-pregnant-woman-rescued-heavy-snowfall-khansahib-beerwah-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/budgam-newlywed-couple-pregnant-woman-rescued-heavy-snowfall-khansahib-beerwah-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/budgam-newlywed-couple-pregnant-woman-rescued-heavy-snowfall-khansahib-beerwah-december-25-2026-en.mp3",
+   "district": "Budgam",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "बडगाम में बर्फ़बारी के बीच फंसे नवविवाहित जोड़े और गर्भवती महिला को सुरक्षित निकाला गया",
+    "summary": "खानसाहिब में एसडीएम की टीम ने जेसीबी से बर्फ़ से ढकी सड़क साफ़ कर मुजपथरी से राययार जा रहे नवविवाहित जोड़े को घर पहुंचाया, जबकि बीरवाह पुलिस 112 हेल्पलाइन की कॉल पर टाकिया लाल पारा पहुंचकर गर्भवती महिला की मदद के लिए गई।"
+   },
+   "en": {
+    "title": "Newlywed couple and pregnant woman rescued amid heavy snowfall in Budgam",
+    "summary": "In Khansahib, the SDM's team cleared a snow-covered road with a JCB to take a newlywed couple travelling from Mujpathri to Raiyar safely home, while Beerwah Police reached Takiya Lal Para to help a pregnant woman after a 112 helpline call."
+   }
+  },
+  {
+   "id": "indonesia-sulawesi-magnitude-5-5-earthquake-minahasa-201-km-north-palu-december-26-2026",
+   "category": "World",
+   "sub": "Asia",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T05:02:39+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/indonesia-sulawesi-magnitude-5-5-earthquake-minahasa-201-km-north-palu-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indonesia-sulawesi-magnitude-5-5-earthquake-minahasa-201-km-north-palu-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indonesia-sulawesi-magnitude-5-5-earthquake-minahasa-201-km-north-palu-december-26-2026-en.mp3",
+   "hi": {
+    "title": "इंडोनेशिया के सुलावेसी में 5.5 तीव्रता का भूकंप, पालू से 201 किमी उत्तर रहा केंद्र",
+    "summary": "शनिवार तड़के स्थानीय समय 5:52 बजे मिनाहासा क्षेत्र में आए भूकंप का केंद्र ज़मीन से 35 किमी नीचे था। शुरुआती रिपोर्टों में किसी के हताहत होने या नुकसान की जानकारी नहीं मिली है।"
+   },
+   "en": {
+    "title": "Magnitude 5.5 earthquake strikes Sulawesi in Indonesia, epicentre 201 km north of Palu",
+    "summary": "The quake struck the Minahasa region at 5:52 am local time on Saturday at a depth of 35 km. Initial reports carried no information about casualties or damage."
+   }
+  },
   {
    "breaking": false,
    "category": "State & Local",
@@ -3338,52 +3382,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dri-operation-narco-glaze-615-kg-pseudoephedrine-morbi-mumbai-australia-tiles-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dri-operation-narco-glaze-615-kg-pseudoephedrine-morbi-mumbai-australia-tiles-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dri-operation-narco-glaze-615-kg-pseudoephedrine-morbi-mumbai-australia-tiles-december-25-2026-en.mp3"
-  },
-  {
-   "id": "indore-hanuman-idol-santa-claus-costume-priest-bhupesh-labhse-fir-protest-december-25-2026",
-   "category": "Dharm-Astrology",
-   "sub": "Mandir & Teerth",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T15:57:17+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Indore",
-   "state": "Madhya Pradesh",
-   "hi": {
-    "title": "इंदौर में हनुमान जी को सांता क्लॉज की पोशाक पहनाने पर बवाल, विरोध के बाद पुलिस ने पोशाक उतरवाकर पुजारी पर FIR दर्ज की",
-    "summary": "मध्य प्रदेश के इंदौर में मल्हारगंज थाना क्षेत्र के मारुति हनुमान मंदिर में क्रिसमस पर भगवान हनुमान को सांता क्लॉज की पोशाक में सजाने पर विवाद खड़ा हो गया। हिंदू संगठनों के विरोध के बाद पुलिस ने पोशाक उतरवाकर पारंपरिक चोला पहनाया और शिकायत पर पुजारी भूपेश लभसे के खिलाफ धार्मिक भावनाएं आहत करने के आरोप में मामला दर्ज किया।"
-   },
-   "en": {
-    "title": "Uproar in Indore over Hanuman idol dressed as Santa Claus, police get costume removed after protest, FIR against priest",
-    "summary": "At the Maruti Hanuman Temple in Malharganj police station area of Indore, Madhya Pradesh, dressing Lord Hanuman in a Santa Claus costume on Christmas sparked a controversy. After protests by Hindu organisations, police got the costume removed, had the deity dressed in a traditional chola, and registered a case against priest Bhupesh Labhse on a complaint alleging hurt to religious sentiments."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/indore-hanuman-idol-santa-claus-costume-priest-bhupesh-labhse-fir-protest-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indore-hanuman-idol-santa-claus-costume-priest-bhupesh-labhse-fir-protest-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indore-hanuman-idol-santa-claus-costume-priest-bhupesh-labhse-fir-protest-december-25-2026-en.mp3"
-  },
-  {
-   "id": "rayagada-antf-seizes-794-kg-ganja-container-truck-secret-chamber-driver-flees-december-25-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T15:57:17+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Rayagada",
-   "state": "Odisha",
-   "hi": {
-    "title": "रायगड़ा में कंटेनर ट्रक के गुप्त खाने से 794.4 किलो गांजा जब्त, चालक फरार, 17 साल का हेल्पर हिरासत में",
-    "summary": "ओडिशा पुलिस की एंटी नारकोटिक्स टास्क फोर्स ने रायगड़ा जिले में रामनगुड़ा थाना क्षेत्र के चकुंडा के पास एक कंटेनर ट्रक से 794.4 किलो गांजा जब्त किया। 18 बोरों में से 4 बोरे ट्रक में बने खास गुप्त खाने में छिपाए गए थे। चालक मौके से फरार हो गया, जबकि 17 साल के हेल्पर को हिरासत में लेकर किशोर न्याय बोर्ड के सामने पेश किया गया।"
-   },
-   "en": {
-    "title": "794.4 kg ganja seized from secret chamber of container truck in Rayagada, driver flees, 17-year-old helper detained",
-    "summary": "Odisha Police's Anti-Narcotics Task Force seized 794.4 kg of ganja from a container truck near Chakunda under Ramnaguda police limits in Rayagada district. Of the 18 bags, 4 were hidden in a specially built secret chamber in the truck. The driver fled the spot, while the 17-year-old helper was detained and produced before the Juvenile Justice Board."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rayagada-antf-seizes-794-kg-ganja-container-truck-secret-chamber-driver-flees-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rayagada-antf-seizes-794-kg-ganja-container-truck-secret-chamber-driver-flees-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rayagada-antf-seizes-794-kg-ganja-container-truck-secret-chamber-driver-flees-december-25-2026-en.mp3"
   }
  ]
 }
