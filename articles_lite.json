@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-25T06:38:59+05:30",
+ "updatedAt": "2026-12-25T06:51:00+05:30",
  "articles": [
+  {
+   "id": "bhojpur-army-jawan-pradyuman-kumar-stabbed-road-rage-clash-december-24-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Bhojpur",
+   "state": "Bihar",
+   "hi": {
+    "title": "भोजपुर में छुट्टी पर आए सेना के जवान की चाकू मारकर हत्या, बाइक टक्कर के विवाद से शुरू हुई थी लड़ाई",
+    "summary": "बिहार के भोजपुर जिले में सड़क पर मामूली बाइक टक्कर से शुरू हुआ विवाद खूनी झड़प में बदल गया। छुट्टी पर घर आए 25 वर्षीय सेना जवान प्रद्युमन कुमार का शव कमरिया गांव के पास पुल के नजदीक मिला, पुलिस ने कई लोगों को पूछताछ के लिए हिरासत में लिया है।"
+   },
+   "en": {
+    "title": "Army jawan on leave stabbed to death in Bhojpur after road-rage clash over minor bike collision",
+    "summary": "A minor motorcycle collision in Bihar's Bhojpur district escalated into a fatal clash. The body of 25-year-old Army jawan Pradyuman Kumar, home on leave, was found near a bridge in Kamaria village, and police have detained several people for questioning."
+   },
+   "publishedAt": "2026-12-25T06:51:00+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhojpur-army-jawan-pradyuman-kumar-stabbed-road-rage-clash-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhojpur-army-jawan-pradyuman-kumar-stabbed-road-rage-clash-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhojpur-army-jawan-pradyuman-kumar-stabbed-road-rage-clash-december-24-2026-en.mp3"
+  },
+  {
+   "id": "beed-bandh-shops-schools-shut-jarange-fast-day-6-doctors-warn-icu-december-24-2026",
+   "category": "State & Local",
+   "sub": "Maharashtra",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Beed",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "बीड में बंद से दुकानें और स्कूल ठप, जरांगे के अनशन का छठा दिन, डॉक्टरों ने आईसीयू की चेतावनी दी",
+    "summary": "मराठा आरक्षण कार्यकर्ता मनोज जरांगे के अनिश्चितकालीन अनशन के छठे दिन गुरुवार को बीड जिले में बंद रहा, दुकानें, बाजार और शिक्षण संस्थान बंद रहे। डॉक्टरों ने उनकी बिगड़ती हालत पर आईसीयू में भर्ती करने की जरूरत बताई, लेकिन जरांगे ने जांच और इलाज से इनकार कर दिया।"
+   },
+   "en": {
+    "title": "Beed shuts down on day 6 of Jarange fast, shops and schools closed as doctors warn of ICU admission",
+    "summary": "Beed district observed a bandh on Thursday, the sixth day of Maratha quota activist Manoj Jarange's indefinite hunger strike, with shops, markets and educational institutions shut. Doctors warned he may need ICU admission, but Jarange refused examination and treatment."
+   },
+   "publishedAt": "2026-12-25T06:51:00+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/beed-bandh-shops-schools-shut-jarange-fast-day-6-doctors-warn-icu-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/beed-bandh-shops-schools-shut-jarange-fast-day-6-doctors-warn-icu-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/beed-bandh-shops-schools-shut-jarange-fast-day-6-doctors-warn-icu-december-24-2026-en.mp3"
+  },
   {
    "id": "kolkata-no-hawker-zones-expand-beyond-1892-fresh-survey-footpaths-december-25-2026",
    "category": "State & Local",
@@ -3314,50 +3360,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kandhamal-kotagarh-mission-shakti-two-officials-caught-rs-119300-bribe-anganwadi-dress-bills-december-24-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kandhamal-kotagarh-mission-shakti-two-officials-caught-rs-119300-bribe-anganwadi-dress-bills-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kandhamal-kotagarh-mission-shakti-two-officials-caught-rs-119300-bribe-anganwadi-dress-bills-december-24-2026-en.mp3"
-  },
-  {
-   "id": "lok-sabha-passes-three-gst-amendment-bills-arrest-powers-removed-prosecution-threshold-rs-5-crore-december-24-2026",
-   "category": "Business",
-   "sub": "Economy",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "लोकसभा ने 3 जीएसटी संशोधन विधेयक पास किए, कर अधिकारियों की गिरफ्तारी का अधिकार खत्म होगा, अभियोजन की सीमा बढ़कर 5 करोड़ रुपये",
-    "summary": "लोकसभा ने गुरुवार को 3 जीएसटी संशोधन विधेयक ध्वनि मत से पास कर दिए। इनसे कर अधिकारियों का गिरफ्तारी का अधिकार खत्म होगा, आपराधिक अभियोजन की सीमा 1 करोड़ रुपये से बढ़कर 5 करोड़ रुपये होगी और 10,000 रुपये से कम रकम पर जीएसटी नोटिस जारी नहीं होगा। वित्त मंत्री निर्मला सीतारमण ने कहा कि केंद्र के अधिकारियों को अक्टूबर 2026 से ही जीएसटी में गिरफ्तारी नहीं करने के निर्देश दिए जा चुके हैं। विधेयक अब राज्यसभा भेजे जाएंगे।"
-   },
-   "en": {
-    "title": "Lok Sabha passes 3 GST amendment bills, tax officers to lose arrest powers, prosecution threshold raised to Rs 5 crore",
-    "summary": "The Lok Sabha on Thursday passed three GST amendment bills by voice vote. The changes will scrap tax officers' power to arrest, raise the criminal prosecution threshold from Rs 1 crore to Rs 5 crore and bar GST notices where the amount is below Rs 10,000. Finance Minister Nirmala Sitharaman said Central officers had already been instructed in October 2026 not to make arrests under GST. The bills will now go to the Rajya Sabha."
-   },
-   "publishedAt": "2026-12-24T18:02:51+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lok-sabha-passes-three-gst-amendment-bills-arrest-powers-removed-prosecution-threshold-rs-5-crore-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lok-sabha-passes-three-gst-amendment-bills-arrest-powers-removed-prosecution-threshold-rs-5-crore-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lok-sabha-passes-three-gst-amendment-bills-arrest-powers-removed-prosecution-threshold-rs-5-crore-december-24-2026-en.mp3"
-  },
-  {
-   "id": "hamirpur-sujanpur-hunting-shot-amit-kumar-dead-friend-karan-arrested-murder-arms-act-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Hamirpur",
-   "state": "Himachal Pradesh",
-   "hi": {
-    "title": "हमीरपुर में शिकार के दौरान दोस्त की बंदूक से चली गोली से अमित कुमार की मौत, आरोपी करण गिरफ्तार; हत्या और आर्म्स एक्ट का केस",
-    "summary": "हिमाचल प्रदेश के हमीरपुर जिले के सुजानपुर के चबूतरा क्षेत्र में जंगल में शिकार के दौरान गोली लगने से 31 वर्षीय अमित कुमार की मौत हो गई है। पुलिस की प्रारंभिक जांच के मुताबिक बुधवार सुबह अमित अपने दोस्त करण और कुछ अन्य युवाओं के साथ शिकार के लिए जंगल गया था, तभी करण की बंदूक से चली गोली उसकी पीठ पर कंधे के पास लगी और उसने मौके पर ही दम तोड़ दिया। पुलिस ने आरोपी करण कुमार को गिरफ्तार कर हत्या और आर्म्स एक्ट के तहत मामला दर्ज किया है। अदालत ने आरोपी को 26 दिसंबर तक 2 दिन के पुलिस रिमांड पर भेजा है।"
-   },
-   "en": {
-    "title": "Amit Kumar shot dead during hunting in Hamirpur, friend Karan arrested; murder and Arms Act case registered",
-    "summary": "A 31-year-old man, Amit Kumar, has died after being shot during a hunting trip in the forest in the Chabutra area of Sujanpur in Himachal Pradesh's Hamirpur district. According to the police's preliminary investigation, Amit had gone to the forest on Wednesday morning with his friend Karan and some other youths for hunting, when a bullet fired from Karan's gun hit him near the shoulder on his back and he died on the spot. Police have arrested the accused, Karan Kumar, and registered a case of murder and under the Arms Act. The court has sent the accused to 2 days of police remand till December 26."
-   },
-   "publishedAt": "2026-12-24T17:53:35+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hamirpur-sujanpur-hunting-shot-amit-kumar-dead-friend-karan-arrested-murder-arms-act-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hamirpur-sujanpur-hunting-shot-amit-kumar-dead-friend-karan-arrested-murder-arms-act-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hamirpur-sujanpur-hunting-shot-amit-kumar-dead-friend-karan-arrested-murder-arms-act-december-24-2026-en.mp3"
   }
  ]
 }
