@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-25T12:22:19+05:30",
+ "updatedAt": "2026-12-25T12:35:00+05:30",
  "articles": [
+  {
+   "id": "surguja-kabra-elephant-tranquilised-after-girl-death-sent-tamor-pingla-rescue-centre-december-25-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Surguja",
+   "state": "Chhattisgarh",
+   "publishedAt": "2026-12-25T12:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "मासूम की मौत के बाद आखिर पकड़ा गया कबरा हाथी, 5 घंटे के ऑपरेशन के बाद रेस्क्यू सेंटर भेजा गया",
+    "summary": "सरगुजा के उदयपुर वन परिक्षेत्र में दहशत बने कबरा हाथी को वन विभाग ने गुरुवार रात ट्रेंकुलाइज कर पकड़ लिया। 4 साल की बच्ची की मौत के बाद शुरू हुए 5 घंटे से लंबे ऑपरेशन में हाथी को ट्रक में लादकर तैमोर पिंगला अभयारण्य के एलीफेंट रेस्क्यू सेंटर भेज दिया गया, जिससे गांवों ने राहत की सांस ली है।"
+   },
+   "en": {
+    "title": "Kabra elephant finally captured after girl's death in Surguja, sent to rescue centre after 5-hour operation",
+    "summary": "The forest department tranquilised and captured Kabra, the tusker that had spread fear in Surguja's Udaipur forest range, on Thursday night. After the death of a 4-year-old girl, a more than 5-hour operation ended with the elephant loaded onto a truck and sent to the elephant rescue centre at Tamor Pingla sanctuary, bringing relief to villages."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/surguja-kabra-elephant-tranquilised-after-girl-death-sent-tamor-pingla-rescue-centre-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surguja-kabra-elephant-tranquilised-after-girl-death-sent-tamor-pingla-rescue-centre-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surguja-kabra-elephant-tranquilised-after-girl-death-sent-tamor-pingla-rescue-centre-december-25-2026-en.mp3"
+  },
+  {
+   "id": "rajsamand-chemical-tanker-overturns-catches-fire-gomti-chauraha-nh58-driver-rescued-december-25-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Rajsamand",
+   "state": "Rajasthan",
+   "publishedAt": "2026-12-25T12:35:00+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "राजसमंद में केमिकल से भरा टैंकर पलटते ही लगी भीषण आग, लोगों ने ड्राइवर को निकालकर बचाया, हाईवे 1 घंटे बंद",
+    "summary": "राजसमंद जिले में राष्ट्रीय राजमार्ग 58 पर जनावद के पास गोमती चौराहे पर शुक्रवार सुबह करीब 9:15 बजे केमिकल से भरा टैंकर पलट गया और उसमें भीषण आग लग गई। मौके पर मौजूद लोगों ने ड्राइवर को बाहर निकालकर अस्पताल पहुंचाया, जबकि राजसमंद और आमेट से आई दमकलों ने करीब 1 घंटे में आग पर काबू पाया।"
+   },
+   "en": {
+    "title": "Chemical tanker overturns and catches fire at Gomti Chauraha in Rajsamand, locals rescue driver, highway shut for an hour",
+    "summary": "A tanker filled with chemicals overturned at Gomti Chauraha near Janawad on National Highway 58 in Rajsamand district at around 9:15 am on Friday and caught a fierce fire. People at the spot pulled the driver out and took him to hospital, while fire tenders from Rajsamand and Amet brought the blaze under control in about an hour."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rajsamand-chemical-tanker-overturns-catches-fire-gomti-chauraha-nh58-driver-rescued-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajsamand-chemical-tanker-overturns-catches-fire-gomti-chauraha-nh58-driver-rescued-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rajsamand-chemical-tanker-overturns-catches-fire-gomti-chauraha-nh58-driver-rescued-december-25-2026-en.mp3"
+  },
   {
    "id": "pakur-tiffin-bomb-blast-exposes-alleged-rs-10-15-lakh-loot-plot-ex-maoist-among-3-arrested-december-25-2026",
    "category": "Crime & Law",
@@ -3328,50 +3374,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/siddipet-crime-down-8-percent-5680-cases-road-deaths-298-women-crimes-569-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/siddipet-crime-down-8-percent-5680-cases-road-deaths-298-women-crimes-569-december-24-2026-en.mp3",
    "publishedAt": "2026-12-24T23:21:27+05:30"
-  },
-  {
-   "id": "bank-of-india-suspends-fund-transfers-beneficiary-addition-cyber-incident-credentials-december-24-2026",
-   "category": "Business",
-   "sub": "Banking & Finance",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "बैंक ऑफ इंडिया ने साइबर घटना के बाद ऑनलाइन फंड ट्रांसफर और नया लाभार्थी जोड़ना रोका, कुछ ग्राहकों के क्रेडेंशियल चोरी होने का शक",
-    "summary": "सरकारी बैंक ऑफ इंडिया ने इंटरनेट बैंकिंग में संदिग्ध साइबर घटना का पता चलने के बाद एहतियात के तौर पर डिजिटल चैनलों पर फंड ट्रांसफर और नया लाभार्थी जोड़ने की सुविधा अस्थायी रूप से बंद कर दी है। बैंक का कहना है कि कुछ ग्राहकों के क्रेडेंशियल के चोरी होने का शक है, लेकिन सामान्य कामकाज पर कोई बड़ा असर नहीं पड़ा है।"
-   },
-   "en": {
-    "title": "Bank of India suspends online fund transfers and beneficiary addition after cyber incident, some customers' credentials suspected compromised",
-    "summary": "State-owned Bank of India has temporarily suspended fund transfers and beneficiary addition across its digital channels as a precaution after detecting a suspected cyber security incident in its internet banking. The bank says credentials of a few customers are suspected to have been compromised, but there is no material impact on normal operations."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bank-of-india-suspends-fund-transfers-beneficiary-addition-cyber-incident-credentials-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bank-of-india-suspends-fund-transfers-beneficiary-addition-cyber-incident-credentials-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bank-of-india-suspends-fund-transfers-beneficiary-addition-cyber-incident-credentials-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T23:21:27+05:30"
-  },
-  {
-   "id": "vadodara-sarnej-narmada-canal-two-children-siddhant-anshika-missing-second-day-search-december-24-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Vadodara",
-   "state": "Gujarat",
-   "hi": {
-    "title": "वडोदरा में नर्मदा नहर में डूबे 8 साल के सिद्धांत और 5 साल की अंशिका का दूसरे दिन भी पता नहीं, तलाश जारी",
-    "summary": "वडोदरा जिले के वाघोडिया तालुका के सरणेज गांव के पास नर्मदा की मुख्य नहर में डूबे 2 बच्चों की दूसरे दिन भी तलाश जारी रही, लेकिन देर शाम तक दोनों का कोई सुराग नहीं मिला। तेज बहाव के कारण फायर ब्रिगेड की टीमों को खोज में दिक्कत आ रही है।"
-   },
-   "en": {
-    "title": "No trace on second day of 8-year-old Siddhant and 5-year-old Anshika who drowned in Narmada canal in Vadodara, search on",
-    "summary": "The search continued for a second day for two children who drowned in the main Narmada canal near Sarnej village in Waghodia taluka of Vadodara district, but there was no trace of either child till late evening. Fire brigade teams are facing difficulty because of the strong current."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vadodara-sarnej-narmada-canal-two-children-siddhant-anshika-missing-second-day-search-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vadodara-sarnej-narmada-canal-two-children-siddhant-anshika-missing-second-day-search-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vadodara-sarnej-narmada-canal-two-children-siddhant-anshika-missing-second-day-search-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T23:13:49+05:30"
   }
  ]
 }
