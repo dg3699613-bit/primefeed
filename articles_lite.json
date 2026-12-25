@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-25T22:39:03+05:30",
+ "updatedAt": "2026-12-25T22:49:21+05:30",
  "articles": [
+  {
+   "id": "tarn-taran-ncb-raids-constable-prabhjit-singh-dasuwal-house-15-kg-heroin-case-december-25-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T22:49:21+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Tarn Taran",
+   "state": "Punjab",
+   "hi": {
+    "title": "तरन तारन में 15 किलो हेरोइन केस में गिरफ्तार पुलिसकर्मी प्रभजीत सिंह के घर NCB की दबिश, एंटी-ड्रोन यूनिट पर सवाल",
+    "summary": "तरन तारन के 15 किलो हेरोइन मामले में शुक्रवार को गिरफ्तार एंटी-ड्रोन यूनिट के पुलिसकर्मी प्रभजीत सिंह के सीमावर्ती गांव दासूवाल स्थित घर पर NCB ने दबिश दी है। प्रभजीत 2 महीने से फरार था और उस पर पाकिस्तानी तस्करों से संपर्क का आरोप है।"
+   },
+   "en": {
+    "title": "NCB raids arrested constable Prabhjit Singh's Dasuwal house in Tarn Taran 15 kg heroin case, anti-drone unit under question",
+    "summary": "The NCB has raided the Dasuwal village house of anti-drone unit constable Prabhjit Singh, arrested on Friday in Tarn Taran's 15 kg heroin case. Prabhjit had been on the run for over 2 months and is accused of links with Pakistani smugglers."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tarn-taran-ncb-raids-constable-prabhjit-singh-dasuwal-house-15-kg-heroin-case-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tarn-taran-ncb-raids-constable-prabhjit-singh-dasuwal-house-15-kg-heroin-case-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tarn-taran-ncb-raids-constable-prabhjit-singh-dasuwal-house-15-kg-heroin-case-december-25-2026-en.mp3"
+  },
+  {
+   "id": "east-jaintia-hills-mine-blast-sit-probe-no-body-recovered-police-teams-assam-december-25-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-25T22:49:21+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "East Jaintia Hills",
+   "state": "Meghalaya",
+   "hi": {
+    "title": "ईस्ट जयंतिया हिल्स खदान धमाके की SIT जांच, अब तक कोई शव नहीं मिला, पुलिस की 2 टीमें असम जाएंगी",
+    "summary": "मेघालय के ईस्ट जयंतिया हिल्स में संदिग्ध अवैध कोयला खदान धमाके की जांच के लिए SIT बनाई गई है। पुलिस का कहना है कि मौके से अब तक कोई शव बरामद नहीं हुआ है, जबकि असम के दरांग और धुबरी से मौतों की खबरों की पुष्टि के लिए 2 पुलिस टीमें भेजी जा रही हैं। NDRF और SDRF को भी तलाश के लिए बुलाया गया है।"
+   },
+   "en": {
+    "title": "SIT to probe East Jaintia Hills mine blast, no body recovered yet, 2 police teams to visit Assam",
+    "summary": "A Special Investigation Team will probe the suspected illegal coal mine blast in Meghalaya's East Jaintia Hills. Police say no body has been recovered from the site so far, while 2 police teams are being sent to Assam's Darrang and Dhubri to verify reports of deaths. The NDRF and SDRF have also been called in for the search."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/east-jaintia-hills-mine-blast-sit-probe-no-body-recovered-police-teams-assam-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-jaintia-hills-mine-blast-sit-probe-no-body-recovered-police-teams-assam-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-jaintia-hills-mine-blast-sit-probe-no-body-recovered-police-teams-assam-december-25-2026-en.mp3"
+  },
   {
    "id": "tirupati-rs-978-crore-space-projects-skyroot-40-rockets-year-ethereal-test-facility-december-25-2026",
    "category": "Science",
@@ -437,7 +483,7 @@
    "category": "State & Local",
    "sub": "Others",
    "breaking": true,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "district": "East Jaintia Hills",
    "state": "Meghalaya",
@@ -3352,52 +3398,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/adilabad-kawal-tiger-reserve-tiger-enters-after-a-year-30-forest-staff-tracking-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/adilabad-kawal-tiger-reserve-tiger-enters-after-a-year-30-forest-staff-tracking-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/adilabad-kawal-tiger-reserve-tiger-enters-after-a-year-30-forest-staff-tracking-december-25-2026-en.mp3"
-  },
-  {
-   "id": "kanpur-parking-dispute-surgical-supplier-vibhor-dixit-beaten-to-death-main-accused-anshu-yadav-arrested-december-25-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Kanpur Nagar",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "कानपुर में पार्किंग विवाद में सर्जिकल सप्लायर विभोर दीक्षित की पीट-पीटकर हत्या, मुख्य आरोपी गिरफ्तार",
-    "summary": "बर्रा में घर के सामने कार खड़ी करने के विवाद में सर्जिकल उपकरण सप्लायर विभोर दीक्षित की मारपीट के बाद हैलट अस्पताल में मौत हो गई। पुलिस ने मुख्य आरोपी अंशु यादव को गिरफ्तार किया है, साथियों की तलाश जारी है।"
-   },
-   "en": {
-    "title": "Kanpur surgical supplier Vibhor Dixit beaten to death over parking dispute, main accused arrested",
-    "summary": "Surgical equipment supplier Vibhor Dixit died at Hallet Hospital after a beating over parking a car outside his home in Barra, Kanpur. Police have arrested main accused Anshu Yadav and are searching for his associates."
-   },
-   "publishedAt": "2026-12-25T10:17:33+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kanpur-parking-dispute-surgical-supplier-vibhor-dixit-beaten-to-death-main-accused-anshu-yadav-arrested-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanpur-parking-dispute-surgical-supplier-vibhor-dixit-beaten-to-death-main-accused-anshu-yadav-arrested-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanpur-parking-dispute-surgical-supplier-vibhor-dixit-beaten-to-death-main-accused-anshu-yadav-arrested-december-25-2026-en.mp3"
-  },
-  {
-   "id": "baran-10-panchayat-samitis-up-pradhan-election-today-bsp-5-pradhans-congress-3-december-25-2026",
-   "category": "Politics",
-   "sub": "Elections",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Baran",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "बारां की 10 पंचायत समितियों में आज उप प्रधान का चुनाव, प्रधान पद पर बसपा 5 और कांग्रेस 3 पर आगे",
-    "summary": "बारां समेत 4 जिलों की 38 पंचायत समितियों में शुक्रवार को उप प्रधान पद के चुनाव हो रहे हैं। बारां में प्रधान चुनाव में बसपा ने 5, कांग्रेस ने 3, भाजपा और निर्दलीय ने 1-1 सीट जीती थी।"
-   },
-   "en": {
-    "title": "Up-pradhan elections in Baran's 10 panchayat samitis today after BSP won 5 pradhan posts, Congress 3",
-    "summary": "Up-pradhan elections are being held on Friday in 38 panchayat samitis across four districts including Baran. In Baran, the BSP won five pradhan posts, the Congress three, and the BJP and an independent one each."
-   },
-   "publishedAt": "2026-12-25T10:17:33+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/baran-10-panchayat-samitis-up-pradhan-election-today-bsp-5-pradhans-congress-3-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/baran-10-panchayat-samitis-up-pradhan-election-today-bsp-5-pradhans-congress-3-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/baran-10-panchayat-samitis-up-pradhan-election-today-bsp-5-pradhans-congress-3-december-25-2026-en.mp3"
   }
  ]
 }
