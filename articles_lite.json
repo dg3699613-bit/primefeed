@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-25T21:19:00+05:30",
+ "updatedAt": "2026-12-25T21:28:15+05:30",
  "articles": [
+  {
+   "id": "majuli-kamalabari-rs-11-04-crore-handloom-marketing-complex-approved-pabitra-margherita-december-25-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T21:28:15+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Majuli",
+   "state": "Assam",
+   "hi": {
+    "title": "माजुली के कमलाबाड़ी में बनेगा 11.04 करोड़ रुपये का हथकरघा विपणन परिसर, 36 कारीगर कियोस्क होंगे",
+    "summary": "असम के माजुली जिले के कमलाबाड़ी में 11.04 करोड़ रुपये की लागत से अत्याधुनिक हथकरघा विपणन परिसर बनाया जाएगा। केंद्रीय मंत्री पबित्र मार्गेरिटा ने शुक्रवार को माजुली में इसकी मंजूरी की घोषणा की। परिसर में 36 कारीगर कियोस्क, प्रदर्शनी कक्ष, वस्त्र संग्रहालय और रेशम व्याख्या केंद्र होंगे। पहली किस्त के 4.97 करोड़ रुपये स्वीकृत हो चुके हैं।"
+   },
+   "en": {
+    "title": "Majuli's Kamalabari to get Rs 11.04 crore handloom marketing complex with 36 artisan kiosks",
+    "summary": "A state-of-the-art handloom marketing complex will be built at Kamalabari in Assam's Majuli district at a cost of Rs 11.04 crore. Union Minister Pabitra Margherita announced the project's approval in Majuli on Friday. The complex will have 36 artisan kiosks, exhibition halls, a textile museum and a silk interpretation centre. The first instalment of Rs 4.97 crore has already been sanctioned."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/majuli-kamalabari-rs-11-04-crore-handloom-marketing-complex-approved-pabitra-margherita-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/majuli-kamalabari-rs-11-04-crore-handloom-marketing-complex-approved-pabitra-margherita-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/majuli-kamalabari-rs-11-04-crore-handloom-marketing-complex-approved-pabitra-margherita-december-25-2026-en.mp3"
+  },
+  {
+   "id": "mumbai-mns-workers-vandalise-bjp-spokesperson-navnath-ban-mankhurd-office-4-detained-december-25-2026",
+   "category": "Politics",
+   "sub": "Regional Parties",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T21:28:15+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Mumbai Suburban",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "मुंबई में भाजपा प्रवक्ता नवनाथ बन के मानखुर्द कार्यालय में तोड़फोड़, 4 मनसे कार्यकर्ता हिरासत में",
+    "summary": "मुंबई में मनसे कार्यकर्ताओं ने शुक्रवार को भाजपा प्रवक्ता नवनाथ बन के मानखुर्द स्थित कार्यालय में तोड़फोड़ की, जिसके बाद पुलिस ने 4 लोगों को हिरासत में लिया। जवाब में भाजपा कार्यकर्ताओं ने अंधेरी में मनसे की स्थानीय शाखा द्वारा चलाए जा रहे पुस्तकालय को नुकसान पहुंचाया। यह टकराव राज ठाकरे द्वारा आरएसएस प्रमुख मोहन भागवत की आलोचना के बाद शुरू हुए विवाद से जुड़ा है।"
+   },
+   "en": {
+    "title": "MNS workers vandalise BJP spokesperson Navnath Ban's Mankhurd office in Mumbai, 4 detained",
+    "summary": "MNS workers vandalised the Mankhurd office of BJP spokesperson Navnath Ban in Mumbai on Friday, after which police detained 4 people. In retaliation, BJP workers damaged a library maintained by the local MNS branch in Andheri. The confrontation is linked to the row that began after Raj Thackeray criticised RSS chief Mohan Bhagwat."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mumbai-mns-workers-vandalise-bjp-spokesperson-navnath-ban-mankhurd-office-4-detained-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-mns-workers-vandalise-bjp-spokesperson-navnath-ban-mankhurd-office-4-detained-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-mns-workers-vandalise-bjp-spokesperson-navnath-ban-mankhurd-office-4-detained-december-25-2026-en.mp3"
+  },
   {
    "id": "ludhiana-khushi-23-wins-rs-1-crore-punjab-da-crorepati-ias-dream-december-25-2026",
    "category": "Education",
@@ -3349,52 +3395,6 @@
    "en": {
     "title": "Tempo traveller carrying Sabarimala pilgrims plunges into gorge in Idukki, 19 injured including 3 children, four critical",
     "summary": "A tempo traveller carrying Sabarimala pilgrims from Hyderabad plunged into a gorge at Peruvanthanam in Kerala's Idukki district around 3.30 am on Friday. All 19 people in the vehicle, including three children, were injured, four of them critically."
-   }
-  },
-  {
-   "id": "hazaribagh-woman-maoist-anjali-tudu-surrenders-16-years-sp-aman-kumar-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Hazaribagh",
-   "state": "Jharkhand",
-   "publishedAt": "2026-12-25T08:37:56+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hazaribagh-woman-maoist-anjali-tudu-surrenders-16-years-sp-aman-kumar-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hazaribagh-woman-maoist-anjali-tudu-surrenders-16-years-sp-aman-kumar-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hazaribagh-woman-maoist-anjali-tudu-surrenders-16-years-sp-aman-kumar-december-24-2026-en.mp3",
-   "hi": {
-    "title": "16 साल माओवादी संगठन में रहीं अंजली टुडू ने हजारीबाग में किया आत्मसमर्पण, SLR चलाने में थीं प्रशिक्षित",
-    "summary": "आंगो थाना क्षेत्र के हरली गांव की 33 साल की अंजली टुडू ने गुरुवार को एसपी अमन कुमार के सामने आत्मसमर्पण किया। पुलिस के मुताबिक संगठन में शोषण और सरकार की पुनर्वास नीति ने उन्हें मुख्यधारा में लौटने के लिए प्रेरित किया।"
-   },
-   "en": {
-    "title": "Woman Maoist Anjali Tudu surrenders in Hazaribagh after 16 years, was trained to fire SLR",
-    "summary": "Anjali Tudu, 33, of Harli village under Ango police station, surrendered before SP Aman Kumar on Thursday. Police said exploitation inside the outfit and the state's rehabilitation policy persuaded her to return to the mainstream."
-   }
-  },
-  {
-   "id": "kanker-bird-flu-advisory-184-poultry-samples-sent-testing-jagdalpur-december-24-2026",
-   "category": "Agriculture",
-   "sub": "Livestock",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Kanker",
-   "state": "Chhattisgarh",
-   "publishedAt": "2026-12-25T08:37:56+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kanker-bird-flu-advisory-184-poultry-samples-sent-testing-jagdalpur-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanker-bird-flu-advisory-184-poultry-samples-sent-testing-jagdalpur-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kanker-bird-flu-advisory-184-poultry-samples-sent-testing-jagdalpur-december-24-2026-en.mp3",
-   "hi": {
-    "title": "कांकेर में बर्ड फ्लू की एडवाइजरी जारी, कुक्कुट केंद्रों से 184 सैंपल जांच के लिए भेजे गए",
-    "summary": "जगदलपुर के शासकीय कुक्कुट पालन प्रक्षेत्र में बर्ड फ्लू की पुष्टि के बाद कांकेर में पशुपालन विभाग अलर्ट पर है। जिला और विकासखंड स्तर पर रैपिड रिस्पांस टीमें बनाई गई हैं और पालकों को जैव सुरक्षा के नियम सख्ती से मानने को कहा गया है।"
-   },
-   "en": {
-    "title": "Bird flu advisory issued in Kanker, 184 poultry samples sent for testing",
-    "summary": "After bird flu was confirmed at the government poultry breeding farm in Jagdalpur, Kanker's animal husbandry department is on alert. Rapid response teams have been formed at district and block level and poultry keepers have been told to strictly follow biosecurity rules."
    }
   }
  ]
