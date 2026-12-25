@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-25T23:09:43+05:30",
+ "updatedAt": "2026-12-25T23:20:33+05:30",
  "articles": [
+  {
+   "id": "agra-santa-claus-chased-sticks-viral-video-police-say-reel-one-detained-december-25-2026",
+   "category": "Viral & Trending",
+   "sub": "Trending Now",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T23:20:33+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Agra",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "आगरा में सांता क्लॉज को डंडे लेकर दौड़ाने का वीडियो वायरल, पुलिस बोली, रील बनाने जुटे थे सब, 1 हिरासत में",
+    "summary": "आगरा के सेंट जॉन्स चौराहे के पास सांता क्लॉज की वेशभूषा पहने युवक को डंडे लेकर दौड़ाने का 15 सेकंड का वीडियो वायरल हुआ है। पुलिस की शुरुआती जांच में मामला रील बनाने का निकला है और वीडियो में दिखे 1 युवक को हिरासत में लिया गया है।"
+   },
+   "en": {
+    "title": "Video of Santa Claus being chased with sticks in Agra goes viral, police say it was a reel, 1 detained",
+    "summary": "A 15-second video of a youth dressed as Santa Claus being chased with sticks near St John's crossing in Agra has gone viral. Police say their initial inquiry found the group had gathered to shoot a reel, and 1 youth seen in the video has been detained."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/agra-santa-claus-chased-sticks-viral-video-police-say-reel-one-detained-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/agra-santa-claus-chased-sticks-viral-video-police-say-reel-one-detained-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/agra-santa-claus-chased-sticks-viral-video-police-say-reel-one-detained-december-25-2026-en.mp3"
+  },
+  {
+   "id": "gir-somnath-81-fishermen-pakistan-jails-mp-manasinh-parmar-rajya-sabha-december-25-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-25T23:20:33+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Gir Somnath",
+   "state": "Gujarat",
+   "hi": {
+    "title": "पाकिस्तान की जेलों में बंद गिर सोमनाथ के 81 मछुआरों की रिहाई का मुद्दा राज्यसभा में उठा, सजा पूरी कर चुके 188 भारतीय अब भी कैद",
+    "summary": "राज्यसभा सांसद मानसिंह परमार ने विशेष उल्लेख के जरिए पाकिस्तान की जेलों में बंद गिर सोमनाथ के 81 समेत गुजरात के 128 से अधिक मछुआरों की रिहाई की मांग उठाई है। विदेश मंत्रालय की 1 जुलाई 2026 की सूची के मुताबिक पाकिस्तान की हिरासत में कुल 250 भारतीय हैं, जिनमें 198 मछुआरे हैं।"
+   },
+   "en": {
+    "title": "Release of 81 Gir Somnath fishermen in Pakistan jails raised in Rajya Sabha, 188 Indians still held after completing sentences",
+    "summary": "Rajya Sabha MP Manasinh Parmar has raised, through a Special Mention, the demand for the release of more than 128 Gujarat fishermen, including 81 from Gir Somnath, held in Pakistan's jails. According to the foreign ministry's July 1, 2026 list, a total of 250 Indians are in Pakistan's custody, including 198 fishermen."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gir-somnath-81-fishermen-pakistan-jails-mp-manasinh-parmar-rajya-sabha-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gir-somnath-81-fishermen-pakistan-jails-mp-manasinh-parmar-rajya-sabha-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gir-somnath-81-fishermen-pakistan-jails-mp-manasinh-parmar-rajya-sabha-december-25-2026-en.mp3"
+  },
   {
    "id": "saharanpur-all-schools-closed-december-26-cold-dm-arvind-kumar-chauhan-order-december-25-2026",
    "category": "Education",
@@ -3352,52 +3398,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sehore-shruti-shukla-indian-navy-sub-lieutenant-10th-attempt-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sehore-shruti-shukla-indian-navy-sub-lieutenant-10th-attempt-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sehore-shruti-shukla-indian-navy-sub-lieutenant-10th-attempt-december-25-2026-en.mp3"
-  },
-  {
-   "id": "anantnag-eow-kashmir-chargesheet-4-accused-rs-126-crore-land-fraud-90-marla-december-25-2026",
-   "category": "Crime & Law",
-   "sub": "Scams & Fraud",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Anantnag",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "अनंतनाग में 90 मरला ज़मीन के नाम पर 1.26 करोड़ की कथित ठगी, ईओडब्ल्यू ने 4 आरोपियों के खिलाफ चार्जशीट दाखिल की",
-    "summary": "आर्थिक अपराध शाखा कश्मीर का कहना है कि आरोपियों ने ज़मीन दिलाने का वादा कर पीड़ितों से नकद और चेक से करीब 1.26 करोड़ रुपये लिए, लेकिन कब्ज़ा और मालिकाना हक नहीं दिया। मामला अब अनंतनाग की अदालत में है।"
-   },
-   "en": {
-    "title": "EOW Kashmir chargesheets 4 accused in Rs 1.26 crore Anantnag land fraud over 90 marlas",
-    "summary": "The Economic Offences Wing Kashmir says the accused took about Rs 1.26 crore in cash and cheques on the promise of land, but did not transfer possession or ownership. The case is now before a court in Anantnag."
-   },
-   "publishedAt": "2026-12-25T10:43:16+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/anantnag-eow-kashmir-chargesheet-4-accused-rs-126-crore-land-fraud-90-marla-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anantnag-eow-kashmir-chargesheet-4-accused-rs-126-crore-land-fraud-90-marla-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anantnag-eow-kashmir-chargesheet-4-accused-rs-126-crore-land-fraud-90-marla-december-25-2026-en.mp3"
-  },
-  {
-   "id": "baramulla-gulmarg-gondola-phase-1-phase-2-closed-december-25-bad-weather-full-refund-2026",
-   "category": "Lifestyle",
-   "sub": "Travel",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Baramulla",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "गुलमर्ग गोंडोला के दोनों फेज़ आज बंद, खराब मौसम के कारण फैसला; 25 दिसंबर के टिकटों का पूरा पैसा वापस होगा",
-    "summary": "जम्मू-कश्मीर केबल कार कॉरपोरेशन ने पर्यटकों की सुरक्षा के मद्देनज़र क्रिसमस के दिन गुलमर्ग गोंडोला की फेज़ 1 और फेज़ 2 दोनों सेवाएं बंद रखी हैं। आज के लिए बुक सभी टिकटों पर पूरा रिफंड मिलेगा।"
-   },
-   "en": {
-    "title": "Both phases of Gulmarg Gondola closed on December 25 due to bad weather, full refund on tickets",
-    "summary": "The Jammu and Kashmir Cable Car Corporation has kept both Phase 1 and Phase 2 of the Gulmarg Gondola closed on Christmas Day for the safety of tourists. All tickets booked for today will be refunded in full."
-   },
-   "publishedAt": "2026-12-25T10:43:16+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/baramulla-gulmarg-gondola-phase-1-phase-2-closed-december-25-bad-weather-full-refund-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/baramulla-gulmarg-gondola-phase-1-phase-2-closed-december-25-bad-weather-full-refund-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/baramulla-gulmarg-gondola-phase-1-phase-2-closed-december-25-bad-weather-full-refund-2026-en.mp3"
   }
  ]
 }
