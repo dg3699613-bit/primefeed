@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-25T11:58:12+05:30",
+ "updatedAt": "2026-12-25T12:09:35+05:30",
  "articles": [
+  {
+   "id": "bhopal-rohit-rajput-dragged-by-car-window-tea-spill-bansal-one-habibganj-december-25-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Bhopal",
+   "state": "Madhya Pradesh",
+   "publishedAt": "2026-12-25T12:09:35+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "भोपाल में चाय गिरने पर युवक को कार की खिड़की में फंसाकर घसीटने का आरोप, 3 आरोपी पकड़े गए",
+    "summary": "भोपाल के बंसल वन मॉल के पास चाय गिरने के विवाद में 22 साल के रोहित राजपूत को कार की खिड़की में फंसाकर करीब 4 किलोमीटर तक घसीटने का आरोप है। पुलिस ने आरोपी युवकों को पकड़ लिया है, जबकि थाने में वीआईपी ट्रीटमेंट के आरोप को पुलिस ने गलत बताया है।"
+   },
+   "en": {
+    "title": "Bhopal youth allegedly dragged by car window after tea-spill row, 3 accused caught",
+    "summary": "Rohit Rajput, 22, was allegedly caught in a car window and dragged for about 4 kilometres after a dispute over spilled tea near Bansal One Mall in Bhopal. Police caught the accused youths, while denying allegations that they were given VIP treatment at the police station."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhopal-rohit-rajput-dragged-by-car-window-tea-spill-bansal-one-habibganj-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhopal-rohit-rajput-dragged-by-car-window-tea-spill-bansal-one-habibganj-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhopal-rohit-rajput-dragged-by-car-window-tea-spill-bansal-one-habibganj-december-25-2026-en.mp3"
+  },
+  {
+   "id": "australia-pat-cummins-josh-hazlewood-return-boxing-day-test-new-zealand-four-changes-december-25-2026",
+   "category": "Cricket & Sports",
+   "sub": "Cricket",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T12:09:35+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "बॉक्सिंग डे टेस्ट के लिए ऑस्ट्रेलिया में 4 बदलाव, कमिंस और हेजलवुड की वापसी, स्टार्क बाहर",
+    "summary": "न्यूजीलैंड से 0-1 से पीछे ऑस्ट्रेलिया ने मेलबर्न बॉक्सिंग डे टेस्ट के लिए कप्तान पैट कमिंस और जोश हेजलवुड को वापस बुलाया है। जेक वेदराल्ड और टॉड मर्फी भी टीम में लौटे हैं, जबकि मिशेल स्टार्क चोट के कारण बाहर हैं।"
+   },
+   "en": {
+    "title": "Australia make 4 changes for Boxing Day Test as Cummins and Hazlewood return, Starc out",
+    "summary": "Trailing New Zealand 0-1, Australia have recalled captain Pat Cummins and Josh Hazlewood for the Boxing Day Test in Melbourne. Jake Weatherald and Todd Murphy also return, while Mitchell Starc is out injured."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/australia-pat-cummins-josh-hazlewood-return-boxing-day-test-new-zealand-four-changes-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/australia-pat-cummins-josh-hazlewood-return-boxing-day-test-new-zealand-four-changes-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/australia-pat-cummins-josh-hazlewood-return-boxing-day-test-new-zealand-four-changes-december-25-2026-en.mp3"
+  },
   {
    "id": "darrang-tangni-river-illegal-sand-mining-baruajhar-villagers-protest-administration-halts-work-december-25-2026",
    "category": "State & Local",
@@ -3326,50 +3370,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/poonch-hari-budha-eco-vehicle-accident-two-women-killed-three-injured-omar-abdullah-ex-gratia-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/poonch-hari-budha-eco-vehicle-accident-two-women-killed-three-injured-omar-abdullah-ex-gratia-december-24-2026-en.mp3",
    "publishedAt": "2026-12-24T23:02:59+05:30"
-  },
-  {
-   "id": "meity-online-safety-consultation-vpn-user-registration-whatsapp-interoperability-january-31-december-24-2026",
-   "category": "Technology",
-   "sub": "Internet",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "व्हाट्सऐप से दूसरे ऐप पर मैसेज और वीपीएन यूजर रजिस्ट्रेशन का प्रस्ताव, सरकार ने मांगी जनता की राय",
-    "summary": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय ने ऑनलाइन सुरक्षा पर एक बड़ा परामर्श पत्र जारी किया है, जिसमें व्हाट्सऐप जैसे मैसेजिंग ऐप को दूसरे प्लेटफॉर्म से जोड़ने, वीपीएन सेवा देने वालों से यूजर का रजिस्ट्रेशन कराने और फेक अकाउंट हटाने जैसे प्रस्ताव हैं। इन प्रस्तावों पर 31 जनवरी तक जनता की राय मांगी गई है। नया कानून बनेगा या नहीं, यह फैसला परामर्श के बाद होगा।"
-   },
-   "en": {
-    "title": "WhatsApp messages to other apps and VPN user registration proposed, government seeks public views",
-    "summary": "The Ministry of Electronics and Information Technology has released a major consultation paper on online safety, proposing that messaging apps like WhatsApp connect with other platforms, VPN providers register their users, and fake accounts be removed. Public comments on the proposals have been invited by January 31. Whether a new law will be needed will be decided after the consultation."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/meity-online-safety-consultation-vpn-user-registration-whatsapp-interoperability-january-31-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/meity-online-safety-consultation-vpn-user-registration-whatsapp-interoperability-january-31-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/meity-online-safety-consultation-vpn-user-registration-whatsapp-interoperability-january-31-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T23:02:59+05:30"
-  },
-  {
-   "id": "kangra-earthquake-48-magnitude-people-rush-out-homes-tremors-chandigarh-december-24-2026",
-   "category": "Weather",
-   "sub": "IMD Alerts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Kangra",
-   "state": "Himachal Pradesh",
-   "hi": {
-    "title": "कांगड़ा में रात 9:53 बजे 4.8 तीव्रता का भूकंप, लोग घरों से बाहर निकले, चंडीगढ़ तक झटके",
-    "summary": "हिमाचल प्रदेश के कांगड़ा जिले में गुरुवार रात 9:53 बजे 4.8 तीव्रता का भूकंप आया। केंद्र जमीन से सिर्फ 5 किलोमीटर गहराई पर था, इसलिए झटके तेज महसूस हुए और कई लोग एहतियातन घरों से बाहर निकल आए। चंबा, डलहौजी, धर्मशाला और चंडीगढ़ तक झटके महसूस किए गए। फिलहाल जान-माल के नुकसान की कोई आधिकारिक जानकारी नहीं है।"
-   },
-   "en": {
-    "title": "4.8 magnitude earthquake hits Kangra at 9:53 pm, people rush out of homes, tremors felt in Chandigarh",
-    "summary": "An earthquake of magnitude 4.8 struck Himachal Pradesh's Kangra district at 9:53 pm on Thursday. The epicentre was only 5 km deep, so the tremors were felt strongly and many people rushed out of their homes as a precaution. Tremors were felt in Chamba, Dalhousie, Dharamshala and as far as Chandigarh. There is no official information so far of any loss of life or property."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kangra-earthquake-48-magnitude-people-rush-out-homes-tremors-chandigarh-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangra-earthquake-48-magnitude-people-rush-out-homes-tremors-chandigarh-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kangra-earthquake-48-magnitude-people-rush-out-homes-tremors-chandigarh-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T22:51:31+05:30"
   }
  ]
 }
