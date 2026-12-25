@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-25T14:40:57+05:30",
+ "updatedAt": "2026-12-25T14:48:47+05:30",
  "articles": [
+  {
+   "id": "bjp-jan-ashirwad-yatra-launched-uttarkashi-nitin-nabin-dhami-2500-km-december-25-2026",
+   "category": "Politics",
+   "sub": "BJP",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Uttarkashi",
+   "state": "Uttarakhand",
+   "publishedAt": "2026-12-25T14:48:47+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "उत्तरकाशी से भाजपा की जन आशीर्वाद यात्रा शुरू, नितिन नवीन बोले- 2027 में फिर खिलेगा कमल",
+    "summary": "भाजपा के राष्ट्रीय अध्यक्ष नितिन नवीन ने शुक्रवार को उत्तरकाशी के रामलीला मैदान से राज्यव्यापी जन आशीर्वाद यात्रा का शुभारंभ किया। इससे पहले उन्होंने मुख्यमंत्री पुष्कर सिंह धामी के साथ काशी विश्वनाथ मंदिर में पूजा-अर्चना की। 11 जनवरी तक चलने वाली यह यात्रा गढ़वाल और कुमाऊं में 2,500 किलोमीटर से अधिक का सफर तय करेगी।"
+   },
+   "en": {
+    "title": "BJP launches Jan Ashirwad Yatra from Uttarkashi, Nitin Nabin says lotus will bloom again in 2027",
+    "summary": "BJP national president Nitin Nabin on Friday launched the party's statewide Jan Ashirwad Yatra from Ramlila Maidan in Uttarkashi. Before the rally, he offered prayers at the Kashi Vishwanath temple with Chief Minister Pushkar Singh Dhami. The yatra, running till January 11, will cover over 2,500 km across Garhwal and Kumaon."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bjp-jan-ashirwad-yatra-launched-uttarkashi-nitin-nabin-dhami-2500-km-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bjp-jan-ashirwad-yatra-launched-uttarkashi-nitin-nabin-dhami-2500-km-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bjp-jan-ashirwad-yatra-launched-uttarkashi-nitin-nabin-dhami-2500-km-december-25-2026-en.mp3"
+  },
+  {
+   "id": "west-bengal-atal-krishak-samman-nidhi-launched-katwa-rs-1610-crore-33-lakh-farmers-december-25-2026",
+   "category": "Government Schemes",
+   "sub": "Farmers",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T14:48:47+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "बंगाल में अटल कृषक सम्मान निधि शुरू, 33 लाख से अधिक किसानों के खाते में जाएंगे ₹1,610 करोड़",
+    "summary": "मुख्यमंत्री सुवेंदु अधिकारी ने शुक्रवार को पूर्व बर्धमान के कटवा स्टेडियम से अटल कृषक सम्मान निधि योजना का शुभारंभ किया। योजना के तहत 33 लाख से अधिक किसानों को कुल ₹1,610 करोड़ सीधे उनके बैंक खातों में भेजे जाएंगे। 40 डेसिमल से अधिक जमीन वाले किसानों को ₹6,000 और उससे कम जमीन वालों को ₹4,000 मिलेंगे।"
+   },
+   "en": {
+    "title": "Bengal launches Atal Krishak Samman Nidhi, Rs 1,610 crore to reach over 33 lakh farmers",
+    "summary": "Chief Minister Suvendu Adhikari on Friday launched the Atal Krishak Samman Nidhi scheme from Katwa Stadium in Purba Bardhaman. Under the scheme, a total of Rs 1,610 crore will be transferred directly to the bank accounts of over 33 lakh farmers. Those with more than 40 decimals of land will get Rs 6,000 and those with less will get Rs 4,000."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/west-bengal-atal-krishak-samman-nidhi-launched-katwa-rs-1610-crore-33-lakh-farmers-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-atal-krishak-samman-nidhi-launched-katwa-rs-1610-crore-33-lakh-farmers-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-bengal-atal-krishak-samman-nidhi-launched-katwa-rs-1610-crore-33-lakh-farmers-december-25-2026-en.mp3"
+  },
   {
    "id": "east-singhbhum-jamshedpur-truck-hits-three-returning-christmas-event-two-dead-alex-critical-december-25-2026",
    "category": "State & Local",
@@ -3336,48 +3380,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shivamogga-monkey-fever-kfd-six-new-cases-single-day-total-18-hosanagara-thirthahalli-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shivamogga-monkey-fever-kfd-six-new-cases-single-day-total-18-hosanagara-thirthahalli-december-24-2026-en.mp3",
    "publishedAt": "2026-12-25T01:40:12+05:30"
-  },
-  {
-   "id": "ed-files-prosecution-complaint-psiec-plot-case-randhawa-3-others-408-crore-property-attached-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Scams & Fraud",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "पंजाब औद्योगिक प्लॉट मामले में ईडी की शिकायत, पूर्व महाप्रबंधक रंधावा समेत 4 आरोपी, 4.08 करोड़ की संपत्ति कुर्क",
-    "summary": "प्रवर्तन निदेशालय ने पंजाब लघु उद्योग एवं निर्यात निगम के सेवानिवृत्त महाप्रबंधक जसविंदर सिंह रंधावा और 3 अन्य आरोपियों के खिलाफ धनशोधन कानून के तहत अभियोजन शिकायत दाखिल की है। एजेंसी का आरोप है कि औद्योगिक प्लॉट नियम तोड़कर रिश्तेदारों, दोस्तों और कथित फ़र्ज़ी फ़र्मों को दिए गए।"
-   },
-   "en": {
-    "title": "ED files prosecution complaint in Punjab industrial plot case, ex-GM Randhawa among 4 accused, Rs 4.08 crore property attached",
-    "summary": "The Enforcement Directorate has filed a money-laundering prosecution complaint against retired PSIEC general manager Jaswinder Singh Randhawa and 3 others. The agency alleges industrial plots were allotted in violation of norms to relatives, friends and purportedly fake firms."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ed-files-prosecution-complaint-psiec-plot-case-randhawa-3-others-408-crore-property-attached-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-files-prosecution-complaint-psiec-plot-case-randhawa-3-others-408-crore-property-attached-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ed-files-prosecution-complaint-psiec-plot-case-randhawa-3-others-408-crore-property-attached-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-25T01:30:54+05:30"
-  },
-  {
-   "id": "former-solicitor-general-mohan-parasaran-dies-cardiac-arrest-new-delhi-december-24-2026",
-   "category": "India",
-   "sub": "National",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "पूर्व सॉलिसिटर जनरल मोहन पराशरण का निधन, नई दिल्ली में दिल का दौरा पड़ने से गई जान",
-    "summary": "वरिष्ठ अधिवक्ता और भारत के पूर्व सॉलिसिटर जनरल मोहन पराशरण का गुरुवार को नई दिल्ली में दिल का दौरा पड़ने से निधन हो गया। वे पूर्व अटॉर्नी जनरल के. पराशरण के बेटे थे और 4 दशक से ज़्यादा समय तक वकालत से जुड़े रहे।"
-   },
-   "en": {
-    "title": "Former Solicitor General Mohan Parasaran dies of cardiac arrest in New Delhi",
-    "summary": "Senior advocate and former Solicitor General of India Mohan Parasaran died in New Delhi on Thursday after a cardiac arrest. Son of former Attorney General K Parasaran, he had a legal career spanning over four decades."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/former-solicitor-general-mohan-parasaran-dies-cardiac-arrest-new-delhi-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/former-solicitor-general-mohan-parasaran-dies-cardiac-arrest-new-delhi-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/former-solicitor-general-mohan-parasaran-dies-cardiac-arrest-new-delhi-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-25T01:30:54+05:30"
   }
  ]
 }
