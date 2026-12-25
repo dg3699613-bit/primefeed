@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-25T19:17:18+05:30",
+ "updatedAt": "2026-12-25T19:27:24+05:30",
  "articles": [
+  {
+   "id": "jalgaon-income-tax-office-fire-old-bj-market-files-burnt-8-hours-december-25-2026",
+   "category": "State & Local",
+   "sub": "Maharashtra",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T19:27:24+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Jalgaon",
+   "state": "Maharashtra",
+   "hi": {
+    "title": "जलगांव में आयकर कार्यालय में भीषण आग, 8 घंटे बाद भी काबू नहीं, करदाताओं की फाइलें जलकर खाक",
+    "summary": "जलगांव के पुराने बीजे मार्केट स्थित आयकर विभाग के कार्यालय में शुक्रवार दोपहर करीब 1:10 बजे लगी आग शाम तक काबू में नहीं आ सकी। घने धुएं के बीच दमकलकर्मी ऑक्सीजन सिलिंडर लेकर अंदर जा रहे हैं और दस्तावेजों वाले कमरे में रखी कई महत्वपूर्ण फाइलें जल चुकी हैं।"
+   },
+   "en": {
+    "title": "Massive fire at Jalgaon Income Tax office still not under control after 8 hours, taxpayers' files burnt",
+    "summary": "A fire that broke out around 1:10 pm on Friday at the Income Tax Department office in Jalgaon's old BJ Market could not be brought under control till evening. Firefighters are entering with oxygen cylinders through thick smoke, and many important files kept in the record room have been burnt."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/jalgaon-income-tax-office-fire-old-bj-market-files-burnt-8-hours-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jalgaon-income-tax-office-fire-old-bj-market-files-burnt-8-hours-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jalgaon-income-tax-office-fire-old-bj-market-files-burnt-8-hours-december-25-2026-en.mp3"
+  },
+  {
+   "id": "guntur-altis-vista-near-space-platforms-launched-chandrababu-naidu-red-balloon-december-25-2026",
+   "category": "Science",
+   "sub": "Space",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T19:27:24+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Guntur",
+   "state": "Andhra Pradesh",
+   "hi": {
+    "title": "गुंटूर में अल्टिस और विस्टा लॉन्च, 20 किमी ऊंचाई से मिलेंगी सैटेलाइट जैसी सेवाएं, नायडू ने किया शुभारंभ",
+    "summary": "आंध्र प्रदेश के मुख्यमंत्री एन चंद्रबाबू नायडू ने शुक्रवार को गुंटूर में रेड बैलून एयरोस्पेस के दो नियर-स्पेस प्रोजेक्ट अल्टिस और विस्टा लॉन्च किए। ये प्लेटफॉर्म हवाई जहाजों और सैटेलाइटों के बीच की ऊंचाई से निगरानी, संचार और आपदा प्रबंधन जैसी सेवाएं देने के लिए बनाए गए हैं।"
+   },
+   "en": {
+    "title": "ALTIS and VISTA near-space platforms launched in Guntur, to offer satellite-like services from 20 km up",
+    "summary": "Andhra Pradesh Chief Minister N Chandrababu Naidu on Friday launched Red Balloon Aerospace's two near-space projects, ALTIS and VISTA, in Guntur. The platforms are meant to provide surveillance, communication and disaster-management services from the altitude between conventional aircraft and satellites."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/guntur-altis-vista-near-space-platforms-launched-chandrababu-naidu-red-balloon-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guntur-altis-vista-near-space-platforms-launched-chandrababu-naidu-red-balloon-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/guntur-altis-vista-near-space-platforms-launched-chandrababu-naidu-red-balloon-december-25-2026-en.mp3"
+  },
   {
    "id": "shimla-winter-carnival-begins-maha-nati-mall-road-december-25-31-pathania-inaugurates-december-25-2026",
    "category": "Lifestyle",
@@ -3346,50 +3392,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/beed-bandh-shops-schools-shut-jarange-fast-day-6-doctors-warn-icu-december-24-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/beed-bandh-shops-schools-shut-jarange-fast-day-6-doctors-warn-icu-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/beed-bandh-shops-schools-shut-jarange-fast-day-6-doctors-warn-icu-december-24-2026-en.mp3"
-  },
-  {
-   "id": "kolkata-no-hawker-zones-expand-beyond-1892-fresh-survey-footpaths-december-25-2026",
-   "category": "State & Local",
-   "sub": "West Bengal",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Kolkata",
-   "state": "West Bengal",
-   "hi": {
-    "summary": "कोलकाता में अभी 1892 नो हॉकर ज़ोन हैं। टाउन वेंडिंग कमेटी ने नए इलाकों को चिह्नित करने के लिए नए साल की शुरुआत से सर्वे कराने का फैसला किया है, ताकि फुटपाथ पैदल चलने वालों के लिए खाली रह सकें।",
-    "title": "कोलकाता में बढ़ेंगे 'नो हॉकर ज़ोन', 1892 इलाकों के बाद नए सिरे से होगा सर्वे, फुटपाथ खाली कराना है मकसद"
-   },
-   "en": {
-    "summary": "Kolkata already has 1,892 no-hawker zones. The Town Vending Committee has decided to survey fresh areas from the start of the new year so footpaths can be kept clear for pedestrians.",
-    "title": "Kolkata to expand no-hawker zones beyond 1,892 areas, fresh survey from new year to clear footpaths"
-   },
-   "publishedAt": "2026-12-25T06:38:59+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kolkata-no-hawker-zones-expand-beyond-1892-fresh-survey-footpaths-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-no-hawker-zones-expand-beyond-1892-fresh-survey-footpaths-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-no-hawker-zones-expand-beyond-1892-fresh-survey-footpaths-december-25-2026-en.mp3"
-  },
-  {
-   "id": "cuet-pg-2027-drops-43-papers-subjects-157-to-109-separate-llb-paper-december-25-2026",
-   "category": "Education",
-   "sub": "Admissions",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "summary": "सीयूईटी पीजी 2027 में 43 नॉन-लैंग्वेज पेपर हटा दिए गए हैं, जिनमें 500 से कम आवेदन आते थे। सभी 41 भाषा पेपर बरकरार हैं और 3 साल के एलएलबी के लिए अलग पेपर जोड़ा गया है। आवेदन 11 जनवरी 2027 तक किए जा सकते हैं।",
-    "title": "CUET PG 2027 में 43 पेपर बंद, 157 से घटकर 109 विषय रह गए, 3 साल के LLB के लिए अलग पेपर"
-   },
-   "en": {
-    "summary": "CUET PG 2027 has dropped 43 non-language papers that drew fewer than 500 applicants each. All 41 language papers stay, a separate paper has been added for the 3-year LLB, and applications are open until January 11, 2027.",
-    "title": "CUET PG 2027 drops 43 papers, subjects fall from 157 to 109, separate paper for 3-year LLB"
-   },
-   "publishedAt": "2026-12-25T06:38:59+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cuet-pg-2027-drops-43-papers-subjects-157-to-109-separate-llb-paper-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuet-pg-2027-drops-43-papers-subjects-157-to-109-separate-llb-paper-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cuet-pg-2027-drops-43-papers-subjects-157-to-109-separate-llb-paper-december-25-2026-en.mp3"
   }
  ]
 }
