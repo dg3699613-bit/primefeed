@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-25T12:09:35+05:30",
+ "updatedAt": "2026-12-25T12:22:19+05:30",
  "articles": [
+  {
+   "id": "pakur-tiffin-bomb-blast-exposes-alleged-rs-10-15-lakh-loot-plot-ex-maoist-among-3-arrested-december-25-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Pakur",
+   "state": "Jharkhand",
+   "publishedAt": "2026-12-25T12:22:19+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "पाकुड़ में टिफिन बम फटने से खुली 10 से 15 लाख रुपये लूट की कथित साजिश, पूर्व माओवादी समेत 3 आरोपी गिरफ्तार",
+    "summary": "पाकुड़ के पाकुड़िया में बाइक सवार के बैग में रखा विस्फोटक फटने के बाद पुलिस ने क्रशर और माइंस संचालकों से रंगदारी और मजदूरों के भुगतान की नकदी लूटने की कथित साजिश का खुलासा किया है। घायल पूर्व माओवादी जेम्स मुर्मू समेत 3 आरोपी गिरफ्तार हैं और 1 किलो का जिंदा टिफिन बम निष्क्रिय किया गया है।"
+   },
+   "en": {
+    "title": "Pakur tiffin bomb blast exposes alleged Rs 10-15 lakh loot plot, ex-Maoist among 3 arrested",
+    "summary": "After explosives in a motorcyclist's bag went off in Pakuria, Pakur, police say they uncovered an alleged plot to extort crusher and mine operators and loot cash meant for workers' wages. Injured former Maoist James Murmu is among 3 accused arrested, and a live 1 kg tiffin bomb was defused."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pakur-tiffin-bomb-blast-exposes-alleged-rs-10-15-lakh-loot-plot-ex-maoist-among-3-arrested-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pakur-tiffin-bomb-blast-exposes-alleged-rs-10-15-lakh-loot-plot-ex-maoist-among-3-arrested-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pakur-tiffin-bomb-blast-exposes-alleged-rs-10-15-lakh-loot-plot-ex-maoist-among-3-arrested-december-25-2026-en.mp3"
+  },
+  {
+   "id": "gonda-two-youths-die-bike-hits-dumper-bolero-runs-over-them-mankapur-december-25-2026",
+   "category": "State & Local",
+   "sub": "Uttar Pradesh",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Gonda",
+   "state": "Uttar Pradesh",
+   "publishedAt": "2026-12-25T12:22:19+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "गोंडा में डंपर से टकराकर सड़क पर गिरे 2 बाइक सवारों को बोलेरो ने रौंदा, दोनों की मौत",
+    "summary": "गोंडा के मनकापुर-मसकनवा मार्ग पर रेशम फार्म के पास गुरुवार रात बाइक डंपर से टकरा गई और सड़क पर गिरे संदीप सोनकर व शनि कश्यप को पीछे से आई अज्ञात बोलेरो कुचलती हुई निकल गई। एक की सीएचसी में और दूसरे की मेडिकल कॉलेज में इलाज के दौरान मौत हो गई।"
+   },
+   "en": {
+    "title": "Two Gonda youths die after bike hits dumper and Bolero runs over them in Mankapur",
+    "summary": "On the Mankapur-Maskanwa road in Gonda, a bike collided with a dumper near Resham Farm on Thursday night and an unidentified Bolero coming from behind ran over Sandeep Sonkar and Shani Kashyap after they fell on the road. One died at the CHC and the other during treatment at the medical college."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gonda-two-youths-die-bike-hits-dumper-bolero-runs-over-them-mankapur-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-two-youths-die-bike-hits-dumper-bolero-runs-over-them-mankapur-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gonda-two-youths-die-bike-hits-dumper-bolero-runs-over-them-mankapur-december-25-2026-en.mp3"
+  },
   {
    "id": "bhopal-rohit-rajput-dragged-by-car-window-tea-spill-bansal-one-habibganj-december-25-2026",
    "category": "Crime & Law",
@@ -3326,50 +3372,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vadodara-sarnej-narmada-canal-two-children-siddhant-anshika-missing-second-day-search-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vadodara-sarnej-narmada-canal-two-children-siddhant-anshika-missing-second-day-search-december-24-2026-en.mp3",
    "publishedAt": "2026-12-24T23:13:49+05:30"
-  },
-  {
-   "id": "maharashtra-ujani-dam-416-acres-land-transfer-data-centre-floating-solar-farmers-protest-december-24-2026",
-   "category": "State & Local",
-   "sub": "Maharashtra",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "उजनी बांध के पास 416 एकड़ जमीन डेटा सेंटर और फ्लोटिंग सोलर के लिए मंजूर, किसानों के विरोध के बीच सरकार का फैसला",
-    "summary": "महाराष्ट्र सरकार ने पुणे और सोलापुर जिलों में उजनी बांध के पास करीब 416 एकड़ जमीन प्रस्तावित डेटा सेंटर और 2 गीगावॉट फ्लोटिंग सोलर परियोजना के लिए हस्तांतरित करने की मंजूरी दे दी है। किसानों और स्थानीय लोगों का विरोध जारी है, उन्हें डर है कि सिंचाई और पीने के पानी पर उद्योग की जरूरत भारी पड़ जाएगी।"
-   },
-   "en": {
-    "title": "416 acres near Ujani dam cleared for data centre and floating solar amid farmers' protest, Maharashtra government decides",
-    "summary": "The Maharashtra government has approved the transfer of nearly 416 acres near the Ujani dam in Pune and Solapur districts for a proposed data centre and a 2 GW floating solar power project. Farmers and local residents are protesting, fearing industrial needs will take priority over irrigation and drinking water."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/maharashtra-ujani-dam-416-acres-land-transfer-data-centre-floating-solar-farmers-protest-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maharashtra-ujani-dam-416-acres-land-transfer-data-centre-floating-solar-farmers-protest-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maharashtra-ujani-dam-416-acres-land-transfer-data-centre-floating-solar-farmers-protest-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T23:13:49+05:30"
-  },
-  {
-   "id": "poonch-hari-budha-eco-vehicle-accident-two-women-killed-three-injured-omar-abdullah-ex-gratia-december-24-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Poonch",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "पूंछ के हरि बुद्धा में ईको वाहन हादसे का शिकार, 2 महिलाओं की मौत, 3 घायल",
-    "summary": "जम्मू-कश्मीर के पूंछ जिले के हरि बुद्धा इलाके में गुरुवार शाम एक ईको वाहन हादसे का शिकार हो गया। हादसे में 2 महिलाओं की मौत हो गई और 3 अन्य लोग घायल हो गए। मुख्यमंत्री उमर अब्दुल्ला ने मृतकों के परिजनों के लिए 2-2 लाख रुपये की अनुग्रह राशि का ऐलान किया है और घायलों के बेहतर इलाज के निर्देश दिए हैं।"
-   },
-   "en": {
-    "title": "Two women killed, three injured as Eco vehicle meets with accident in Poonch's Hari Budha",
-    "summary": "An Eco vehicle met with an accident in the Hari Budha area of Jammu and Kashmir's Poonch district on Thursday evening. Two women were killed and three other people were injured. Chief Minister Omar Abdullah has announced ex-gratia relief of Rs 2 lakh each for the families of the deceased and directed that the injured get the best possible treatment."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/poonch-hari-budha-eco-vehicle-accident-two-women-killed-three-injured-omar-abdullah-ex-gratia-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/poonch-hari-budha-eco-vehicle-accident-two-women-killed-three-injured-omar-abdullah-ex-gratia-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/poonch-hari-budha-eco-vehicle-accident-two-women-killed-three-injured-omar-abdullah-ex-gratia-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-24T23:02:59+05:30"
   }
  ]
 }
