@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-25T14:34:46+05:30",
+ "updatedAt": "2026-12-25T14:40:57+05:30",
  "articles": [
+  {
+   "id": "east-singhbhum-jamshedpur-truck-hits-three-returning-christmas-event-two-dead-alex-critical-december-25-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "East Singhbhum",
+   "state": "Jharkhand",
+   "publishedAt": "2026-12-25T14:40:57+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "जमशेदपुर में क्रिसमस आयोजन से लौट रहे 3 युवकों को ट्रक ने कुचला, 2 की मौत, एलेक्स की हालत नाजुक",
+    "summary": "जमशेदपुर के सिदगोड़ा थाना क्षेत्र में एग्रिको सिग्नल के पास शुक्रवार तड़के करीब 3:30 बजे सिंधु ट्रांसपोर्ट के ट्रक ने क्रिसमस आयोजन से लौट रहे 3 युवकों को अपनी चपेट में ले लिया। अस्पताल में डॉक्टरों ने 2 युवकों को मृत घोषित कर दिया, जबकि टाटा स्टील कर्मी के बेटे एलेक्स का टाटा मुख्य अस्पताल में इलाज चल रहा है और उनकी हालत गंभीर है।"
+   },
+   "en": {
+    "title": "Truck hits three returning from Christmas event in Jamshedpur, two dead, Alex critical",
+    "summary": "A Sindhu Transport truck hit three youths returning from a Christmas event near Agrico Signal in Jamshedpur's Sidhgora police station area at around 3:30 am on Friday. Doctors declared two of them dead, while Alex, the son of a Tata Steel employee, is undergoing treatment in a critical condition at Tata Main Hospital."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/east-singhbhum-jamshedpur-truck-hits-three-returning-christmas-event-two-dead-alex-critical-december-25-2026.jpg",
+   "audioHi": null,
+   "audioEn": null
+  },
+  {
+   "id": "drdo-heauv-deep-dive-trials-arabian-sea-three-days-sonar-seabed-mapping-december-25-2026",
+   "category": "India",
+   "sub": "Defence",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T14:40:57+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "अरब सागर में डीआरडीओ के बिना चालक वाले एचईएयूवी की 3 दिन की गहरे गोते की परीक्षा सफल, सोनार ने लक्ष्य पहचाने और समुद्र तल का नक्शा बनाया",
+    "summary": "डीआरडीओ की नौसेना विज्ञान एवं प्रौद्योगिकी प्रयोगशाला ने दिसंबर में अरब सागर में हाई एंड्योरेंस ऑटोनॉमस अंडरवाटर व्हीकल के 3 दिन के परीक्षण पूरे किए। वाहन ने कई गोते लगाकर स्वचालित नौवहन, मार्गदर्शन, नियंत्रण और स्वदेशी ऑटोपायलट का प्रदर्शन किया। इसके स्वदेशी सोनार ने पानी के नीचे लक्ष्य पहचाने और समुद्र तल का नक्शा भी बनाया।"
+   },
+   "en": {
+    "title": "DRDO's uncrewed HEAUV completes 3-day deep-dive trials in Arabian Sea, sonar detects targets and maps seabed",
+    "summary": "DRDO's Naval Science and Technological Laboratory has completed three days of trials of the High Endurance Autonomous Underwater Vehicle in the Arabian Sea in December. The vehicle made multiple dives and demonstrated autonomous navigation, guidance, control and an indigenous autopilot. Its indigenous sonars detected underwater targets and mapped the seabed."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/drdo-heauv-deep-dive-trials-arabian-sea-three-days-sonar-seabed-mapping-december-25-2026.jpg",
+   "audioHi": null,
+   "audioEn": null
+  },
   {
    "id": "kaimur-car-wedged-under-truck-dragged-25-km-nh19-two-dead-liquor-number-plates-december-25-2026",
    "category": "Crime & Law",
@@ -3334,50 +3378,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/former-solicitor-general-mohan-parasaran-dies-cardiac-arrest-new-delhi-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/former-solicitor-general-mohan-parasaran-dies-cardiac-arrest-new-delhi-december-24-2026-en.mp3",
    "publishedAt": "2026-12-25T01:30:54+05:30"
-  },
-  {
-   "id": "kullu-kasol-ncb-18618-kg-charas-35-packets-nepali-accused-arrested-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Kullu",
-   "state": "Himachal Pradesh",
-   "hi": {
-    "title": "कुल्लू के कसोल में एनसीबी की बड़ी कार्रवाई, 18.618 किलो चरस के 35 पैकेट बरामद, नेपाली आरोपी गिरफ्तार",
-    "summary": "एनसीबी की चंडीगढ़ जोनल यूनिट ने कुल्लू जिले के कसोल में छलाल स्थित एक होमस्टे से 18.618 किलो चरस बरामद की है। मामले में एक नेपाली नागरिक आरोपी को गिरफ्तार किया गया है और एजेंसी अब इस खेप के सप्लाई नेटवर्क की जांच कर रही है।"
-   },
-   "en": {
-    "title": "NCB seizes 18.618 kg charas in 35 packets at Kasol in Kullu, Nepali accused arrested",
-    "summary": "The NCB's Chandigarh zonal unit has seized 18.618 kg of charas from a homestay at Chhalal in Kasol in Himachal Pradesh's Kullu district. A Nepali national has been arrested as the accused, and the agency is now probing the supply network behind the consignment."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kullu-kasol-ncb-18618-kg-charas-35-packets-nepali-accused-arrested-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kullu-kasol-ncb-18618-kg-charas-35-packets-nepali-accused-arrested-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kullu-kasol-ncb-18618-kg-charas-35-packets-nepali-accused-arrested-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-25T01:20:35+05:30"
-  },
-  {
-   "id": "trump-sign-advanced-ai-chip-export-bill-china-retaliation-threat-december-24-2026",
-   "category": "World",
-   "sub": "USA",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "hi": {
-    "title": "चीन पर एआई चिप की रोक वाला विधेयक साइन करेंगे ट्रंप, कहा, दिक्कतें होंगी लेकिन वीटो नहीं करूंगा",
-    "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने कहा है कि वह चीन समेत विरोधी देशों को सबसे उन्नत एआई चिप के निर्यात पर कड़ी रोक लगाने वाला विधेयक जल्द साइन करेंगे। चीन ने इस पर जवाबी कार्रवाई की धमकी दी है, जबकि दोनों देशों के बीच व्यापार समझौता अभी 6 महीने के लिए बढ़ाया गया है।"
-   },
-   "en": {
-    "title": "Trump to sign bill restricting advanced AI chip exports to China, says no veto despite problems",
-    "summary": "US President Donald Trump has said he will soon sign the bill imposing tough restrictions on exports of the most advanced AI chips to China and other adversary countries. China has threatened retaliation, even as the trade truce between the two countries has just been extended by 6 months."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/trump-sign-advanced-ai-chip-export-bill-china-retaliation-threat-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-sign-advanced-ai-chip-export-bill-china-retaliation-threat-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/trump-sign-advanced-ai-chip-export-bill-china-retaliation-threat-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-25T01:20:35+05:30"
   }
  ]
 }
