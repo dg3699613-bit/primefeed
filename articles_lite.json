@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-26T02:50:45+05:30",
+ "updatedAt": "2026-12-26T03:00:09+05:30",
  "articles": [
+  {
+   "id": "baksa-uttarkuchi-picnic-vehicle-crash-indrajit-nath-dead-three-injured-december-25-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "district": "Baksa",
+   "state": "Assam",
+   "publishedAt": "2026-12-26T03:00:09+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "बक्सा में पिकनिक से लौटती गाड़ी पलटी, इंद्रजित नाथ की मौत, 3 गंभीर घायल",
+    "summary": "असम के बक्सा जिले के उत्तरकुचि में शुक्रवार शाम पिकनिक से लौट रहे युवकों की गाड़ी अनियंत्रित होकर पलट गई। हादसे में इंद्रजित नाथ की मौके पर मौत हो गई, जबकि चालक समेत 3 युवक गंभीर रूप से घायल हो गए।"
+   },
+   "en": {
+    "title": "Picnic vehicle overturns in Baksa's Uttarkuchi, Indrajit Nath dead, 3 seriously injured",
+    "summary": "A vehicle carrying youths returning from a picnic overturned at Uttarkuchi in Assam's Baksa district on Friday evening. Indrajit Nath died on the spot, while three others, including the driver, were seriously injured."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/baksa-uttarkuchi-picnic-vehicle-crash-indrajit-nath-dead-three-injured-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/baksa-uttarkuchi-picnic-vehicle-crash-indrajit-nath-dead-three-injured-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/baksa-uttarkuchi-picnic-vehicle-crash-indrajit-nath-dead-three-injured-december-25-2026-en.mp3"
+  },
+  {
+   "id": "neet-pg-qualifying-percentile-may-be-lowered-20000-vacant-seats-december-25-2026",
+   "category": "Education",
+   "sub": "Admissions",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T03:00:09+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "NEET-PG की 20,000 सीटें खाली, क्वालिफाइंग परसेंटाइल घटाने पर सरकार का विचार",
+    "summary": "2 राउंड की काउंसलिंग के बाद भी देश भर में करीब 20,000 पोस्टग्रेजुएट मेडिकल सीटें खाली हैं। सरकार NEET-PG 2026 का क्वालिफाइंग परसेंटाइल घटाने के प्रस्ताव पर विचार कर रही है और तीसरे राउंड की काउंसलिंग फिलहाल रोकी गई है।"
+   },
+   "en": {
+    "title": "NEET-PG qualifying percentile may be lowered as nearly 20,000 PG medical seats lie vacant",
+    "summary": "Nearly 20,000 postgraduate medical seats remain vacant across the country after two rounds of counselling. The government is considering lowering the NEET-PG 2026 qualifying percentile, and the third round of counselling has been put on hold."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/neet-pg-qualifying-percentile-may-be-lowered-20000-vacant-seats-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/neet-pg-qualifying-percentile-may-be-lowered-20000-vacant-seats-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/neet-pg-qualifying-percentile-may-be-lowered-20000-vacant-seats-december-25-2026-en.mp3"
+  },
   {
    "id": "srinagar-airport-15-flights-cancelled-today-snowfall-second-day-december-26-2026",
    "category": "Weather",
@@ -3348,50 +3392,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/man-beaten-by-mns-workers-at-raj-thackeray-event-in-pune-handed-to-police-december-25-2026.jpg",
    "audioHi": null,
    "audioEn": null
-  },
-  {
-   "id": "sebi-announces-184-assistant-manager-posts-applications-from-january-29-december-25-2026",
-   "category": "Rozgar",
-   "sub": "Sarkari Naukri",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T14:07:15+05:30",
-   "source": "PrimeFeed Desk",
-   "hi": {
-    "title": "सेबी में असिस्टेंट मैनेजर के 184 पद, 29 जनवरी से ऑनलाइन आवेदन",
-    "summary": "भारतीय प्रतिभूति और विनिमय बोर्ड (सेबी) ने ऑफिसर ग्रेड ए (असिस्टेंट मैनेजर) के 184 पदों पर भर्ती की घोषणा की है। विस्तृत विज्ञापन और ऑनलाइन आवेदन का लिंक 29 जनवरी 2027 को सेबी की वेबसाइट पर उपलब्ध होगा और आवेदन सिर्फ ऑनलाइन माध्यम से स्वीकार किए जाएंगे।"
-   },
-   "en": {
-    "title": "SEBI announces 184 Assistant Manager posts, online applications from January 29",
-    "summary": "The Securities and Exchange Board of India (SEBI) has announced 184 vacancies for Officer Grade A (Assistant Manager) posts across seven streams. The detailed advertisement and online application link will be available on the SEBI website on January 29, 2027, and applications will be accepted only through the online mode."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sebi-announces-184-assistant-manager-posts-applications-from-january-29-december-25-2026.jpg",
-   "audioHi": null,
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sebi-announces-184-assistant-manager-posts-applications-from-january-29-december-25-2026-en.mp3"
-  },
-  {
-   "id": "thangsko-coal-mine-accident-several-labourers-feared-trapped-east-jaintia-hills-december-25-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "East Jaintia Hills",
-   "state": "Meghalaya",
-   "publishedAt": "2026-12-25T13:52:43+05:30",
-   "source": "PrimeFeed Desk",
-   "hi": {
-    "title": "थांगस्को की कोयला खदान में हादसे की खबर, कई मजदूरों के अंदर फंसे होने की आशंका, आधिकारिक पुष्टि अभी नहीं",
-    "summary": "मेघालय के ईस्ट जयंतिया हिल्स जिले के थांगस्को गांव में बृहस्पतिवार को एक कोयला खदान में हादसे की अपुष्ट खबरें सामने आई हैं, जिनमें कई मजदूरों के अंदर फंसे होने की आशंका जताई गई है। जिला प्रशासन और पुलिस से संपर्क नहीं हो सका है और सरकार की ओर से अब तक कोई आधिकारिक पुष्टि नहीं हुई है।"
-   },
-   "en": {
-    "title": "Several labourers feared trapped in Thangsko coal mine accident in East Jaintia Hills, no official confirmation yet",
-    "summary": "Unconfirmed reports of an accident at a coal mine in Thangsko village of Meghalaya's East Jaintia Hills district surfaced on Thursday, with several labourers feared trapped inside. The district administration and police could not be reached, and there has been no official confirmation from the government so far."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/thangsko-coal-mine-accident-several-labourers-feared-trapped-east-jaintia-hills-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thangsko-coal-mine-accident-several-labourers-feared-trapped-east-jaintia-hills-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thangsko-coal-mine-accident-several-labourers-feared-trapped-east-jaintia-hills-december-25-2026-en.mp3"
   }
  ]
 }
