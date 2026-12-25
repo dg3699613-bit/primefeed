@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-25T13:20:22+05:30",
+ "updatedAt": "2026-12-25T13:30:31+05:30",
  "articles": [
+  {
+   "id": "pathanamthitta-sabarimala-aravana-limit-halved-10-tins-per-pilgrim-sales-above-5-lakh-daily-december-25-2026",
+   "category": "Dharm-Astrology",
+   "sub": "Mandir & Teerth",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Pathanamthitta",
+   "state": "Kerala",
+   "publishedAt": "2026-12-25T13:30:31+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "सबरीमाला में अरवणा की सीमा आधी, अब एक श्रद्धालु को मिलेंगे सिर्फ 10 टिन, रोज़ बिक रहे 5 लाख से ज़्यादा",
+    "summary": "त्रावणकोर देवस्वम बोर्ड ने सबरीमाला में अरवणा खरीद की सीमा 20 टिन से घटाकर 10 टिन प्रति श्रद्धालु कर दी है। रोज़ाना बिक्री 5 लाख टिन से ऊपर है, जबकि औसत उत्पादन करीब 3.25 लाख टिन ही है, इसलिए भंडार तेज़ी से घट रहा है।"
+   },
+   "en": {
+    "title": "Sabarimala aravana limit halved to 10 tins per pilgrim as daily sales stay above 5 lakh",
+    "summary": "The Travancore Devaswom Board has cut the aravana purchase limit at Sabarimala from 20 tins to 10 tins per pilgrim. Daily sales have stayed above 5 lakh tins while average production is only around 3.25 lakh tins, draining the reserve stock."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pathanamthitta-sabarimala-aravana-limit-halved-10-tins-per-pilgrim-sales-above-5-lakh-daily-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pathanamthitta-sabarimala-aravana-limit-halved-10-tins-per-pilgrim-sales-above-5-lakh-daily-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pathanamthitta-sabarimala-aravana-limit-halved-10-tins-per-pilgrim-sales-above-5-lakh-daily-december-25-2026-en.mp3"
+  },
+  {
+   "id": "rbi-failed-upi-digital-payment-reversal-delay-rs-100-per-day-compensation-auto-credit-december-25-2026",
+   "category": "Business",
+   "sub": "Banking & Finance",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T13:30:31+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "फेल यूपीआई पेमेंट का पैसा देर से लौटा तो रोज़ मिलेंगे 100 रुपये, आरबीआई का नया नियम लागू, शिकायत भी नहीं करनी होगी",
+    "summary": "भारतीय रिज़र्व बैंक के नए डिजिटल पेमेंट ग्राहक सुरक्षा निर्देश तुरंत प्रभाव से लागू हो गए हैं। फेल लेनदेन की रकम तय समय में वापस नहीं हुई तो ग्राहक को देरी के हर दिन के लिए 100 रुपये मुआवज़ा अपने आप खाते में मिलेगा।"
+   },
+   "en": {
+    "title": "Failed UPI payment refund delayed? RBI mandates Rs 100 per day compensation, credited automatically",
+    "summary": "The Reserve Bank of India's new digital payments customer protection directions have come into effect immediately. If a failed transaction is not reversed within the prescribed time, the customer will get Rs 100 for every day of delay, credited automatically without any complaint."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/rbi-failed-upi-digital-payment-reversal-delay-rs-100-per-day-compensation-auto-credit-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rbi-failed-upi-digital-payment-reversal-delay-rs-100-per-day-compensation-auto-credit-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/rbi-failed-upi-digital-payment-reversal-delay-rs-100-per-day-compensation-auto-credit-december-25-2026-en.mp3"
+  },
   {
    "id": "west-tripura-agartala-book-fair-january-4-17-161-publisher-applications-11-awards-december-25-2026",
    "category": "State & Local",
@@ -3328,52 +3372,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jalgaon-deputy-education-officer-clerk-caught-90000-bribe-teacher-pending-salary-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/jalgaon-deputy-education-officer-clerk-caught-90000-bribe-teacher-pending-salary-december-24-2026-en.mp3",
    "publishedAt": "2026-12-25T00:17:53+05:30"
-  },
-  {
-   "id": "delhi-sarai-rohilla-ringas-unreserved-special-train-new-year-five-trips-december-30-january-4-december-24-2026",
-   "category": "Lifestyle",
-   "sub": "Travel",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Sikar",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "नए साल पर दिल्ली सराय रोहिल्ला से रींगस के लिए स्पेशल ट्रेन, 5-5 ट्रिप, सभी डिब्बे जनरल",
-    "summary": "नए साल और शीतकालीन छुट्टियों की भीड़ को देखते हुए रेलवे दिल्ली सराय रोहिल्ला और रींगस जंक्शन के बीच अनारक्षित स्पेशल ट्रेन चलाएगा। ट्रेन संख्या 04472 दिल्ली से 30 दिसंबर से 3 जनवरी तक शाम 7:10 बजे रवाना होगी, जबकि वापसी में ट्रेन संख्या 04471 रींगस से 31 दिसंबर से 4 जनवरी तक रात 2 बजे चलेगी। ट्रेन में 11 साधारण श्रेणी के डिब्बे और 2 गार्ड डिब्बे रहेंगे।"
-   },
-   "en": {
-    "title": "New Year special train from Delhi Sarai Rohilla to Ringas, five trips each way, all coaches general",
-    "summary": "Keeping the New Year and winter holiday rush in mind, the Railways will run an unreserved special train between Delhi Sarai Rohilla and Ringas Junction. Train number 04472 will leave Delhi at 7:10 pm from December 30 to January 3, while on the return leg train number 04471 will leave Ringas at 2 am from December 31 to January 4. The train will have 11 general class coaches and 2 guard coaches."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-sarai-rohilla-ringas-unreserved-special-train-new-year-five-trips-december-30-january-4-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-sarai-rohilla-ringas-unreserved-special-train-new-year-five-trips-december-30-january-4-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-sarai-rohilla-ringas-unreserved-special-train-new-year-five-trips-december-30-january-4-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-25T00:17:53+05:30"
-  },
-  {
-   "id": "mulugu-nehanth-search-intensified-sp-joins-100-police-crpf-six-teams-december-24-2026",
-   "category": "State & Local",
-   "sub": "South India",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Mulugu",
-   "state": "Telangana",
-   "hi": {
-    "title": "मुलुगु के जंगल में 19 दिसंबर से लापता 8 साल के नेहन्थ की तलाश तेज, एसपी समेत करीब 100 पुलिस-CRPF जवान उतरे",
-    "summary": "तेलंगाना के मुलुगु जिले में 19 दिसंबर से लापता 8 वर्षीय कुंजा नेहन्थ की तलाश गुरुवार को और तेज कर दी गई। पुलिस अधीक्षक सुधीर रामनाथ केकन खुद जंगल में उतरे और ड्रोन व 4 डॉग स्क्वॉड के साथ 6 विशेष टीमें बच्चे को खोज रही हैं।"
-   },
-   "en": {
-    "title": "Search intensified for 8-year-old Nehanth missing in Mulugu forest since December 19, SP joins around 100 police and CRPF personnel",
-    "summary": "The search for eight-year-old Kunja Nehanth, missing since December 19 in Telangana's Mulugu district, was intensified on Thursday. Superintendent of Police Sudheer Ramnath Kekan personally joined the operation, with six special teams, drones and four dog squads combing the forest."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mulugu-nehanth-search-intensified-sp-joins-100-police-crpf-six-teams-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mulugu-nehanth-search-intensified-sp-joins-100-police-crpf-six-teams-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mulugu-nehanth-search-intensified-sp-joins-100-police-crpf-six-teams-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-25T00:09:46+05:30"
   }
  ]
 }
