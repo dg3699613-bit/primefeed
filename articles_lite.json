@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-25T20:58:59+05:30",
+ "updatedAt": "2026-12-25T21:07:59+05:30",
  "articles": [
+  {
+   "id": "korba-kohadia-juvenile-observation-home-23-children-escape-bathroom-wall-december-25-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-25T21:07:59+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Korba",
+   "state": "Chhattisgarh",
+   "hi": {
+    "title": "कोरबा के बाल संप्रेक्षण गृह से 23 बालक बाथरूम की दीवार तोड़कर फरार, कलेक्टर और एसपी मौके पर पहुंचे",
+    "summary": "छत्तीसगढ़ के कोरबा जिले में कोहड़िया स्थित बाल संप्रेक्षण गृह से शुक्रवार शाम 23 निरुद्ध बालक बाथरूम की दीवार में छेद कर फरार हो गए। गृह में कुल 53 बालक निरुद्ध थे। कलेक्टर कुणाल दुदावत और एसपी सिद्धार्थ तिवारी मौके पर पहुंचे और पुलिस फरार बालकों की तलाश में जुटी है।"
+   },
+   "en": {
+    "title": "23 children escape Korba juvenile observation home by breaking bathroom wall, collector and SP reach spot",
+    "summary": "Twenty-three detained children escaped from the juvenile observation home at Kohadia in Chhattisgarh's Korba district on Friday evening after making a hole in a bathroom wall. A total of 53 children were lodged at the home. Collector Kunal Dudawat and SP Siddharth Tiwari reached the spot and police are searching for the children."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/korba-kohadia-juvenile-observation-home-23-children-escape-bathroom-wall-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/korba-kohadia-juvenile-observation-home-23-children-escape-bathroom-wall-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/korba-kohadia-juvenile-observation-home-23-children-escape-bathroom-wall-december-25-2026-en.mp3"
+  },
   {
    "id": "east-jaintia-hills-thangsko-mine-blast-8-reported-dead-dc-confirms-explosion-fir-december-25-2026",
    "category": "State & Local",
@@ -3375,29 +3398,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/shahdara-jagatpuri-car-trailer-crash-mayank-26-killed-four-friends-injured-wedding-return-december-24-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shahdara-jagatpuri-car-trailer-crash-mayank-26-killed-four-friends-injured-wedding-return-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/shahdara-jagatpuri-car-trailer-crash-mayank-26-killed-four-friends-injured-wedding-return-december-24-2026-en.mp3"
-  },
-  {
-   "id": "srinagar-dal-lake-fire-houseboats-huts-gutted-ghat-10-tourists-evacuated-december-25-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Srinagar",
-   "state": "Jammu and Kashmir",
-   "publishedAt": "2026-12-25T08:22:06+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/srinagar-dal-lake-fire-houseboats-huts-gutted-ghat-10-tourists-evacuated-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-dal-lake-fire-houseboats-huts-gutted-ghat-10-tourists-evacuated-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-dal-lake-fire-houseboats-huts-gutted-ghat-10-tourists-evacuated-december-25-2026-en.mp3",
-   "hi": {
-    "title": "श्रीनगर की डल झील में भीषण आग, कई हाउसबोट और झोपड़ियाँ जलकर खाक, सभी पर्यटक सुरक्षित निकाले गए",
-    "summary": "शुक्रवार तड़के घाट नंबर 10 के पास लगी आग LPG सिलेंडरों के धमाकों से तेज़ी से फैली। दमकल टीमों ने हाउसबोटों में ठहरे सभी पर्यटकों को सुरक्षित बाहर निकाल लिया, आग की वजह अभी पता नहीं चली है।"
-   },
-   "en": {
-    "title": "Massive fire guts houseboats and huts on Srinagar's Dal Lake, all tourists evacuated safely",
-    "summary": "The blaze near Ghat Number 10 spread rapidly amid LPG cylinder explosions on Friday morning. Firefighters evacuated every tourist staying in the affected houseboats, and the cause is still unknown."
-   }
   }
  ]
 }
