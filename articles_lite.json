@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-25T11:02:54+05:30",
+ "updatedAt": "2026-12-25T11:13:39+05:30",
  "articles": [
+  {
+   "id": "central-delhi-president-murmu-pm-modi-floral-tributes-atal-bihari-vajpayee-102nd-birth-anniversary-sadaiv-atal-december-25-2026",
+   "category": "India",
+   "sub": "National",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Central Delhi",
+   "state": "Delhi",
+   "hi": {
+    "title": "अटल बिहारी वाजपेयी की 102वीं जयंती पर राष्ट्रपति मुर्मू और प्रधानमंत्री मोदी ने 'सदैव अटल' पर दी श्रद्धांजलि",
+    "summary": "पूर्व प्रधानमंत्री और भारत रत्न अटल बिहारी वाजपेयी की 102वीं जयंती पर राष्ट्रपति द्रौपदी मुर्मू और प्रधानमंत्री नरेंद्र मोदी ने नई दिल्ली स्थित उनके स्मारक 'सदैव अटल' पर पुष्पांजलि अर्पित की। उपराष्ट्रपति, लोकसभा अध्यक्ष और दिल्ली की मुख्यमंत्री समेत कई वरिष्ठ नेता भी मौजूद रहे।"
+   },
+   "en": {
+    "title": "President Murmu, PM Modi pay floral tributes to Atal Bihari Vajpayee on 102nd birth anniversary at Sadaiv Atal",
+    "summary": "President Droupadi Murmu and Prime Minister Narendra Modi paid floral tributes to former Prime Minister and Bharat Ratna Atal Bihari Vajpayee on his 102nd birth anniversary at his memorial, Sadaiv Atal, in New Delhi. The Vice President, Lok Sabha Speaker and Delhi Chief Minister were among the senior leaders present."
+   },
+   "publishedAt": "2026-12-25T11:13:39+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/central-delhi-president-murmu-pm-modi-floral-tributes-atal-bihari-vajpayee-102nd-birth-anniversary-sadaiv-atal-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/central-delhi-president-murmu-pm-modi-floral-tributes-atal-bihari-vajpayee-102nd-birth-anniversary-sadaiv-atal-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/central-delhi-president-murmu-pm-modi-floral-tributes-atal-bihari-vajpayee-102nd-birth-anniversary-sadaiv-atal-december-25-2026-en.mp3"
+  },
+  {
+   "id": "cbi-brings-back-mahadev-app-key-accused-anil-agrawal-dubai-rs-92000-crore-case-raipur-court-december-25-2026",
+   "category": "Crime & Law",
+   "sub": "Scams & Fraud",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "hi": {
+    "title": "₹92,000 करोड़ के महादेव ऐप केस में बड़ा आरोपी अनिल अग्रवाल दुबई से भारत लाया गया, रायपुर कोर्ट में होगी पेशी",
+    "summary": "सीबीआई ने महादेव ऐप अवैध सट्टेबाजी सिंडिकेट के प्रमुख आरोपियों में से एक अनिल अग्रवाल उर्फ अतुल अग्रवाल को दुबई से भारत वापस ला दिया है। यूएई अधिकारियों ने रेड नोटिस के आधार पर उसे सौंपा था। आरोपी को रायपुर की सीबीआई विशेष अदालत में पेश किया जाएगा।"
+   },
+   "en": {
+    "title": "CBI brings back Mahadev app key accused Anil Agrawal from Dubai in Rs 92,000 crore case, to be produced in Raipur court",
+    "summary": "The CBI has brought back Anil Agrawal alias Atul Agrawal, a key accused in the Mahadev app illegal betting syndicate, from Dubai. UAE authorities handed him over on the basis of a Red Notice, and he will be produced before the CBI Special Court in Raipur."
+   },
+   "publishedAt": "2026-12-25T11:13:39+05:30",
+   "source": "PrimeFeed Desk",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/cbi-brings-back-mahadev-app-key-accused-anil-agrawal-dubai-rs-92000-crore-case-raipur-court-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cbi-brings-back-mahadev-app-key-accused-anil-agrawal-dubai-rs-92000-crore-case-raipur-court-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/cbi-brings-back-mahadev-app-key-accused-anil-agrawal-dubai-rs-92000-crore-case-raipur-court-december-25-2026-en.mp3"
+  },
   {
    "id": "khammam-fake-gutka-pan-masala-rs-5-lakh-seized-peddathanda-two-accused-december-25-2026",
    "category": "Crime & Law",
@@ -529,7 +573,7 @@
    "category": "Crime & Law",
    "sub": "Police & Crime",
    "breaking": true,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "district": "Nadia",
    "state": "West Bengal",
@@ -3326,52 +3370,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kargil-iaf-airlifts-171-passengers-srinagar-c17-an32-zojila-highway-closed-snowfall-december-24-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kargil-iaf-airlifts-171-passengers-srinagar-c17-an32-zojila-highway-closed-snowfall-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kargil-iaf-airlifts-171-passengers-srinagar-c17-an32-zojila-highway-closed-snowfall-december-24-2026-en.mp3"
-  },
-  {
-   "id": "visakhapatnam-madhavadhara-underground-pipeline-bursts-road-flooded-woman-injured-december-24-2026",
-   "category": "State & Local",
-   "sub": "South India",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Visakhapatnam",
-   "state": "Andhra Pradesh",
-   "hi": {
-    "title": "विशाखापत्तनम में फटी भूमिगत पाइपलाइन, माधवधारा की सड़क नदी बनी, महिला घायल",
-    "summary": "विशाखापत्तनम के माधवधारा मेन रोड पर गुरुवार को भूमिगत पानी की पाइपलाइन फट गई, जिससे तेज दबाव के साथ पानी सड़क पर फैल गया और व्यस्त सड़क कुछ ही देर में जलमग्न हो गई। पानी के बहाव से खड़े दोपहिया वाहन गिर पड़े, सड़क क्षतिग्रस्त होकर गड्ढा बन गया और पास के घरों व दुकानों में पानी घुस गया। रिपोर्टों के मुताबिक इस घटना में एक महिला घायल हुई है।"
-   },
-   "en": {
-    "title": "Underground pipeline bursts in Visakhapatnam, Madhavadhara road turns into a river, woman injured",
-    "summary": "An underground water pipeline burst on Madhavadhara Main Road in Visakhapatnam on Thursday, sending water gushing across the busy road and flooding it within moments. Parked two-wheelers were knocked over by the flow, the road surface broke up leaving a large crater, and water entered nearby houses and shops. Reports say a woman was injured in the incident."
-   },
-   "publishedAt": "2026-12-24T21:59:17+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/visakhapatnam-madhavadhara-underground-pipeline-bursts-road-flooded-woman-injured-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/visakhapatnam-madhavadhara-underground-pipeline-bursts-road-flooded-woman-injured-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/visakhapatnam-madhavadhara-underground-pipeline-bursts-road-flooded-woman-injured-december-24-2026-en.mp3"
-  },
-  {
-   "id": "kozhikode-inspector-abhilash-david-suspended-shafi-parambil-mp-lathi-assault-perambra-december-24-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Kozhikode",
-   "state": "Kerala",
-   "hi": {
-    "title": "सांसद शफी परांबिल पर लाठी चलाने वाले इंस्पेक्टर अभिलाष डेविड निलंबित, क्राइम ब्रांच ने कहा- पीछे से किया था हमला",
-    "summary": "केरल के कोझिकोड जिले के पेरांब्रा में पिछले साल सांसद शफी परांबिल पर लाठी से हमले के मामले में तत्कालीन वडकरा कंट्रोल रूम इंस्पेक्टर अभिलाष डेविड को निलंबित कर दिया गया है। कोझिकोड क्राइम ब्रांच की दोबारा जांच में पाया गया कि अधिकारी ने सांसद पर पीछे से हमला किया था और यह गंभीर आधिकारिक कदाचार था। रिपोर्ट में मौके पर मौजूद 2 उप पुलिस अधीक्षकों का भी उल्लेख बताया गया है।"
-   },
-   "en": {
-    "title": "Inspector Abhilash David suspended for lathi assault on MP Shafi Parambil, Crime Branch says he hit him from behind",
-    "summary": "Former Vadakara control room Inspector Abhilash David has been suspended over the lathi assault on MP Shafi Parambil at Perambra in Kerala's Kozhikode district last year. A Kozhikode Crime Branch re-investigation found that the officer had assaulted the MP from behind and committed grave official misconduct. The report is also understood to refer to two Deputy Superintendents of Police who were present at the scene."
-   },
-   "publishedAt": "2026-12-24T21:51:36+05:30",
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kozhikode-inspector-abhilash-david-suspended-shafi-parambil-mp-lathi-assault-perambra-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kozhikode-inspector-abhilash-david-suspended-shafi-parambil-mp-lathi-assault-perambra-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kozhikode-inspector-abhilash-david-suspended-shafi-parambil-mp-lathi-assault-perambra-december-24-2026-en.mp3"
   }
  ]
 }
