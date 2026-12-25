@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-25T14:58:03+05:30",
+ "updatedAt": "2026-12-25T15:08:46+05:30",
  "articles": [
+  {
+   "id": "maihar-school-bus-overturns-nh30-rigra-12-children-injured-mukundpur-picnic-december-25-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Maihar",
+   "state": "Madhya Pradesh",
+   "publishedAt": "2026-12-25T15:08:46+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "मैहर में पिकनिक जा रही स्कूल बस एनएच-30 पर पलटी, 12 बच्चे घायल, सभी सुरक्षित",
+    "summary": "मैहर जिले में शुक्रवार सुबह महाकाल विद्यालय के करीब 30 बच्चों को मुकुंदपुर पिकनिक पर ले जा रही बस रिगरा गांव के पास अनियंत्रित होकर पलट गई। हादसे में 12 बच्चे घायल हुए, जिन्हें मैहर और अमरपाटन के सिविल अस्पतालों में भर्ती कराया गया है। विधायक श्रीकांत चतुर्वेदी ने कहा कि सभी बच्चे सुरक्षित हैं।"
+   },
+   "en": {
+    "title": "School bus taking children on picnic overturns on NH-30 in Maihar, 12 children injured, all safe",
+    "summary": "A bus carrying about 30 children of Mahakal Vidyalaya to Mukundpur for a picnic overturned near Rigra village in Maihar district on Friday morning. Twelve children were injured and admitted to civil hospitals in Maihar and Amarpatan. MLA Shrikant Chaturvedi said all the children are safe."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/maihar-school-bus-overturns-nh30-rigra-12-children-injured-mukundpur-picnic-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maihar-school-bus-overturns-nh30-rigra-12-children-injured-mukundpur-picnic-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/maihar-school-bus-overturns-nh30-rigra-12-children-injured-mukundpur-picnic-december-25-2026-en.mp3"
+  },
+  {
+   "id": "surat-textile-market-rs-40-50-crore-fraud-4-traders-broker-absconding-80-small-traders-december-25-2026",
+   "category": "Crime & Law",
+   "sub": "Scams & Fraud",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "district": "Surat",
+   "state": "Gujarat",
+   "publishedAt": "2026-12-25T15:08:46+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "सूरत कपड़ा बाजार में ₹40 से ₹50 करोड़ की धोखाधड़ी का आरोप, 4 व्यापारी और 1 दलाल फरार, 70 से 80 छोटे व्यापारियों की रकम फंसी",
+    "summary": "सूरत के कपड़ा बाजार में चार व्यापारियों और एक दलाल पर करीब 70 से 80 छोटे व्यापारियों से उधार पर कपड़ा खरीदकर भुगतान किए बिना फरार होने का आरोप है। शुरुआती अनुमान के मुताबिक ₹40 से ₹50 करोड़ की रकम फंसी है। पीड़ित व्यापारियों ने सलाबतपुरा थाने में शिकायत दर्ज कराई है और पुलिस जांच में जुट गई है।"
+   },
+   "en": {
+    "title": "Rs 40 to 50 crore fraud alleged in Surat textile market, 4 traders and a broker absconding, money of 70 to 80 small traders stuck",
+    "summary": "Four traders and a broker in Surat's textile market are accused of buying cloth on credit from about 70 to 80 small traders and fleeing without payment. The amount stuck is estimated at Rs 40 to 50 crore. The affected traders have filed a complaint at Salabatpura police station and police have begun an investigation."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/surat-textile-market-rs-40-50-crore-fraud-4-traders-broker-absconding-80-small-traders-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surat-textile-market-rs-40-50-crore-fraud-4-traders-broker-absconding-80-small-traders-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/surat-textile-market-rs-40-50-crore-fraud-4-traders-broker-absconding-80-small-traders-december-25-2026-en.mp3"
+  },
   {
    "id": "sangrur-dhuri-anti-drug-campaign-coordinator-satnam-singh-killed-8-accused-arrested-december-25-2026",
    "category": "Crime & Law",
@@ -3334,52 +3380,6 @@
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anantnag-minister-altaf-wani-inspects-fire-damaged-dc-office-restoration-mini-secretariat-december-24-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/anantnag-minister-altaf-wani-inspects-fire-damaged-dc-office-restoration-mini-secretariat-december-24-2026-en.mp3",
    "publishedAt": "2026-12-25T01:58:44+05:30"
-  },
-  {
-   "id": "ujjain-mahakal-puram-rss-camp-5000-students-mohan-bhagwat-december-25-27-2026",
-   "category": "State & Local",
-   "sub": "Madhya Pradesh",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Ujjain",
-   "state": "Madhya Pradesh",
-   "hi": {
-    "title": "उज्जैन में 60 बीघा में बसी 'महाकाल पुरम्' टेंट सिटी, RSS शिविर में 5,000 विद्यार्थी, मोहन भागवत करेंगे मार्गदर्शन",
-    "summary": "हासामपुरा में 25 से 27 दिसंबर तक RSS का मालवा प्रांत महाविद्यालयीन कार्यकर्ता शिविर लग रहा है। 6 नगरों में बंटी टेंट सिटी में 8 विभागों से करीब 5,000 विद्यार्थी शामिल होंगे, चयन सिर्फ उन्हीं का हुआ है जो साल में 100 दिन से ज्यादा शाखा गए हों।"
-   },
-   "en": {
-    "title": "'Mahakal Puram' tent city rises on 60 bigha in Ujjain, 5,000 students at RSS camp, Mohan Bhagwat to guide them",
-    "summary": "The RSS Malwa province college workers' camp runs at Hasampura from December 25 to 27. About 5,000 students from 8 divisions will stay in the tent city divided into 6 townships, selected only from those who attended shakha for over 100 days in a year."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ujjain-mahakal-puram-rss-camp-5000-students-mohan-bhagwat-december-25-27-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ujjain-mahakal-puram-rss-camp-5000-students-mohan-bhagwat-december-25-27-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ujjain-mahakal-puram-rss-camp-5000-students-mohan-bhagwat-december-25-27-2026-en.mp3",
-   "publishedAt": "2026-12-25T01:51:09+05:30"
-  },
-  {
-   "id": "kota-governor-bagde-government-school-neet-jee-drugs-tb-review-december-24-2026",
-   "category": "Education",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "district": "Kota",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "कोटा में राज्यपाल बागडे का सवाल: सरकारी स्कूल के बच्चे NEET-JEE में टॉप क्यों नहीं कर रहे, नशा और टीबी पर भी सख्त निर्देश",
-    "summary": "कोटा कलेक्ट्रेट की समीक्षा बैठक में राज्यपाल हरिभाऊ बागडे ने सरकारी विद्यालयों की कम भागीदारी पर चिंता जताई। उन्होंने नशामुक्ति और टीबी उन्मूलन के लिए विशेष कार्ययोजना बनाने को कहा, कलक्टर ने आश्वासन दिया।"
-   },
-   "en": {
-    "title": "Governor Bagde asks in Kota: why are government school children not topping NEET-JEE, strict directions on drugs and TB too",
-    "summary": "At the Kota Collectorate review meeting, Governor Haribhau Bagde flagged the low participation of government schools in competitive exams. He asked for special action plans on de-addiction and TB elimination, and the Collector gave an assurance."
-   },
-   "source": "PrimeFeed Desk",
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kota-governor-bagde-government-school-neet-jee-drugs-tb-review-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kota-governor-bagde-government-school-neet-jee-drugs-tb-review-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kota-governor-bagde-government-school-neet-jee-drugs-tb-review-december-24-2026-en.mp3",
-   "publishedAt": "2026-12-25T01:51:09+05:30"
   }
  ]
 }
