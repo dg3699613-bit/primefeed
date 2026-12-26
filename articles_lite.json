@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-26T09:11:20+05:30",
+ "updatedAt": "2026-12-26T09:19:31+05:30",
  "articles": [
+  {
+   "id": "agra-foundry-nagar-shoe-sole-factory-fire-chemical-drums-4-hours-december-26-2026",
+   "category": "State & Local",
+   "sub": "Uttar Pradesh",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T09:19:31+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Agra",
+   "state": "Uttar Pradesh",
+   "hi": {
+    "title": "आगरा में जूते के सोल की फैक्ट्री में भीषण आग, केमिकल ड्रम फटते रहे, 4 घंटे से ज्यादा चली मशक्कत",
+    "summary": "आगरा के फाउंड्री नगर में शनिवार तड़के करीब 3:30 बजे जूते के सोल बनाने वाली फैक्ट्री में आग लग गई। पीयू मशीन से शुरू हुई आग इतनी तेज फैली कि अंदर रखे केमिकल के ड्रम फटने लगे। 2 कारीगरों ने जान जोखिम में डालकर कुछ ड्रम बाहर निकाले, दमकल की 3 गाड़ियां 4 घंटे से ज्यादा आग बुझाने में जुटी रहीं।"
+   },
+   "en": {
+    "title": "Massive fire at Agra shoe-sole factory, chemical drums keep rupturing, fight lasts over 4 hours",
+    "summary": "A fire broke out at a shoe-sole factory in Agra's Foundry Nagar at around 3:30 am on Saturday. The blaze that started in a PU machine spread so fast that chemical drums stored inside began rupturing. Two workers risked their lives to pull some drums out, while 3 fire tenders battled the flames for over 4 hours."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/agra-foundry-nagar-shoe-sole-factory-fire-chemical-drums-4-hours-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/agra-foundry-nagar-shoe-sole-factory-fire-chemical-drums-4-hours-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/agra-foundry-nagar-shoe-sole-factory-fire-chemical-drums-4-hours-december-26-2026-en.mp3"
+  },
+  {
+   "id": "chamba-earthquake-33-magnitude-saturday-morning-second-quake-two-days-december-26-2026",
+   "category": "Weather",
+   "sub": "IMD Alerts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T09:19:31+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Chamba",
+   "state": "Himachal Pradesh",
+   "hi": {
+    "title": "कांगड़ा के बाद अब चंबा में भूकंप, शनिवार सुबह 3.3 तीव्रता के झटके, 2 दिन में दूसरी बार डोली धरती",
+    "summary": "हिमाचल प्रदेश के चंबा में शनिवार सुबह 7 बजे 3.3 तीव्रता का भूकंप दर्ज किया गया। राष्ट्रीय भूकंप विज्ञान केंद्र के मुताबिक इसका केंद्र जमीन से 5 किलोमीटर नीचे था। जान-माल के नुकसान की कोई सूचना नहीं है। इससे पहले गुरुवार रात कांगड़ा में 4.8 तीव्रता का भूकंप आया था।"
+   },
+   "en": {
+    "title": "After Kangra, earthquake hits Chamba, 3.3 magnitude tremor on Saturday morning, second quake in 2 days",
+    "summary": "A 3.3 magnitude earthquake was recorded in Chamba, Himachal Pradesh, at 7 am on Saturday. According to the National Centre for Seismology, its epicentre was 5 kilometres below the ground. There is no report of loss of life or property. Earlier, a 4.8 magnitude quake had hit Kangra on Thursday night."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chamba-earthquake-33-magnitude-saturday-morning-second-quake-two-days-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chamba-earthquake-33-magnitude-saturday-morning-second-quake-two-days-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chamba-earthquake-33-magnitude-saturday-morning-second-quake-two-days-december-26-2026-en.mp3"
+  },
   {
    "id": "raigad-mumbai-pune-expressway-midnight-crash-bus-tempo-car-2-dead-over-10-injured-december-26-2026",
    "category": "State & Local",
@@ -3334,52 +3380,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nigeria-calabar-christmas-rice-crowd-crush-19-killed-12-injured-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nigeria-calabar-christmas-rice-crowd-crush-19-killed-12-injured-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nigeria-calabar-christmas-rice-crowd-crush-19-killed-12-injured-december-25-2026-en.mp3"
-  },
-  {
-   "id": "saharsa-anand-mohan-meets-supporters-sardih-surrender-december-26-mandal-kara-december-25-2026",
-   "category": "Politics",
-   "sub": "Regional Parties",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T19:37:37+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Saharsa",
-   "state": "Bihar",
-   "hi": {
-    "title": "सरेंडर से पहले सरडीहा में समर्थकों से मिले आनंद मोहन, बोले- 26 दिसंबर दोपहर 1:30 बजे मंडल कारा पहुंचूंगा",
-    "summary": "पूर्व सांसद आनंद मोहन शुक्रवार को पत्नी और विधायक लवली आनंद के साथ सहरसा के सरडीहा गांव पहुंचे, जहां समर्थकों ने उनका स्वागत किया। आनंद मोहन ने बताया कि 26 दिसंबर को सुबह करीब 11:30 बजे रेनबो रिसॉर्ट में कार्यक्रम के बाद वह दोपहर करीब 1:30 बजे सहरसा मंडल कारा पहुंचकर सरेंडर करेंगे।"
-   },
-   "en": {
-    "title": "Anand Mohan meets supporters in Sardih before surrender, says he will reach Saharsa Mandal Kara at 1:30 pm on December 26",
-    "summary": "Former MP Anand Mohan reached Sardih village in Saharsa on Friday with his wife and MLA Lovely Anand, where supporters welcomed him. Anand Mohan said that after a programme at Rainbow Resort around 11:30 am on December 26, he will reach Saharsa Mandal Kara around 1:30 pm and surrender."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/saharsa-anand-mohan-meets-supporters-sardih-surrender-december-26-mandal-kara-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/saharsa-anand-mohan-meets-supporters-sardih-surrender-december-26-mandal-kara-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/saharsa-anand-mohan-meets-supporters-sardih-surrender-december-26-mandal-kara-december-25-2026-en.mp3"
-  },
-  {
-   "id": "hyderabad-fake-appliance-service-centre-racket-two-brothers-held-384-phones-seized-december-25-2026",
-   "category": "Crime & Law",
-   "sub": "Scams & Fraud",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T19:37:37+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Hyderabad",
-   "state": "Telangana",
-   "hi": {
-    "title": "हैदराबाद में फर्जी सर्विस सेंटर रैकेट का भंडाफोड़, एलजी-सोनी-सैमसंग के नाम पर ठगी के आरोपी 2 भाई गिरफ्तार, 384 फोन जब्त",
-    "summary": "हैदराबाद के मूसारंबाग में पुलिस ने फर्जी होम अप्लायंस सर्विस कॉल सेंटर का भंडाफोड़ कर 2 भाइयों को गिरफ्तार किया है। पुलिस के मुताबिक आरोपी एलजी, सोनी और सैमसंग के अधिकृत प्रतिनिधि बनकर ग्राहकों से ठगी करते थे। छापे में 2 लैपटॉप, 16 स्मार्टफोन और 384 साधारण मोबाइल फोन जब्त हुए हैं।"
-   },
-   "en": {
-    "title": "Fake appliance service centre racket busted in Hyderabad, 2 brothers held for cheating in name of LG, Sony and Samsung, 384 phones seized",
-    "summary": "Police busted a fake home appliance service call centre in Hyderabad's Moosarambagh and arrested 2 brothers. Police said the accused posed as authorised representatives of LG, Sony and Samsung to cheat customers. Two laptops, 16 smartphones and 384 basic mobile phones were seized in the raid."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/hyderabad-fake-appliance-service-centre-racket-two-brothers-held-384-phones-seized-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-fake-appliance-service-centre-racket-two-brothers-held-384-phones-seized-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/hyderabad-fake-appliance-service-centre-racket-two-brothers-held-384-phones-seized-december-25-2026-en.mp3"
   }
  ]
 }
