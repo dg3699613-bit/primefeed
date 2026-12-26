@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-26T06:59:36+05:30",
+ "updatedAt": "2026-12-26T07:09:40+05:30",
  "articles": [
+  {
+   "id": "iran-claims-four-oil-tankers-hit-naval-mines-hormuz-friday-us-disputes-december-26-2026",
+   "category": "World",
+   "sub": "Middle East",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T07:09:40+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "ईरान का दावा: होर्मुज में शुक्रवार को 4 तेल टैंकर समुद्री सुरंगों से टकराए, अमेरिका ने दावे को झूठ बताया",
+    "summary": "ईरान के इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स ने कहा है कि शुक्रवार को होर्मुज जलडमरूमध्य के आसपास 4 तेल टैंकर समुद्री सुरंगों से टकराकर आग की चपेट में आए। अमेरिका और जहाजरानी विशेषज्ञ इन दावों पर सवाल उठा रहे हैं।"
+   },
+   "en": {
+    "title": "Iran claims 4 oil tankers hit naval mines near Hormuz on Friday, US disputes the claims",
+    "summary": "Iran's Islamic Revolutionary Guard Corps says four oil tankers exploded and caught fire after striking naval mines around the Strait of Hormuz on Friday. The United States and shipping experts are questioning the claims."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/iran-claims-four-oil-tankers-hit-naval-mines-hormuz-friday-us-disputes-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/iran-claims-four-oil-tankers-hit-naval-mines-hormuz-friday-us-disputes-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/iran-claims-four-oil-tankers-hit-naval-mines-hormuz-friday-us-disputes-december-26-2026-en.mp3"
+  },
+  {
+   "id": "india-forex-reserves-fall-usd-1-17-billion-to-700-87-billion-week-ended-december-18-2026",
+   "category": "Business",
+   "sub": "Economy",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T07:09:40+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "भारत का विदेशी मुद्रा भंडार 1.17 अरब डॉलर घटकर 700.87 अरब डॉलर, सोने के भंडार में आई गिरावट",
+    "summary": "18 दिसंबर को खत्म हुए सप्ताह में भारत का विदेशी मुद्रा भंडार 1.17 अरब डॉलर घटकर 700.87 अरब डॉलर रह गया। आरबीआई के आंकड़ों के मुताबिक सोने के भंडार का मूल्य 2.09 अरब डॉलर घटा, जबकि विदेशी मुद्रा परिसंपत्तियां 92 करोड़ डॉलर बढ़ीं।"
+   },
+   "en": {
+    "title": "India's forex reserves fall by $1.17 billion to $700.87 billion as gold holdings decline",
+    "summary": "India's foreign exchange reserves fell by $1.17 billion to $700.87 billion in the week ended December 18. RBI data shows gold reserves declined by $2.09 billion, while foreign currency assets rose by $920 million."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/india-forex-reserves-fall-usd-1-17-billion-to-700-87-billion-week-ended-december-18-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-forex-reserves-fall-usd-1-17-billion-to-700-87-billion-week-ended-december-18-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/india-forex-reserves-fall-usd-1-17-billion-to-700-87-billion-week-ended-december-18-2026-en.mp3"
+  },
   {
    "id": "ramban-banihal-boulder-crushes-innova-nh44-four-odisha-tourists-killed-four-injured-december-26-2026",
    "category": "State & Local",
@@ -3334,52 +3376,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/thiruvananthapuram-anchuthengu-8-year-old-rihan-stray-dog-attack-ambulance-crash-death-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thiruvananthapuram-anchuthengu-8-year-old-rihan-stray-dog-attack-ambulance-crash-death-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/thiruvananthapuram-anchuthengu-8-year-old-rihan-stray-dog-attack-ambulance-crash-death-december-25-2026-en.mp3"
-  },
-  {
-   "id": "solan-damrog-road-car-falls-into-deep-gorge-driver-dies-december-25-2026",
-   "category": "State & Local",
-   "sub": "Himachal Pradesh",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-25T17:48:14+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Solan",
-   "state": "Himachal Pradesh",
-   "hi": {
-    "title": "सोलन के डमरोग रोड पर खाई में गिरी कार, चालक की मौत, बेतरतीब पार्किंग पर लोगों का गुस्सा",
-    "summary": "सोलन शहर से सटी डमरोग रोड पर एक कार अनियंत्रित होकर गहरी खाई में जा गिरी। आवाज सुनकर पहुंचे लोगों ने चालक को बाहर निकालकर क्षेत्रीय अस्पताल पहुंचाया, जहां डॉक्टरों ने उसे मृत घोषित कर दिया। हादसे के बाद स्थानीय लोगों ने सड़क सुरक्षा और बेतरतीब पार्किंग को लेकर प्रशासन से सख्त कार्रवाई की मांग की है। पुलिस मामले की जांच कर रही है।"
-   },
-   "en": {
-    "title": "Car falls into deep gorge on Solan's Damrog Road, driver dies, residents angry over haphazard parking",
-    "summary": "A car went out of control and fell into a deep gorge on Damrog Road adjoining Solan town. Hearing the crash, local people pulled the driver out and rushed him to the regional hospital, where doctors declared him dead. Residents have demanded strict action from the administration over road safety and haphazard parking. Police are investigating the case."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/solan-damrog-road-car-falls-into-deep-gorge-driver-dies-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/solan-damrog-road-car-falls-into-deep-gorge-driver-dies-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/solan-damrog-road-car-falls-into-deep-gorge-driver-dies-december-25-2026-en.mp3"
-  },
-  {
-   "id": "kaushambi-kurai-wife-6-year-old-son-murder-accused-husband-santosh-raidas-arrested-saree-recovered-december-25-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T17:39:02+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Kaushambi",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "कौशांबी में पत्नी और 6 साल के बेटे की हत्या का आरोपी पति गिरफ्तार, शवों के पास रातभर लेटा रहा, साड़ी बरामद",
-    "summary": "कौशांबी के कुरई गांव में पत्नी काजल और 6 साल के बेटे वंश की हत्या के मामले में पुलिस ने आरोपी पति संतोष रैदास को गिरफ्तार कर न्यायिक हिरासत में भेज दिया है। पुलिस के मुताबिक आरोपी को पत्नी के अफेयर का शक था और मां की हत्या होते देख जाग गए बेटे को भी उसने मार डाला। आरोपी की निशानदेही पर हत्या में इस्तेमाल बताई गई साड़ी बरामद हुई है।"
-   },
-   "en": {
-    "title": "Kaushambi man accused of killing wife and 6-year-old son arrested, lay beside bodies all night, saree recovered",
-    "summary": "Police in Kaushambi have arrested Santosh Raidas, accused of murdering his wife Kajal and their 6-year-old son Vansh in Kurai village, and sent him to judicial custody. Police say the accused suspected his wife of an affair and also killed the son after the child woke up and saw his mother being killed. The saree allegedly used in the murder has been recovered at his instance."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kaushambi-kurai-wife-6-year-old-son-murder-accused-husband-santosh-raidas-arrested-saree-recovered-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kaushambi-kurai-wife-6-year-old-son-murder-accused-husband-santosh-raidas-arrested-saree-recovered-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kaushambi-kurai-wife-6-year-old-son-murder-accused-husband-santosh-raidas-arrested-saree-recovered-december-25-2026-en.mp3"
   }
  ]
 }
