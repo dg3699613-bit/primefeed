@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-26T11:12:10+05:30",
+ "updatedAt": "2026-12-26T11:18:30+05:30",
  "articles": [
+  {
+   "id": "bandipora-tulail-angaikote-avalanche-3-dead-including-5-year-old-boy-girl-missing-december-26-2026",
+   "category": "Weather",
+   "sub": "IMD Alerts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T11:18:30+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Bandipora",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "बांदीपोरा के तुलैल में हिमस्खलन से 5 साल के बच्चे समेत 3 की मौत, 5 साल की बच्ची लापता",
+    "summary": "बांदीपोरा जिले के गुरेज़ इलाके के तुलैल के अंगईकोट गांव में शुक्रवार-शनिवार की रात आए हिमस्खलन में 5 साल के बच्चे समेत 3 लोगों की मौत हो गई है। 5 साल की एक बच्ची अब भी लापता है, जिसकी तलाश में बचाव अभियान जारी है। हिमस्खलन से 7 से 8 घर क्षतिग्रस्त हुए हैं और 10 से 12 लोगों को बचाया गया है। मुख्यमंत्री उमर अब्दुल्ला ने घटना पर शोक जताया है।"
+   },
+   "en": {
+    "title": "Avalanche in Bandipora's Tulail kills 3 including 5-year-old boy, 5-year-old girl missing",
+    "summary": "Three people, including a 5-year-old boy, were killed after an avalanche struck Angaikote village in the Tulail area of Gurez in Jammu and Kashmir's Bandipora district on the intervening night of Friday and Saturday. A 5-year-old girl remains missing and rescue operations are under way to trace her. Around 7 to 8 houses were damaged and 10 to 12 people have been rescued. Chief Minister Omar Abdullah has expressed grief over the incident."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bandipora-tulail-angaikote-avalanche-3-dead-including-5-year-old-boy-girl-missing-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bandipora-tulail-angaikote-avalanche-3-dead-including-5-year-old-boy-girl-missing-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bandipora-tulail-angaikote-avalanche-3-dead-including-5-year-old-boy-girl-missing-december-26-2026-en.mp3"
+  },
+  {
+   "id": "indore-bombay-hospital-ti-rajendra-singh-baghel-dies-fall-from-11th-floor-december-26-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T11:18:30+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Indore",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "इंदौर के बॉम्बे अस्पताल की 11वीं मंज़िल से गिरकर टीआई राजेंद्र सिंह बघेल की मौत, सीसीटीवी फुटेज खंगाल रही पुलिस",
+    "summary": "इंदौर के बॉम्बे अस्पताल में इलाज करा रहे टीआई राजेंद्र सिंह बघेल (50) की शनिवार सुबह करीब 9:15 बजे अस्पताल की 11वीं मंज़िल से गिरकर मौत हो गई। वह न्यूरो संबंधी परेशानी के इलाज के लिए गुरुवार शाम अस्पताल में भर्ती हुए थे और मंदसौर पुलिस लाइन में पदस्थ थे। पुलिस अस्पताल के सीसीटीवी फुटेज खंगाल रही है और प्रत्यक्षदर्शियों से पूछताछ कर रही है, ताकि गिरने की परिस्थितियां साफ हो सकें।"
+   },
+   "en": {
+    "title": "TI Rajendra Singh Baghel dies after fall from 11th floor of Indore's Bombay Hospital, police checking CCTV footage",
+    "summary": "TI Rajendra Singh Baghel (50), who was undergoing treatment at Bombay Hospital in Indore, died after falling from the hospital's 11th floor around 9:15 am on Saturday. He had been admitted on Thursday evening for treatment of a neurological problem and was posted at the Mandsaur police lines. Police are examining the hospital's CCTV footage and questioning eyewitnesses to establish the circumstances of the fall."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/indore-bombay-hospital-ti-rajendra-singh-baghel-dies-fall-from-11th-floor-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indore-bombay-hospital-ti-rajendra-singh-baghel-dies-fall-from-11th-floor-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/indore-bombay-hospital-ti-rajendra-singh-baghel-dies-fall-from-11th-floor-december-26-2026-en.mp3"
+  },
   {
    "id": "aurangabad-chhatrapati-sambhajinagar-traffic-constable-assaulted-e-challan-grudge-case-registered-december-26-2026",
    "category": "Crime & Law",
@@ -3340,52 +3386,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/banihal-baramulla-all-16-local-trains-cancelled-saturday-snowfall-vande-bharat-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/banihal-baramulla-all-16-local-trains-cancelled-saturday-snowfall-vande-bharat-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/banihal-baramulla-all-16-local-trains-cancelled-saturday-snowfall-vande-bharat-december-25-2026-en.mp3"
-  },
-  {
-   "id": "sambalpur-woman-posing-revenue-inspector-rs-29-crore-fraud-854-grams-gold-seized-december-25-2026",
-   "category": "Crime & Law",
-   "sub": "Scams & Fraud",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T21:37:37+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Sambalpur",
-   "state": "Odisha",
-   "hi": {
-    "title": "संबलपुर में राजस्व निरीक्षक बनकर 2.9 करोड़ रुपये की ठगी का आरोप, महिला गिरफ्तार, 854 ग्राम सोना बरामद",
-    "summary": "ओडिशा के संबलपुर में पुलिस ने राजस्व निरीक्षक बनकर सरकारी नौकरी दिलाने और सोने के लेनदेन के नाम पर करीब 2.9 करोड़ रुपये की ठगी के आरोप में 30 वर्षीय झरना प्रधान को गिरफ्तार किया है। पुलिस ने गिरवी रखे गए 44 सोने के आभूषण बरामद किए हैं, जिनका वजन 854.96 ग्राम है। आरोपी पर 30 लाख रुपये की जमीन खरीदने का भी आरोप है।"
-   },
-   "en": {
-    "title": "Woman posing as revenue inspector arrested in Sambalpur over Rs 2.9 crore fraud, 854 grams of gold seized",
-    "summary": "Police in Odisha's Sambalpur have arrested 30-year-old Jharana Pradhan for allegedly cheating people of nearly Rs 2.9 crore by posing as a revenue inspector, promising government jobs and through gold transactions. Police recovered 44 mortgaged gold ornaments weighing 854.96 grams. She is also accused of buying land worth Rs 30 lakh with the money."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sambalpur-woman-posing-revenue-inspector-rs-29-crore-fraud-854-grams-gold-seized-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sambalpur-woman-posing-revenue-inspector-rs-29-crore-fraud-854-grams-gold-seized-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sambalpur-woman-posing-revenue-inspector-rs-29-crore-fraud-854-grams-gold-seized-december-25-2026-en.mp3"
-  },
-  {
-   "id": "poonch-surankote-sailan-landslide-three-houses-partially-damaged-heavy-rain-december-25-2026",
-   "category": "Weather",
-   "sub": "Rainfall",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-25T21:37:37+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Poonch",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "पुंछ के सुरनकोट में भारी बारिश से भूस्खलन, सैलान गांव में 3 घर आंशिक रूप से क्षतिग्रस्त",
-    "summary": "जम्मू-कश्मीर के पुंछ जिले के सुरनकोट इलाके में शुक्रवार को भारी बारिश के बाद हुए भूस्खलन से सैलान गांव के 3 घर आंशिक रूप से क्षतिग्रस्त हो गए। अधिकारियों के अनुसार घटना दोपहर करीब 2 बजे हुई। इस घटना में किसी के हताहत होने की सूचना नहीं है।"
-   },
-   "en": {
-    "title": "Landslide after heavy rain damages 3 houses in Poonch's Surankote, no casualties reported",
-    "summary": "A landslide triggered by heavy rainfall partially damaged 3 houses in Sailan village in the Surankote area of Jammu and Kashmir's Poonch district on Friday. Officials said the landslide occurred around 2 pm. No loss of life was reported in the incident."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/poonch-surankote-sailan-landslide-three-houses-partially-damaged-heavy-rain-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/poonch-surankote-sailan-landslide-three-houses-partially-damaged-heavy-rain-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/poonch-surankote-sailan-landslide-three-houses-partially-damaged-heavy-rain-december-25-2026-en.mp3"
   }
  ]
 }
