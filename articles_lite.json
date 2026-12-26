@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-26T12:15:26+05:30",
+ "updatedAt": "2026-12-26T12:26:11+05:30",
  "articles": [
+  {
+   "id": "kulgam-qazigund-highest-ever-december-rainfall-118-8-mm-1968-record-broken-december-26-2026",
+   "category": "Weather",
+   "sub": "Rainfall",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T12:26:11+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Kulgam",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "काज़ीगुंड में दिसंबर की अब तक की सबसे ज़्यादा बारिश, 1968 का रिकॉर्ड टूटा, कश्मीर का संपर्क दूसरे दिन भी कटा",
+    "summary": "दक्षिण कश्मीर के काज़ीगुंड में दिसंबर में 118.8 मिलीमीटर बारिश दर्ज हुई, जो अब तक की सबसे ज़्यादा है। इससे पहले का रिकॉर्ड 1968 में 104 मिलीमीटर था। बर्फ़बारी और बारिश के दूसरे दिन भी घाटी की सड़क, रेल और हवाई सेवा बंद रही और मौसम विभाग ने 28 दिसंबर तक असर रहने की बात कही है।"
+   },
+   "en": {
+    "title": "Qazigund records highest-ever December rainfall, breaks 1968 record as Kashmir stays cut off for second day",
+    "summary": "Qazigund in south Kashmir recorded 118.8 mm of December rainfall, its highest ever, breaking the previous record of 104 mm set in 1968. Road, rail and air links with the Valley remained disrupted for a second day, and the Meteorological Department said the western disturbance would last till December 28."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kulgam-qazigund-highest-ever-december-rainfall-118-8-mm-1968-record-broken-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kulgam-qazigund-highest-ever-december-rainfall-118-8-mm-1968-record-broken-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kulgam-qazigund-highest-ever-december-rainfall-118-8-mm-1968-record-broken-december-26-2026-en.mp3"
+  },
+  {
+   "id": "nimisha-priya-yemen-victim-family-rejects-blood-money-pardon-reports-december-26-2026",
+   "category": "India",
+   "sub": "National",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T12:26:11+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "निमिषा प्रिया को माफ़ी की खबरों को यमनी परिवार ने झूठ बताया, खून के पैसे पर समझौते से किया इनकार",
+    "summary": "यमन में मौत की सज़ा झेल रही केरल की नर्स निमिषा प्रिया के मामले में फिर अनिश्चितता गहरा गई है। पीड़ित तलाल अब्दो महदी के भाई ने उन खबरों को खारिज कर दिया है जिनमें कहा गया था कि परिवार करीब 13.85 करोड़ रुपये खून के पैसे लेकर माफ़ी देने पर राज़ी हो गया है। कांग्रेस विधायक चांडी ऊमन ने कहा है कि उन्होंने खून के पैसे को लेकर कोई दावा नहीं किया था।"
+   },
+   "en": {
+    "title": "Yemeni family rejects reports of blood-money pardon for Nimisha Priya, uncertainty returns",
+    "summary": "Uncertainty has returned over Kerala nurse Nimisha Priya, who is on death row in Yemen. The brother of victim Talal Abdo Mahdi has rejected reports that the family agreed to pardon her for around Rs 13.85 crore in blood money. Congress MLA Chandy Oommen said he had made no claim about blood money."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nimisha-priya-yemen-victim-family-rejects-blood-money-pardon-reports-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nimisha-priya-yemen-victim-family-rejects-blood-money-pardon-reports-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nimisha-priya-yemen-victim-family-rejects-blood-money-pardon-reports-december-26-2026-en.mp3"
+  },
   {
    "id": "palakkad-attappadi-bhavani-river-4-coimbatore-youths-drown-rescuing-friend-december-26-2026",
    "category": "State & Local",
@@ -3340,52 +3384,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tirupati-rs-978-crore-space-projects-skyroot-40-rockets-year-ethereal-test-facility-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tirupati-rs-978-crore-space-projects-skyroot-40-rockets-year-ethereal-test-facility-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tirupati-rs-978-crore-space-projects-skyroot-40-rockets-year-ethereal-test-facility-december-25-2026-en.mp3"
-  },
-  {
-   "id": "srinagar-dal-lake-fire-7-houseboats-9-sheds-damaged-50-tourists-rescued-loss-up-to-rs-100-crore-december-25-2026",
-   "category": "State & Local",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T22:39:03+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Srinagar",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "डल झील की आग में 7 हाउसबोट और 9 शेड जले, 50 पर्यटक सुरक्षित निकाले गए, नुकसान 100 करोड़ रुपये तक का अनुमान",
-    "summary": "श्रीनगर की डल झील में घाट नंबर 10 पर शुक्रवार तड़के लगी आग में 7 हाउसबोट और 9 रिहायशी शेड क्षतिग्रस्त हो गए। हाउसबोटों में ठहरे करीब 50 पर्यटकों को सुरक्षित निकाल लिया गया और किसी के हताहत होने की खबर नहीं है। हाउसबोट मालिकों के संगठन ने नुकसान का अनुमान 50 करोड़ से 100 करोड़ रुपये तक लगाया है। मुख्यमंत्री उमर अब्दुल्ला ने प्रभावित परिवारों को हर संभव मदद का भरोसा दिया है।"
-   },
-   "en": {
-    "title": "Dal Lake fire damages 7 houseboats and 9 sheds, 50 tourists rescued, loss estimated at up to Rs 100 crore",
-    "summary": "A fire at Ghat No. 10 on Srinagar's Dal Lake in the early hours of Friday damaged 7 houseboats and 9 residential sheds. Around 50 tourists staying in the houseboats were safely evacuated and no casualties were reported. The houseboat owners' association has estimated the losses at Rs 50 crore to Rs 100 crore. Chief Minister Omar Abdullah has promised all possible assistance to the affected families."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/srinagar-dal-lake-fire-7-houseboats-9-sheds-damaged-50-tourists-rescued-loss-up-to-rs-100-crore-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-dal-lake-fire-7-houseboats-9-sheds-damaged-50-tourists-rescued-loss-up-to-rs-100-crore-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-dal-lake-fire-7-houseboats-9-sheds-damaged-50-tourists-rescued-loss-up-to-rs-100-crore-december-25-2026-en.mp3"
-  },
-  {
-   "id": "west-singhbhum-father-murder-son-five-accused-arrested-rongo-village-december-25-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T22:29:37+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "West Singhbhum",
-   "state": "Jharkhand",
-   "hi": {
-    "title": "पश्चिमी सिंहभूम में पिता की हत्या के आरोप में बेटा समेत 6 गिरफ्तार, रोंगो गांव में अलाव के पास हुआ था विवाद",
-    "summary": "पश्चिमी सिंहभूम के मनोहरपुर थाना क्षेत्र के रोंगो गांव में 55 साल के योगेंद्र चेरवा की हत्या के मामले में पुलिस ने उनके 20 साल के बेटे निकुलास समेत 6 आरोपियों को गिरफ्तार किया है। बेटी की शिकायत पर मामला दर्ज हुआ था और पुलिस ने आरोपियों की निशानदेही पर कुदाल और रस्सी बरामद की है।"
-   },
-   "en": {
-    "title": "Son among 6 arrested for father's murder in West Singhbhum, dispute began by bonfire in Rongo village",
-    "summary": "Police have arrested six accused, including the 20-year-old son, in the murder of 55-year-old Yogendra Cherwa in Rongo village under Manoharpur police station in West Singhbhum. The case was registered on his daughter's complaint, and police recovered a spade and rope on the accused's pointing out."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/west-singhbhum-father-murder-son-five-accused-arrested-rongo-village-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-singhbhum-father-murder-son-five-accused-arrested-rongo-village-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/west-singhbhum-father-murder-son-five-accused-arrested-rongo-village-december-25-2026-en.mp3"
   }
  ]
 }
