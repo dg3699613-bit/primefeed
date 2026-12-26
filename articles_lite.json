@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-26T12:34:23+05:30",
+ "updatedAt": "2026-12-26T12:41:56+05:30",
  "articles": [
+  {
+   "id": "east-jaintia-hills-coal-mine-blast-sdrf-ndrf-search-8-bodies-autopsy-assam-december-26-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-26T12:41:56+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "East Jaintia Hills",
+   "state": "Meghalaya",
+   "hi": {
+    "title": "मेघालय खदान धमाका: SDRF-NDRF की तलाश जारी, असम में 8 शवों का पोस्टमार्टम आज",
+    "summary": "ईस्ट जयंतिया हिल्स की अवैध रैट-होल कोयला खदान में धमाके के बाद शनिवार को SDRF की टीम मौके पर पहुंचकर तलाश में जुट गई और NDRF को भी बुलाया गया है। असम के 8 मजदूरों के शव मंगलदै और धुबरी के अस्पतालों में पोस्टमार्टम के लिए रखे गए हैं। अंदर और मजदूरों के फंसे होने की आशंका बनी हुई है।"
+   },
+   "en": {
+    "title": "Meghalaya mine blast: SDRF, NDRF search on, autopsy of 8 bodies in Assam today",
+    "summary": "After the blast in an illegal rat-hole coal mine in East Jaintia Hills, an SDRF team reached the site on Saturday and began searching, and the NDRF has also been called in. The bodies of 8 workers from Assam are to undergo post-mortem at hospitals in Mangaldoi and Dhubri. More workers are still feared trapped inside."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/east-jaintia-hills-coal-mine-blast-sdrf-ndrf-search-8-bodies-autopsy-assam-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-jaintia-hills-coal-mine-blast-sdrf-ndrf-search-8-bodies-autopsy-assam-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-jaintia-hills-coal-mine-blast-sdrf-ndrf-search-8-bodies-autopsy-assam-december-26-2026-en.mp3"
+  },
+  {
+   "id": "chandigarh-municipal-election-bjp-wins-13-wards-congress-10-aap-1-counting-december-26-2026",
+   "category": "Politics",
+   "sub": "Elections",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T12:41:56+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Chandigarh",
+   "state": "Chandigarh",
+   "hi": {
+    "title": "चंडीगढ़ नगर निगम चुनाव: BJP ने जीते 13 वार्ड, कांग्रेस 10 पर, AAP 1 पर, मतगणना जारी",
+    "summary": "चंडीगढ़ नगर निगम के 35 वार्डों की मतगणना में BJP 13 वार्ड जीतकर आगे है और 2 वार्डों में बढ़त बनाए हुए है। कांग्रेस ने 10 वार्ड जीते हैं और 3 में आगे है, जबकि AAP और एक निर्दलीय उम्मीदवार ने 1-1 वार्ड जीता है। मौजूदा मेयर सौरभ जोशी वार्ड 12 से 202 वोटों से जीते।"
+   },
+   "en": {
+    "title": "Chandigarh municipal election: BJP wins 13 wards, Congress 10, AAP 1, counting under way",
+    "summary": "In the counting for Chandigarh Municipal Corporation's 35 wards, the BJP is ahead with wins in 13 wards and leads in 2 more. The Congress has won 10 wards and leads in 3, while the AAP and an Independent candidate have won 1 ward each. Sitting Mayor Saurabh Joshi won Ward 12 by 202 votes."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chandigarh-municipal-election-bjp-wins-13-wards-congress-10-aap-1-counting-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandigarh-municipal-election-bjp-wins-13-wards-congress-10-aap-1-counting-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandigarh-municipal-election-bjp-wins-13-wards-congress-10-aap-1-counting-december-26-2026-en.mp3"
+  },
   {
    "id": "cuddalore-us-national-fake-passport-case-escapes-police-custody-ulundurpet-nabbed-kattuparur-december-26-2026",
    "category": "Crime & Law",
@@ -1509,7 +1555,7 @@
     "summary": "At least 8 workers from Assam were killed in an explosion on Thursday inside an illegal rat-hole coal mine near Thangsko in Meghalaya's East Jaintia Hills district. Several others are feared trapped and NDRF and SDRF teams will launch a search operation on Saturday.",
     "title": "Blast in illegal rat-hole coal mine in Meghalaya kills 8 Assam workers, search operation from today"
    },
-   "featured": true,
+   "featured": false,
    "hi": {
     "summary": "मेघालय के ईस्ट जयंतिया हिल्स जिले में थांगस्को के पास अवैध रैट-होल कोयला खदान में गुरुवार को हुए धमाके में असम के 8 मजदूरों की मौत हो गई है। कई अन्य मजदूरों के फंसे होने की आशंका है और एनडीआरएफ व एसडीआरएफ की टीमें शनिवार से तलाश अभियान शुरू करेंगी।",
     "title": "मेघालय की अवैध रैट-होल कोयला खदान में धमाका, असम के 8 मजदूरों की मौत, आज से तलाश अभियान"
@@ -3338,52 +3384,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kakinada-112-villages-every-household-tap-water-jal-jeevan-277-remaining-march-2027-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kakinada-112-villages-every-household-tap-water-jal-jeevan-277-remaining-march-2027-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kakinada-112-villages-every-household-tap-water-jal-jeevan-277-remaining-march-2027-december-25-2026-en.mp3"
-  },
-  {
-   "id": "lucknow-model-actor-arnab-sharma-28-found-dead-apartment-staircase-rohtas-plumeria-december-25-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T22:59:41+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Lucknow",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "लखनऊ में मॉडल-अभिनेता अरनब शर्मा की संदिग्ध मौत, दोस्त की बर्थडे पार्टी के बाद अपार्टमेंट की सीढ़ियों के पास मिला शव",
-    "summary": "लखनऊ के विभूतिखंड स्थित रोहतास प्लूमेरिया अपार्टमेंट में 28 वर्षीय मॉडल-अभिनेता अरनब शर्मा का शव शुक्रवार सुबह सीढ़ियों के पास मिला। वह गुरुवार रात दोस्त के जन्मदिन की पार्टी में आया था। पुलिस को सीढ़ियों से गिरने की आशंका है, लेकिन मौत की असली वजह पोस्टमार्टम रिपोर्ट के बाद ही साफ होगी।"
-   },
-   "en": {
-    "title": "Lucknow model-actor Arnab Sharma found dead near apartment staircase after friend's birthday party",
-    "summary": "The body of 28-year-old model-actor Arnab Sharma was found near the staircase of Rohtas Plumeria apartment in Lucknow's Vibhuti Khand on Friday morning. He had come for a friend's birthday party on Thursday night. Police suspect a fall from the stairs, but the real cause of death will be clear only after the post-mortem report."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lucknow-model-actor-arnab-sharma-28-found-dead-apartment-staircase-rohtas-plumeria-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lucknow-model-actor-arnab-sharma-28-found-dead-apartment-staircase-rohtas-plumeria-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lucknow-model-actor-arnab-sharma-28-found-dead-apartment-staircase-rohtas-plumeria-december-25-2026-en.mp3"
-  },
-  {
-   "id": "tarn-taran-ncb-raids-constable-prabhjit-singh-dasuwal-house-15-kg-heroin-case-december-25-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T22:49:21+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Tarn Taran",
-   "state": "Punjab",
-   "hi": {
-    "title": "तरन तारन में 15 किलो हेरोइन केस में गिरफ्तार पुलिसकर्मी प्रभजीत सिंह के घर NCB की दबिश, एंटी-ड्रोन यूनिट पर सवाल",
-    "summary": "तरन तारन के 15 किलो हेरोइन मामले में शुक्रवार को गिरफ्तार एंटी-ड्रोन यूनिट के पुलिसकर्मी प्रभजीत सिंह के सीमावर्ती गांव दासूवाल स्थित घर पर NCB ने दबिश दी है। प्रभजीत 2 महीने से फरार था और उस पर पाकिस्तानी तस्करों से संपर्क का आरोप है।"
-   },
-   "en": {
-    "title": "NCB raids arrested constable Prabhjit Singh's Dasuwal house in Tarn Taran 15 kg heroin case, anti-drone unit under question",
-    "summary": "The NCB has raided the Dasuwal village house of anti-drone unit constable Prabhjit Singh, arrested on Friday in Tarn Taran's 15 kg heroin case. Prabhjit had been on the run for over 2 months and is accused of links with Pakistani smugglers."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tarn-taran-ncb-raids-constable-prabhjit-singh-dasuwal-house-15-kg-heroin-case-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tarn-taran-ncb-raids-constable-prabhjit-singh-dasuwal-house-15-kg-heroin-case-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tarn-taran-ncb-raids-constable-prabhjit-singh-dasuwal-house-15-kg-heroin-case-december-25-2026-en.mp3"
   }
  ]
 }
