@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-26T18:00:39+05:30",
+ "updatedAt": "2026-12-26T18:09:03+05:30",
  "articles": [
+  {
+   "id": "coimbatore-swathi-severed-head-recovered-valankulam-lake-three-day-search-december-26-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T18:09:03+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Coimbatore",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "कोयंबटूर में स्वाति का कटा सिर वलंकुलम झील से बरामद, 3 दिन की तलाश खत्म; परिवार शव लेने को तैयार नहीं था",
+    "summary": "कोयंबटूर पुलिस ने शनिवार को 24 साल की आईटी कर्मचारी स्वाति का कटा सिर वलंकुलम झील से बरामद कर लिया। आरोपी संजय की गिरफ्तारी के बाद मिली जानकारी पर तलाश उस हिस्से में केंद्रित की गई थी, जहां से शाम करीब 4 बजे सिर मिला। उसे पोस्टमॉर्टम के लिए ईएसआई सरकारी अस्पताल भेजा गया है।"
+   },
+   "en": {
+    "title": "Swathi's severed head recovered from Coimbatore's Valankulam Lake, ending three-day search; family had refused to take body",
+    "summary": "Coimbatore police on Saturday recovered the severed head of 24-year-old IT employee Swathi from Valankulam Lake. The search had been narrowed to one stretch of the lake on information from accused Sanjay after his arrest, and the head was found around 4 pm. It has been sent to ESI Government Hospital for post-mortem."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/coimbatore-swathi-severed-head-recovered-valankulam-lake-three-day-search-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/coimbatore-swathi-severed-head-recovered-valankulam-lake-three-day-search-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/coimbatore-swathi-severed-head-recovered-valankulam-lake-three-day-search-december-26-2026-en.mp3"
+  },
+  {
+   "id": "lucknow-samajwadi-party-names-3-candidates-up-legislative-council-mlc-polls-december-26-2026",
+   "category": "Politics",
+   "sub": "Elections",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T18:09:03+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "यूपी विधान परिषद चुनाव: भाजपा के बाद सपा ने भी घोषित किए 3 उम्मीदवार, राजेंद्र चौधरी का टिकट कटा",
+    "summary": "उत्तर प्रदेश विधान परिषद की 12 सीटों के चुनाव के लिए समाजवादी पार्टी ने शनिवार को अपने 3 उम्मीदवार घोषित कर दिए। मौलाना इकबाल कादरी, राम आसरे विश्वकर्मा और चौधरी इंद्रसेन गुर्जर को टिकट मिला है। भाजपा पहले ही 9 उम्मीदवार उतार चुकी है, इसलिए अब मतदान की नौबत लगभग खत्म मानी जा रही है।"
+   },
+   "en": {
+    "title": "UP Legislative Council polls: After BJP, Samajwadi Party names its 3 candidates, Rajendra Chaudhary dropped",
+    "summary": "The Samajwadi Party on Saturday named its three candidates for the election to 12 Uttar Pradesh Legislative Council seats. Maulana Iqbal Qadri, Ram Asre Vishwakarma and Chaudhary Indrasen Gurjar have been given tickets. The BJP has already fielded nine candidates, so a vote is now considered almost ruled out."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/lucknow-samajwadi-party-names-3-candidates-up-legislative-council-mlc-polls-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lucknow-samajwadi-party-names-3-candidates-up-legislative-council-mlc-polls-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/lucknow-samajwadi-party-names-3-candidates-up-legislative-council-mlc-polls-december-26-2026-en.mp3"
+  },
   {
    "id": "mahisagar-kothamba-three-bodies-found-mahi-river-agarwada-bridge-police-probe-december-26-2026",
    "category": "Crime & Law",
@@ -3348,48 +3392,6 @@
     "title": "Magnitude 5.5 earthquake strikes Sulawesi in Indonesia, epicentre 201 km north of Palu",
     "summary": "The quake struck the Minahasa region at 5:52 am local time on Saturday at a depth of 35 km. Initial reports carried no information about casualties or damage."
    }
-  },
-  {
-   "breaking": false,
-   "category": "State & Local",
-   "en": {
-    "summary": "Mumbai Police have issued three prohibitory orders ahead of New Year. Unlicensed firecracker sale and bursting crackers near refineries will stay banned till January 24, 2027, while flying lanterns are barred from December 28 to January 26.",
-    "title": "Mumbai bans unlicensed firecracker sale from today, flying lanterns barred for 30 days"
-   },
-   "featured": false,
-   "hi": {
-    "summary": "मुंबई पुलिस ने नए साल से पहले 3 निषेधाज्ञाएं जारी की हैं। बिना लाइसेंस पटाखा बेचना और रिफाइनरियों के आसपास पटाखे फोड़ना 24 जनवरी 2027 तक प्रतिबंधित रहेगा, जबकि उड़ने वाली लालटेनों पर 28 दिसंबर से 26 जनवरी तक रोक रहेगी।",
-    "title": "मुंबई में बिना लाइसेंस पटाखा बिक्री पर रोक आज से, उड़ने वाली लालटेनों पर 30 दिन का प्रतिबंध"
-   },
-   "id": "mumbai-police-bans-unlicensed-firecracker-sale-flying-lanterns-new-year-december-26-2026",
-   "publishedAt": "2026-12-26T04:52:53+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Maharashtra",
-   "trending": true,
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/mumbai-police-bans-unlicensed-firecracker-sale-flying-lanterns-new-year-december-26-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-police-bans-unlicensed-firecracker-sale-flying-lanterns-new-year-december-26-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/mumbai-police-bans-unlicensed-firecracker-sale-flying-lanterns-new-year-december-26-2026-en.mp3"
-  },
-  {
-   "breaking": false,
-   "category": "India",
-   "en": {
-    "summary": "The Aeronautical Development Agency has formally informed the Bharat Forge-led consortium of its selection as the lowest bidder for the AMCA programme. With BEML and Data Patterns, the group will build five prototypes.",
-    "title": "Private consortium to build India's first fifth-generation fighter as Bharat Forge group wins Rs 15,000 crore AMCA bid"
-   },
-   "featured": false,
-   "hi": {
-    "summary": "एयरोनॉटिकल डेवलपमेंट एजेंसी ने भारत फोर्ज के नेतृत्व वाले समूह को एएमसीए कार्यक्रम के लिए सबसे कम बोली लगाने वाला घोषित किया है। बीईएमएल और डेटा पैटर्न्स के साथ यह समूह 5 प्रोटोटाइप बनाएगा।",
-    "title": "भारत का पहला 5वीं पीढ़ी का लड़ाकू विमान निजी कंपनी बनाएगी, भारत फोर्ज समूह को 15,000 करोड़ का एएमसीए काम मिला"
-   },
-   "id": "bharat-forge-consortium-l1-bidder-amca-rs-15000-crore-fifth-generation-fighter-december-25-2026",
-   "publishedAt": "2026-12-26T04:52:53+05:30",
-   "source": "PrimeFeed Desk",
-   "sub": "Defence",
-   "trending": true,
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bharat-forge-consortium-l1-bidder-amca-rs-15000-crore-fifth-generation-fighter-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bharat-forge-consortium-l1-bidder-amca-rs-15000-crore-fifth-generation-fighter-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bharat-forge-consortium-l1-bidder-amca-rs-15000-crore-fifth-generation-fighter-december-25-2026-en.mp3"
   }
  ]
 }
