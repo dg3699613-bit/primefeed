@@ -1,6 +1,50 @@
 {
- "updatedAt": "2026-12-26T17:22:25+05:30",
+ "updatedAt": "2026-12-26T17:32:17+05:30",
  "articles": [
+  {
+   "id": "malkangiri-nipah-isolation-ward-odisha-telangana-seven-cases-five-deaths-december-26-2026",
+   "category": "Health",
+   "sub": "Diseases",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T17:32:17+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Malkangiri",
+   "state": "Odisha",
+   "hi": {
+    "title": "तेलंगाना में निपाह के 7 मामले, 5 मौतें; ओडिशा के मलकानगिरि में 5 बेड का आइसोलेशन वार्ड तैयार",
+    "summary": "पड़ोसी तेलंगाना में निपाह वायरस के 7 मामले और 5 मौतों की खबर के बाद ओडिशा के स्वास्थ्य विभाग ने मलकानगिरि समेत अविभाजित कोरापुट के जिलों में एहतियाती कदम तेज कर दिए हैं। मलकानगिरि जिला मुख्यालय अस्पताल में 5 बेड का आइसोलेशन वार्ड तैयार है और संदिग्ध मरीजों को 21 दिन क्वारंटीन में रखा जाएगा।"
+   },
+   "en": {
+    "title": "Nipah in Telangana: 7 cases, 5 deaths; Odisha's Malkangiri readies 5-bed isolation ward",
+    "summary": "After reports of seven Nipah virus cases and five deaths in neighbouring Telangana, Odisha's Health Department has stepped up precautionary measures in Malkangiri and other districts of undivided Koraput. A five-bed isolation ward is ready at Malkangiri District Headquarters Hospital, and suspected cases will be kept in quarantine for 21 days."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/malkangiri-nipah-isolation-ward-odisha-telangana-seven-cases-five-deaths-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/malkangiri-nipah-isolation-ward-odisha-telangana-seven-cases-five-deaths-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/malkangiri-nipah-isolation-ward-odisha-telangana-seven-cases-five-deaths-december-26-2026-en.mp3"
+  },
+  {
+   "id": "sheikh-hasina-death-warrant-does-not-frighten-me-return-bangladesh-december-28-2026",
+   "category": "World",
+   "sub": "Asia",
+   "breaking": false,
+   "featured": true,
+   "trending": true,
+   "publishedAt": "2026-12-26T17:32:17+05:30",
+   "source": "PrimeFeed Desk",
+   "hi": {
+    "title": "'मौत का वारंट मुझे नहीं डराता', शेख हसीना 28 दिसंबर को बांग्लादेश लौटने पर अड़ीं",
+    "summary": "बांग्लादेश की अपदस्थ प्रधानमंत्री शेख हसीना ने शनिवार को देश के नाम संदेश में कहा कि मौत की सजा का वारंट उन्हें नहीं डराता और वह 28 दिसंबर की सुबह बेनापोल सीमा से देश लौटेंगी। उन्होंने अपने खिलाफ सुनाई गई मौत की सजा को 'कंगारू ट्रायल' बताकर खारिज कर दिया। हसीना अगस्त 2024 से भारत में रह रही हैं।"
+   },
+   "en": {
+    "title": "'A death warrant does not frighten me': Sheikh Hasina vows to return to Bangladesh on December 28",
+    "summary": "Ousted Bangladesh prime minister Sheikh Hasina said on Saturday that a death warrant would not deter her and that she would return home on the morning of December 28 through the Benapole land port. She rejected the death sentence handed down against her as a 'kangaroo trial'. Hasina has been living in India since August 2024."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/sheikh-hasina-death-warrant-does-not-frighten-me-return-bangladesh-december-28-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sheikh-hasina-death-warrant-does-not-frighten-me-return-bangladesh-december-28-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/sheikh-hasina-death-warrant-does-not-frighten-me-return-bangladesh-december-28-2026-en.mp3"
+  },
   {
    "id": "botad-st-bus-liquor-60-bottles-10-beer-tins-driver-conductor-detained-december-26-2026",
    "category": "Crime & Law",
@@ -1272,7 +1316,7 @@
    "category": "State & Local",
    "sub": "Others",
    "breaking": false,
-   "featured": true,
+   "featured": false,
    "trending": true,
    "publishedAt": "2026-12-26T12:41:56+05:30",
    "source": "PrimeFeed Desk",
@@ -3346,52 +3390,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhopal-mp-sanitation-workers-indefinite-strike-december-26-cm-mohan-yadav-pay-anomaly-commission-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhopal-mp-sanitation-workers-indefinite-strike-december-26-cm-mohan-yadav-pay-anomaly-commission-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhopal-mp-sanitation-workers-indefinite-strike-december-26-cm-mohan-yadav-pay-anomaly-commission-2026-en.mp3"
-  },
-  {
-   "breaking": false,
-   "category": "Politics",
-   "district": "Malappuram",
-   "en": {
-    "summary": "The Muslim Youth League and the Youth Congress on Friday sharply criticised the UDF government's decision to revoke the suspension of senior IPS officer M. R. Ajith Kumar and reinstate him. Both organisations said reinstating him before the inquiry into serious allegations was complete was a betrayal of justice, while KPCC president Sunny Joseph defended the government's decision.",
-    "title": "Youth League, Youth Congress slam UDF government over ADGP Ajith Kumar's reinstatement, KPCC chief defends move"
-   },
-   "featured": false,
-   "hi": {
-    "summary": "केरल में वरिष्ठ IPS अधिकारी एम. आर. अजित कुमार का निलंबन रद्द कर बहाली करने के UDF सरकार के फैसले पर मुस्लिम यूथ लीग और यूथ कांग्रेस ने शुक्रवार को कड़ी आलोचना की। दोनों संगठनों ने कहा कि गंभीर आरोपों की जांच पूरी हुए बिना बहाली न्याय के साथ धोखा है, जबकि KPCC अध्यक्ष सनी जोसेफ ने सरकार के फैसले का बचाव किया।",
-    "title": "ADGP अजित कुमार की बहाली पर यूथ लीग और यूथ कांग्रेस सरकार पर बरसे, KPCC अध्यक्ष ने किया बचाव"
-   },
-   "id": "malappuram-youth-league-youth-congress-slam-udf-govt-adgp-ajith-kumar-reinstatement-december-25-2026",
-   "publishedAt": "2026-12-26T04:09:02+05:30",
-   "source": "PrimeFeed Desk",
-   "state": "Kerala",
-   "sub": "Congress",
-   "trending": false,
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/malappuram-youth-league-youth-congress-slam-udf-govt-adgp-ajith-kumar-reinstatement-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/malappuram-youth-league-youth-congress-slam-udf-govt-adgp-ajith-kumar-reinstatement-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/malappuram-youth-league-youth-congress-slam-udf-govt-adgp-ajith-kumar-reinstatement-december-25-2026-en.mp3"
-  },
-  {
-   "id": "tiruvannamalai-car-lorry-collision-school-correspondent-jayanthi-lakshmi-killed-3-injured-december-25-2026",
-   "category": "State & Local",
-   "sub": "South India",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-26T04:00:02+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Tiruvannamalai",
-   "state": "Tamil Nadu",
-   "hi": {
-    "title": "तिरुवन्नामलाई में कार-लॉरी टक्कर में निजी स्कूल की संवाददाता जयंती लक्ष्मी की मौत, 3 घायल",
-    "summary": "तिरुवन्नामलाई के पास चित्तूर-कड्डलोर हाई रोड पर शुक्रवार तड़के करीब 3 बजे कार और लॉरी की टक्कर में 55 वर्षीय निजी स्कूल संवाददाता जयंती लक्ष्मी की मौके पर मौत हो गई। कार में सवार 3 अन्य लोग घायल हुए, जिन्हें तिरुवन्नामलाई के सरकारी मेडिकल कॉलेज अस्पताल में भर्ती कराया गया।"
-   },
-   "en": {
-    "title": "Private school correspondent Jayanthi Lakshmi killed, 3 injured in car-lorry collision near Tiruvannamalai",
-    "summary": "Jayanthi Lakshmi, a 55-year-old correspondent of a private school, was killed on the spot when the car she was travelling in collided with a lorry on the Chittoor-Cuddalore High Road near Tiruvannamalai at around 3 a.m. on Friday. Three others in the car were injured and admitted to the Government Medical College Hospital in Tiruvannamalai."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tiruvannamalai-car-lorry-collision-school-correspondent-jayanthi-lakshmi-killed-3-injured-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tiruvannamalai-car-lorry-collision-school-correspondent-jayanthi-lakshmi-killed-3-injured-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tiruvannamalai-car-lorry-collision-school-correspondent-jayanthi-lakshmi-killed-3-injured-december-25-2026-en.mp3"
   }
  ]
 }
