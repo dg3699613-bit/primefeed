@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-26T15:28:23+05:30",
+ "updatedAt": "2026-12-26T15:39:11+05:30",
  "articles": [
+  {
+   "id": "kolkata-garden-reach-assam-stf-arrests-mohammad-wajahat-khan-rs-2500-crore-cyber-fraud-december-26-2026",
+   "category": "Crime & Law",
+   "sub": "Cyber Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T15:39:11+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Kolkata",
+   "state": "West Bengal",
+   "hi": {
+    "title": "कोलकाता से 2,500 करोड़ रुपये के साइबर फ्रॉड नेटवर्क का कथित मास्टरमाइंड गिरफ्तार, पाकिस्तान कनेक्शन की जांच",
+    "summary": "असम पुलिस की STF ने कोलकाता के गार्डन रीच से मोहम्मद वजाहत खान को गिरफ्तार किया है। जांच एजेंसियों का आरोप है कि म्यूल बैंक खातों के जरिये 2,500 करोड़ रुपये से अधिक के लेनदेन वाले नेटवर्क से उसका संबंध था। अलीपुर कोर्ट से 4 दिन का ट्रांजिट रिमांड लेकर उसे गुवाहाटी लाया गया है, जहां उससे पूछताछ हो रही है।"
+   },
+   "en": {
+    "title": "Alleged mastermind of Rs 2,500 crore cyber fraud network arrested from Kolkata, Pakistan links under probe",
+    "summary": "The Assam Police STF has arrested Mohammad Wajahat Khan from Garden Reach in Kolkata. Investigators allege he was linked to a network that routed over Rs 2,500 crore through mule bank accounts. He was brought to Guwahati on a four-day transit remand and is being questioned."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kolkata-garden-reach-assam-stf-arrests-mohammad-wajahat-khan-rs-2500-crore-cyber-fraud-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-garden-reach-assam-stf-arrests-mohammad-wajahat-khan-rs-2500-crore-cyber-fraud-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kolkata-garden-reach-assam-stf-arrests-mohammad-wajahat-khan-rs-2500-crore-cyber-fraud-december-26-2026-en.mp3"
+  },
+  {
+   "id": "bhopal-mohan-yadav-sahibzade-zorawar-fateh-singh-biography-madhya-pradesh-school-curriculum-december-26-2026",
+   "category": "Education",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-26T15:39:11+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Bhopal",
+   "state": "Madhya Pradesh",
+   "hi": {
+    "title": "मध्य प्रदेश के स्कूलों में पढ़ाई जाएगी साहिबजादे जोरावर सिंह और फतेह सिंह की शौर्य गाथा, मुख्यमंत्री मोहन यादव का ऐलान",
+    "summary": "वीर बाल दिवस पर भोपाल में मुख्यमंत्री डॉ. मोहन यादव ने घोषणा की कि गुरु गोबिंद सिंह के साहिबजादे बाबा जोरावर सिंह और बाबा फतेह सिंह की जीवनी और शौर्य गाथा मध्य प्रदेश के स्कूली पाठ्यक्रम में शामिल की जाएगी। उन्होंने कहा कि इससे नई पीढ़ी को उनके साहस, त्याग और बलिदान से प्रेरणा मिलेगी।"
+   },
+   "en": {
+    "title": "Sahibzade Zorawar Singh and Fateh Singh's story to enter Madhya Pradesh school curriculum, announces Mohan Yadav",
+    "summary": "On Veer Bal Diwas in Bhopal, Chief Minister Dr Mohan Yadav announced that the biography and valour of Guru Gobind Singh's Sahibzade, Baba Zorawar Singh and Baba Fateh Singh, will be included in Madhya Pradesh's school curriculum. He said the new generation would draw inspiration from their courage, sacrifice and martyrdom."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bhopal-mohan-yadav-sahibzade-zorawar-fateh-singh-biography-madhya-pradesh-school-curriculum-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhopal-mohan-yadav-sahibzade-zorawar-fateh-singh-biography-madhya-pradesh-school-curriculum-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bhopal-mohan-yadav-sahibzade-zorawar-fateh-singh-biography-madhya-pradesh-school-curriculum-december-26-2026-en.mp3"
+  },
   {
    "id": "udham-singh-nagar-kichha-retired-soldier-tara-datt-joshi-locked-house-theft-gold-cash-cctv-december-26-2026",
    "category": "Crime & Law",
@@ -3338,48 +3384,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/vellore-genganallore-school-vice-principal-house-30-sovereigns-gold-rs-75000-stolen-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vellore-genganallore-school-vice-principal-house-30-sovereigns-gold-rs-75000-stolen-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/vellore-genganallore-school-vice-principal-house-30-sovereigns-gold-rs-75000-stolen-december-25-2026-en.mp3"
-  },
-  {
-   "id": "pakistan-closes-al-jazeera-islamabad-bureau-permits-lapsed-reko-diq-coverage-december-25-2026",
-   "category": "World",
-   "sub": "Pakistan",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-26T02:10:38+05:30",
-   "source": "PrimeFeed Desk",
-   "hi": {
-    "title": "पाकिस्तान ने अल जज़ीरा का इस्लामाबाद ब्यूरो बंद किया, रेको डिक हमले की कवरेज पर पहले ही नाराज़ था इस्लामाबाद",
-    "summary": "पाकिस्तान सरकार ने कतर के समाचार नेटवर्क अल जज़ीरा को देश में काम करने की अनुमति वापस ले ली है। निवेश बोर्ड ने कहा कि 2016 और 2017 में मिली अनुमतियां समाप्त हो चुकी हैं और बार-बार याद दिलाने के बावजूद नेटवर्क ने ज़रूरी मंज़ूरी नहीं ली। अल जज़ीरा ने फैसले की कड़ी निंदा करते हुए इसे प्रेस की आज़ादी पर गंभीर हमला बताया है।"
-   },
-   "en": {
-    "title": "Pakistan closes Al Jazeera's Islamabad bureau after permits lapse, weeks after anger over Reko Diq coverage",
-    "summary": "Pakistan has withdrawn permission for Qatari network Al Jazeera to operate in the country. The Board of Investment said permits issued in 2016 and 2017 had lapsed and the network had not obtained the necessary approval despite reminders. Al Jazeera strongly condemned the decision, calling it a serious escalation undermining press freedom."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pakistan-closes-al-jazeera-islamabad-bureau-permits-lapsed-reko-diq-coverage-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pakistan-closes-al-jazeera-islamabad-bureau-permits-lapsed-reko-diq-coverage-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pakistan-closes-al-jazeera-islamabad-bureau-permits-lapsed-reko-diq-coverage-december-25-2026-en.mp3"
-  },
-  {
-   "id": "my-nta-profile-one-lifetime-registration-jee-main-neet-cuet-ugc-net-december-24-2026",
-   "category": "Education",
-   "sub": "Govt Exams",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-26T02:10:38+05:30",
-   "source": "PrimeFeed Desk",
-   "hi": {
-    "title": "जेईई, नीट, सीयूईटी के लिए अब एक ही प्रोफ़ाइल, एनटीए ने शुरू किया जीवनभर चलने वाला वन-टाइम रजिस्ट्रेशन",
-    "summary": "राष्ट्रीय परीक्षा एजेंसी ने माई एनटीए प्रोफ़ाइल सुविधा शुरू की है, जिसमें छात्र को अपनी जानकारी सिर्फ़ एक बार भरनी होगी। यही प्रोफ़ाइल जेईई मेन, नीट यूजी, सीयूईटी और यूजीसी नेट समेत एनटीए की सभी परीक्षाओं के फॉर्म में अपने आप भर जाएगी। हालांकि हर परीक्षा के लिए अलग आवेदन और फीस पहले की तरह ही देनी होगी।"
-   },
-   "en": {
-    "title": "One profile for JEE, NEET and CUET: NTA launches lifetime one-time registration for all its exams",
-    "summary": "The National Testing Agency has launched My NTA Profile, under which students fill in their details just once. The same profile will auto-fill application forms for JEE Main, NEET UG, CUET, UGC NET and other NTA exams. A separate application and fee will still be needed for each examination."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/my-nta-profile-one-lifetime-registration-jee-main-neet-cuet-ugc-net-december-24-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/my-nta-profile-one-lifetime-registration-jee-main-neet-cuet-ugc-net-december-24-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/my-nta-profile-one-lifetime-registration-jee-main-neet-cuet-ugc-net-december-24-2026-en.mp3"
   }
  ]
 }
