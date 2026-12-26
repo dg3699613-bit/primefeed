@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-26T08:10:16+05:30",
+ "updatedAt": "2026-12-26T08:21:53+05:30",
  "articles": [
+  {
+   "id": "dhanbad-pandeydih-gas-leak-mla-mathura-mahto-danger-zone-bccl-december-25-2026",
+   "category": "State & Local",
+   "sub": "Others",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-26T08:21:53+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Dhanbad",
+   "state": "Jharkhand",
+   "hi": {
+    "title": "धनबाद के पांडेडिह में गैस रिसाव से दहशत, विधायक मथुरा महतो ने इलाके को बताया डेंजर जोन",
+    "summary": "धनबाद के पांडेडिह में बंद चानक से निकल रहे काले धुएं, मीथेन गैस रिसाव और सीएपी-5 नंबर में बढ़ती आग से ग्रामीण परेशान हैं। शुक्रवार को टुंडी विधायक मथुरा प्रसाद महतो ने मौके का निरीक्षण किया और इलाके को डेंजर जोन बताते हुए जिला प्रशासन, बीसीसीएल और डीजीएमएस से बातचीत का भरोसा दिया।"
+   },
+   "en": {
+    "title": "Gas leak panic in Dhanbad's Pandeydih, MLA Mathura Mahto calls area a danger zone",
+    "summary": "Residents of Pandeydih in Dhanbad are troubled by black smoke from a closed mine opening, methane gas leakage and a growing fire in the CAP-5 area. Tundi MLA Mathura Prasad Mahto inspected the site on Friday, called it a danger zone and promised talks with the district administration, BCCL and the DGMS."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/dhanbad-pandeydih-gas-leak-mla-mathura-mahto-danger-zone-bccl-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhanbad-pandeydih-gas-leak-mla-mathura-mahto-danger-zone-bccl-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/dhanbad-pandeydih-gas-leak-mla-mathura-mahto-danger-zone-bccl-december-25-2026-en.mp3"
+  },
+  {
+   "id": "erode-sengottaiyan-pongal-gift-hamper-announcement-soon-drought-survey-december-25-2026",
+   "category": "Government Schemes",
+   "sub": "State Schemes",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-26T08:21:53+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Erode",
+   "state": "Tamil Nadu",
+   "hi": {
+    "title": "पोंगल गिफ्ट हैम्पर पर जल्द होगा ऐलान, इरोड में बोले मंत्री सेंगोट्टैयन, बचे जिलों में सूखे का सर्वे भी होगा",
+    "summary": "तमिलनाडु के राजस्व और आपदा प्रबंधन मंत्री के.ए. सेंगोट्टैयन ने इरोड में कहा कि मुख्यमंत्री सी. जोसेफ विजय पोंगल गिफ्ट हैम्पर देने पर विचार कर रहे हैं और इस पर जल्द घोषणा होगी। उन्होंने यह भी कहा कि शुरुआती सर्वे से छूटे जिलों में सूखे के असर का आकलन कर केंद्र से राहत मांगी जाएगी।"
+   },
+   "en": {
+    "title": "Pongal gift hamper announcement soon, says minister Sengottaiyan in Erode, drought survey in remaining districts too",
+    "summary": "Tamil Nadu Revenue and Disaster Management Minister K A Sengottaiyan said in Erode that Chief Minister C Joseph Vijay is considering Pongal gift hampers for beneficiaries and an announcement will be made soon. He also said drought impact in districts left out of the initial survey will be assessed and relief sought from the Centre."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/erode-sengottaiyan-pongal-gift-hamper-announcement-soon-drought-survey-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/erode-sengottaiyan-pongal-gift-hamper-announcement-soon-drought-survey-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/erode-sengottaiyan-pongal-gift-hamper-announcement-soon-drought-survey-december-25-2026-en.mp3"
+  },
   {
    "id": "bandipora-gurez-angikote-avalanche-three-dead-five-year-old-girl-missing-december-26-2026",
    "category": "Weather",
@@ -3334,52 +3380,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/srinagar-kashmir-university-postpones-december-26-exams-snowfall-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-kashmir-university-postpones-december-26-exams-snowfall-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-kashmir-university-postpones-december-26-exams-snowfall-december-25-2026-en.mp3"
-  },
-  {
-   "id": "prayagraj-magh-mela-900-hectares-yogi-preparations-complete-january-10-december-25-2026",
-   "category": "Dharm-Astrology",
-   "sub": "Mandir & Teerth",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T18:48:45+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Prayagraj",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "प्रयागराज माघ मेला 900 हेक्टेयर में बसेगा, योगी बोले- 10 जनवरी तक पूरी होंगी सभी तैयारियां",
-    "summary": "मुख्यमंत्री योगी आदित्यनाथ ने शुक्रवार को प्रयागराज में माघ मेले की तैयारियों की समीक्षा की। करीब 900 हेक्टेयर में बसने वाले 52 दिवसीय मेले का 80 प्रतिशत से अधिक काम पूरा हो चुका है और सभी व्यवस्थाएं 10 जनवरी तक पूरी करने का लक्ष्य है। मेला 14 जनवरी से 6 मार्च तक चलेगा।"
-   },
-   "en": {
-    "title": "Prayagraj Magh Mela to span 900 hectares, Yogi says all preparations will be complete by January 10",
-    "summary": "Chief Minister Yogi Adityanath reviewed Magh Mela preparations in Prayagraj on Friday. More than 80 per cent of the work for the 52-day fair, spread over about 900 hectares, is complete, and all arrangements are targeted to be ready by January 10. The fair will run from January 14 to March 6."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/prayagraj-magh-mela-900-hectares-yogi-preparations-complete-january-10-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/prayagraj-magh-mela-900-hectares-yogi-preparations-complete-january-10-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/prayagraj-magh-mela-900-hectares-yogi-preparations-complete-january-10-december-25-2026-en.mp3"
-  },
-  {
-   "id": "amroha-mohammed-shami-form-8-transfer-voter-registration-west-bengal-december-25-2026",
-   "category": "Politics",
-   "sub": "Elections",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T18:48:45+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Amroha",
-   "state": "Uttar Pradesh",
-   "hi": {
-    "title": "अमरोहा में वोटर बनने की प्रक्रिया शुरू, मोहम्मद शमी ने पश्चिम बंगाल से नाम ट्रांसफर के लिए भरा फॉर्म-8",
-    "summary": "भारतीय तेज गेंदबाज मोहम्मद शमी ने 25 दिसंबर को विधानसभा क्षेत्र 41 अमरोहा के भाग संख्या 328 में फॉर्म-8 भरकर अपना वोट पश्चिम बंगाल से अमरोहा स्थानांतरित कराने के लिए आवेदन किया है। फिलहाल उनका नाम पश्चिम बंगाल की मतदाता सूची में दर्ज है। चुनाव लड़ने को लेकर शमी या किसी दल की ओर से अभी कोई आधिकारिक घोषणा नहीं हुई है।"
-   },
-   "en": {
-    "title": "Mohammed Shami applies via Form-8 to transfer voter registration from West Bengal to Amroha",
-    "summary": "Indian fast bowler Mohammed Shami on December 25 applied through Form-8 to shift his voter registration from West Bengal to part number 328 of assembly constituency 41 Amroha. His name is currently on West Bengal's electoral roll. Neither Shami nor any party has officially announced that he will contest an election."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/amroha-mohammed-shami-form-8-transfer-voter-registration-west-bengal-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amroha-mohammed-shami-form-8-transfer-voter-registration-west-bengal-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/amroha-mohammed-shami-form-8-transfer-voter-registration-west-bengal-december-25-2026-en.mp3"
   }
  ]
 }
