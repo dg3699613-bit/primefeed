@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-26T08:21:53+05:30",
+ "updatedAt": "2026-12-26T08:31:29+05:30",
  "articles": [
+  {
+   "id": "gurdaspur-guru-randhawa-house-firing-main-shooter-arshdeep-arrested-encounter-glock-december-24-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T08:31:29+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Gurdaspur",
+   "state": "Punjab",
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/gurdaspur-guru-randhawa-house-firing-main-shooter-arshdeep-arrested-encounter-glock-december-24-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurdaspur-guru-randhawa-house-firing-main-shooter-arshdeep-arrested-encounter-glock-december-24-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/gurdaspur-guru-randhawa-house-firing-main-shooter-arshdeep-arrested-encounter-glock-december-24-2026-en.mp3",
+   "hi": {
+    "title": "गुरु रंधावा के घर फायरिंग का मुख्य आरोपी अर्शदीप मुठभेड़ के बाद गिरफ्तार, ग्लॉक पिस्टल बरामद",
+    "summary": "पंजाबी गायक गुरु रंधावा के गुरदासपुर स्थित पैतृक घर पर 17 दिसंबर को हुई फायरिंग के मुख्य आरोपी अर्शदीप सिंह को पुलिस ने मुठभेड़ के बाद गिरफ्तार कर लिया है। उसके पैर में गोली लगी है और उससे ग्लॉक पिस्टल बरामद हुई है। साथी जगतप्रीत सिंह फरार है।"
+   },
+   "en": {
+    "title": "Main accused Arshdeep in firing at Guru Randhawa's house arrested after encounter, Glock pistol recovered",
+    "summary": "Police have arrested Arshdeep Singh, the main accused in the December 17 firing at Punjabi singer Guru Randhawa's ancestral house in Gurdaspur, after an encounter. He was hit in the leg and a Glock pistol was recovered from him. His associate Jagatpreet Singh is absconding."
+   }
+  },
+  {
+   "id": "kheda-sand-mafia-tractor-runs-over-mining-team-driver-supervisor-injured-radhu-december-23-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-26T08:31:29+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Kheda",
+   "state": "Gujarat",
+   "hi": {
+    "title": "खेड़ा में रेत चोरी रोकने गई खनिज टीम पर ट्रैक्टर चढ़ाया, ड्राइवर और सुपरवाइजर के पैर पर फिरा टायर",
+    "summary": "खेड़ा जिले के रढु गांव के पास वात्रक नदी के पाट में अवैध रेत चोरी रोकने गई खाण-खनिज विभाग की टीम पर ट्रैक्टर चालक ने वाहन चढ़ा दिया। ड्राइवर अजयकुमार वाघेला और माइंस सुपरवाइजर मीतकुमार पदमाणी घायल हुए। अज्ञात चालक के खिलाफ खेड़ा टाउन पुलिस में मामला दर्ज है।"
+   },
+   "en": {
+    "title": "Tractor driven over mining team stopping sand theft in Kheda, tyre runs over driver and supervisor's feet",
+    "summary": "A tractor driver drove his vehicle over a mines and minerals department team that had gone to stop illegal sand theft in the Vatrak riverbed near Radhu village in Kheda district. Driver Ajaykumar Vaghela and mines supervisor Meetkumar Padmani were injured. A case has been registered at Kheda Town police station against the unidentified driver."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kheda-sand-mafia-tractor-runs-over-mining-team-driver-supervisor-injured-radhu-december-23-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kheda-sand-mafia-tractor-runs-over-mining-team-driver-supervisor-injured-radhu-december-23-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kheda-sand-mafia-tractor-runs-over-mining-team-driver-supervisor-injured-radhu-december-23-2026-en.mp3"
+  },
   {
    "id": "dhanbad-pandeydih-gas-leak-mla-mathura-mahto-danger-zone-bccl-december-25-2026",
    "category": "State & Local",
@@ -3334,52 +3380,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/delhi-court-refuses-fir-himanta-biswa-sarma-hindu-nation-remark-harsh-mander-plea-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-court-refuses-fir-himanta-biswa-sarma-hindu-nation-remark-harsh-mander-plea-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/delhi-court-refuses-fir-himanta-biswa-sarma-hindu-nation-remark-harsh-mander-plea-december-25-2026-en.mp3"
-  },
-  {
-   "id": "tirupati-ttd-cancels-vip-break-darshan-december-27-29-wait-beyond-48-hours-december-25-2026",
-   "category": "Dharm-Astrology",
-   "sub": "Mandir & Teerth",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T18:58:39+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Tirupati",
-   "state": "Andhra Pradesh",
-   "hi": {
-    "title": "तिरुपति में 48 घंटे से अधिक का इंतज़ार, TTD ने 27 से 29 दिसंबर तक VIP ब्रेक दर्शन रद्द किया",
-    "summary": "तिरुमला में वैकुंठ द्वार दर्शन के अंतिम दिनों में श्रद्धालुओं की भारी भीड़ के चलते मुफ्त दर्शन का इंतज़ार 48 घंटे से आगे निकल गया है। TTD ने पहली बार प्रोटोकॉल अधिकारियों समेत सभी के लिए 27 से 29 दिसंबर तक VIP ब्रेक दर्शन रद्द कर दिया है और श्रद्धालुओं से यात्रा 2 दिन टालने की अपील की है।"
-   },
-   "en": {
-    "title": "Tirupati darshan wait crosses 48 hours, TTD cancels VIP break darshan from December 27 to 29",
-    "summary": "With a massive rush of devotees in Tirumala during the final days of Vaikunta Dwara Darshan, the wait for free darshan has crossed 48 hours. The TTD has for the first time cancelled VIP break darshan, including for protocol dignitaries, from December 27 to 29 and appealed to devotees to postpone their visit by 2 days."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tirupati-ttd-cancels-vip-break-darshan-december-27-29-wait-beyond-48-hours-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tirupati-ttd-cancels-vip-break-darshan-december-27-29-wait-beyond-48-hours-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tirupati-ttd-cancels-vip-break-darshan-december-27-29-wait-beyond-48-hours-december-25-2026-en.mp3"
-  },
-  {
-   "id": "srinagar-kashmir-university-postpones-december-26-exams-snowfall-december-25-2026",
-   "category": "Education",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": false,
-   "publishedAt": "2026-12-25T18:58:39+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Srinagar",
-   "state": "Jammu and Kashmir",
-   "hi": {
-    "title": "श्रीनगर में बर्फबारी के चलते कश्मीर यूनिवर्सिटी की 26 दिसंबर की सभी परीक्षाएं स्थगित",
-    "summary": "कश्मीर घाटी में बर्फबारी और खराब मौसम को देखते हुए यूनिवर्सिटी ऑफ कश्मीर ने शनिवार 26 दिसंबर 2026 को होने वाली अपनी सभी परीक्षाएं स्थगित कर दी हैं। परीक्षा नियंत्रक कार्यालय के नोटिस के मुताबिक स्थगित परीक्षाओं की नई तारीखें अलग से जारी की जाएंगी।"
-   },
-   "en": {
-    "title": "Kashmir University postpones all December 26 examinations amid snowfall in Srinagar",
-    "summary": "In view of snowfall and inclement weather in the Kashmir Valley, the University of Kashmir has postponed all its examinations scheduled for Saturday, December 26, 2026. According to the notice issued by the Office of the Controller of Examinations, fresh dates for the postponed examinations will be notified separately."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/srinagar-kashmir-university-postpones-december-26-exams-snowfall-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-kashmir-university-postpones-december-26-exams-snowfall-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-kashmir-university-postpones-december-26-exams-snowfall-december-25-2026-en.mp3"
   }
  ]
 }
