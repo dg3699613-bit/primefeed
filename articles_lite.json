@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-26T06:19:15+05:30",
+ "updatedAt": "2026-12-26T06:30:08+05:30",
  "articles": [
+  {
+   "breaking": false,
+   "category": "Crime & Law",
+   "district": "Patna",
+   "en": {
+    "summary": "Patna Police have identified 5 accused of Madhya Pradesh's Sisodiya gang behind the theft of a bag from the varmala stage at a New Patna Club wedding. Gold and silver jewellery, Rs 1.70 lakh in cash and wedding envelopes were recovered in raids in Rajgarh, while arrests are still awaited.",
+    "title": "Suit-boot Sisodiya gang exposed in Patna wedding theft, jewellery and Rs 1.70 lakh recovered from Madhya Pradesh"
+   },
+   "featured": false,
+   "hi": {
+    "summary": "पटना के न्यू पटना क्लब में शादी के वरमाला स्टेज से बैग चुराने वाले मध्य प्रदेश के सिसोदिया गैंग के 5 आरोपितों की पहचान हो गई है। पुलिस ने राजगढ़ में छापेमारी कर सोने-चांदी के गहने, 1.70 लाख रुपये नकद और शादी के लिफाफे बरामद किए हैं, गिरफ्तारी अभी बाकी है।",
+    "title": "सूट-बूट पहनकर शादी में घुसा सिसोदिया गैंग बेनकाब, वरमाला स्टेज से उड़ाए गहने और 1.70 लाख रुपये मध्य प्रदेश से बरामद"
+   },
+   "id": "patna-new-patna-club-wedding-theft-sisodiya-gang-suit-boot-5-identified-jewellery-rs-170-lakh-recovered-rajgarh-december-25-2026",
+   "publishedAt": "2026-12-26T06:30:08+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Bihar",
+   "sub": "Police & Crime",
+   "trending": true,
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/patna-new-patna-club-wedding-theft-sisodiya-gang-suit-boot-5-identified-jewellery-rs-170-lakh-recovered-rajgarh-december-25-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patna-new-patna-club-wedding-theft-sisodiya-gang-suit-boot-5-identified-jewellery-rs-170-lakh-recovered-rajgarh-december-25-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/patna-new-patna-club-wedding-theft-sisodiya-gang-suit-boot-5-identified-jewellery-rs-170-lakh-recovered-rajgarh-december-25-2026-en.mp3"
+  },
+  {
+   "breaking": false,
+   "category": "State & Local",
+   "district": "East Jaintia Hills",
+   "en": {
+    "summary": "At least 8 workers from Assam were killed in an explosion on Thursday inside an illegal rat-hole coal mine near Thangsko in Meghalaya's East Jaintia Hills district. Several others are feared trapped and NDRF and SDRF teams will launch a search operation on Saturday.",
+    "title": "Blast in illegal rat-hole coal mine in Meghalaya kills 8 Assam workers, search operation from today"
+   },
+   "featured": true,
+   "hi": {
+    "summary": "मेघालय के ईस्ट जयंतिया हिल्स जिले में थांगस्को के पास अवैध रैट-होल कोयला खदान में गुरुवार को हुए धमाके में असम के 8 मजदूरों की मौत हो गई है। कई अन्य मजदूरों के फंसे होने की आशंका है और एनडीआरएफ व एसडीआरएफ की टीमें शनिवार से तलाश अभियान शुरू करेंगी।",
+    "title": "मेघालय की अवैध रैट-होल कोयला खदान में धमाका, असम के 8 मजदूरों की मौत, आज से तलाश अभियान"
+   },
+   "id": "east-jaintia-hills-thangsko-illegal-rat-hole-coal-mine-blast-8-assam-workers-dead-search-today-december-26-2026",
+   "publishedAt": "2026-12-26T06:30:08+05:30",
+   "source": "PrimeFeed Desk",
+   "state": "Meghalaya",
+   "sub": "Others",
+   "trending": true,
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/east-jaintia-hills-thangsko-illegal-rat-hole-coal-mine-blast-8-assam-workers-dead-search-today-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-jaintia-hills-thangsko-illegal-rat-hole-coal-mine-blast-8-assam-workers-dead-search-today-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/east-jaintia-hills-thangsko-illegal-rat-hole-coal-mine-blast-8-assam-workers-dead-search-today-december-26-2026-en.mp3"
+  },
   {
    "breaking": false,
    "category": "Crime & Law",
@@ -52,7 +98,7 @@
     "summary": "The IMD says an active western disturbance may bring heavy to very heavy rain or snowfall over Jammu-Kashmir, Ladakh and Himachal Pradesh today. Delhi may see light rain with thunder towards evening or night, with hail also possible.",
     "title": "Heavy snowfall alert for Jammu-Kashmir and Himachal today, Delhi faces evening rain, thunder and possible hail"
    },
-   "featured": true,
+   "featured": false,
    "hi": {
     "summary": "IMD के मुताबिक सक्रिय पश्चिमी विक्षोभ के असर से आज जम्मू-कश्मीर, लद्दाख और हिमाचल में भारी से बहुत भारी बारिश या बर्फबारी हो सकती है। दिल्ली में शाम या रात को हल्की बारिश, गरज और ओले की संभावना है।",
     "title": "आज जम्मू-कश्मीर और हिमाचल में भारी बर्फबारी का अलर्ट, दिल्ली में शाम को बारिश और ओले की चेतावनी"
@@ -3334,50 +3380,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/firozabad-chhota-udal-hangs-upside-down-canal-akhilesh-yadav-slogans-instagram-views-2-detained-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/firozabad-chhota-udal-hangs-upside-down-canal-akhilesh-yadav-slogans-instagram-views-2-detained-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/firozabad-chhota-udal-hangs-upside-down-canal-akhilesh-yadav-slogans-instagram-views-2-detained-december-25-2026-en.mp3"
-  },
-  {
-   "id": "kashmir-christmas-snowfall-srinagar-flights-cancelled-nh44-stopped-train-suspended-university-exams-postponed-december-25-2026",
-   "category": "Weather",
-   "sub": "IMD Alerts",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T17:17:31+05:30",
-   "source": "PrimeFeed Desk",
-   "hi": {
-    "title": "क्रिसमस पर कश्मीर में भारी बर्फबारी, श्रीनगर की सभी उड़ानें रद्द, NH-44 पर आवाजाही रोकी गई, ट्रेन सेवा ठप, विश्वविद्यालय की परीक्षाएं स्थगित",
-    "summary": "क्रिसमस के दिन कश्मीर घाटी के ज्यादातर हिस्सों में ताजा बर्फबारी हुई और मैदानी इलाकों में कई जगह मौसम की पहली बर्फ गिरी। श्रीनगर हवाई अड्डे से दिन भर की सभी उड़ानें रद्द कर दी गईं, जम्मू-श्रीनगर राष्ट्रीय राजमार्ग NH-44 पर नेवीयुग सुरंग के पास बर्फ जमने से आवाजाही रोक दी गई और श्रीनगर-बनिहाल ट्रेन सेवा स्थगित रही। गुलमर्ग गोंडोला के दोनों चरण भी बंद रहे। खराब मौसम के चलते कश्मीर विश्वविद्यालय ने 26 दिसंबर की सभी परीक्षाएं स्थगित कर दी हैं। मौसम विभाग के मुताबिक पश्चिमी विक्षोभ का असर 28 दिसंबर तक रहेगा।"
-   },
-   "en": {
-    "title": "Heavy Christmas snowfall in Kashmir, all Srinagar flights cancelled, traffic stopped on NH-44, train service suspended, university exams postponed",
-    "summary": "Fresh snowfall covered most parts of the Kashmir Valley on Christmas Day, with many places in the plains receiving the season's first snow. All flights from Srinagar airport were cancelled for the day, vehicular movement on the Jammu-Srinagar National Highway NH-44 was stopped due to snow accumulation near the Navyug Tunnel and the Srinagar-Banihal train service remained suspended. Both phases of the Gulmarg Gondola also remained closed. In view of the inclement weather, the University of Kashmir has postponed all examinations scheduled for December 26. According to the Meteorological Department, the western disturbance will continue till December 28."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/kashmir-christmas-snowfall-srinagar-flights-cancelled-nh44-stopped-train-suspended-university-exams-postponed-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kashmir-christmas-snowfall-srinagar-flights-cancelled-nh44-stopped-train-suspended-university-exams-postponed-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/kashmir-christmas-snowfall-srinagar-flights-cancelled-nh44-stopped-train-suspended-university-exams-postponed-december-25-2026-en.mp3"
-  },
-  {
-   "id": "tonk-police-fire-after-smugglers-ram-dst-vehicle-90-kg-doda-post-seized-2-arrested-december-25-2026",
-   "category": "Crime & Law",
-   "sub": "Police & Crime",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T17:08:36+05:30",
-   "source": "PrimeFeed Desk",
-   "district": "Tonk",
-   "state": "Rajasthan",
-   "hi": {
-    "title": "टोंक में तस्करों ने DST की गाड़ी को टक्कर मारकर भागने की कोशिश की, पुलिस की फायरिंग के बाद 90 किलो डोडा पोस्त जब्त, 2 गिरफ्तार",
-    "summary": "टोंक में नशा तस्करी के खिलाफ कार्रवाई के दौरान आरोपियों ने नाकाबंदी तोड़कर पुलिस के वाहनों को टक्कर मार दी। आत्मरक्षा में DST टीम को फायरिंग करनी पड़ी। पुलिस ने 2 कारों से करीब 90 किलो अवैध डोडा पोस्त जब्त कर 2 आरोपियों को गिरफ्तार किया है, जबकि एक अन्य कार भाग निकली। मामले में देवली और नासिरदा थानों में NDPS एक्ट समेत अलग-अलग प्रकरण दर्ज किए गए हैं।"
-   },
-   "en": {
-    "title": "Smugglers ram DST vehicle in Tonk, police fire in self-defence, 90 kg doda post seized, 2 arrested",
-    "summary": "During an anti-narcotics operation in Tonk, the accused broke through a police barricade and rammed police vehicles. The DST team had to fire in self-defence. Police seized about 90 kg of illegal doda post from 2 cars and arrested 2 accused, while another car managed to escape. Separate cases have been registered at Deoli and Nasirda police stations, including under the NDPS Act."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/tonk-police-fire-after-smugglers-ram-dst-vehicle-90-kg-doda-post-seized-2-arrested-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tonk-police-fire-after-smugglers-ram-dst-vehicle-90-kg-doda-post-seized-2-arrested-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/tonk-police-fire-after-smugglers-ram-dst-vehicle-90-kg-doda-post-seized-2-arrested-december-25-2026-en.mp3"
   }
  ]
 }
