@@ -1,6 +1,29 @@
 {
- "updatedAt": "2026-12-26T09:19:31+05:30",
+ "updatedAt": "2026-12-26T09:30:20+05:30",
  "articles": [
+  {
+   "id": "pathanamthitta-koodal-woman-usha-killed-son-renjith-injured-nephew-anoop-accused-land-dispute-december-26-2026",
+   "category": "Crime & Law",
+   "sub": "Police & Crime",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T09:30:20+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Pathanamthitta",
+   "state": "Kerala",
+   "hi": {
+    "title": "पथनमथिट्टा में 16 सेंट जमीन के विवाद में महिला की हत्या, बेटा गंभीर घायल, भतीजा आरोपी फरार",
+    "summary": "केरल के पथनमथिट्टा जिले के कूडल में शुक्रवार रात करीब 9:30 बजे उषा पर उनके घर में हमला हुआ और कोन्नी मेडिकल कॉलेज में उनकी मौत हो गई। उनके बेटे रंजीत (28) गंभीर रूप से घायल हैं। पुलिस ने उषा के भतीजे और पड़ोसी अनूप (23) को आरोपी बनाया है, जो घटना के बाद फरार है। परिजनों के मुताबिक 16 सेंट जमीन और घर को लेकर परिवार में लंबे समय से विवाद चल रहा था।"
+   },
+   "en": {
+    "title": "Pathanamthitta woman killed, son seriously injured over 16-cent land dispute, nephew accused on the run",
+    "summary": "Usha died at Konni Medical College after an attack at her home in Koodal, Pathanamthitta district, at around 9:30 pm on Friday. Her son Renjith (28) is seriously injured. Police have named her nephew and neighbour Anoop (23) as the accused, who fled after the incident. Relatives say the family had a long-running dispute over 16 cents of land and the house."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/pathanamthitta-koodal-woman-usha-killed-son-renjith-injured-nephew-anoop-accused-land-dispute-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pathanamthitta-koodal-woman-usha-killed-son-renjith-injured-nephew-anoop-accused-land-dispute-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/pathanamthitta-koodal-woman-usha-killed-son-renjith-injured-nephew-anoop-accused-land-dispute-december-26-2026-en.mp3"
+  },
   {
    "id": "agra-foundry-nagar-shoe-sole-factory-fire-chemical-drums-4-hours-december-26-2026",
    "category": "State & Local",
@@ -3359,27 +3382,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/paschim-bardhaman-chinakuri-mine-all-36-bodies-identified-dna-handed-over-families-december-25-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/paschim-bardhaman-chinakuri-mine-all-36-bodies-identified-dna-handed-over-families-december-25-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/paschim-bardhaman-chinakuri-mine-all-36-bodies-identified-dna-handed-over-families-december-25-2026-en.mp3"
-  },
-  {
-   "id": "nigeria-calabar-christmas-rice-crowd-crush-19-killed-12-injured-december-25-2026",
-   "category": "World",
-   "sub": "Others",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-25T19:48:52+05:30",
-   "source": "PrimeFeed Desk",
-   "hi": {
-    "title": "नाइजीरिया में क्रिसमस पर चावल बंटने की खबर से जुटी भीड़ में भगदड़, 19 लोगों की मौत, 12 घायल",
-    "summary": "नाइजीरिया के दक्षिणी शहर कालाबार में क्रिसमस के दिन चावल वितरण की गलत जानकारी फैलने के बाद जुटी भीड़ में भगदड़ मच गई, जिसमें 19 लोगों की मौत हो गई और 12 घायल हो गए। पुलिस के मुताबिक मरने वालों में 15 महिलाएं और 4 पुरुष हैं, जिनमें एक नाबालिग भी शामिल है।"
-   },
-   "en": {
-    "title": "Crowd crush in Nigeria's Calabar after Christmas rice handout report kills 19, injures 12",
-    "summary": "At least 19 people were killed and 12 injured in a crowd crush in Nigeria's southern city of Calabar on Christmas Day, after erroneous information circulated about a Christmas rice distribution. Police said the dead included 15 females and 4 males, one of them a minor."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/nigeria-calabar-christmas-rice-crowd-crush-19-killed-12-injured-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nigeria-calabar-christmas-rice-crowd-crush-19-killed-12-injured-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/nigeria-calabar-christmas-rice-crowd-crush-19-killed-12-injured-december-25-2026-en.mp3"
   }
  ]
 }
