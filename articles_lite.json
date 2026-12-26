@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-26T15:47:10+05:30",
+ "updatedAt": "2026-12-26T15:58:54+05:30",
  "articles": [
+  {
+   "id": "bandipora-gurez-tulail-avalanche-army-camp-jco-soldier-rescued-december-26-2026",
+   "category": "Weather",
+   "sub": "IMD Alerts",
+   "breaking": false,
+   "featured": false,
+   "trending": true,
+   "publishedAt": "2026-12-26T15:58:54+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Bandipora",
+   "state": "Jammu and Kashmir",
+   "hi": {
+    "title": "गुरेज़ में सेना कैंप पर गिरा हिमस्खलन, बर्फ में दबे जेसीओ समेत 2 जवान बचाए गए",
+    "summary": "उत्तर कश्मीर के बांदीपोरा जिले के गुरेज़ के तुलैल इलाके में शनिवार सुबह सेना के कैंप पर हिमस्खलन गिरा, जिसमें एक जेसीओ समेत 2 जवान बर्फ में दब गए। दोनों को निकालकर चिकित्सा सहायता दी गई है और उनकी हालत का आकलन किया जा रहा है।"
+   },
+   "en": {
+    "title": "Avalanche hits Army camp in Gurez's Tulail, JCO and another soldier rescued from snow",
+    "summary": "An avalanche struck an Army camp in the Tulail area of Gurez in north Kashmir's Bandipora district on Saturday morning, trapping a Junior Commissioned Officer and another soldier under snow. Both were rescued and given medical aid, and their condition is being assessed."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/bandipora-gurez-tulail-avalanche-army-camp-jco-soldier-rescued-december-26-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bandipora-gurez-tulail-avalanche-army-camp-jco-soldier-rescued-december-26-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/bandipora-gurez-tulail-avalanche-army-camp-jco-soldier-rescued-december-26-2026-en.mp3"
+  },
+  {
+   "id": "ahmedabad-airport-record-44000-passengers-december-24-highest-single-day-2026",
+   "category": "Lifestyle",
+   "sub": "Travel",
+   "breaking": false,
+   "featured": false,
+   "trending": false,
+   "publishedAt": "2026-12-26T15:58:54+05:30",
+   "source": "PrimeFeed Desk",
+   "district": "Ahmedabad",
+   "state": "Gujarat",
+   "hi": {
+    "title": "अहमदाबाद एयरपोर्ट पर एक दिन में 44,000 से ज्यादा यात्री, 2026 का सबसे व्यस्त दिन बना 24 दिसंबर",
+    "summary": "सरदार वल्लभभाई पटेल अंतरराष्ट्रीय एयरपोर्ट ने 24 दिसंबर को 44,000 से ज्यादा यात्रियों को संभाला, जो 2026 में एक दिन का सबसे ज्यादा आंकड़ा है। उस दिन 250 से ज्यादा उड़ानों का संचालन हुआ। पिछले साल इसी तारीख पर करीब 38,000 यात्री आए थे।"
+   },
+   "en": {
+    "title": "Ahmedabad airport handles over 44,000 passengers on December 24, its busiest single day of 2026",
+    "summary": "Sardar Vallabhbhai Patel International Airport handled more than 44,000 passengers on December 24, its highest single-day traffic of 2026, with over 250 flight movements. On the same date last year, the airport had handled more than 38,000 passengers."
+   },
+   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/ahmedabad-airport-record-44000-passengers-december-24-highest-single-day-2026.jpg",
+   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmedabad-airport-record-44000-passengers-december-24-highest-single-day-2026-hi.mp3",
+   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/ahmedabad-airport-record-44000-passengers-december-24-highest-single-day-2026-en.mp3"
+  },
   {
    "id": "ernakulam-cochin-carnival-fort-kochi-crowd-control-parade-ground-capacity-december-26-2026",
    "category": "State & Local",
@@ -3340,50 +3386,6 @@
    "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/srinagar-airport-15-flights-cancelled-today-snowfall-second-day-december-26-2026.jpg",
    "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-airport-15-flights-cancelled-today-snowfall-second-day-december-26-2026-hi.mp3",
    "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/srinagar-airport-15-flights-cancelled-today-snowfall-second-day-december-26-2026-en.mp3"
-  },
-  {
-   "id": "king-charles-christmas-message-technology-must-not-eclipse-humanity-december-25-2026",
-   "category": "World",
-   "sub": "Europe",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "publishedAt": "2026-12-26T02:50:45+05:30",
-   "source": "PrimeFeed Desk",
-   "hi": {
-    "title": "क्रिसमस संदेश में किंग चार्ल्स की चेतावनी, तकनीक मानवता की रोशनी को न बुझाए",
-    "summary": "ब्रिटेन के किंग चार्ल्स ने अपने वार्षिक क्रिसमस संदेश में कृत्रिम बुद्धिमत्ता समेत नई तकनीकों पर चेतावनी दी है। उन्होंने कहा कि तकनीक में बहुत भलाई और बहुत नुकसान, दोनों की क्षमता है, लेकिन मानवता की रोशनी उससे ऊपर रहनी चाहिए।"
-   },
-   "en": {
-    "title": "King Charles warns technology must not eclipse humanity in Christmas message",
-    "summary": "Britain's King Charles used his annual Christmas message to warn about new technologies, including artificial intelligence. He said their potential was almost limitless, for tremendous good and also for great harm, but the light of humanity must burn brighter."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/king-charles-christmas-message-technology-must-not-eclipse-humanity-december-25-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/king-charles-christmas-message-technology-must-not-eclipse-humanity-december-25-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/king-charles-christmas-message-technology-must-not-eclipse-humanity-december-25-2026-en.mp3"
-  },
-  {
-   "id": "chandigarh-municipal-corporation-counting-today-9-am-nine-centres-35-wards-december-26-2026",
-   "category": "Politics",
-   "sub": "Elections",
-   "breaking": false,
-   "featured": false,
-   "trending": true,
-   "district": "Chandigarh",
-   "state": "Chandigarh",
-   "publishedAt": "2026-12-26T02:31:14+05:30",
-   "source": "PrimeFeed Desk",
-   "hi": {
-    "title": "चंडीगढ़ नगर निगम की मतगणना आज सुबह 9 बजे से, 9 केंद्रों पर 35 वार्डों के नतीजे तय होंगे",
-    "summary": "चंडीगढ़ नगर निगम चुनाव की मतगणना शनिवार सुबह 9 बजे 9 केंद्रों पर शुरू होगी। पहले डाक मतपत्र और घर से डाले गए वोट गिने जाएंगे, फिर वार्डवार ईवीएम खुलेंगी। 23 दिसंबर को करीब 75 प्रतिशत मतदान हुआ था और भाजपा, कांग्रेस व आम आदमी पार्टी के बीच त्रिकोणीय मुकाबला है।"
-   },
-   "en": {
-    "title": "Chandigarh Municipal Corporation counting today from 9 am, results for 35 wards at nine centres",
-    "summary": "Counting for the Chandigarh Municipal Corporation election will begin at 9 am on Saturday across nine centres. Postal ballots and home-voting ballots will be counted first, followed by ward-wise EVMs. About 75 per cent turnout was recorded on December 23, with the BJP, Congress and AAP in a three-cornered contest."
-   },
-   "image": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/images/articles/chandigarh-municipal-corporation-counting-today-9-am-nine-centres-35-wards-december-26-2026.jpg",
-   "audioHi": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandigarh-municipal-corporation-counting-today-9-am-nine-centres-35-wards-december-26-2026-hi.mp3",
-   "audioEn": "https://raw.githubusercontent.com/dg3699613-bit/primefeed/main/audio/chandigarh-municipal-corporation-counting-today-9-am-nine-centres-35-wards-december-26-2026-en.mp3"
   }
  ]
 }
