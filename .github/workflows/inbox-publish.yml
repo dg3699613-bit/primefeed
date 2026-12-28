@@ -1,0 +1,31 @@
+name: PrimeFeed Inbox Publish
+on:
+  push:
+    paths:
+      - 'inbox/**.zip'
+permissions:
+  contents: write
+concurrency:
+  group: inbox-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Process inbox ZIPs
+        run: python3 tools/inbox_publish.py
+      - name: Commit result
+        run: |
+          git config user.name "primefeed-inbox-bot"
+          git config user.email "actions@github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "koi badlav nahi"
+          else
+            git commit -m "Inbox publish: story ZIP processed"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          fi
